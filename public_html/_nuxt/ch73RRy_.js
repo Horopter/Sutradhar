@@ -1,0 +1,1 @@
+import{_ as t}from"./8HyQ3Owo.js";import{c as e}from"./C_fjg1Ww.js";import{e as s,f as a,g as n,o as c}from"./_g4YCkM4.js";const f=s({__name:"eecs203",setup(r){return(_,i)=>{const o=t;return c(),a(o,{label:n(e).eecs203.label,destination:n(e).eecs203.destination},null,8,["label","destination"])}}});export{f as default};
