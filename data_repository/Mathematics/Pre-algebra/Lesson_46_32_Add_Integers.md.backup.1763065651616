@@ -1,0 +1,1097 @@
+## Learning Objectives
+
+By the end of this section, you will be able to:
+
+-   Model addition of integers
+-   Simplify expressions with integers
+-   Evaluate variable expressions with integers
+-   Translate word phrases to algebraic expressions
+-   Add integers in applications
+
+## Be Prepared 3.3
+
+Before you get started, take this readiness quiz.
+
+Evaluate x+8x+8 when x\=6.x\=6.  
+If you missed this problem, review [Example 2.13](2-2-evaluate-simplify-and-translate-expressions).
+
+Simplify: 8+2(5+1).8+2(5+1).  
+If you missed this problem, review [Example 2.8](2-1-use-the-language-of-algebra).
+
+Translate _the sum of_ 33 _and negative_ 77 into an algebraic expression.  
+If you missed this problem, review [Table 2.7](2-2-evaluate-simplify-and-translate-expressions)
+
+## Model Addition of Integers
+
+Now that we have located positive and negative numbers on the number line, it is time to discuss arithmetic operations with integers.
+
+Most students are comfortable with the addition and subtraction facts for positive numbers. But doing addition or subtraction with both positive and negative numbers may be more difficult. This difficulty relates to the way the brain learns.
+
+The brain learns best by working with objects in the real world and then generalizing to abstract concepts. Toddlers learn quickly that if they have two cookies and their older brother steals one, they have only one left. This is a concrete example of 2−1.2−1. Children learn their basic addition and subtraction facts from experiences in their everyday lives. Eventually, they know the number facts without relying on cookies.
+
+Addition and subtraction of negative numbers have fewer real world examples that are meaningful to us. Math teachers have several different approaches, such as number lines, banking, temperatures, and so on, to make these concepts real.
+
+We will model addition and subtraction of negatives with two color counters. We let a blue counter represent a positive and a red counter will represent a negative.
+
+![This figure has a blue circle labeled positive and a red circle labeled negative.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/4c65a128ee08e1ae68790112f077a20d33799ef3)
+
+If we have one positive and one negative counter, the value of the pair is zero. They form a neutral pair. The value of this neutral pair is zero as summarized in [Figure 3.17](3-2-add-integers#CNX_BMath_Figure_03_02_001).
+
+![This figure has a blue circle over a red circle. Beside them is the statement 1 plus negative 1 equals 0.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/be48ea0ea1f1443d5196d2b33bd0a909de80859c)
+
+Figure 3.17 A blue counter represents +1.+1. A red counter represents −1.−1. Together they add to zero.
+
+## Manipulative Mathematics
+
+Doing the Manipulative Mathematics activity "Addition of signed Numbers" will help you develop a better understanding of adding integers.
+
+We will model four addition facts using the numbers 5,−5and3,−3.5,−5and3,−3.
+
+5+3−5+(−3)−5+35+(−3)5+3−5+(−3)−5+35+(−3)
+
+## Example 3.14
+
+Model: 5+3.5+3.
+
+### Solution
+
+Interpret the expression.
+
+5+35+3 means the sum of 55 and 33.
+
+Model the first number. Start with 5 positives.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/767cbdfca53e70e8ee825d5d041d881f069dc399)
+
+Model the second number. Add 3 positives.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/bcbbd19c4a23f4492f630bf67f4c285a807fe3cf)
+
+Count the total number of counters.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d17dc4259524594006f3e5e4032656a69fbea201)
+
+The sum of 5 and 3 is 8.
+
+5+3\=85+3\=8
+
+## Try It 3.27
+
+Model the expression.
+
+2+42+4
+
+## Try It 3.28
+
+Model the expression.
+
+2+52+5
+
+## Example 3.15
+
+Model: −5+(−3).−5+(−3).
+
+### Solution
+
+Interpret the expression.
+
+−5+(−3)−5+(−3) means the sum of −5−5 and −3−3.
+
+Model the first number. Start with 5 negatives.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/4881f4ae5258a6df77713643a39624c3af72a673)
+
+Model the second number. Add 3 negatives.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a7520f6a8e262107933412b07444d5e9901ebcb1)
+
+Count the total number of counters.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/9a2cda99103c9f50b4b873ab2d7ae4eddbfee260)
+
+The sum of −5 and −3 is −8.
+
+−5+−3\=−8−5+−3\=−8
+
+## Try It 3.29
+
+Model the expression.
+
+−2+(−4)−2+(−4)
+
+## Try It 3.30
+
+Model the expression.
+
+−2+(−5)−2+(−5)
+
+[Example 3.14](3-2-add-integers#fs-id1166761468356) and [Example 3.15](3-2-add-integers#fs-id1166761483066) are very similar. The first example adds 55 positives and 33 positives—both positives. The second example adds 55 negatives and 33 negatives—both negatives. In each case, we got a result of 8—either88—either8 positives or 88 negatives. When the signs are the same, the counters are all the same color.
+
+Now let’s see what happens when the signs are different.
+
+## Example 3.16
+
+Model: −5+3.−5+3.
+
+### Solution
+
+Interpret the expression.
+
+−5+3−5+3 means the sum of −5−5 and 33.
+
+Model the first number. Start with 5 negatives.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/57cc9257756ce76e5a7908da9c76d5170b925955)
+
+Model the second number. Add 3 positives.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d8b7f6419c5de1ff40dccf17a1127d10c80180ea)
+
+Remove any neutral pairs.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3959154e4727e972b310f062df85b03d21286e12)
+
+Count the result.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/2d556f1c4d7872f3653d97ba13074ca88c399df0)
+
+The sum of −5 and 3 is −2.
+
+−5+3\=−2−5+3\=−2
+
+Notice that there were more negatives than positives, so the result is negative.
+
+## Try It 3.31
+
+Model the expression, and then simplify:
+
+2+(−4)2+(−4)
+
+## Try It 3.32
+
+Model the expression, and then simplify:
+
+2+(−5)2+(−5)
+
+## Example 3.17
+
+Model: 5+(−3).5+(−3).
+
+### Solution
+
+Interpret the expression.
+
+5+(−3)5+(−3) means the sum of 55 and −3−3.
+
+Model the first number. Start with 5 positives.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/c6748223808c9ad21b16d839a321f1610c2d27cf)
+
+Model the second number. Add 3 negatives.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0736927014307ee8a419518fa3d55c7745f069e9)
+
+Remove any neutral pairs.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/e769957078d15c8ae1b43de5b2109a364af91902)
+
+Count the result.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/b7b6c733cc105cf0a9282c6ab54d5d5344157a9b)
+
+The sum of 5 and −3 is 2.
+
+5+(−3)\=25+(−3)\=2
+
+## Try It 3.33
+
+Model the expression, and then simplify:
+
+(−2)+4(−2)+4
+
+## Try It 3.34
+
+Model the expression:
+
+(−2)+5(−2)+5
+
+## Example 3.18
+
+### Modeling Addition of Positive and Negative Integers
+
+Model each addition.
+
+1.  ⓐ 4 + 2
+2.  ⓑ −3 + 6
+3.  ⓒ 4 + (−5)
+4.  ⓓ -2 + (−3)
+
+### Solution
+
+ⓐ
+
+4+24+2
+
+Start with 4 positives.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/9cce10bbb2625c666a63bcda5e2fec351a736d78)
+
+Add two positives.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/49b1e686fefbd0fc42bba9df19cb53adc4487c7e)
+
+How many do you have?
+
+4+2\=64+2\=6
+
+ⓑ
+
+−3+6−3+6
+
+Start with 3 negatives.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/872f14604b6991d2c4384793f07c5b93400a7b59)
+
+Add 6 positives.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/f5ce22d2802282b9b69130515357e33aa0ebfdf6)
+
+Remove neutral pairs.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/5088addae4f572f51b138523b9b72f25e15a2025)
+
+How many are left?
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/c21bef31f72ce5093bcc9acc3cc711f76af5f5e8)
+
+33. −3+6\=3−3+6\=3
+
+ⓒ
+
+4+(−5)4+(−5)
+
+Start with 4 positives.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/c1eacc09921f099604e40c1eb1c5faeab59aad91)
+
+Add 5 negatives.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/636e63603ea6448f229826739c3642c62c34ee04)
+
+Remove neutral pairs.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/cae32b0ec9a9d4070b9dca87d556ef74c939f5be)
+
+How many are left?
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/99d8f89f9c5f9e49a2f8e136f319d7836ff7231d)
+
+−1−1. 4+(−5)\=−14+(−5)\=−1
+
+ⓓ
+
+−2+(−3)−2+(−3)
+
+Start with 2 negatives.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/710eda2366491c58b94f758d34bd6024f8fb738c)
+
+Add 3 negatives.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/6ac8f490249574409034356191bcfac6b67f3e7f)
+
+How many do you have?
+
+−5−5. −2+(−3)\=−5−2+(−3)\=−5
+
+## Try It 3.35
+
+Model each addition.  
+
+1.  ⓐ 3 + 4
+2.  ⓑ −1 + 4
+3.  ⓒ 4 + (−6)
+4.  ⓓ −2 + (−2)
+
+## Try It 3.36
+
+1.  ⓐ 5 + 1
+2.  ⓑ −3 + 7
+3.  ⓒ 2 + (−8)
+4.  ⓓ −3 + (−4)
+
+## Simplify Expressions with Integers
+
+Now that you have modeled adding small positive and negative integers, you can visualize the model in your mind to simplify expressions with any integers.
+
+For example, if you want to add 37+(−53),37+(−53), you don’t have to count out 3737 blue counters and 5353 red counters.
+
+Picture 3737 blue counters with 5353 red counters lined up underneath. Since there would be more negative counters than positive counters, the sum would be negative. Because 53−37\=16,53−37\=16, there are 1616 more negative counters.
+
+37+(−53)\=−1637+(−53)\=−16
+
+Let’s try another one. We’ll add −74+(−27).−74+(−27). Imagine 7474 red counters and 2727 more red counters, so we have 101101 red counters all together. This means the sum is −101.−101.
+
+−74+(−27)\=−101−74+(−27)\=−101
+
+Look again at the results of [Example 3.14](3-2-add-integers#fs-id1166761468356) - [Example 3.17](3-2-add-integers#fs-id1166761421624).
+
+5+35+3
+
+−5+(−3)−5+(−3)
+
+both positive, sum positive
+
+both negative, sum negative
+
+When the signs are the same, the counters would be all the same color, so add them.
+
+−5+3−5+3
+
+5+(−3)5+(−3)
+
+different signs, more negatives
+
+different signs, more positives
+
+Sum negative
+
+sum positive
+
+When the signs are different, some counters would make neutral pairs; subtract to see how many are left.
+
+Table 3.1 Addition of Positive and Negative Integers
+
+## Example 3.19
+
+Simplify:
+
+1.  ⓐ 19+(−47)19+(−47)
+2.  ⓑ −32+40−32+40
+
+### Solution
+
+ⓐ Since the signs are different, we subtract 1919 from 47.47. The answer will be negative because there are more negatives than positives.
+
+19 + ( −47 ) −28 19 + ( −47 ) −28
+
+ⓑ The signs are different so we subtract 3232 from 40.40. The answer will be positive because there are more positives than negatives
+
+−32 + 40 8 −32 + 40 8
+
+## Try It 3.37
+
+Simplify each expression:
+
+1.  ⓐ 15+(−32)15+(−32)
+2.  ⓑ −19+76−19+76
+
+## Try It 3.38
+
+Simplify each expression:
+
+1.  ⓐ −55+9−55+9
+2.  ⓑ 43+(−17)43+(−17)
+
+## Example 3.20
+
+Simplify: −14+(−36).−14+(−36).
+
+### Solution
+
+Since the signs are the same, we add. The answer will be negative because there are only negatives.
+
+−14 + ( −36 ) −50 −14 + ( −36 ) −50
+
+## Try It 3.39
+
+Simplify the expression:
+
+−31+(−19)−31+(−19)
+
+## Try It 3.40
+
+Simplify the expression:
+
+−42+(−28)−42+(−28)
+
+The techniques we have used up to now extend to more complicated expressions. Remember to follow the order of operations.
+
+## Example 3.21
+
+Simplify: −5+3(−2+7).−5+3(−2+7).
+
+### Solution
+
+−5+3(−2+7)−5+3(−2+7)
+
+Simplify inside the parentheses.
+
+−5+3(5)−5+3(5)
+
+Multiply.
+
+−5+15−5+15
+
+Add left to right.
+
+1010
+
+## Try It 3.41
+
+Simplify the expression:
+
+−2+5(−4+7)−2+5(−4+7)
+
+## Try It 3.42
+
+Simplify the expression:
+
+−4+2(−3+5)−4+2(−3+5)
+
+## Evaluate Variable Expressions with Integers
+
+Remember that to evaluate an expression means to substitute a number for the variable in the expression. Now we can use negative numbers as well as positive numbers when evaluating expressions.
+
+## Example 3.22
+
+Evaluate x+7whenx+7when
+
+1.  ⓐ x\=−2x\=−2
+2.  ⓑ x\=−11.x\=−11.
+
+### Solution
+
+ⓐ Evaluate x+7x+7 when x\=−2x\=−2
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/7139b55b48b8b43b5284424a5abbfe4a3491f731)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/34de75cefb9aa61ef420329fcf181696954c4901)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/7139b55b48b8b43b5284424a5abbfe4a3491f731)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/6896ff706897113b9a9919bf85b42e076879d5ae)
+
+ⓑ Evaluate x+7x+7 when x\=−11x\=−11
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/531c0963bcf50dc2f5b0c08480941b9f483dc0ac)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d3b7b7d4a6d84920945837d12a66b777c0c93a0a)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/9d6aa1f5bf3ad2b68c7e6b8bb26fb347c7c22c2e)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a572ffdc0f453f5082242afba52588c3a0d1c8e2)
+
+## Try It 3.43
+
+Evaluate each expression for the given values:
+
+x+5whenx+5when
+
+1.  ⓐ x\=−3andx\=−3and
+2.  ⓑ x\=−17x\=−17
+
+## Try It 3.44
+
+Evaluate each expression for the given values: y+7y+7 when
+
+1.  ⓐ y\=−5y\=−5
+2.  ⓑ y\=−8y\=−8
+
+## Example 3.23
+
+When n\=−5,n\=−5, evaluate
+
+1.  ⓐ n+1n+1
+2.  ⓑ −n+1.−n+1.
+
+### Solution
+
+ⓐ Evaluate n+1n+1 when n\=−5n\=−5
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/c77d61bca37e867b70ef4f38a3579109c401e853)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/e4d4cc7d808ad3de13ee8d93ce23dce9a676229e)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ff6ed68ac1b97e90cc0d672685cb364f0a0274dc)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/9c7e3940b3b6635d46151092a9be2d59b5761e0c)
+
+ⓑ Evaluate −n+1−n+1 when n\=−5n\=−5
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/c715aa1563d974f7b78a75c69eea8b13c8a1c894)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/406fbdbc90cafea4e8abe467547b1e6cf5db8c9b)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/904cb0a1b3990caa23a086fef50ba07b716312a9)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/10f0a778edf044d3b603b6825c06459e63d17fd3)
+
+Add.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0c83e9398177a5273b863552eabab5611f4ffc96)
+
+## Try It 3.45
+
+When n\=−8,n\=−8, evaluate
+
+1.  ⓐ n+2n+2
+2.  ⓑ −n+2−n+2
+
+## Try It 3.46
+
+Wheny\=−9,evaluateWheny\=−9,evaluate
+
+1.  ⓐ y+8y+8
+2.  ⓑ −y+8.−y+8.
+
+Next we'll evaluate an expression with two variables.
+
+## Example 3.24
+
+Evaluate 3a+b3a+b when a\=12a\=12 and b\=−30.b\=−30.
+
+### Solution
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/40bc5e41922a324e330b3ae5fde9fa9593f04a4f)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/49ea3b24e9c66860cda79adefd2ba23a2469dc1c)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/89b8922e20619325e72e82ca715f1a3edca2afe6)
+
+Multiply.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/543164d683e80dc1bed27252540f40984625e25c)
+
+Add.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/fccb96df61620c6edfeb7b04afba56145fc4470a)
+
+## Try It 3.47
+
+Evaluate the expression:
+
+a+2bwhena\=−19andb\=14.a+2bwhena\=−19andb\=14.
+
+## Try It 3.48
+
+Evaluate the expression:
+
+5p+qwhenp\=4andq\=−7.5p+qwhenp\=4andq\=−7.
+
+## Example 3.25
+
+Evaluate (x+y)2(x+y)2 when x\=−18x\=−18 and y\=24.y\=24.
+
+### Solution
+
+This expression has two variables. Substitute −18−18 for xx and 2424 for y.y.  
+
+(x+y)2(x+y)2
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/090f5b88baf65291c9a793cdd6ebea88d4bfd1c2)
+
+(−18+24)2(−18+24)2
+
+Add inside the parentheses.
+
+(6)2(6)2
+
+Simplify
+
+3636
+
+## Try It 3.49
+
+Evaluate:
+
+(x+y)2(x+y)2 when x\=−15x\=−15 and y\=29.y\=29.
+
+## Try It 3.50
+
+Evaluate:
+
+(x+y)3(x+y)3 when x\=−8x\=−8 and y\=10.y\=10.
+
+## Translate Word Phrases to Algebraic Expressions
+
+All our earlier work translating word phrases to algebra also applies to expressions that include both positive and negative numbers. Remember that the phrase _the sum_ indicates addition.
+
+## Example 3.26
+
+Translate and simplify: the sum of −9−9 and 5.5.
+
+### Solution
+
+The sum of −9 and 5 indicates addition.
+
+the sum of −9−9 and 55
+
+Translate.
+
+−9+5−9+5
+
+Simplify.
+
+−4−4
+
+## Try It 3.51
+
+Translate and simplify the expression:
+
+the sum of −7−7 and 44
+
+## Try It 3.52
+
+Translate and simplify the expression:
+
+the sum of −8−8 and −6−6
+
+## Example 3.27
+
+Translate and simplify: the sum of 88 and −12,−12, increased by 3.3.
+
+### Solution
+
+The phrase _increased by_ indicates addition.
+
+The sum of 88 and −12−12, increased by 33
+
+Translate.
+
+\[8+(−12)\]+3\[8+(−12)\]+3
+
+Simplify.
+
+−4+3−4+3
+
+Add.
+
+−1−1
+
+## Try It 3.53
+
+Translate and simplify:
+
+the sum of 99 and −16,−16, increased by 4.4.
+
+## Try It 3.54
+
+Translate and simplify:
+
+the sum of −8−8 and −12,−12, increased by 7.7.
+
+## Add Integers in Applications
+
+Recall that we were introduced to some situations in everyday life that use positive and negative numbers, such as temperatures, banking, and sports. For example, a debt of $5$5 could be represented as −$5.−$5. Let’s practice translating and solving a few applications.
+
+Solving applications is easy if we have a plan. First, we determine what we are looking for. Then we write a phrase that gives the information to find it. We translate the phrase into math notation and then simplify to get the answer. Finally, we write a sentence to answer the question.
+
+## Example 3.28
+
+The temperature in Buffalo, NY, one morning started at 7degrees7degrees below zero Fahrenheit. By noon, it had warmed up 12degrees.12degrees. What was the temperature at noon?
+
+### Solution
+
+We are asked to find the temperature at noon.
+
+Write a phrase for the temperature.
+
+The temperature warmed up 12 degrees from 7 degrees below zero.
+
+Translate to math notation.
+
+−7 + 12
+
+Simplify.
+
+5
+
+Write a sentence to answer the question.
+
+The temperature at noon was 5 degrees Fahrenheit.
+
+Table 3.2
+
+## Try It 3.55
+
+The temperature in Chicago at 5 A.M. was 10degrees10degrees below zero Celsius. Six hours later, it had warmed up 14 degrees Celsius.14 degrees Celsius. What is the temperature at 11 A.M.?
+
+## Try It 3.56
+
+A scuba diver was swimming 16 feet16 feet below the surface and then dove down another 17 feet.17 feet. What is her new depth?
+
+## Example 3.29
+
+A football team took possession of the football on their 42-yard line.42-yard line. In the next three plays, they lost 6 yards,6 yards, gained 4 yards,4 yards, and then lost 8 yards.8 yards. On what yard line was the ball at the end of those three plays?
+
+### Solution
+
+We are asked to find the yard line the ball was on at the end of three plays.
+
+Write a word phrase for the position of the ball.
+
+Start at 42, then lose 6, gain 4, lose 8.
+
+Translate to math notation.
+
+42 − 6 + 4 − 8
+
+Simplify.
+
+32
+
+Write a sentence to answer the question.
+
+At the end of the three plays, the ball is on the 32-yard line.
+
+Table 3.3
+
+## Try It 3.57
+
+The Bears took possession of the football on their 20-yard line.20-yard line. In the next three plays, they lost 9 yards,9 yards, gained 7 yards,7 yards, then lost 4 yards.4 yards. On what yard line was the ball at the end of those three plays?
+
+## Try It 3.58
+
+The Chargers began with the football on their 25-yard line.25-yard line. They gained 5 yards,5 yards, lost 8 yards8 yards and then gained 15 yards15 yards on the next three plays. Where was the ball at the end of these plays?
+
+## Media
+
+### ACCESS ADDITIONAL ONLINE RESOURCES
+
+-   [Adding Integers with Same Sign Using Color Counters](http://openstaxcollege.org/l/24samesigncount)
+-   [Adding Integers with Different Signs Using Counters](http://openstaxcollege.org/l/24diffsigncount)
+-   [Ex1: Adding Integers](http://openstaxcollege.org/l/24Ex1Add)
+-   [Ex2: Adding Integers](http://openstaxcollege.org/l/24Ex2Add)
+
+## Section 3.2 Exercises
+
+### Practice Makes Perfect
+
+**Model Addition of Integers**
+
+In the following exercises, model the expression to simplify.
+
+[63](chapter-3).
+
+7 + 4 7 + 4
+
+64.
+
+8 + 5 8 + 5
+
+[65](chapter-3).
+
+−6 + ( −3 ) −6 + ( −3 )
+
+66.
+
+−5 + ( −5 ) −5 + ( −5 )
+
+[67](chapter-3).
+
+−7 + 5 −7 + 5
+
+68.
+
+−9 + 6 −9 + 6
+
+[69](chapter-3).
+
+8 + ( −7 ) 8 + ( −7 )
+
+70.
+
+9 + ( −4 ) 9 + ( −4 )
+
+**Simplify Expressions with Integers**
+
+In the following exercises, simplify each expression.
+
+[71](chapter-3).
+
+−21 + ( −59 ) −21 + ( −59 )
+
+72.
+
+−35 + ( −47 ) −35 + ( −47 )
+
+[73](chapter-3).
+
+48 + ( −16 ) 48 + ( −16 )
+
+74.
+
+34 + ( −19 ) 34 + ( −19 )
+
+[75](chapter-3).
+
+−200 + 65 −200 + 65
+
+76.
+
+−150 + 45 −150 + 45
+
+[77](chapter-3).
+
+2 + ( −8 ) + 6 2 + ( −8 ) + 6
+
+78.
+
+4 + ( −9 ) + 7 4 + ( −9 ) + 7
+
+[79](chapter-3).
+
+−14 + ( −12 ) + 4 −14 + ( −12 ) + 4
+
+80.
+
+−17 + ( −18 ) + 6 −17 + ( −18 ) + 6
+
+[81](chapter-3).
+
+135 + ( −110 ) + 83 135 + ( −110 ) + 83
+
+82.
+
+140 + ( −75 ) + 67 140 + ( −75 ) + 67
+
+[83](chapter-3).
+
+−32 + 24 + ( −6 ) + 10 −32 + 24 + ( −6 ) + 10
+
+84.
+
+−38 + 27 + ( −8 ) + 12 −38 + 27 + ( −8 ) + 12
+
+[85](chapter-3).
+
+19 + 2 ( −3 + 8 ) 19 + 2 ( −3 + 8 )
+
+86.
+
+24 + 3 ( −5 + 9 ) 24 + 3 ( −5 + 9 )
+
+**Evaluate Variable Expressions with Integers**
+
+In the following exercises, evaluate each expression.
+
+[87](chapter-3).
+
+x+8x+8 when
+
+1.  ⓐ x\=−26x\=−26
+2.  ⓑ x\=−95x\=−95
+
+88.
+
+y+9y+9 when
+
+1.  ⓐ y\=−29y\=−29
+2.  ⓑ y\=−84y\=−84
+
+[89](chapter-3).
+
+y+(−14)y+(−14) when
+
+1.  ⓐ y\=−33y\=−33
+2.  ⓑ y\=30y\=30
+
+90.
+
+x+(−21)x+(−21) when
+
+1.  ⓐ x\=−27x\=−27
+2.  ⓑ x\=44x\=44
+
+[91](chapter-3).
+
+When a\=−7,a\=−7, evaluate:
+
+1.  ⓐ a+3a+3
+2.  ⓑ −a+3−a+3
+
+92.
+
+When b\=−11,b\=−11, evaluate:
+
+1.  ⓐ b+6b+6
+2.  ⓑ −b+6−b+6
+
+[93](chapter-3).
+
+When c\=−9,c\=−9, evaluate:
+
+1.  ⓐ c+(−4)c+(−4)
+2.  ⓑ −c+(−4)−c+(−4)
+
+94.
+
+When d\=−8,d\=−8, evaluate:
+
+1.  ⓐ d+(−9)d+(−9)
+2.  ⓑ −d+(−9)−d+(−9)
+
+[95](chapter-3).
+
+m+nm+n when, m\=−15m\=−15, n\=7n\=7
+
+96.
+
+p+qp+q when, p\=−9p\=−9, q\=17q\=17
+
+[97](chapter-3).
+
+r−3sr−3s when, r\=16r\=16, s\=2s\=2
+
+98.
+
+2t+u2t+u when, t\=−6t\=−6, u\=−5u\=−5
+
+[99](chapter-3).
+
+(a+b)2(a+b)2 when, a\=−7a\=−7, b\=15b\=15
+
+100.
+
+(c+d)2(c+d)2 when, c\=−5c\=−5, d\=14d\=14
+
+[101](chapter-3).
+
+(x+y)2(x+y)2 when, x\=−3x\=−3, y\=14y\=14
+
+102.
+
+(y+z)2(y+z)2 when, y\=−3y\=−3, z\=15z\=15
+
+**Translate Word Phrases to Algebraic Expressions**
+
+In the following exercises, translate each phrase into an algebraic expression and then simplify.
+
+[103](chapter-3).
+
+The sum of −14−14 and 55
+
+104.
+
+The sum of −22−22 and 99
+
+[105](chapter-3).
+
+88 more than −2−2
+
+106.
+
+55 more than −1−1
+
+[107](chapter-3).
+
+−10−10 added to −15−15
+
+108.
+
+−6−6 added to −20−20
+
+[109](chapter-3).
+
+66 more than the sum of −1−1 and −12−12
+
+110.
+
+33 more than the sum of −2−2 and −8−8
+
+[111](chapter-3).
+
+the sum of 1010 and −19,−19, increased by 44
+
+112.
+
+the sum of 1212 and −15,−15, increased by 11
+
+**Add Integers in Applications**
+
+In the following exercises, solve.
+
+[113](chapter-3).
+
+**Temperature** The temperature in St. Paul, Minnesota was −19°F−19°F at sunrise. By noon the temperature had risen 26°F.26°F. What was the temperature at noon?
+
+114.
+
+**Temperature** The temperature in Chicago was −15°F−15°F at 6 am. By afternoon the temperature had risen 28°F.28°F. What was the afternoon temperature?
+
+[115](chapter-3).
+
+**Credit Cards** Lupe owes $73$73 on her credit card. Then she charges $45$45 more. What is the new balance?
+
+116.
+
+**Credit Cards** Frank owes $212$212 on his credit card. Then he charges $105$105 more. What is the new balance?
+
+[117](chapter-3).
+
+**Football** A team lost 3 yards3 yards the first play. Then they lost 2 yards,2 yards, gained 1 yard,1 yard, and then lost 4 yards.4 yards. What was the change in overall yardage over the four plays?
+
+118.
+
+**Card Games** April lost 5 cards5 cards the first turn. Over the next three turns, she lost 3 cards,3 cards, gained 2 cards,2 cards, and then lost 1 card.1 card. What was the change in cards over the four turns?
+
+[119](chapter-3).
+
+**Football** The Rams took possession of the football on their own 35-yard line.35-yard line. In the next three plays, they lost 12 yards,12 yards, gained 8 yards,8 yards, then lost 6 yards.6 yards. On what yard line was the ball at the end of those three plays?
+
+120.
+
+**Football** The Cowboys began with the ball on their own 20-yard line.20-yard line. They gained 15 yards,15 yards, lost 3 yards3 yards and then gained 6 yards6 yards on the next three plays. Where was the ball at the end of these plays?
+
+[121](chapter-3).
+
+**Scuba Diving** A scuba diver swimming 8 feet8 feet below the surface dove 17 feet17 feet deeper; the pressure got to them and they rose five feet. What is their new depth?
+
+122.
+
+**Gas Consumption:** Ozzie rode their motorcycle for 30 minutes,30 minutes, using 168 fluid ounces of gas.168 fluid ounces of gas. Then they stopped and got 140-fluid ounces of gas.140-fluid ounces of gas. Represent the change in gas amount as an integer.
+
+### Everyday Math
+
+[123](chapter-3).
+
+**Stock Market** The week of September 15, 2008, was one of the most volatile weeks ever for the U.S. stock market. The change in the Dow Jones Industrial Average each day was:
+
+Monday −504 Tuesday + 142 Wednesday −449 Thursday + 410 Friday + 369 Monday −504 Tuesday + 142 Wednesday −449 Thursday + 410 Friday + 369
+
+What was the overall change for the week?
+
+124.
+
+**Stock Market** During the week of June 22, 2009, the change in the Dow Jones Industrial Average each day was:
+
+Monday −201 Tuesday −16 Wednesday −23 Thursday + 172 Friday −34 Monday −201 Tuesday −16 Wednesday −23 Thursday + 172 Friday −34
+
+What was the overall change for the week?
+
+### Writing Exercises
+
+[125](chapter-3).
+
+Explain why the sum of −8−8 and 22 is negative, but the sum of 88 and −2−2 and is positive.
+
+126.
+
+Give an example from your life experience of adding two negative numbers.
+
+### Self Check
+
+ⓐ After completing the exercises, use this checklist to evaluate your mastery of the objectives of this section.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/95c53778b582299a3dc302902095b10e9294a6c1)
+
+ⓑ After reviewing this checklist, what will you do to become confident for all objectives?

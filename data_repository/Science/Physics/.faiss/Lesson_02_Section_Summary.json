@@ -1,0 +1,47 @@
+{
+  "chunks": [
+    {
+      "id": "physics-Lesson_02_Section_Summary-chunk-0",
+      "text": "23.1 The Four Fundamental Forces The four fundamental forces are gravity, the electromagnetic force, the weak nuclear force, and the strong nuclear force. A variety of particle accelerators have been used to explore the nature of subatomic particles and to test predictions of particle theories. 23.2 Quarks There are three types of fundamental particles—leptons, quarks, and carrier particles. Quarks come in six flavors and three colors and occur only in combinations that produce white. Hadrons are thought to be composed of quarks, with baryons having three quarks and mesons having a quark and an antiquark. Known particles can be divided into three major groups—leptons, hadrons, and carrier particles (gauge bosons). All particles of matter have an antimatter counterpart that has the opposite charge and certain other quantum numbers. These matter–antimatter pairs are otherwise very similar but will annihilate when brought together.",
+      "chunkIndex": 0,
+      "chunkTotal": 3,
+      "startChar": 0,
+      "endChar": 942
+    },
+    {
+      "id": "physics-Lesson_02_Section_Summary-chunk-1",
+      "text": "atter have an antimatter counterpart that has the opposite charge and certain other quantum numbers. These matter–antimatter pairs are otherwise very similar but will annihilate when brought together. The strong force is carried by eight proposed particles called gluons, which are intimately connected to a quantum number called color—their governing theory is thus called quantum chromodynamics (QCD). Taken together, QCD and the electroweak theory are widely accepted as the Standard Model of particle physics. 23.3 The Unification of Forces Attempts to show unification of the four forces are called Grand Unified Theories (GUTs) and have been partially successful, with connections proven between EM and weak forces in electroweak theory. Unification of the strong force is expected at such high energies that it cannot be directly tested, but it may have observable consequences in the as-yet-unobserved decay of the proton.",
+      "chunkIndex": 1,
+      "chunkTotal": 3,
+      "startChar": 742,
+      "endChar": 1672
+    },
+    {
+      "id": "physics-Lesson_02_Section_Summary-chunk-2",
+      "text": "oweak theory. Unification of the strong force is expected at such high energies that it cannot be directly tested, but it may have observable consequences in the as-yet-unobserved decay of the proton. Although unification of forces is generally anticipated, much remains to be done to prove its validity.",
+      "chunkIndex": 2,
+      "chunkTotal": 3,
+      "startChar": 1472,
+      "endChar": 1776
+    }
+  ],
+  "metadata": {
+    "id": "physics-Lesson_02_Section_Summary",
+    "title": "Section Summary",
+    "source": "Science/Physics/Lesson_02_Section_Summary.md",
+    "sourceFormat": "html",
+    "courseSlug": "physics",
+    "courseName": "Physics",
+    "lessonId": "Lesson_02_Section_Summary",
+    "contentType": "lesson",
+    "sourceUrl": "https://cnx.org/contents/zOZP3vRI@10.1:dDBz4Eq-@10.1/Section-Summary",
+    "extractedAt": "2025-11-13T08:41:58.937Z"
+  },
+  "stats": {
+    "totalChars": 1776,
+    "totalWords": 268,
+    "chunkCount": 3
+  },
+  "markdown": "[\n\n## 23.1 The Four Fundamental Forces\n\n](23-1-the-four-fundamental-forces)\n\n-   The four fundamental forces are gravity, the electromagnetic force, the weak nuclear force, and the strong nuclear force.\n-   A variety of particle accelerators have been used to explore the nature of subatomic particles and to test predictions of particle theories.\n\n[\n\n## 23.2 Quarks\n\n](23-2-quarks)\n\n-   There are three types of fundamental particles—leptons, quarks, and carrier particles.\n-   Quarks come in six flavors and three colors and occur only in combinations that produce white.\n-   Hadrons are thought to be composed of quarks, with baryons having three quarks and mesons having a quark and an antiquark.\n-   Known particles can be divided into three major groups—leptons, hadrons, and carrier particles (gauge bosons).\n-   All particles of matter have an antimatter counterpart that has the opposite charge and certain other quantum numbers. These matter–antimatter pairs are otherwise very similar but will annihilate when brought together.\n-   The strong force is carried by eight proposed particles called gluons, which are intimately connected to a quantum number called color—their governing theory is thus called quantum chromodynamics (QCD). Taken together, QCD and the electroweak theory are widely accepted as the Standard Model of particle physics.\n\n[\n\n## 23.3 The Unification of Forces\n\n](23-3-the-unification-of-forces)\n\n-   Attempts to show unification of the four forces are called Grand Unified Theories (GUTs) and have been partially successful, with connections proven between EM and weak forces in electroweak theory.\n-   Unification of the strong force is expected at such high energies that it cannot be directly tested, but it may have observable consequences in the as-yet-unobserved decay of the proton. Although unification of forces is generally anticipated, much remains to be done to prove its validity.",
+  "html": "<div data-dynamic-style=\"true\" id=\"main-content\" tabindex=\"-1\" class=\"MainContent__ContentStyles-sc-6yy1if-0 NnXKu\"><div class=\"os-eoc os-summary-container\" data-type=\"composite-page\" data-uuid-key=\".summary\" id=\"composite-page-221\" data-book-content=\"true\">\n  \n  <section data-depth=\"1\" id=\"fs-id1167065904847\" class=\"summary\"><a href=\"23-1-the-four-fundamental-forces\" data-page-slug=\"23-1-the-four-fundamental-forces\" data-page-uuid=\"2a6a74b7-53e3-4496-81ef-f40540ffcd84\" data-page-fragment=\"\">\n  <h2 data-type=\"document-title\" data-rex-keep=\"true\">\n  <span class=\"os-number\">23.1</span>\n<span class=\"os-divider\"> </span>\n\n  <span class=\"os-text\" data-type=\"\" itemprop=\"\">The Four Fundamental Forces</span>\n</h2>\n\n</a>\n\n<ul id=\"fs-id1167065847183\">\n<li>The four fundamental forces are gravity, the electromagnetic force, the weak nuclear force, and the strong nuclear force.</li>\n<li>A variety of particle accelerators have been used to explore the nature of subatomic particles and to test predictions of particle theories.</li>\n</ul>\n</section><section data-depth=\"1\" id=\"fs-id1167066035988\" class=\"summary\"><a href=\"23-2-quarks\" data-page-slug=\"23-2-quarks\" data-page-uuid=\"81cd5a50-4b4e-45af-a341-e4b3c4433d6e\" data-page-fragment=\"\">\n  <h2 data-type=\"document-title\" data-rex-keep=\"true\">\n  <span class=\"os-number\">23.2</span>\n<span class=\"os-divider\"> </span>\n\n  <span class=\"os-text\" data-type=\"\" itemprop=\"\">Quarks</span>\n</h2>\n\n</a>\n\n<ul id=\"fs-id1167065971983\">\n<li>There are three types of fundamental particles—leptons, quarks, and carrier particles.</li>\n<li>Quarks come in six flavors and three colors and occur only in combinations that produce white.</li>\n<li>Hadrons are thought to be composed of quarks, with baryons having three quarks and mesons having a quark and an antiquark.</li>\n<li>Known particles can be divided into three major groups—leptons, hadrons, and carrier particles (gauge bosons).</li>\n<li>All particles of matter have an antimatter counterpart that has the opposite charge and certain other quantum numbers. These matter–antimatter pairs are otherwise very similar but will annihilate when brought together.</li>\n<li>The strong force is carried by eight proposed particles called gluons, which are intimately connected to a quantum number called color—their governing theory is thus called quantum chromodynamics (QCD). Taken together, QCD and the electroweak theory are widely accepted as the Standard Model of particle physics.</li>\n</ul>\n</section><section data-depth=\"1\" id=\"fs-id1167067247701\" class=\"summary\"><a href=\"23-3-the-unification-of-forces\" data-page-slug=\"23-3-the-unification-of-forces\" data-page-uuid=\"3a190ae7-dc4b-4ff0-86f2-90773ef10cb1\" data-page-fragment=\"\">\n  <h2 data-type=\"document-title\" data-rex-keep=\"true\">\n  <span class=\"os-number\">23.3</span>\n<span class=\"os-divider\"> </span>\n\n  <span class=\"os-text\" data-type=\"\" itemprop=\"\">The Unification of Forces</span>\n</h2>\n\n</a>\n\n<ul id=\"fs-id1167061420276\">\n<li>Attempts to show unification of the four forces are called Grand Unified Theories (GUTs) and have been partially successful, with connections proven between EM and weak forces in electroweak theory.</li>\n<li>Unification of the strong force is expected at such high energies that it cannot be directly tested, but it may have observable consequences in the as-yet-unobserved decay of the proton. Although unification of forces is generally anticipated, much remains to be done to prove its validity.</li>\n</ul>\n</section>\n</div>\n\n</div>"
+}

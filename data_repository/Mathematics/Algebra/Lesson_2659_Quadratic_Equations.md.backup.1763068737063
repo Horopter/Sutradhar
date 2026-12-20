@@ -1,0 +1,228 @@
+# Quadratic Equations
+
+## Introduction
+
+Quadratic equations are a fundamental concept in algebra that play a crucial role in various fields such as mathematics, engineering, physics, finance, and many others. A quadratic equation is defined as a polynomial equation of the second degree, typically represented in the standard form:
+
+\[
+ax^2 + bx + c = 0
+\]
+
+where \(a\), \(b\), and \(c\) are constants, and \(a \neq 0\). The importance of studying quadratic equations lies in their ability to model real-world phenomena – from projectile motion in physics to profit maximization in economics. Understanding quadratic equations equips students with critical problem-solving skills and analytical thinking that are applicable in various disciplines.
+
+Throughout this lesson, students will learn how to recognize, solve, and graph quadratic equations. They will explore different methods for finding the roots of these equations, including factoring, completing the square, and using the quadratic formula. Moreover, students will discover how quadratics are present in real life, enhancing their appreciation for mathematics as an essential tool for understanding the world around them.
+
+## Core Concepts
+
+### Definition of a Quadratic Equation
+
+A quadratic equation is a polynomial equation of degree two. The general form is:
+
+\[
+ax^2 + bx + c = 0
+\]
+
+- **Term Definitions**:
+  - \(a\): Coefficient of \(x^2\) (leading coefficient)
+  - \(b\): Coefficient of \(x\)
+  - \(c\): Constant term
+- The graph of a quadratic equation is a parabola, which can open upwards or downwards depending on the sign of \(a\).
+
+### Key Terminology
+
+- **Roots or Zeros**: The solutions to the equation \(ax^2 + bx + c = 0\). The values of \(x\) that make the equation true.
+- **Vertex**: The highest or lowest point on the graph of the parabola.
+- **Axis of Symmetry**: A vertical line that divides the parabola into two mirror-image halves. It can be found using the formula \(x = -\frac{b}{2a}\).
+- **Discriminant**: The part of the quadratic formula under the square root, given by \(D = b^2 - 4ac\). The discriminant determines the nature of the roots:
+  - If \(D > 0\): Two distinct real roots
+  - If \(D = 0\): One real root (repeated root)
+  - If \(D < 0\): No real roots (two complex roots)
+
+## Detailed Explanations
+
+### Solving Quadratic Equations
+
+There are three primary methods to solve quadratic equations: factoring, completing the square, and using the quadratic formula.
+
+#### 1. Factoring
+
+To solve a quadratic equation by factoring, we express it as a product of two binomials. For example, consider the equation:
+
+\[
+x^2 - 5x + 6 = 0
+\]
+
+To factor, we look for two numbers that multiply to \(c = 6\) and add to \(b = -5\). The numbers \(-2\) and \(-3\) satisfy these conditions. We can factor the equation as:
+
+\[
+(x - 2)(x - 3) = 0
+\]
+
+Setting each factor equal to zero gives us:
+
+\[
+x - 2 = 0 \quad \Rightarrow \quad x = 2
+\]
+\[
+x - 3 = 0 \quad \Rightarrow \quad x = 3
+\]
+
+Thus, the solutions (or roots) are \(x = 2\) and \(x = 3\).
+
+#### 2. Completing the Square
+
+Completing the square involves rewriting the quadratic in the form \((x - p)^2 = q\). Let’s solve the equation:
+
+\[
+x^2 + 4x - 5 = 0
+\]
+
+First, we move the constant to the other side:
+
+\[
+x^2 + 4x = 5
+\]
+
+Next, we take half of the coefficient of \(x\), square it, and add it to both sides. Half of \(4\) is \(2\), and squaring it gives \(4\):
+
+\[
+x^2 + 4x + 4 = 5 + 4
+\]
+\[
+(x + 2)^2 = 9
+\]
+
+Taking the square root of both sides, we find:
+
+\[
+x + 2 = 3 \quad \Rightarrow \quad x = 1
+\]
+\[
+x + 2 = -3 \quad \Rightarrow \quad x = -5
+\]
+
+Thus, the solutions are \(x = 1\) and \(x = -5\).
+
+#### 3. Quadratic Formula
+
+The quadratic formula is a universal method applicable to all quadratic equations:
+
+\[
+x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
+\]
+
+Let’s solve the equation \(2x^2 + 3x - 5 = 0\) using the quadratic formula. Here, \(a = 2\), \(b = 3\), and \(c = -5\).
+
+First, we calculate the discriminant:
+
+\[
+D = b^2 - 4ac = 3^2 - 4(2)(-5) = 9 + 40 = 49
+\]
+
+Now we substitute into the quadratic formula:
+
+\[
+x = \frac{-3 \pm \sqrt{49}}{2(2)} = \frac{-3 \pm 7}{4}
+\]
+
+Calculating the two potential solutions:
+
+1. \(x = \frac{-3 + 7}{4} = \frac{4}{4} = 1\)
+2. \(x = \frac{-3 - 7}{4} = \frac{-10}{4} = -2.5\)
+
+Thus, the solutions are \(x = 1\) and \(x = -2.5\).
+
+## Examples and Applications
+
+### Worked Examples
+
+1. **Example of Factoring**:
+   Solve \(x^2 - 8x + 15 = 0\).
+
+   - Factors of \(15\) that add to \(-8\) are \(-3\) and \(-5\).
+   - Factored form: \((x - 3)(x - 5) = 0\).
+   - Solutions: \(x = 3\) and \(x = 5\).
+
+2. **Example of Completing the Square**:
+   Solve \(x^2 + 6x + 7 = 0\).
+
+   - Move \(7\) to the right: \(x^2 + 6x = -7\).
+   - Add \(9\) (which is \((\frac{6}{2})^2\)): \(x^2 + 6x + 9 = 2\).
+   - Rewrite as: \((x + 3)^2 = 2\).
+   - Taking square roots: \(x + 3 = \pm \sqrt{2}\).
+   - Solutions: \(x = -3 + \sqrt{2}\) and \(x = -3 - \sqrt{2}\).
+
+3. **Example of Quadratic Formula**:
+   Solve \(3x^2 - 12x + 12 = 0\).
+
+   - \(a = 3\), \(b = -12\), \(c = 12\).
+   - Discriminant: \(D = (-12)^2 - 4(3)(12) = 144 - 144 = 0\).
+   - Roots: \(x = \frac{12}{6} = 2\).
+
+### Case Studies
+
+1. **Physics**: The motion of a projectile can be modeled by a quadratic equation. The height \(h\) of a projectile at time \(t\) can be expressed as:
+
+   \[
+   h(t) = -16t^2 + v_0t + h_0
+   \]
+
+   where \(v_0\) is the initial velocity and \(h_0\) is the initial height.
+
+   For example, if a ball is thrown upwards with an initial velocity of \(32 \, \text{ft/s}\) from a height of \(16 \, \text{ft}\), the equation becomes:
+
+   \[
+   h(t) = -16t^2 + 32t + 16
+   \]
+
+   Finding the maximum height involves determining the vertex of this parabola.
+
+2. **Economics**: The profit \(P\) from selling \(x\) units of a product can often be modeled as a quadratic function:
+
+   \[
+   P(x) = -ax^2 + bx + c
+   \]
+
+   where \(a\) and \(b\) represent costs and revenues. To maximize profit, you can find the vertex of this quadratic.
+
+## Real-World Applications
+
+1. **Architecture**: Quadratic equations are used in designing arches and bridges. The parabolic shape distributes weight evenly and allows for strong structures.
+
+2. **Engineering**: In projectile motion analysis, engineers use quadratic equations to design safe landing zones for objects in motion, such as rockets or sports balls.
+
+3. **Finance**: Quadratic equations can model profit maximization scenarios where companies analyze production costs and sales revenue to determine optimal output levels.
+
+4. **Sports**: The trajectory of a basketball shot can be modeled by a quadratic equation, allowing coaches to analyze and improve shooting techniques.
+
+## Summary
+
+In this lesson, we explored the fascinating world of quadratic equations, which are polynomial equations of degree two. We discussed their importance in various fields and learned how to solve them using three primary methods: factoring, completing the square, and the quadratic formula. We also examined real-world applications, emphasizing the relevance of quadratic equations in physics, economics, and engineering.
+
+Quadratic equations allow us to model and solve complex problems, making them an essential part of mathematics education. By mastering these concepts, students will develop critical problem-solving skills that are applicable to both academic and real-world scenarios.
+
+## Practice/Reflection
+
+### Problems
+
+1. Solve the following quadratic equations:
+   a) \(x^2 + 2x - 8 = 0\)  
+   b) \(2x^2 - 4x - 6 = 0\)  
+   c) \(x^2 - 6x + 9 = 0\)  
+
+2. A projectile is launched into the air with an initial velocity of \(40 \, \text{ft/s}\) from a height of \(5 \, \text{ft}\). Write the quadratic equation that models its height over time and find the maximum height reached.
+
+3. A company finds that their profit from selling \(x\) units of a product can be modeled by the equation \(P(x) = -3x^2 + 60x - 200\). Find the number of units that must be sold to maximize profit.
+
+### Answers
+
+1. 
+   a) \(x = 2\), \(x = -4\)  
+   b) \(x = 3\), \(x = -1\)  
+   c) \(x = 3\) (double root)
+
+2. Height equation: \(h(t) = -16t^2 + 40t + 5\). Maximum height found at \(t = 1.25 \, \text{s}\) gives \(h(1.25) = 30 \, \text{ft}\).
+
+3. Maximum profit occurs at \(x = 10\) units.
+
+This comprehensive lesson provides a strong foundation in quadratic equations, empowering students with the skills needed for success in higher mathematics and various real-world applications.

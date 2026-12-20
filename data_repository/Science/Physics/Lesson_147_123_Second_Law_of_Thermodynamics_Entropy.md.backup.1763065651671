@@ -1,0 +1,234 @@
+## Section Learning Objectives
+
+By the end of this section, you will be able to do the following:
+
+-   Describe entropy
+-   Describe the second law of thermodynamics
+-   Solve problems involving the second law of thermodynamics
+
+## Teacher Support
+
+### Teacher Support
+
+The learning objectives in this section will help your students master the following standards:
+
+-   (6) Science concepts. The student knows that changes occur within a physical system and applies the laws of conservation of energy and momentum. The student is expected to:
+    -   (G) analyze and explain everyday examples that illustrate the laws of thermodynamics, including the law of conservation of energy and the law of entropy
+
+## Section Key Terms
+
+entropy
+
+second law of thermodynamics
+
+## Entropy
+
+## Teacher Support
+
+### Teacher Support
+
+\[BL\]\[OL\]\[AL\] Review heat and absolute temperature. Recall earlier discussions on engine efficiency. Assess students' understanding of efficiency.
+
+Recall from the chapter introduction that it is not even theoretically possible for engines to be 100 percent efficient. This phenomenon is explained by the second law of thermodynamics, which relies on a concept known as entropy. Entropy is a measure of the disorder of a system. Entropy also describes how much energy is _not_ available to do work. The more disordered a system and higher the entropy, the less of a system's energy is available to do work.
+
+## Teacher Support
+
+### Teacher Support
+
+The meaning of entropy is difficult to grasp, as it may seem like an abstract concept. However, we see examples of entropy in our everyday lives. For instance, if a car tire is punctured, air disperses in all directions. When water in a dish is set on a counter, it eventually evaporates, the individual molecules spreading out in the surrounding air. When a hot object is placed in the room, it quickly spreads heat energy in all directions. Entropy can be thought of as a measure of the dispersal of energy. It measures how much energy has been dispersed in a process. The flow of any energy is always from high to low. Hence, entropy always tends to increase.
+
+Although all forms of energy can be used to do work, it is not possible to use the entire available energy for work. Consequently, not all energy transferred by heat can be converted into work, and some of it is lost in the form of waste heat—that is, heat that does not go toward doing work. The unavailability of energy is important in thermodynamics; in fact, the field originated from efforts to convert heat to work, as is done by engines.
+
+The equation for the change in entropy, ΔS ΔS , is
+
+ΔS\= Q T ,  ΔS\= Q T , 
+
+where _Q_ is the heat that transfers energy during a process, and _T_ is the absolute temperature at which the process takes place.
+
+_Q_ is positive for energy transferred _into_ the system by heat and negative for energy transferred _out of_ the system by heat. In SI, entropy is expressed in units of joules per kelvin (J/K). If temperature changes during the process, then it is usually a good approximation (for small changes in temperature) to take _T_ to be the average temperature in order to avoid trickier math (calculus).
+
+## Tips For Success
+
+Absolute temperature is the temperature measured in Kelvins. The Kelvin scale is an absolute temperature scale that is measured in terms of the number of degrees above absolute zero. All temperatures are therefore positive. Using temperatures from another, nonabsolute scale, such as Fahrenheit or Celsius, will give the wrong answer.
+
+## Second Law of Thermodynamics
+
+Have you ever played the card game 52 pickup? If so, you have been on the receiving end of a practical joke and, in the process, learned a valuable lesson about the nature of the universe as described by the second law of thermodynamics. In the game of 52 pickup, the prankster tosses an entire deck of playing cards onto the floor, and you get to pick them up. In the process of picking up the cards, you may have noticed that the amount of work required to restore the cards to an orderly state in the deck is much greater than the amount of work required to toss the cards and create the disorder.
+
+The second law of thermodynamics states that _the total entropy of a system either increases or remains constant in any spontaneous process; it never decreases._ An important implication of this law is that heat transfers energy spontaneously from higher- to lower-temperature objects, but never spontaneously in the reverse direction. This is because entropy increases for heat transfer of energy from hot to cold ([Figure 12.9](12-3-second-law-of-thermodynamics-entropy#Figure_12_03_Drink)). Because the change in entropy is _Q_/_T_, there is a larger change in ΔS ΔS at lower temperatures (smaller _T_). The decrease in entropy of the hot (larger _T_) object is therefore less than the increase in entropy of the cold (smaller _T_) object, producing an overall increase in entropy for the system.
+
+![Ice water in a glass with a straw and lemon wedge.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/6f3cdba73279385523178e49504c357e6ecc5bed)
+
+Figure 12.9 The ice in this drink is slowly melting. Eventually, the components of the liquid will reach thermal equilibrium, as predicted by the second law of thermodynamics—that is, after heat transfers energy from the warmer liquid to the colder ice. (Jon Sullivan, PDPhoto.org)
+
+Another way of thinking about this is that it is impossible for any process to have, as its sole result, heat transferring energy from a cooler to a hotter object. Heat cannot transfer energy spontaneously from colder to hotter, because the entropy of the overall system would decrease.
+
+Suppose we mix equal masses of water that are originally at two different temperatures, say 20.0 °C 20.0 °C and 40.0 °C 40.0 °C . The result will be water at an intermediate temperature of 30.0 °C 30.0 °C . Three outcomes have resulted: entropy has increased, some energy has become unavailable to do work, and the system has become less orderly. Let us think about each of these results.
+
+First, why has entropy increased? Mixing the two bodies of water has the same effect as the heat transfer of energy from the higher-temperature substance to the lower-temperature substance. The mixing decreases the entropy of the hotter water but increases the entropy of the colder water by a greater amount, producing an overall increase in entropy.
+
+Second, once the two masses of water are mixed, there is no more temperature difference left to drive energy transfer by heat and therefore to do work. The energy is still in the water, but it is now _unavailable_ to do work.
+
+Third, the mixture is less orderly, or to use another term, less structured. Rather than having two masses at different temperatures and with different distributions of molecular speeds, we now have a single mass with a broad distribution of molecular speeds, the average of which yields an intermediate temperature.
+
+These three results—entropy, unavailability of energy, and disorder—not only are related but are, in fact, essentially equivalent. Heat transfer of energy from hot to cold is related to the tendency in nature for systems to become disordered and for less energy to be available for use as work.
+
+Based on this law, what cannot happen? A cold object in contact with a hot one never spontaneously transfers energy by heat to the hot object, getting colder while the hot object gets hotter. Nor does a hot, stationary automobile ever spontaneously cool off and start moving.
+
+Another example is the expansion of a puff of gas introduced into one corner of a vacuum chamber. The gas expands to fill the chamber, but it never regroups on its own in the corner. The random motion of the gas molecules could take them all back to the corner, but this is never observed to happen ([Figure 12.10](12-3-second-law-of-thermodynamics-entropy#Figure_12_03_Entropy)).
+
+![In part (a), heat travels from a hotter box to a cooler box. In part (b), a car brakes and releases some heat to the environment. In part (c), a spray bottle releases a puff of air into a vacuum, where the molecules become evenly distributed.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/51526c87c7645829578a6fb74a81735580e27752)
+
+Figure 12.10 Examples of one-way processes in nature. (a) Heat transfer occurs spontaneously from hot to cold, but not from cold to hot. (b) The brakes of this car convert its kinetic energy to increase their internal energy (temperature), and heat transfers this energy to the environment. The reverse process is impossible. (c) The burst of gas released into this vacuum chamber quickly expands to uniformly fill every part of the chamber. The random motions of the gas molecules will prevent them from returning altogether to the corner.
+
+We've explained that heat never transfers energy spontaneously from a colder to a hotter object. The key word here is _spontaneously_. If we _do work_ on a system, it _is_ possible to transfer energy by heat from a colder to hotter object. We'll learn more about this in the next section, covering refrigerators as one of the applications of the laws of thermodynamics.
+
+Sometimes people misunderstand the second law of thermodynamics, thinking that based on this law, it is impossible for entropy to decrease at any particular location. But, it actually _is_ possible for the entropy of _one part_ of the universe to decrease, as long as the total change in entropy of the universe increases. In equation form, we can write this as
+
+Δ S tot \=Δ S syst +Δ S envir \>0 . Δ S tot \=Δ S syst +Δ S envir \>0 .
+
+Based on this equation, we see that Δ S syst Δ S syst can be negative as long as Δ S envir Δ S envir is positive and greater in magnitude.
+
+How is it possible for the entropy of a system to decrease? Energy transfer is necessary. If you pick up marbles that are scattered about the room and put them into a cup, your work has decreased the entropy of that system. If you gather iron ore from the ground and convert it into steel and build a bridge, your work has decreased the entropy of that system. Energy coming from the sun can decrease the entropy of local systems on Earth—that is, Δ S syst Δ S syst is negative. But the overall entropy of the rest of the universe increases by a greater amount—that is, Δ S envir Δ S envir is positive and greater in magnitude. In the case of the iron ore, although you made the system of the bridge and steel more structured, you did so at the expense of the universe. Altogether, the entropy of the universe is increased by the disorder created by digging up the ore and converting it to steel. Therefore,
+
+Δ S tot \=Δ S syst +Δ S envir \>0, Δ S tot \=Δ S syst +Δ S envir \>0,
+
+12.14
+
+and the second law of thermodynamics is _not_ violated.
+
+Every time a plant stores some solar energy in the form of chemical potential energy, or an updraft of warm air lifts a soaring bird, Earth experiences local decreases in entropy as it uses part of the energy transfer from the sun into deep space to do work. There is a large total increase in entropy resulting from this massive energy transfer. A small part of this energy transfer by heat is stored in structured systems on Earth, resulting in much smaller, local decreases in entropy.
+
+## Teacher Support
+
+### Teacher Support
+
+\[AL\] Ask students what would happen if the second law of thermodynamics were not true. What if the direction of flow of energy were not predictable? Would life on Earth be able to function?
+
+## Solving Problems Involving the Second Law of Thermodynamics
+
+Entropy is related not only to the unavailability of energy to do work; it is also a measure of disorder. For example, in the case of a melting block of ice, a highly structured and orderly system of water molecules changes into a disorderly liquid, in which molecules have no fixed positions ([Figure 12.11](12-3-second-law-of-thermodynamics-entropy#Figure_12_03_IceGator)). There is a large increase in entropy for this process, as we'll see in the following worked example.
+
+![Ice frozen in the shape of an alligator pokes through the surface of the water.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a9c13f4efbc39f002fe33a250a42ff5c2802dc0c)
+
+Figure 12.11 These ice floes melt during the Arctic summer. Some of them refreeze in the winter, but the second law of thermodynamics predicts that it would be extremely unlikely for the water molecules contained in these particular floes to reform in the distinctive alligator-like shape they possessed when this picture was taken in the summer of 2009. (Patrick Kelley, U.S. Coast Guard, U.S. Geological Survey)
+
+## Worked Example
+
+### Entropy Associated with Disorder
+
+Find the increase in entropy of 1.00 kg of ice that is originally at 0 °C 0 °C and melts to form water at 0 °C 0 °C .
+
+## Strategy
+
+The change in entropy can be calculated from the definition of ΔS ΔS once we find the energy, _Q_, needed to melt the ice.
+
+Solution
+
+The change in entropy is defined as
+
+ΔS\= Q T . ΔS\= Q T .
+
+12.15
+
+Here, _Q_ is the heat necessary to melt 1.00 kg of ice and is given by
+
+Q\=m L f , Q\=m L f ,
+
+12.16
+
+where _m_ is the mass and L f L f is the latent heat of fusion. L f \=334 kJ/kg L f \=334 kJ/kg for water, so
+
+Q\=(1.00 kg)(334 kJ/kg)\=3.34× 10 5 J. Q\=(1.00 kg)(334 kJ/kg)\=3.34× 10 5 J.
+
+12.17
+
+Because _Q_ is the amount of energy heat adds to the ice, its value is positive, and _T_ is the melting temperature of ice, T\=273 K T\=273 K So the change in entropy is
+
+ΔS\= Q T \= 3.34× 10 5 J 273 K \=1.22× 10 3 J/K. ΔS\= Q T \= 3.34× 10 5 J 273 K \=1.22× 10 3 J/K.
+
+12.18
+
+Discussion
+
+![Ice is shown side-by-side with water. Ice has more structure, and water has more disorder. Water molecules are traveling in random directions, and the change in entropy is positive as melting occurs.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/9f3f0035abee2611b1abc7d6e4cf5c44ffba9196)
+
+Figure 12.12 When ice melts, it becomes more disordered and less structured. The systematic arrangement of molecules in a crystal structure is replaced by a more random and less orderly movement of molecules without fixed locations or orientations. Its **entropy** increases because heat transfer occurs into it. Entropy is a measure of disorder.
+
+The change in entropy is positive, because heat transfers energy _into_ the ice to cause the phase change. This is a significant increase in entropy, because it takes place at a relatively low temperature. It is accompanied by an increase in the disorder of the water molecules.
+
+## Practice Problems
+
+11 .
+
+If 30.0 J are added by heat to water at 12 ∘ C , what is the change in entropy?
+
+1.  0.105 J/K
+    
+2.  2.5 J/K
+    
+3.  0.45 J/K
+    
+4.  9.50 J/K
+    
+
+12 .
+
+What is the increase in entropy when 3.00 kg of ice at 0 ∘ C melt to form water at 0 ∘ C ?
+
+1.  1.84 × 10 3 J/K
+    
+2.  3.67 × 10 3 J/K
+    
+3.  1.84 × 10 8 J/K
+    
+4.  3.67 × 10 8 J/K
+    
+
+## Check Your Understanding
+
+## Teacher Support
+
+### Teacher Support
+
+Use these questions to assess student achievement of the section's learning objectives. If students are struggling with a specific objective, these questions will help identify which and direct students to the relevant content.
+
+13.
+
+What is entropy?
+
+1.  Entropy is a measure of the potential energy of a system.
+2.  Entropy is a measure of the net work done by a system.
+3.  Entropy is a measure of the disorder of a system.
+4.  Entropy is a measure of the heat transfer of energy into a system.
+
+14.
+
+Which forms of energy can be used to do work?
+
+1.  Only work is able to do work.
+2.  Only heat is able to do work.
+3.  Only internal energy is able to do work.
+4.  Heat, work, and internal energy are all able to do work.
+
+15 .
+
+What is the statement for the second law of thermodynamics?
+
+1.  All the spontaneous processes result in decreased total entropy of a system.
+    
+2.  All the spontaneous processes result in increased total entropy of a system.
+    
+3.  All the spontaneous processes result in decreased or constant total entropy of a system.
+    
+4.  All the spontaneous processes result in increased or constant total entropy of a system.
+    
+
+16.
+
+For heat transferring energy from a high to a low temperature, what usually happens to the entropy of the whole system?
+
+1.  It decreases.
+2.  It must remain constant.
+3.  The entropy of the system cannot be predicted without specific values for the temperatures.
+4.  It increases.

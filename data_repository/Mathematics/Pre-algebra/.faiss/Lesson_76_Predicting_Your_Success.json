@@ -1,0 +1,30 @@
+{
+  "chunks": [
+    {
+      "id": "pre-algebra-Lesson_76_Predicting_Your_Success-chunk-0",
+      "text": "Predicting Your Success",
+      "chunkIndex": 0,
+      "chunkTotal": 1,
+      "startChar": 0,
+      "endChar": 23
+    }
+  ],
+  "metadata": {
+    "id": "pre-algebra-Lesson_76_Predicting_Your_Success",
+    "title": "Predicting Your Success",
+    "source": "Mathematics/Pre-algebra/Lesson_76_Predicting_Your_Success.md",
+    "sourceFormat": "text",
+    "courseSlug": "pre-algebra",
+    "courseName": "Pre-algebra",
+    "lessonId": "Lesson_76_Predicting_Your_Success",
+    "contentType": "lesson",
+    "extractedAt": "2025-11-13T08:43:12.102Z"
+  },
+  "stats": {
+    "totalChars": 23,
+    "totalWords": 3,
+    "chunkCount": 1
+  },
+  "markdown": "Predicting Your Success",
+  "html": "<h1>Predicting Your Success</h1>"
+}

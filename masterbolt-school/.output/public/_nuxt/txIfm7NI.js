@@ -1,0 +1,1 @@
+import{c as t,o,b as c,U as n}from"./BdSS-Naw.js";const s={class:"min-h-screen"},l={__name:"default",setup(_){return document.documentElement.style.scrollBehavior="smooth",(a,r)=>{const e=n;return o(),t("div",s,[c(e)])}}};export{l as default};

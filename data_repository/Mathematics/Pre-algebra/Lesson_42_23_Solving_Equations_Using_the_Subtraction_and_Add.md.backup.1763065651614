@@ -1,0 +1,979 @@
+## Learning Objectives
+
+By the end of this section, you will be able to:
+
+-   Determine whether a number is a solution of an equation
+-   Model the Subtraction Property of Equality
+-   Solve equations using the Subtraction Property of Equality
+-   Solve equations using the Addition Property of Equality
+-   Translate word phrases to algebraic equations
+-   Translate to an equation and solve
+
+## Be Prepared 2.7
+
+Before you get started, take this readiness quiz.
+
+Evaluatex+8whenx\=11.Evaluatex+8whenx\=11.  
+If you missed this problem, review [Example 2.13](2-2-evaluate-simplify-and-translate-expressions).
+
+## Be Prepared 2.8
+
+Evaluate5x−3whenx\=9.Evaluate5x−3whenx\=9.  
+If you missed this problem, review [Example 2.14](2-2-evaluate-simplify-and-translate-expressions).
+
+## Be Prepared 2.9
+
+Translate into algebra: the difference of xx and 8.8.  
+If you missed this problem, review [Example 2.24](2-2-evaluate-simplify-and-translate-expressions).
+
+When some people hear the word _algebra_, they think of solving equations. The applications of solving equations are limitless and extend to all careers and fields. In this section, we will begin solving equations. We will start by solving basic equations, and then as we proceed through the course we will build up our skills to cover many different forms of equations.
+
+## Determine Whether a Number is a Solution of an Equation
+
+Solving an equation is like discovering the answer to a puzzle. An algebraic equation states that two algebraic expressions are equal. To solve an equation is to determine the values of the variable that make the equation a true statement. Any number that makes the equation true is called a solution of the equation. It is the answer to the puzzle!
+
+## Solution of an Equation
+
+A solution to an equation is a value of a variable that makes a true statement when substituted into the equation.
+
+The process of finding the solution to an equation is called solving the equation.
+
+To find the solution to an equation means to find the value of the variable that makes the equation true. Can you recognize the solution of x+2\=7?x+2\=7? If you said 5,5, you’re right! We say 55 is a solution to the equation x+2\=7x+2\=7 because when we substitute 55 for xx the resulting statement is true.
+
+x+2\=75+2\=?77\=7✓x+2\=75+2\=?77\=7✓
+
+Since 5+2\=75+2\=7 is a true statement, we know that 55 is indeed a solution to the equation.
+
+The symbol \=?\=? asks whether the left side of the equation is equal to the right side. Once we know, we can change to an equal sign (=)(=) or not-equal sign (≠).(≠).
+
+## How To
+
+### Determine whether a number is a solution to an equation.
+
+1.  Step 1. Substitute the number for the variable in the equation.
+2.  Step 2. Simplify the expressions on both sides of the equation.
+3.  Step 3.
+    
+    Determine whether the resulting equation is true.
+    
+    -   If it is true, the number is a solution.
+    -   If it is not true, the number is not a solution.
+    
+
+## Example 2.28
+
+Determine whetherx\=5is a solution of6x−17\=16.Determine whetherx\=5is a solution of6x−17\=16.
+
+### Solution
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a82125dea59747b272497ddd306cb304b5934e08)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/5b50e88275875162543fb5c435c0d1aae6d2acce)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/00f76eead3c721b67010bea194fdf92948c337e7)
+
+Multiply.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/acf2eb6a7d1dd54304a0c2bbb7de503903354fd2)
+
+Subtract.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/1887a865623fec0032f017b84bd31d44a09c00ed)
+
+So x\=5x\=5 is not a solution to the equation 6x−17\=16.6x−17\=16.
+
+## Try It 2.55
+
+Isx\=3a solution of4x−7\=16?Isx\=3a solution of4x−7\=16?
+
+## Try It 2.56
+
+Isx\=2a solution of6x−2\=10?Isx\=2a solution of6x−2\=10?
+
+## Example 2.29
+
+Determine whethery\=2is a solution of6y−4\=5y−2.Determine whethery\=2is a solution of6y−4\=5y−2.
+
+### Solution
+
+Here, the variable appears on both sides of the equation. We must substitute 22 for each y.y.  
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/b159b13c98d1eaeb4b6a014ddd2b1714ce60a3fb)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ede1459e9ba2c0781ea5f78b12f947a42ca6ab46)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/05f318c6501f12fdcb3d02de01b57c6b5b2a29d8)
+
+Multiply.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/96a2fe3c51ec9e0faa5f0856b1f0239332c5e9f9)
+
+Subtract.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/35284210d2bb361fedebb09c116ec3fed72f8de1)
+
+Since y\=2y\=2 results in a true equation, we know that 22 is a solution to the equation 6y−4\=5y−2.6y−4\=5y−2.
+
+## Try It 2.57
+
+Isy\=3a solution of9y−2\=8y+1?Isy\=3a solution of9y−2\=8y+1?
+
+## Try It 2.58
+
+Isy\=4a solution of5y−3\=3y+5?Isy\=4a solution of5y−3\=3y+5?
+
+## Model the Subtraction Property of Equality
+
+We will use a model to help you understand how the process of solving an equation is like solving a puzzle. An envelope represents the variable – since its contents are unknown – and each counter represents one.
+
+Suppose a desk has an imaginary line dividing it in half. We place three counters and an envelope on the left side of desk, and eight counters on the right side of the desk as in [Figure 2.3](2-3-solving-equations-using-the-subtraction-and-addition-properties-of-equality#CNX_BMath_Figure_02_03_001). Both sides of the desk have the same number of counters, but some counters are hidden in the envelope. Can you tell how many counters are in the envelope?
+
+![The image is divided in half vertically. On the left side is an envelope with three counters below it. On the right side is 8 counters.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/41403f46dcbc3bbd0d1392356899804eb50d9bc9)
+
+Figure 2.3
+
+What steps are you taking in your mind to figure out how many counters are in the envelope? Perhaps you are thinking “I need to remove the 33 counters from the left side to get the envelope by itself. Those 33 counters on the left match with 33 on the right, so I can take them away from both sides. That leaves five counters on the right, so there must be 55 counters in the envelope.” [Figure 2.4](2-3-solving-equations-using-the-subtraction-and-addition-properties-of-equality#CNX_BMath_Figure_02_03_002) shows this process.
+
+![The image is in two parts. On the left is a rectangle divided in half vertically. On the left side of the rectangle is an envelope with three counters below it. The 3 counters are circled in red with an arrow pointing out of the rectangle. On the right side is 8 counters. The bottom 3 counters are circled in red with an arrow pointing out of the rectangle. The 3 circled counters are removed from both sides of the rectangle, creating the new rectangle on the right of the image which is also divided in half vertically. On the left side of the rectangle is just an envelope. On the right side is 5 counters.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/195b8c9285d30e2bbe3abef49d098d63e68f8fd6)
+
+Figure 2.4
+
+What algebraic equation is modeled by this situation? Each side of the desk represents an expression and the center line takes the place of the equal sign. We will call the contents of the envelope x,x, so the number of counters on the left side of the desk is x+3.x+3. On the right side of the desk are 88 counters. We are told that x+3x+3 is equal to 88 so our equation isx+3\=8.x+3\=8.
+
+![The image is divided in half vertically. On the left side is an envelope with three counters below it. On the right side is 8 counters.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/41403f46dcbc3bbd0d1392356899804eb50d9bc9)
+
+Figure 2.5
+
+x+3\=8x+3\=8
+
+Let’s write algebraically the steps we took to discover how many counters were in the envelope.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/bd5553a54d681935f931a4714ae9da9818e48e10)
+
+First, we took away three from each side.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3a7313c7ef7912a1814f5681d134f98a5596be11)
+
+Then we were left with five.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/733ed4a663b423369b5f233b0f09a5243d7dc8a8)
+
+Now let’s check our solution. We substitute 55 for xx in the original equation and see if we get a true statement.
+
+![The image shows the original equation, x plus 3 equal to 8. Substitute 5 in for x to check. The equation becomes 5 plus 3 equal to 8. Is this true? The left side simplifies by adding 5 and 3 to get 8. Both sides of the equal symbol are 8.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/adab76c69f9ff62635922cb8b208831e99b3b5f4)
+
+Our solution is correct. Five counters in the envelope plus three more equals eight.
+
+## Manipulative Mathematics
+
+Doing the Manipulative Mathematics activity, “Subtraction Property of Equality” will help you develop a better understanding of how to solve equations by using the Subtraction Property of Equality.
+
+## Example 2.30
+
+Write an equation modeled by the envelopes and counters, and then solve the equation:
+
+![The image is divided in half vertically. On the left side is an envelope with 4 counters below it. On the right side is 5 counters.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/f11bf035689a7cb130be635de9ae1c1836afcff0)
+
+### Solution
+
+On the left, write xx for the contents of the envelope, add the 44 counters, so we have x+4x+4.
+
+x+4x+4
+
+On the right, there are 55 counters.
+
+55
+
+The two sides are equal.
+
+x+4\=5x+4\=5
+
+Solve the equation by subtracting 44 counters from each side.
+
+![The image is in two parts. On the left is a rectangle divided in half vertically. On the left side of the rectangle is an envelope with 4 counters below it. The 4 counters are circled in red with an arrow pointing out of the rectangle. On the right side is 5 counters. The bottom 4 counters are circled in red with an arrow pointing out of the rectangle. The 4 circled counters are removed from both sides of the rectangle, creating the new rectangle on the right of the image which is also divided in half vertically. On the left side of the rectangle is just an envelope. On the right side is 1 counter.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3a8751f3d00d510a3f630dd0cd5dfcd655526858)
+
+We can see that there is one counter in the envelope. This can be shown algebraically as:  
+
+![The image shows the given equation, x plus 4 equal to 5. Take 4 away from both sides of the equation to get x plus 4 minus 4 equal to 5 minus 4. On the left, plus 4 and minus 4 cancel out to leave just x. On the right 5 minus 4 is 1. The equation becomes x equal to 1.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/01a4efd1217f05a606caac4a449cb8e57418d6fc)
+
+Substitute 11 for xx in the equation to check.  
+
+![The image shows the original equation, x plus 4 equal to 5. Substitute 1 in for x to check. The equation becomes 1 plus 4 equal to 5. Is this true? The left side simplifies by adding 1 and 4 to get 5. Both sides of the equal symbol are 5.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d1252a908d996225b02e10d4a8b3b16ee2151be7)
+
+Since x\=1x\=1 makes the statement true, we know that 11 is indeed a solution.
+
+## Try It 2.59
+
+Write the equation modeled by the envelopes and counters, and then solve the equation:
+
+![The image is divided in half vertically. On the left side is an envelope with one counter below it. On the right side is 7 counters.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/15c6cbbf80d52ca57808b868b310e3480ea80811)
+
+## Try It 2.60
+
+Write the equation modeled by the envelopes and counters, and then solve the equation:
+
+![The image is divided in half vertically. On the left side is an envelope with three counters below it. On the right side is 4 counters.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/204c06e2bb2c5281c3cd3e31a3d26e5792c97f40)
+
+## Solve Equations Using the Subtraction Property of Equality
+
+Our puzzle has given us an idea of what we need to do to solve an equation. The goal is to isolate the variable by itself on one side of the equations. In the previous examples, we used the Subtraction Property of Equality, which states that when we subtract the same quantity from both sides of an equation, we still have equality.
+
+## Subtraction Property of Equality
+
+For any numbers a,b,a,b, and c,c, if
+
+a\=ba\=b
+
+then
+
+a−c\=b−ca−c\=b−c
+
+Think about twin brothers Andy and Bobby. They are 1717 years old. How old was Andy 33 years ago? He was 33 years less than 17,17, so his age was 17−3,17−3, or 14.14. What about Bobby’s age 33 years ago? Of course, he was 1414 also. Their ages are equal now, and subtracting the same quantity from both of them resulted in equal ages 33 years ago.
+
+a\=ba−3\=b−3a\=ba−3\=b−3
+
+## How To
+
+### Solve an equation using the Subtraction Property of Equality.
+
+1.  Step 1. Use the Subtraction Property of Equality to isolate the variable.
+2.  Step 2. Simplify the expressions on both sides of the equation.
+3.  Step 3. Check the solution.
+
+## Example 2.31
+
+Solve: x+8\=17.x+8\=17.
+
+### Solution
+
+We will use the Subtraction Property of Equality to isolate x.x.  
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/5aa19bc9d39b0940541e9f163136afa5ca5ebc08)
+
+Subtract 8 from both sides.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/4eb97a0006681f42fdf940aed396c4d55ef67416)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/58b394d463f8f470e124219593d396fe63afd446)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/e3df7cff574d10eeecfa9c03087393c408049005)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ea456a5c9c3eb5c01928efbca45a003df8ea9e72)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/46c02a90e32fb7ba150fd58014fcafd80f306a68)
+
+Since x\=9x\=9 makes x+8\=17x+8\=17 a true statement, we know 99 is the solution to the equation.
+
+## Try It 2.61
+
+Solve:
+
+x+6\=19x+6\=19
+
+## Try It 2.62
+
+Solve:
+
+x+9\=14x+9\=14
+
+## Example 2.32
+
+Solve: 100\=y+74.100\=y+74.
+
+### Solution
+
+To solve an equation, we must always isolate the variable—it doesn’t matter which side it is on. To isolate y,y, we will subtract 7474 from both sides.  
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/bce303759a9764f26dc004c2481f85907c3d46f3)
+
+Subtract 74 from both sides.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/dc0f51be89300619708b30363362bbf34284faac)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3773f9b4b005c74f7a3ed2fd767ab06027b9b326)
+
+Substitute 2626 for yy to check.  
+![The image shows the original equation,100 equal to y plus 74. Substitute 26 in for y to check. The equation becomes 100 equal to 26 plus 74. Is this true? The right side simplifies by adding 26 and 74 to get 100. Both sides of the equal symbol are 100.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/2b40f0ccbdba62b155f457022f8bd62f295b53c0)
+
+Since y\=26y\=26 makes 100\=y+74100\=y+74 a true statement, we have found the solution to this equation.
+
+## Try It 2.63
+
+Solve:
+
+95\=y+6795\=y+67
+
+## Try It 2.64
+
+Solve:
+
+91\=y+4591\=y+45
+
+## Solve Equations Using the Addition Property of Equality
+
+In all the equations we have solved so far, a number was added to the variable on one side of the equation. We used subtraction to “undo” the addition in order to isolate the variable.
+
+But suppose we have an equation with a number subtracted from the variable, such as x−5\=8.x−5\=8. We want to isolate the variable, so to “undo” the subtraction we will add the number to both sides.
+
+We use the Addition Property of Equality, which says we can add the same number to both sides of the equation without changing the equality. Notice how it mirrors the Subtraction Property of Equality.
+
+## Addition Property of Equality
+
+For any numbers a,ba,b, and cc, if
+
+a\=ba\=b
+
+then
+
+a+c\=b+ca+c\=b+c
+
+Remember the 17\-year-old17\-year-old twins, Andy and Bobby? In ten years, Andy’s age will still equal Bobby’s age. They will both be 27.27.
+
+a\=ba+10\=b+10a\=ba+10\=b+10
+
+We can add the same number to both sides and still keep the equality.
+
+## How To
+
+### Solve an equation using the Addition Property of Equality.
+
+1.  Step 1. Use the Addition Property of Equality to isolate the variable.
+2.  Step 2. Simplify the expressions on both sides of the equation.
+3.  Step 3. Check the solution.
+
+## Example 2.33
+
+Solve: x−5\=8.x−5\=8.
+
+### Solution
+
+We will use the Addition Property of Equality to isolate the variable.  
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/4108cb8a155e4219c6a132af77ede2ba5a8f8a78)
+
+Add 5 to both sides.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/1b903ca56242f6f5aec699d311efe700067e2b4b)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/2144365b67856287a90daef747df498f7d32798e)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/369db1ffacfc2b44e8cb34820845e07aec2b8930)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/89e69d454dce39c26fcaaa8b04bfec7b5253017f)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/aa3865ea27b506b96403fe9bb1a6fec931564574)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/45a142deb94107a5a1fc44e00557a94e6ff3c841)
+
+## Try It 2.65
+
+Solve:
+
+x−9\=13x−9\=13
+
+## Try It 2.66
+
+Solve:
+
+y−1\=3y−1\=3
+
+## Example 2.34
+
+Solve: 27\=a−16.27\=a−16.
+
+### Solution
+
+We will add 1616 to each side to isolate the variable.  
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/457deb0459b089412d6e333903f8bcb46cc98baf)
+
+Add 16 to each side.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/cc52fb2800e6f454a19591e852fd8677f948e74c)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/950269e0c2023e7014e831b23d657821250b48d2)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/badb1990fc8110022b60043a9f03918387156b35)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/e1969d2006c4f1e57bd86826e0469aebfaa75dcb)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/8b0303204450f26c3953dc639b4baa3fa221dac1)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a3107613fe98cb39ce65b8966c1c383a0405da48)
+
+The solution to 27\=a−1627\=a−16 is a\=43.a\=43.
+
+## Try It 2.67
+
+Solve:
+
+19\=a−1819\=a−18
+
+## Try It 2.68
+
+Solve:
+
+27\=n−1427\=n−14
+
+## Translate Word Phrases to Algebraic Equations
+
+Remember, an equation has an equal sign between two algebraic expressions. So if we have a sentence that tells us that two phrases are equal, we can translate it into an equation. We look for clue words that mean _equals_. Some words that translate to the equal sign are:
+
+-   is equal to
+-   is the same as
+-   is
+-   gives
+-   was
+-   will be
+
+It may be helpful to put a box around the _equals_ word(s) in the sentence to help you focus separately on each phrase. Then translate each phrase into an expression, and write them on each side of the equal sign.
+
+We will practice translating word sentences into algebraic equations. Some of the sentences will be basic number facts with no variables to solve for. Some sentences will translate into equations with variables. The focus right now is just to translate the words into algebra.
+
+## Example 2.35
+
+Translate the sentence into an algebraic equation: The sum of 66 and 99 is 15.15.
+
+### Solution
+
+The word _is_ tells us the equal sign goes between 9 and 15.  
+
+Locate the “equals” word(s).
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/94ae9853bc69de450c06a0e03780d7a131c6a9c2)
+
+Write the = sign.
+
+Translate the words to the left of the _equals_ word into an algebraic expression.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/f700ebde9bf82acfe86d77fe2cf390f9ac5e1502)
+
+Translate the words to the right of the _equals_ word into an algebraic expression.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/676c48c4dbd6fa173d58c59d9144870eda38f830)
+
+## Try It 2.69
+
+Translate the sentence into an algebraic equation:
+
+The sum of 77 and 66 gives 13.13.
+
+## Try It 2.70
+
+Translate the sentence into an algebraic equation:
+
+The sum of 88 and 66 is 14.14.
+
+## Example 2.36
+
+Translate the sentence into an algebraic equation: The product of 88 and 77 is 56.56.
+
+### Solution
+
+The location of the word _is_ tells us that the equal sign goes between 7 and 56.  
+
+Locate the “equals” word(s).
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a08c4df6737c09b86039f56a77be87729db38dad)
+
+Write the = sign.
+
+Translate the words to the left of the _equals_ word into an algebraic expression.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/299161d496915bc6492245f48ecd1fefcc50a0af)
+
+Translate the words to the right of the _equals_ word into an algebraic expression.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/bbdae5d2659cfbba95220b0da1abf3f106c7356e)
+
+## Try It 2.71
+
+Translate the sentence into an algebraic equation:
+
+The product of 66 and 99 is 54.54.
+
+## Try It 2.72
+
+Translate the sentence into an algebraic equation:
+
+The product of 2121 and 33 gives 63.63.
+
+## Example 2.37
+
+Translate the sentence into an algebraic equation: Twice the difference of xx and 33 gives 18.18.
+
+### Solution
+
+Locate the “equals” word(s).
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ed9ef7aba1240cbeda11caf980dad358afb3545c)
+
+Recognize the key words: _twice; difference of …. and …_.
+
+_Twice_ means two times.
+
+Translate.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a7c47c595de0d2ff28eb66e68d35a88d9ff82b36)
+
+## Try It 2.73
+
+Translate the given sentence into an algebraic equation:
+
+Twice the difference of xx and 55 gives 30.30.
+
+## Try It 2.74
+
+Translate the given sentence into an algebraic equation:
+
+Twice the difference of yy and 44 gives 16.16.
+
+## Translate to an Equation and Solve
+
+Now let’s practice translating sentences into algebraic equations and then solving them. We will solve the equations by using the Subtraction and Addition Properties of Equality.
+
+## Example 2.38
+
+Translate and solve: Three more than xx is equal to 47.47.
+
+### Solution
+
+Three more than _x_ is equal to 47.
+
+Translate.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/59839326c5a630bb044e2cda0d89898242bb7f0f)
+
+Subtract 3 from both sides of the equation.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/e9fd6b606d31fd33fe79d0b77528467dd4929636)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/80eff029395becd5d113fb646ec24b44239c51e6)
+
+We can check. Let x\=44x\=44.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/8661d4c915de1ee3a33e51f2cba416fe1a1cab12)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/6349664c6b98809079df49ed0b0238fa9b8de66b)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/369fdc5aa48c7698cdbe1e81062c6848d50b7aa0)
+
+So x\=44x\=44 is the solution.
+
+## Try It 2.75
+
+Translate and solve:
+
+Seven more than xx is equal to 37.37.
+
+## Try It 2.76
+
+Translate and solve:
+
+Eleven more than yy is equal to 28.28.
+
+## Example 2.39
+
+Translate and solve: The difference of yy and 1414 is 18.18.
+
+### Solution
+
+The difference of _y_ and 14 is 18.
+
+Translate.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d30a45b3da597686b6fa7e5e36be1b54e19b7608)
+
+Add 14 to both sides.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/b702d1bb978a0b9ae340291db5d5e41aa4a628fc)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ffae97c70d0085681766ee1851f06844948999e5)
+
+We can check. Let y\=32y\=32.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/43eefe86abcf33c27689177aa6c3886c9ca1c889)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0d74c795cfe81629be95ad8666c60340b6eaeaea)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/6968e3f48facdafabce07aa9506a2465c934d99b)
+
+So y\=32y\=32 is the solution.
+
+## Try It 2.77
+
+Translate and solve:
+
+The difference of zz and 1717 is equal to 37.37.
+
+## Try It 2.78
+
+Translate and solve:
+
+The difference of xx and 1919 is equal to 45.45.
+
+## Media
+
+### ACCESS ADDITIONAL ONLINE RESOURCES
+
+-   [Solving One Step Equations By Addition and Subtraction](http://openstaxcollege.org/l/24Solveonestep)
+
+## Section 2.3 Exercises
+
+### Practice Makes Perfect
+
+**Determine Whether a Number is a Solution of an Equation**
+
+In the following exercises, determine whether each given value is a solution to the equation.
+
+[147](chapter-2).
+
+x+13\=21x+13\=21
+
+1.  ⓐ x\=8x\=8
+2.  ⓑ x\=34x\=34
+
+148.
+
+y+18\=25y+18\=25
+
+1.  ⓐ y\=7y\=7
+2.  ⓑ y\=43y\=43
+
+[149](chapter-2).
+
+m−4\=13m−4\=13
+
+1.  ⓐ m\=9m\=9
+2.  ⓑ m\=17m\=17
+
+150.
+
+n−9\=6n−9\=6
+
+1.  ⓐ n\=3n\=3
+2.  ⓑ n\=15n\=15
+
+[151](chapter-2).
+
+3p+6\=153p+6\=15
+
+1.  ⓐ p\=3p\=3
+2.  ⓑ p\=7p\=7
+
+152.
+
+8q+4\=208q+4\=20
+
+1.  ⓐ q\=2q\=2
+2.  ⓑ q\=3q\=3
+
+[153](chapter-2).
+
+18d−9\=2718d−9\=27
+
+1.  ⓐ d\=1d\=1
+2.  ⓑ d\=2d\=2
+
+154.
+
+24f−12\=6024f−12\=60
+
+1.  ⓐ f\=2f\=2
+2.  ⓑ f\=3f\=3
+
+[155](chapter-2).
+
+8u−4\=4u+408u−4\=4u+40
+
+1.  ⓐ u\=3u\=3
+2.  ⓑ u\=11u\=11
+
+156.
+
+7v−3\=4v+367v−3\=4v+36
+
+1.  ⓐ v\=3v\=3
+2.  ⓑ v\=11v\=11
+
+[157](chapter-2).
+
+20h−5\=15h+3520h−5\=15h+35
+
+1.  ⓐ h\=6h\=6
+2.  ⓑ h\=8h\=8
+
+158.
+
+18 k − 3 \= 12 k + 33 18 k − 3 \= 12 k + 33
+
+1.  ⓐ k\=1k\=1
+2.  ⓑ k\=6k\=6
+
+**Model the Subtraction Property of Equality**
+
+In the following exercises, write the equation modeled by the envelopes and counters and then solve using the subtraction property of equality.
+
+[159](chapter-2).
+
+![The image is divided in half vertically. On the left side is an envelope with 2 counters below it. On the right side is 5 counters.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/87494d9b5f2c5fd17eff3c5efd566affdd1e15a9)
+
+160.
+
+![The image is divided in half vertically. On the left side is an envelope with 4 counters below it. On the right side is 7 counters.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/271feb009fd4fa87e27fe46640c8aa798ce0b230)
+
+[161](chapter-2).
+
+![The image is divided in half vertically. On the left side is an envelope with three counters below it. On the right side is 6 counters.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/2e0d4eea9d7f0ab1771a54ec167593527ca47b70)
+
+162.
+
+![The image is divided in half vertically. On the left side is an envelope with 5 counters below it. On the right side is 9 counters.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0feb7676068c331b7aad64e43b1050727dbc6346)
+
+**Solve Equations using the Subtraction Property of Equality**
+
+In the following exercises, solve each equation using the subtraction property of equality.
+
+[163](chapter-2).
+
+a + 2 \= 18 a + 2 \= 18
+
+164.
+
+b + 5 \= 13 b + 5 \= 13
+
+[165](chapter-2).
+
+p + 18 \= 23 p + 18 \= 23
+
+166.
+
+q + 14 \= 31 q + 14 \= 31
+
+[167](chapter-2).
+
+r + 76 \= 100 r + 76 \= 100
+
+168.
+
+s + 62 \= 95 s + 62 \= 95
+
+[169](chapter-2).
+
+16 \= x + 9 16 \= x + 9
+
+170.
+
+17 \= y + 6 17 \= y + 6
+
+[171](chapter-2).
+
+93 \= p + 24 93 \= p + 24
+
+172.
+
+116 \= q + 79 116 \= q + 79
+
+[173](chapter-2).
+
+465 \= d + 398 465 \= d + 398
+
+174.
+
+932 \= c + 641 932 \= c + 641
+
+**Solve Equations using the Addition Property of Equality**
+
+In the following exercises, solve each equation using the addition property of equality.
+
+[175](chapter-2).
+
+y − 3 \= 19 y − 3 \= 19
+
+176.
+
+x − 4 \= 12 x − 4 \= 12
+
+[177](chapter-2).
+
+u − 6 \= 24 u − 6 \= 24
+
+178.
+
+v − 7 \= 35 v − 7 \= 35
+
+[179](chapter-2).
+
+f − 55 \= 123 f − 55 \= 123
+
+180.
+
+g − 39 \= 117 g − 39 \= 117
+
+[181](chapter-2).
+
+19 \= n − 13 19 \= n − 13
+
+182.
+
+18 \= m − 15 18 \= m − 15
+
+[183](chapter-2).
+
+10 \= p − 38 10 \= p − 38
+
+184.
+
+18 \= q − 72 18 \= q − 72
+
+[185](chapter-2).
+
+268 \= y − 199 268 \= y − 199
+
+186.
+
+204 \= z − 149 204 \= z − 149
+
+**Translate Word Phrase to Algebraic Equations**
+
+In the following exercises, translate the given sentence into an algebraic equation.
+
+[187](chapter-2).
+
+The sum of 88 and 99 is equal to 17.17.
+
+188.
+
+The sum of 77 and 99 is equal to 16.16.
+
+[189](chapter-2).
+
+The difference of 2323 and 1919 is equal to 4.4.
+
+190.
+
+The difference of 2929 and 1212 is equal to 17.17.
+
+[191](chapter-2).
+
+The product of 33 and 99 is equal to 27.27.
+
+192.
+
+The product of 66 and 88 is equal to 48.48.
+
+[193](chapter-2).
+
+The quotient of 5454 and 66 is equal to 9.9.
+
+194.
+
+The quotient of 4242 and 77 is equal to 6.6.
+
+[195](chapter-2).
+
+Twice the difference of nn and 1010 gives 52.52.
+
+196.
+
+Twice the difference of mm and 1414 gives 64.64.
+
+[197](chapter-2).
+
+The sum of three times yy and 1010 is 100.100.
+
+198.
+
+The sum of eight times xx and 44 is 68.68.
+
+**Translate to an Equation and Solve**
+
+In the following exercises, translate the given sentence into an algebraic equation and then solve it.
+
+[199](chapter-2).
+
+Five more than pp is equal to 21.21.
+
+200.
+
+Nine more than qq is equal to 40.40.
+
+[201](chapter-2).
+
+The sum of rr and 1818 is 73.73.
+
+202.
+
+The sum of ss and 1313 is 68.68.
+
+[203](chapter-2).
+
+The difference of dd and 3030 is equal to 52.52.
+
+204.
+
+The difference of cc and 2525 is equal to 75.75.
+
+[205](chapter-2).
+
+1212 less than uu is 89.89.
+
+206.
+
+1919 less than ww is 56.56.
+
+[207](chapter-2).
+
+325325 less than cc gives 799.799.
+
+208.
+
+299299 less than dd gives 850.850.
+
+### Everyday Math
+
+[209](chapter-2).
+
+**Insurance** Vince’s car insurance has a $500$500 deductible. Find the amount the insurance company will pay, p,p, for an $1800$1800 claim by solving the equation 500+p\=1800.500+p\=1800.
+
+210.
+
+**Insurance** Marta’s homeowner’s insurance policy has a $750$750 deductible. The insurance company paid $5800$5800 to repair damages caused by a storm. Find the total cost of the storm damage, d,d, by solving the equation d−750\=5800.d−750\=5800.
+
+[211](chapter-2).
+
+**Sale purchase** Arthur bought a suit that was on sale for $120$120 off. He paid $340$340 for the suit. Find the original price, p,p, of the suit by solving the equation p−120\=340.p−120\=340.
+
+212.
+
+**Sale purchase** Rita bought a sofa that was on sale for $1299.$1299. She paid a total of $1409,$1409, including sales tax. Find the amount of the sales tax, t,t, by solving the equation 1299+t\=1409.1299+t\=1409.
+
+### Writing Exercises
+
+213.
+
+Is x\=1x\=1 a solution to the equation 8x−2\=16−6x?8x−2\=16−6x? How do you know?
+
+214.
+
+Write the equation y−5\=21y−5\=21 in words. Then make up a word problem for this equation.
+
+### Self Check
+
+ⓐ After completing the exercises, use this checklist to evaluate your mastery of the objectives of this section.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/272a191014cd7c5fe4ca5a8b759004e083265690)
+
+ⓑ What does this checklist tell you about your mastery of this section? What steps will you take to improve?

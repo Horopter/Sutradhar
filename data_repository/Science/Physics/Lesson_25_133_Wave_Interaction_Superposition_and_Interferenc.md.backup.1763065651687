@@ -1,0 +1,250 @@
+## Section Learning Objectives
+
+By the end of this section, you will be able to do the following:
+
+-   Describe superposition of waves
+-   Describe interference of waves and distinguish between constructive and destructive interference of waves
+-   Describe the characteristics of standing waves
+-   Distinguish reflection from refraction of waves
+
+## Teacher Support
+
+### Teacher Support
+
+The learning objectives in this section will help your students master the following standards:
+
+-   (7) Science concepts. The student knows the characteristics and behavior of waves. The student is expected to:
+    -   (D) investigate the behaviors of waves, including reflection, refraction, diffraction, interference, resonance, and the Doppler effect.
+
+In addition, the High School Physics Laboratory Manual addresses content in this section in the lab titled: Waves, as well as the following standards:
+
+-   (7) Science concepts. The student knows the characteristics and behavior of waves. The student is expected to:
+    -   (D) investigate behaviors of waves, including reflection, refraction, diffraction, interference, resonance, and the Doppler effect.
+
+## Section Key Terms
+
+antinode
+
+constructive interference
+
+destructive interference
+
+inversion
+
+nodes
+
+reflection
+
+refraction
+
+standing wave
+
+superposition
+
+## Teacher Support
+
+### Teacher Support
+
+\[BL\]\[OL\] Review waves, their types, and their properties, as covered in the previous sections.
+
+## Superposition of Waves
+
+Most waves do not look very simple. They look more like the waves in [Figure 13.10](13-3-wave-interaction-superposition-and-interference#Figure_13_03_Superposit), rather than the simple water wave considered in the previous sections, which has a perfect sinusoidal shape.
+
+![Waves ripple across a lake by the mountains.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/e80cdbcc2927b315e6916bb7ff39bdf2253cd6ed)
+
+Figure 13.10 These waves result from the superposition of several waves from different sources, producing a complex pattern. (Waterborough, Wikimedia Commons)
+
+## Teacher Support
+
+### Teacher Support
+
+The horizontal waves in the picture bounce off the wall of the lake seen in the front part of the picture. These superimpose or combine with waves moving in a different direction. When they combine, their energies get added, forming higher peaks and lower crests in specific places. This is why the water has a crisscross pattern.
+
+Most waves appear complex because they result from two or more simple waves that combine as they come together at the same place at the same time—a phenomenon called superposition.
+
+Waves superimpose by adding their disturbances; each disturbance corresponds to a force, and all the forces add. If the disturbances are along the same line, then the resulting wave is a simple addition of the disturbances of the individual waves, that is, their amplitudes add.
+
+## Wave Interference
+
+The two special cases of superposition that produce the simplest results are pure constructive interference and pure destructive interference.
+
+Pure constructive interference occurs when two identical waves arrive at the same point exactly in phase. When waves are exactly in phase, the crests of the two waves are precisely aligned, as are the troughs. Refer to [Figure 13.11](13-3-wave-interaction-superposition-and-interference#Figure_13_03_Construct). Because the disturbances add, the pure constructive interference of two waves with the same amplitude produces a wave that has twice the amplitude of the two individual waves, but has the same wavelength.
+
+![Wave 1 and wave 2 are perfectly in phase, and their resultant has twice the amplitude of each individual wave.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/bd5dc78b7190f39238cf61bf6db1d249f7a6a37a)
+
+Figure 13.11 The pure constructive interference of two identical waves produces a wave with twice the amplitude but the same wavelength.
+
+[Figure 13.12](13-3-wave-interaction-superposition-and-interference#Figure_13_03_Destruct) shows two identical waves that arrive exactly _out_ of phase—that is, precisely aligned crest to trough—producing pure destructive interference. Because the disturbances are in opposite directions for this superposition, the resulting amplitude is zero for pure destructive interference; that is, the waves completely cancel out each other.
+
+![Wave 1 and wave 2 are perfectly out of phase, and their resultant has zero amplitude.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/8a7d57b911d2e3a60621428905e94059a1457c49)
+
+Figure 13.12 The pure destructive interference of two identical waves produces zero amplitude, or complete cancellation.
+
+While pure constructive interference and pure destructive interference can occur, they are not very common because they require precisely aligned identical waves. The superposition of most waves that we see in nature produces a combination of constructive and destructive interferences.
+
+Waves that are not results of pure constructive or destructive interference can vary from place to place and time to time. The sound from a stereo, for example, can be loud in one spot and soft in another. The varying loudness means that the sound waves add partially constructively and partially destructively at different locations. A stereo has at least two speakers that create sound waves, and waves can reflect from walls. All these waves superimpose.
+
+An example of sounds that vary over time from constructive to destructive is found in the combined whine of jet engines heard by a stationary passenger. The volume of the combined sound can fluctuate up and down as the sound from the two engines varies in time from constructive to destructive.
+
+The two previous examples considered waves that are similar—both stereo speakers generate sound waves with the same amplitude and wavelength, as do the jet engines. But what happens when two waves that are not similar, that is, having different amplitudes and wavelengths, are superimposed? An example of the superposition of two dissimilar waves is shown in [Figure 13.13](13-3-wave-interaction-superposition-and-interference#Figure_13_03_Dissimilar). Here again, the disturbances add and subtract, but they produce an even more complicated-looking wave. The resultant wave from the combined disturbances of two dissimilar waves looks much different than the idealized sinusoidal shape of a periodic wave.
+
+![Wave 1 has a large amplitude and a low frequency. Wave 2 has a small amplitude and a high frequency. The resultant is squiggly, without a perfect sinusoidal shape.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0481a7b34c86662c94374dcdc7a11800fedba620)
+
+Figure 13.13 The superposition of nonidentical waves exhibits both constructive and destructive interferences.
+
+## Virtual Physics
+
+### Wave Interference
+
+[Access multimedia content](http://openstax.org/books/physics/pages/13-3-wave-interaction-superposition-and-interference) <!-- no-selfclose -->
+
+In this simulation, make waves with a dripping faucet, an audio speaker, or a laser by switching between the water, sound, and light tabs. Contrast and compare how the different types of waves behave. Try rotating the view from top to side to make observations. Then experiment with adding a second source or a pair of slits to create an interference pattern.
+
+PhET Explorations: Wave Interference. Make waves with a dripping faucet, audio speaker, or laser! Add a second source or a pair of slits to create an interference pattern.
+
+[Access multimedia content](http://openstax.org/books/physics/pages/13-3-wave-interaction-superposition-and-interference)
+
+In the water tab, compare the waves generated by one drip versus two drips. What happens to the amplitude of the waves when there are two drips? Is this constructive or destructive interference? Why would this be the case?
+
+1.  The amplitude of the water waves remains same because of the destructive interference as the drips of water hit the surface at the same time.
+    
+2.  The amplitude of the water waves is canceled because of the destructive interference as the drips of water hit the surface at the same time.
+    
+3.  The amplitude of water waves remains same because of the constructive interference as the drips of water hit the surface at the same time.
+    
+4.  The amplitude of water waves doubles because of the constructive interference as the drips of water hit the surface at the same time.
+    
+
+## Standing Waves
+
+Sometimes waves do not seem to move and they appear to just stand in place, vibrating. Such waves are called standing waves and are formed by the superposition of two or more waves moving in opposite directions. The waves move through each other with their disturbances adding as they go by. If the two waves have the same amplitude and wavelength, then they alternate between constructive and destructive interference. Standing waves created by the superposition of two identical waves moving in opposite directions are illustrated in [Figure 13.14](#Figure_13_03_Standing).
+
+![Two identical waves moving in opposite directions alternate between creating no disturbance during destructive interference and doubling the disturbance during constructive interference.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0867e43f9d45c9f7641c1ad17e3f457d1e2b6856)
+
+Figure 13.14 A standing wave is created by the superposition of two identical waves moving in opposite directions. The oscillations are at fixed locations in space and result from alternating constructive and destructive interferences.
+
+As an example, standing waves can be seen on the surface of a glass of milk in a refrigerator. The vibrations from the refrigerator motor create waves on the milk that oscillate up and down but do not seem to move across the surface. The two waves that produce standing waves may be due to the reflections from the side of the glass.
+
+Earthquakes can create standing waves and cause constructive and destructive interferences. As the earthquake waves travel along the surface of Earth and reflect off denser rocks, constructive interference occurs at certain points. As a result, areas closer to the epicenter are not damaged while areas farther from the epicenter are damaged.
+
+Standing waves are also found on the strings of musical instruments and are due to reflections of waves from the ends of the string. [Figure 13.15](#Figure_13_03_Antinode) and [Figure 13.16](#Figure_13_03_Antinodes) show three standing waves that can be created on a string that is fixed at both ends. When the wave reaches the fixed end, it has nowhere else to go but back where it came from, causing the reflection. The nodes are the points where the string does not move; more generally, the nodes are the points where the wave disturbance is zero in a standing wave. The fixed ends of strings must be nodes, too, because the string cannot move there.
+
+The antinode is the location of maximum amplitude in standing waves. The standing waves on a string have a frequency that is related to the propagation speed v w v w of the disturbance on the string. The wavelength λ λ is determined by the distance between the points where the string is fixed in place.
+
+![One antinode and two nodes are created by a single standing wave.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/7569d5768581d3364b8c479d28bb73a56024112e)
+
+Figure 13.15 The figure shows a string oscillating with its maximum disturbance as the antinode.
+
+![Two antinodes and three nodes are created by two standing waves. Three antinodes and four nodes are created by three standing waves.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/12fc752ccf08994947a7646476cf69d8782e6ae6)
+
+Figure 13.16 The figure shows a string oscillating with multiple nodes.
+
+## Reflection and Refraction of Waves
+
+As we saw in the case of standing waves on the strings of a musical instrument, reflection is the change in direction of a wave when it bounces off a barrier, such as a fixed end. When the wave hits the fixed end, it changes direction, returning to its source. As it is reflected, the wave experiences an inversion, which means that it flips vertically. If a wave hits the fixed end with a crest, it will return as a trough, and vice versa (Henderson 2015). Refer to [Figure 13.17](#Figure_13_03_Inversion).
+
+![A wave travels to the right, hits the fixed end, flips vertically, and travels to the left.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/f3479ba507d54bf9b54adc36fcefe59661db98e0)
+
+Figure 13.17 A wave is inverted after reflection from a fixed end.
+
+## Tips For Success
+
+If the end is not fixed, it is said to be a _free end_, and no inversion occurs. When the end is loosely attached, it reflects without inversion, and when the end is not attached to anything, it does not reflect at all. You may have noticed this while changing the settings from Fixed End to Loose End to No End in the Waves on a String PhET simulation.
+
+Rather than encountering a fixed end or barrier, waves sometimes pass from one medium into another, for instance, from air into water. Different types of media have different properties, such as density or depth, that affect how a wave travels through them. At the boundary between media, waves experience refraction—they change their path of propagation. As the wave bends, it also changes its speed and wavelength upon entering the new medium. Refer to [Figure 13.18](#Figure_13_03_Refraction).
+
+![A wave bends slightly to the right of its original path as it crosses the line into another medium.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a3613f189380d1ff9d48cd1d441ee9f58ffff431)
+
+Figure 13.18 A wave refracts as it enters a different medium.
+
+For example, water waves traveling from the deep end to the shallow end of a swimming pool experience refraction. They bend in a path closer to perpendicular to the surface of the water, propagate slower, and decrease in wavelength as they enter shallower water.
+
+## Check Your Understanding
+
+## Teacher Support
+
+### Teacher Support
+
+Use these questions to assess students’ achievement of the section’s learning objectives. If students are struggling with a specific objective, these questions will help identify such objective and direct them to the relevant content.
+
+13.
+
+What is the superposition of waves?
+
+1.  When a single wave splits into two different waves at a point
+2.  When two waves combine at the same place at the same time
+
+14.
+
+How do waves superimpose on one another?
+
+1.  By adding their frequencies
+2.  By adding their wavelengths
+3.  By adding their disturbances
+4.  By adding their speeds
+
+15 .
+
+What is interference of waves?
+
+1.  Interference is a superposition of two waves to form a resultant wave with higher or lower frequency.
+    
+2.  Interference is a superposition of two waves to form a wave of larger or smaller amplitude.
+    
+3.  Interference is a superposition of two waves to form a resultant wave with higher or lower velocity.
+    
+4.  Interference is a superposition of two waves to form a resultant wave with longer or shorter wavelength.
+    
+
+16.
+
+Is the following statement true or false? The two types of interference are constructive and destructive interferences.
+
+1.  True
+2.  False
+
+17.
+
+What are standing waves?
+
+1.  Waves that appear to remain in one place and do not seem to move
+2.  Waves that seem to move along a trajectory
+
+18 .
+
+How are standing waves formed?
+
+1.  Standing waves are formed by the superposition of two or more waves moving in opposite directions.
+    
+2.  Standing waves are formed by the superposition of two or more waves moving in the same direction.
+    
+3.  Standing waves are formed by the superposition of two or more waves moving in perpendicular directions.
+    
+4.  Standing waves are formed by the superposition of two or more waves moving in arbitrary directions.
+    
+
+19 .
+
+What is the reflection of a wave?
+
+1.  The reflection of a wave is the change in amplitude of a wave when it bounces off a barrier.
+    
+2.  The reflection of a wave is the change in frequency of a wave when it bounces off a barrier.
+    
+3.  The reflection of a wave is the change in velocity of a wave when it bounces off a barrier.
+    
+4.  The reflection of a wave is the change in direction of a wave when it bounces off a barrier.
+    
+
+20 .
+
+What is inversion of a wave?
+
+1.  Inversion occurs when a wave reflects off a fixed end and the wave amplitude changes sign.
+    
+2.  Inversion occurs when a wave reflects off a loose end and the wave amplitude changes sign.
+    
+3.  Inversion occurs when a wave reflects off a fixed end without the wave amplitude changing sign.
+    
+4.  Inversion occurs when a wave reflects off a loose end without the wave amplitude changing sign.

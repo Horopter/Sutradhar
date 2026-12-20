@@ -1,0 +1,847 @@
+## Learning Objectives
+
+By the end of this section, you will be able to:
+
+-   Solve coin word problems
+-   Solve ticket and stamp word problems
+
+## Be Prepared 9.4
+
+Before you get started, take this readiness quiz.
+
+Multiply: 14(0.25).14(0.25).  
+If you missed this problem, review [Example 5.15](5-2-decimal-operations).
+
+## Be Prepared 9.5
+
+Simplify: 100(0.2+0.05n).100(0.2+0.05n).  
+If you missed this problem, review [Example 7.22](7-3-distributive-property).
+
+## Be Prepared 9.6
+
+Solve: 0.25x+0.10(x+4)\=2.50.25x+0.10(x+4)\=2.5  
+If you missed this problem, review [Example 8.44](8-4-solve-equations-with-fraction-or-decimal-coefficients).
+
+## Solve Coin Word Problems
+
+Imagine taking a handful of coins from your pocket or purse and placing them on your desk. How would you determine the value of that pile of coins?
+
+If you can form a step-by-step plan for finding the total value of the coins, it will help you as you begin solving coin word problems.
+
+One way to bring some order to the mess of coins would be to separate the coins into stacks according to their value. Quarters would go with quarters, dimes with dimes, nickels with nickels, and so on. To get the total value of all the coins, you would add the total value of each pile.
+
+![An image of a large stack of pennies, a large stack of nickels, a shorter stack of dimes, and a stack of quarters is shown. There are several coins in the background.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/97419949c8b3d2b9495b43d6798408cce0cc2573)
+
+Figure 9.4 To determine the total value of a stack of nickels, multiply the number of nickels times the value of one nickel.(Credit: Darren Hester via ppdigital)
+
+How would you determine the value of each pile? Think about the dime pile—how much is it worth? If you count the number of dimes, you'll know how many you have—the _number_ of dimes.
+
+But this does not tell you the _value_ of all the dimes. Say you counted 1717 dimes, how much are they worth? Each dime is worth $0.10$0.10—that is the _value_ of one dime. To find the total value of the pile of 1717 dimes, multiply 1717 by $0.10$0.10 to get $1.70.$1.70. This is the total value of all 1717 dimes.
+
+17·$0.10\=$1.70number·value\=total value17·$0.10\=$1.70number·value\=total value
+
+## Finding the Total Value for Coins of the Same Type
+
+For coins of the same type, the total value can be found as follows:
+
+number·value\=total valuenumber·value\=total value
+
+where _number_ is the number of coins, _value_ is the value of each coin, and _total value_ is the total value of all the coins.
+
+You could continue this process for each type of coin, and then you would know the total value of each type of coin. To get the total value of _all_ the coins, add the total value of each type of coin.
+
+Let's look at a specific case. Suppose there are 1414 quarters, 1717 dimes, 2121 nickels, and 3939 pennies. We'll make a table to organize the information – the type of coin, the number of each, and the value.
+
+Type
+
+NumberNumber
+
+Value ($)Value ($)
+
+Total Value ($)Total Value ($)
+
+Quarters
+
+1414
+
+0.250.25
+
+3.503.50
+
+Dimes
+
+1717
+
+0.100.10
+
+1.701.70
+
+Nickels
+
+2121
+
+0.050.05
+
+1.051.05
+
+Pennies
+
+3939
+
+0.010.01
+
+0.390.39
+
+6.646.64
+
+Table 9.1
+
+The total value of all the coins is $6.64.$6.64. Notice how [Table 9.1](9-2-solve-money-applications#fs-id1801596) helped us organize all the information. Let's see how this method is used to solve a coin word problem.
+
+## Example 9.11
+
+Adalberto has $2.25$2.25 in dimes and nickels in his pocket. He has nine more nickels than dimes. How many of each type of coin does he have?
+
+### Solution
+
+Step 1. **Read** the problem. Make sure you understand all the words and ideas.
+
+-   Determine the types of coins involved.
+
+Think about the strategy we used to find the value of the handful of coins. The first thing you need is to notice what types of coins are involved. Adalberto has dimes and nickels.
+
+-   **Create a table** to organize the information.
+    -   Label the columns ‘type’, ‘number’, ‘value’, ‘total value’.
+    -   List the types of coins.
+    -   Write in the value of each type of coin.
+    -   Write in the total value of all the coins.
+
+We can work this problem all in cents or in dollars. Here we will do it in dollars and put in the dollar sign ($) in the table as a reminder.
+
+The value of a dime is $0.10$0.10 and the value of a nickel is $0.05.$0.05. The total value of all the coins is $2.25.$2.25.
+
+Type
+
+NumberNumber
+
+Value ($)Value ($)
+
+Total Value ($)Total Value ($)
+
+Dimes
+
+0.100.10
+
+Nickels
+
+0.050.05
+
+2.252.25
+
+Step 2. **Identify** what you are looking for.
+
+-   We are asked to find the number of dimes and nickels Adalberto has.
+
+Step 3. **Name** what you are looking for.
+
+-   Use variable expressions to represent the number of each type of coin.
+-   Multiply the number times the value to get the total value of each type of coin.  
+    In this problem you cannot count each type of coin—that is what you are looking for—but you have a clue. There are nine more nickels than dimes. The number of nickels is nine more than the number of dimes.  
+    Letd\=number of dimes.Letd\=number of dimes.  
+    d+9\=number of nickelsd+9\=number of nickels  
+    Fill in the “number” column to help get everything organized.
+
+Type
+
+NumberNumber
+
+Value ($)Value ($)
+
+Total Value ($)Total Value ($)
+
+Dimes
+
+dd
+
+0.100.10
+
+Nickels
+
+d+9d+9
+
+0.050.05
+
+2.252.25
+
+Now we have all the information we need from the problem!
+
+You multiply the number times the value to get the total value of each type of coin. While you do not know the actual number, you do have an expression to represent it.
+
+And so now multiply number·valuenumber·value and write the results in the Total Value column.
+
+Type
+
+NumberNumber
+
+Value ($)Value ($)
+
+Total Value ($)Total Value ($)
+
+Dimes
+
+dd
+
+0.100.10
+
+0.10d0.10d
+
+Nickels
+
+d+9d+9
+
+0.050.05
+
+0.05(d+9)0.05(d+9)
+
+2.252.25
+
+Step 4. **Translate** into an equation. Restate the problem in one sentence. Then translate into an equation.  
+
+![The sentence “Sum of the value of the dimes and value of the nickels is total value of the coins,” is written. Below “value of the dimes” is 0.10d. Below “and” is a plus sign. Below “value of the nickels” is 0.05(d plus 9). Below “is” is an equal sign. Below “total value of the coins” is 2.25.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/13c8594ac6fe3b7ec055e885ea44a477afeab78f)
+
+Step 5. **Solve** the equation using good algebra techniques.  
+
+Write the equation.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/c30f7e8fe710839f309c13ba8074fb350c104901)
+
+Distribute.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/8862a5523850d3a76bc20ac9e221b3a058ca8e93)
+
+Combine like terms.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/f6fc9a95832240697029cbc405d39134940343f8)
+
+Subtract 0.45 from each side.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/e8e1907de75c49689d1237427016be5d9e3ca346)
+
+Divide to find the number of dimes.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/9f2efd3adeb10661e3896a7201b222bacb471ed6)
+
+The number of nickels is _d_ + 9
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0bea1a64b0b1ed02a9c4fe3a9149e7b79c48abc3)  
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/53f7f4b84d7b315a06209780a5b97d8dabb3d7e7)  
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d18c55b46fe7e7a5c9f6041626cc9426e295dd37)
+
+Step 6. **Check.**
+
+12 dimes: 12 ( 0.10 ) \= 1.20 21 nickels: 21 ( 0.05 ) \= 1.05 \_\_\_\_\_ $2.25 ✓ 12 dimes: 12 ( 0.10 ) \= 1.20 21 nickels: 21 ( 0.05 ) \= 1.05 \_\_\_\_\_ $2.25 ✓
+
+Step 7. **Answer** the question.
+
+Adalberto has twelve dimes and twenty-one nickels. Adalberto has twelve dimes and twenty-one nickels.
+
+If this were a homework exercise, our work might look like this:
+
+![How many of each type does he have?” Below this is a table with 4 rows and 4 columns. The first row is a header row. The headings are, “Type”, “Number”, “Value ($)”, and “Total Value ($)” Under the “Type” column are the entries dimes and nickels. Under the “Number”,column are d and d plus 9. Under the “Value”,column are the values 0.10 and 0.05. Under the “Total Value”,column are 0.10d and 0.05(d plus 9) followed by 2.25. Below the table is the word “nickels”,in bold. The equation 0.10d plus 0.05(d plus 9) equals 2.25 is shown. Below that are 2 columns. The left column says 0.10d plus 0.05d plus 0.45 equals 2.25, then 0.15d plus 0.45 equals 2.25, then 0.15d equals 1.80, then d equals 12 dimes. There is a red arrow pointing to the right column. The right column says d plus 9, then a red 12 plus 9, then 21 nickels.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/5ace9b98b57a62bb2de1e79bf8ee3238573d2781)
+
+Check:
+
+12 dimes 12 ( 0.10 ) \= 1.20 21 nickels 21 ( 0.05 ) \= 1.05 \_\_\_\_\_ $2.25 12 dimes 12 ( 0.10 ) \= 1.20 21 nickels 21 ( 0.05 ) \= 1.05 \_\_\_\_\_ $2.25
+
+## Try It 9.21
+
+Michaela has $2.05$2.05 in dimes and nickels in her change purse. She has seven more dimes than nickels. How many coins of each type does she have?
+
+## Try It 9.22
+
+Liliana has $2.10$2.10 in nickels and quarters in her backpack. She has 1212 more nickels than quarters. How many coins of each type does she have?
+
+## How To
+
+### Solve a coin word problem.
+
+1.  Step 1. **Read** the problem. Make sure you understand all the words and ideas, and create a table to organize the information.
+2.  Step 2. **Identify** what you are looking for.
+3.  Step 3.
+    
+    **Name** what you are looking for. Choose a variable to represent that quantity.
+    
+    -   Use variable expressions to represent the number of each type of coin and write them in the table.
+    -   Multiply the number times the value to get the total value of each type of coin.
+    
+4.  Step 4. **Translate** into an equation. Write the equation by adding the total values of all the types of coins.
+5.  Step 5. **Solve** the equation using good algebra techniques.
+6.  Step 6. **Check** the answer in the problem and make sure it makes sense.
+7.  Step 7. **Answer** the question with a complete sentence.
+
+You may find it helpful to put all the numbers into the table to make sure they check.
+
+Type
+
+Number
+
+Value ($)
+
+Total Value
+
+Table 9.2
+
+## Example 9.12
+
+Maria has $2.43$2.43 in quarters and pennies in her wallet. She has twice as many pennies as quarters. How many coins of each type does she have?
+
+### Solution
+
+Step 1. **Read** the problem.
+
+-   Determine the types of coins involved.  
+    We know that Maria has quarters and pennies.
+-   Create a table to organize the information.
+    -   Label the columns type, number, value, total value.
+    -   List the types of coins.
+    -   Write in the value of each type of coin.
+    -   Write in the total value of all the coins.
+
+Type
+
+NumberNumber
+
+Value ($)Value ($)
+
+Total Value ($)Total Value ($)
+
+Quarters
+
+0.250.25
+
+Pennies
+
+0.010.01
+
+2.432.43
+
+Step 2. **Identify** what you are looking for.
+
+We are looking for the number of quarters and pennies. We are looking for the number of quarters and pennies.
+
+Step 3. **Name:** Represent the number of quarters and pennies using variables.
+
+We know Maria has twice as many pennies as quarters. The number of pennies is defined in terms of quarters. We know Maria has twice as many pennies as quarters. The number of pennies is defined in terms of quarters.
+
+Let q represent the number of quarters. Let q represent the number of quarters.
+
+Then the number of pennies is 2 q . Then the number of pennies is 2 q .
+
+Type
+
+NumberNumber
+
+Value ($)Value ($)
+
+Total Value ($)Total Value ($)
+
+Quarters
+
+qq
+
+0.250.25
+
+Pennies
+
+2q2q
+
+0.010.01
+
+2.432.43
+
+Multiply the ‘number’ and the ‘value’ to get the ‘total value’ of each type of coin.
+
+Type
+
+NumberNumber
+
+Value ($)Value ($)
+
+Total Value ($)Total Value ($)
+
+Quarters
+
+qq
+
+0.250.25
+
+0.25q0.25q
+
+Pennies
+
+2q2q
+
+0.010.01
+
+0.01(2q)0.01(2q)
+
+2.432.43
+
+Step 4. **Translate.** Write the equation by adding the 'total value’ of all the types of coins.
+
+Step 5. **Solve** the equation.  
+
+Write the equation.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ab65c415cb9658d848e9f86d8cb5efff94d07533)
+
+Multiply.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/c3610206b245c1b4152e8f483e85140fa209a346)
+
+Combine like terms.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/5324a39d5fd5da58bf2ff17b2750540a0d38497e)
+
+Divide by 0.27.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ca0a9ceea3d6d729c1def953c834dcbf9810b429)
+
+The number of pennies is 2_q_.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3b5a69d66688282ea98f008a5b49449393ff2981)  
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/24dc5f00da0115ed0e6752235ae34a8acec77bd8)  
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/c769276b11dc7bb5d4765637be7712d53d64243a)
+
+Step 6. **Check** the answer in the problem.
+
+Maria has 99 quarters and 1818 pennies. Does this make $2.43?$2.43?
+
+9 quarters 9 ( 0.25 ) \= 2.25 18 pennies 18 ( 0.01 ) \= 0.18 \_\_\_\_\_ Total $2.43 ✓ 9 quarters 9 ( 0.25 ) \= 2.25 18 pennies 18 ( 0.01 ) \= 0.18 \_\_\_\_\_ Total $2.43 ✓
+
+Step 7. **Answer** the question. Maria has nine quarters and eighteen pennies.
+
+## Try It 9.23
+
+Sumanta has $4.20$4.20 in nickels and dimes in her desk drawer. She has twice as many nickels as dimes. How many coins of each type does she have?
+
+## Try It 9.24
+
+Alison has three times as many dimes as quarters in her purse. She has $9.35$9.35 altogether. How many coins of each type does she have?
+
+In the next example, we'll show only the completed table—make sure you understand how to fill it in step by step.
+
+## Example 9.13
+
+Danny has $2.14$2.14 worth of pennies and nickels in his piggy bank. The number of nickels is two more than ten times the number of pennies. How many nickels and how many pennies does Danny have?
+
+### Solution
+
+Step 1: **Read** the problem.
+
+Determine the types of coins involved.  
+Create a table.
+
+Pennies and nickels
+
+Write in the value of each type of coin.
+
+Pennies are worth $0.01.$0.01.  
+Nickels are worth $0.05.$0.05.
+
+Step 2: **Identify** what you are looking for.
+
+the number of pennies and nickels
+
+Step 3: **Name.** Represent the number of each type of coin using variables.  
+The number of nickels is defined in terms of the number of pennies, so start with pennies.
+
+  
+Let p\=number of penniesp\=number of pennies
+
+The number of nickels is two more than then times the number of pennies.
+
+10p+2\=number of nickels10p+2\=number of nickels
+
+Multiply the number and the value to get the total value of each type of coin.
+
+Type
+
+NumberNumber
+
+Value ($)Value ($)
+
+Total Value ($)Total Value ($)
+
+pennies
+
+pp
+
+0.010.01
+
+0.01p0.01p
+
+nickels
+
+10p+210p+2
+
+0.050.05
+
+0.05(10p+2)0.05(10p+2)
+
+$2.14$2.14
+
+Step 4. **Translate:** Write the equation by adding the total value of all the types of coins.
+
+Step 5. **Solve** the equation.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/db214b404da5ead07db63d4064c8bdef9626cae5)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/09859e536fe4e1fa27c7e3d253f5e160bd0e5de1)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a9be10aa19653e1cf71b7b8239dd453d8f7771f7)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/c7e935e33903676085e74758c1dee41452cdd15f)
+
+How many nickels?
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/409e1b1b1f72a84f0f9cfdc294bb1526ec649b8e)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/595a429abda046ebe4a2e8d3ea1d93215ac3a880)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/34daf43378fc3208189d6a7d0a93b53d52d10755)
+
+Step 6. **Check.** Is the total value of 44 pennies and 4242 nickels equal to $2.14?$2.14?
+
+4 ( 0.01 ) + 42 ( 0.05 ) \= ? 2.14 2.14 \= 2.14 ✓ 4 ( 0.01 ) + 42 ( 0.05 ) \= ? 2.14 2.14 \= 2.14 ✓
+
+Step 7. **Answer** the question. Danny has 44 pennies and 4242 nickels.
+
+## Try It 9.25
+
+Jesse has $6.55$6.55 worth of quarters and nickels in his pocket. The number of nickels is five more than two times the number of quarters. How many nickels and how many quarters does Jesse have?
+
+## Try It 9.26
+
+Elaine has $7.00$7.00 in dimes and nickels in her coin jar. The number of dimes that Elaine has is seven less than three times the number of nickels. How many of each coin does Elaine have?
+
+## Solve Ticket and Stamp Word Problems
+
+The strategies we used for coin problems can be easily applied to some other kinds of problems too. Problems involving tickets or stamps are very similar to coin problems, for example. Like coins, tickets and stamps have different values; so we can organize the information in tables much like we did for coin problems.
+
+## Example 9.14
+
+At a school concert, the total value of tickets sold was $1,506.$1,506. Student tickets sold for $6$6 each and adult tickets sold for $9$9 each. The number of adult tickets sold was 55 less than three times the number of student tickets sold. How many student tickets and how many adult tickets were sold?
+
+### Solution
+
+Step 1: **Read the problem.**
+
+-   Determine the types of tickets involved.  
+    There are student tickets and adult tickets.
+-   Create a table to organize the information.
+
+Type
+
+NumberNumber
+
+Value ($)Value ($)
+
+Total Value ($)Total Value ($)
+
+Student
+
+66
+
+Adult
+
+99
+
+1,5061,506
+
+Step 2. **Identify** what you are looking for.
+
+We are looking for the number of student and adult tickets. We are looking for the number of student and adult tickets.
+
+Step 3. **Name.** Represent the number of each type of ticket using variables.
+
+We know the number of adult tickets sold was 5 less than three times the number of student tickets sold. We know the number of adult tickets sold was 5 less than three times the number of student tickets sold.
+
+Let s be the number of student tickets. Let s be the number of student tickets.
+
+Then 3 s − 5 is the number of adult tickets. Then 3 s − 5 is the number of adult tickets.
+
+Multiply the number times the value to get the total value of each type of ticket. Multiply the number times the value to get the total value of each type of ticket.
+
+Type
+
+NumberNumber
+
+Value ($)Value ($)
+
+Total Value ($)Total Value ($)
+
+Student
+
+ss
+
+66
+
+6s6s
+
+Adult
+
+3s−53s−5
+
+99
+
+9(3s−5)9(3s−5)
+
+1,5061,506
+
+Step 4. **Translate:** Write the equation by adding the total values of each type of ticket.
+
+6 s + 9 ( 3 s − 5 ) \= 1506 6 s + 9 ( 3 s − 5 ) \= 1506
+
+Step 5. **Solve** the equation.
+
+6 s + 27 s − 45 \= 1506 33 s − 45 \= 1506 33 s \= 1551 s \= 47 students 6 s + 27 s − 45 \= 1506 33 s − 45 \= 1506 33 s \= 1551 s \= 47 students
+
+Substitute to find the number of adults.
+
+![The top line says 3s minus 5 equals number of adults. The bottom line shows 3 times a red 47 minus 5 equals 136 adults.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/fbda6c59c08ce5321ee154641319bb3874c87b9d)
+
+Step 6. **Check.** There were 4747 student tickets at $6$6 each and 136136 adult tickets at $9$9 each. Is the total value $1506?$1506? We find the total value of each type of ticket by multiplying the number of tickets times its value; we then add to get the total value of all the tickets sold.
+
+47 · 6 \= 282 136 · 9 \= 1224 \_\_\_\_\_ 1506 ✓ 47 · 6 \= 282 136 · 9 \= 1224 \_\_\_\_\_ 1506 ✓
+
+Step 7. **Answer** the question. They sold 4747 student tickets and 136136 adult tickets.
+
+## Try It 9.27
+
+The first day of a water polo tournament, the total value of tickets sold was $17,610.$17,610. One-day passes sold for $20$20 and tournament passes sold for $30.$30. The number of tournament passes sold was 3737 more than the number of day passes sold. How many day passes and how many tournament passes were sold?
+
+## Try It 9.28
+
+At the movie theater, the total value of tickets sold was $2,612.50.$2,612.50. Adult tickets sold for $10$10 each and senior/child tickets sold for $7.50$7.50 each. The number of senior/child tickets sold was 2525 less than twice the number of adult tickets sold. How many senior/child tickets and how many adult tickets were sold?
+
+Now we'll do one where we fill in the table all at once.
+
+## Example 9.15
+
+Monica paid $10.44$10.44 for stamps she needed to mail the invitations to her sister's baby shower. The number of 49-cent49-cent stamps was four more than twice the number of 8-cent8-cent stamps. How many 49-cent49-cent stamps and how many 8-cent8-cent stamps did Monica buy?
+
+### Solution
+
+The type of stamps are 49-cent49-cent stamps and 8-cent8-cent stamps. Their names also give the value.
+
+“The number of 4949 cent stamps was four more than twice the number of 88 cent stamps.”
+
+Let x \= number of 8-cent stamps 2 x + 4 \= number of 49-cent stamps Let x \= number of 8-cent stamps 2 x + 4 \= number of 49-cent stamps
+
+Type
+
+NumberNumber
+
+Value ($)Value ($)
+
+Total Value ($)Total Value ($)
+
+49-cent49-cent stamps
+
+2x+42x+4
+
+0.490.49
+
+0.49(2x+4)0.49(2x+4)
+
+8-cent8-cent stamps
+
+xx
+
+0.080.08
+
+0.08x0.08x
+
+10.4410.44
+
+Write the equation from the total values.
+
+0.49(2x+4)+0.08x\=10.440.49(2x+4)+0.08x\=10.44
+
+Solve the equation.
+
+0.98x+1.96+0.08x\=10.440.98x+1.96+0.08x\=10.44  
+1.06x+1.96\=10.441.06x+1.96\=10.44  
+1.06x\=8.481.06x\=8.48  
+x\=8x\=8
+
+Monica bought 8 eight-cent stamps.
+
+Find the number of 49-cent stamps she bought by evaluating.
+
+2x+4forx\=8.2x+4forx\=8.
+
+2x+42x+4  
+2⋅8+42⋅8+4  
+16+416+4  
+2020
+
+Check.  
+8(0.08)+20(0.49)\=?10.448(0.08)+20(0.49)\=?10.44  
+0.64+9.80\=?10.440.64+9.80\=?10.44  
+10.44\=10.44✓10.44\=10.44✓
+
+Monica bought eight 8-cent8-cent stamps and twenty 49-cent49-cent stamps.
+
+## Try It 9.29
+
+Eric paid $16.64$16.64 for stamps so he could mail thank you notes for his wedding gifts. The number of 49-cent49-cent stamps was eight more than twice the number of 8-cent8-cent stamps. How many 49-cent49-cent stamps and how many 8-cent8-cent stamps did Eric buy?
+
+## Try It 9.30
+
+Kailee paid $14.84$14.84 for stamps. The number of 49-cent49-cent stamps was four less than three times the number of 21-cent21-cent stamps. How many 49-cent49-cent stamps and how many 21-cent21-cent stamps did Kailee buy?
+
+## Section 9.2 Exercises
+
+### Practice Makes Perfect
+
+**Solve Coin Word Problems**
+
+In the following exercises, solve the coin word problems.
+
+[51](chapter-9).
+
+Jaime has $2.60$2.60 in dimes and nickels. The number of dimes is 1414 more than the number of nickels. How many of each coin does he have?
+
+52.
+
+Lee has $1.75$1.75 in dimes and nickels. The number of nickels is 1111 more than the number of dimes. How many of each coin does he have?
+
+[53](chapter-9).
+
+Ngo has a collection of dimes and quarters with a total value of $3.50.$3.50. The number of dimes is 77 more than the number of quarters. How many of each coin does he have?
+
+54.
+
+Connor has a collection of dimes and quarters with a total value of $6.30.$6.30. The number of dimes is 1414 more than the number of quarters. How many of each coin does he have?
+
+[55](chapter-9).
+
+Carolyn has $2.55$2.55 in her purse in nickels and dimes. The number of nickels is 99 less than three times the number of dimes. Find the number of each type of coin.
+
+56.
+
+Julio has $2.75$2.75 in his pocket in nickels and dimes. The number of dimes is 1010 less than twice the number of nickels. Find the number of each type of coin.
+
+[57](chapter-9).
+
+Chi has $11.30$11.30 in dimes and quarters. The number of dimes is 33 more than three times the number of quarters. How many dimes and nickels does Chi have?
+
+58.
+
+Tyler has $9.70$9.70 in dimes and quarters. The number of quarters is 88 more than four times the number of dimes. How many of each coin does he have?
+
+[59](chapter-9).
+
+A cash box of $1$1 and $5$5 bills is worth $45.$45. The number of $1$1 bills is 33 more than the number of $5$5 bills. How many of each bill does it contain?
+
+60.
+
+Joe's wallet contains $1$1 and $5$5 bills worth $47.$47. The number of $1$1 bills is 55 more than the number of $5$5 bills. How many of each bill does he have?
+
+[61](chapter-9).
+
+In a cash drawer there is $125$125 in $5$5 and $10$10 bills. The number of $10$10 bills is twice the number of $5$5 bills. How many of each are in the drawer?
+
+62.
+
+John has $175$175 in $5$5 and $10$10 bills in his drawer. The number of $5$5 bills is three times the number of $10$10 bills. How many of each are in the drawer?
+
+[63](chapter-9).
+
+Mukul has $3.75$3.75 in quarters, dimes and nickels in his pocket. He has five more dimes than quarters and nine more nickels than quarters. How many of each coin are in his pocket?
+
+64.
+
+Vina has $4.70$4.70 in quarters, dimes and nickels in her purse. She has eight more dimes than quarters and six more nickels than quarters. How many of each coin are in her purse?
+
+**Solve Ticket and Stamp Word Problems**
+
+In the following exercises, solve the ticket and stamp word problems.
+
+[65](chapter-9).
+
+The play took in $550$550 one night. The number of $8 adult tickets was 1010 less than twice the number of $5$5 child tickets. How many of each ticket were sold?
+
+66.
+
+If the number of $8$8 child tickets is seventeen less than three times the number of $12$12 adult tickets and the theater took in $584,$584, how many of each ticket were sold?
+
+[67](chapter-9).
+
+The movie theater took in $1,220$1,220 one Monday night. The number of $7$7 child tickets was ten more than twice the number of $9$9 adult tickets. How many of each were sold?
+
+68.
+
+The ball game took in $1,340$1,340 one Saturday. The number of $12$12 adult tickets was 1515 more than twice the number of $5$5 child tickets. How many of each were sold?
+
+[69](chapter-9).
+
+Julie went to the post office and bought both $0.49$0.49 stamps and $0.34$0.34 postcards for her office's bills She spent $62.60.$62.60. The number of stamps was 2020 more than twice the number of postcards. How many of each did she buy?
+
+70.
+
+Before he left for college out of state, Jason went to the post office and bought both $0.49$0.49 stamps and $0.34$0.34 postcards and spent $12.52.$12.52. The number of stamps was 44 more than twice the number of postcards. How many of each did he buy?
+
+[71](chapter-9).
+
+Maria spent $16.80$16.80 at the post office. She bought three times as many $0.49$0.49 stamps as $0.21$0.21 stamps. How many of each did she buy?
+
+72.
+
+Hector spent $43.40$43.40 at the post office. He bought four times as many $0.49$0.49 stamps as $0.21$0.21 stamps. How many of each did he buy?
+
+[73](chapter-9).
+
+Hilda has $210$210 worth of $10$10 and $12$12 stock shares. The numbers of $10$10 shares is 55 more than twice the number of $12$12 shares. How many of each does she have?
+
+74.
+
+Mario invested $475$475 in $45$45 and $25$25 stock shares. The number of $25$25 shares was 55 less than three times the number of $45$45 shares. How many of each type of share did he buy?
+
+### Everyday Math
+
+[75](chapter-9).
+
+**Parent Volunteer** As the treasurer of her daughter's Girl Scout troop, Laney collected money for some girls and adults to go to a 3-day3-day camp. Each girl paid $75$75 and each adult paid $30.$30. The total amount of money collected for camp was $765.$765. If the number of girls is three times the number of adults, how many girls and how many adults paid for camp?
+
+76.
+
+**Parent Volunteer** Laurie was completing the treasurer's report for her son's Boy Scout troop at the end of the school year. She didn't remember how many boys had paid the $24$24 full-year registration fee and how many had paid a $16$16 partial-year fee. She knew that the number of boys who paid for a full-year was ten more than the number who paid for a partial-year. If $400$400 was collected for all the registrations, how many boys had paid the full-year fee and how many had paid the partial-year fee?
+
+### Writing Exercises
+
+[77](chapter-9).
+
+Suppose you have 66 quarters, 99 dimes, and 44 pennies. Explain how you find the total value of all the coins.
+
+78.
+
+Do you find it helpful to use a table when solving coin problems? Why or why not?
+
+[79](chapter-9).
+
+In the table used to solve coin problems, one column is labeled “number” and another column is labeled ‘“value.” What is the difference between the number and the value?
+
+80.
+
+What similarities and differences did you see between solving the coin problems and the ticket and stamp problems?
+
+### Self Check
+
+ⓐ After completing the exercises, use this checklist to evaluate your mastery of the objectives of this section.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/730b458f6a1080ef4f4a68e50e02316cfc02499b)
+
+ⓑ After reviewing this checklist, what will you do to become confident for all objectives?

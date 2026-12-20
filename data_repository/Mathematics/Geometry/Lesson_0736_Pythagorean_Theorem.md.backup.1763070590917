@@ -1,0 +1,235 @@
+# Pythagorean Theorem
+
+## Introduction
+
+The **Pythagorean Theorem** is one of the most foundational results in mathematics, specifically in the field of geometry. It describes a relationship between the sides of a right-angled triangle and has been used for thousands of years across different civilizations for purposes ranging from land surveying to constructing buildings. Though named after the ancient Greek philosopher Pythagoras (c. 570–495 BCE), evidence shows that the principles behind this theorem were understood and applied by the Babylonians over a thousand years earlier[1][2][3].
+
+Understanding the Pythagorean Theorem is essential for anyone studying mathematics, as it is used not only in geometry but also in algebra, trigonometry, physics, engineering, architecture, and even computer graphics. Its simplicity and elegance have led to over 400 different known proofs, highlighting its importance and versatility[4][5].
+
+In this lesson, students will learn what the Pythagorean Theorem is, explore its historical roots, understand key terminology, see how it is derived and proven, and discover its applications in math, science, history, and daily life. By the end, students will be able to apply the theorem to solve practical problems, recognize its historical significance, and appreciate its enduring relevance.
+
+## Core Concepts
+
+**Definition**: The Pythagorean Theorem states that in any **right-angled triangle** (a triangle where one angle is exactly 90 degrees), the square of the length of the hypotenuse (the side opposite the right angle) is equal to the sum of the squares of the lengths of the other two sides[5].
+
+**Formula**:
+\[
+a^2 + b^2 = c^2
+\]
+Where:
+- \(a\) and \(b\) are the lengths of the shorter sides (legs).
+- \(c\) is the length of the hypotenuse.
+
+**Key Terminology**:
+- **Right-Angled Triangle**: A triangle with one angle measuring 90°.
+- **Hypotenuse**: The longest side of a right-angled triangle; opposite the right angle.
+- **Legs**: The two sides that form the right angle.
+- **Pythagorean Triple**: A set of three positive integers \(a, b, c\) such that \(a^2 + b^2 = c^2\). Classic examples: (3, 4, 5) and (5, 12, 13)[2].
+
+**Historical Notes**:
+- The earliest known evidence of the theorem dates from Babylonian clay tablets (IM 67118, Si.427, Plimpton 322) from 1900–1600 BCE[1][3].
+- The theorem appears in Indian texts, such as the Baudhayana Sulba-sutra (800–400 BCE)[2].
+- Pythagoras and his followers gave the theorem its definitive form, and it became proposition 47 in Book I of Euclid's Elements (c. 300 BCE)[2][5].
+
+## Detailed Explanations
+
+### Step-by-Step Derivation
+
+Let’s examine a **right-angled triangle**:
+
+Let the triangle have sides \(a\), \(b\) (legs), and \(c\) (hypotenuse).
+
+1. **Square Construction**:
+   - Construct a square with side length \((a + b)\).
+   - Place four identical right-angled triangles inside the square so that their hypotenuses form a smaller, central square.
+
+2. **Area Calculation**:
+   - The area of the large square: \((a + b)^2 = a^2 + 2ab + b^2\).
+   - The area taken up by the four triangles: \(4 \times (\frac{1}{2}ab) = 2ab\).
+   - The area of the small central square (with side \(c\)): \(c^2\).
+
+3. **Setting up the Equation**:
+   - The area of the large square = area of four triangles + area of the small square:
+     \[
+     a^2 + 2ab + b^2 = 2ab + c^2
+     \]
+   - Subtract \(2ab\) from both sides:
+     \[
+     a^2 + b^2 = c^2
+     \]
+
+### Algebraic Proof
+
+1. Begin with a right triangle with legs \(a\) and \(b\), and hypotenuse \(c\).
+2. Draw squares on each side.
+3. The areas of the squares on legs: \(a^2\) and \(b^2\).
+4. The area of the square on the hypotenuse: \(c^2\).
+5. The sum of the areas on the legs equals the area on the hypotenuse.
+
+### Geometric Proofs
+
+There are hundreds of different proofs, including:
+
+- **Euclid's Proof**: Based on similar triangles and area.
+- **Rearrangement Proof**: Using the construction above.
+- **Chinese Proof (Zhoubi Suanjing)**: Ancient Chinese mathematicians also developed geometric proofs using rearrangement.
+
+### Pythagorean Triples
+
+**Definition**: Numbers that satisfy the equation \(a^2 + b^2 = c^2\).
+
+**Examples**:
+- (3, 4, 5): \(3^2 + 4^2 = 9 + 16 = 25 = 5^2\)
+- (5, 12, 13): \(5^2 + 12^2 = 25 + 144 = 169 = 13^2\)
+- (8, 15, 17): \(8^2 + 15^2 = 64 + 225 = 289 = 17^2\)
+
+**How to Generate Triples**:
+If \(m > n > 0\), then:
+\[
+a = m^2 - n^2,\quad b = 2mn,\quad c = m^2 + n^2
+\]
+For example, \(m = 2, n = 1\):
+- \(a = 2^2 - 1^2 = 4 - 1 = 3\)
+- \(b = 2 \times 2 \times 1 = 4\)
+- \(c = 2^2 + 1^2 = 4 + 1 = 5\)
+
+## Examples and Applications
+
+### Math Examples
+
+#### Example 1: Finding the Hypotenuse
+
+A right triangle has legs of lengths **6 cm** and **8 cm**. What is the length of the hypotenuse?
+
+**Solution**:
+\[
+a^2 + b^2 = c^2
+\]
+\[
+6^2 + 8^2 = c^2
+\]
+\[
+36 + 64 = c^2
+\]
+\[
+100 = c^2
+\]
+\[
+c = \sqrt{100} = 10\ \text{cm}
+\]
+
+#### Example 2: Finding a Missing Leg
+
+A right triangle has a hypotenuse of **13 units** and one leg of **5 units**. What is the length of the other leg?
+
+**Solution**:
+\[
+a^2 + b^2 = c^2
+\]
+Let \(a = 5\), \(c = 13\), \(b = ?\)
+\[
+5^2 + b^2 = 13^2
+\]
+\[
+25 + b^2 = 169
+\]
+\[
+b^2 = 169 - 25 = 144
+\]
+\[
+b = \sqrt{144} = 12
+\]
+
+#### Example 3: Pythagorean Triple Verification
+
+Is (9, 12, 15) a Pythagorean triple?
+
+\[
+9^2 + 12^2 = 81 + 144 = 225
+\]
+\[
+15^2 = 225
+\]
+Yes, (9, 12, 15) is a Pythagorean triple.
+
+### Case Studies in Science and History
+
+- **Babylonian Land Surveying**: Ancient Babylonians used right triangles and the theorem to divide and measure land accurately, as shown by clay tablets dating back to 1900–1600 BCE[1][3].
+- **Indian Mathematics**: The theorem appears in the Baudhayana Sulba-sutra, used for constructing altars with precise measurements[2].
+- **Greek Geometry**: Euclid’s Elements (c. 300 BCE) included the theorem as Proposition 47, making it a standard part of geometric study[2][5].
+
+## Real-World Applications
+
+- **Construction and Engineering**: Used to ensure buildings are level and corners are square. For example, determining the correct length of a diagonal brace in a rectangular frame.
+- **Navigation**: Calculating the shortest distance between two points when movement can only occur at right angles (as in city blocks).
+- **Computer Graphics**: Essential for calculating distances between points in digital space.
+- **Physics**: Used in vector addition, resolving forces, and calculating resultant velocities.
+- **Surveying**: Land surveyors use the theorem to measure distances indirectly.
+
+**Practical Example**:  
+Suppose you want to build a wheelchair ramp for a platform 2 meters high. Regulations require the ramp to be at least 5 meters long. What is the horizontal distance from the start of the ramp to the platform?
+
+Let the height be \(a = 2\) m, ramp length \(c = 5\) m, and horizontal distance \(b\).
+
+\[
+a^2 + b^2 = c^2
+\]
+\[
+2^2 + b^2 = 5^2
+\]
+\[
+4 + b^2 = 25
+\]
+\[
+b^2 = 21
+\]
+\[
+b = \sqrt{21} \approx 4.58 \text{ meters}
+\]
+
+## Summary
+
+The **Pythagorean Theorem** expresses a fundamental relationship in right-angled triangles: the sum of the squares of the two shorter sides equals the square of the hypotenuse (\(a^2 + b^2 = c^2\))[5]. Though named after Pythagoras, the concept was known and used by ancient civilizations such as the Babylonians and Indians centuries earlier[1][2][3]. The theorem is used not only in pure mathematics but also in fields such as engineering, construction, navigation, and digital graphics.
+
+Key points:
+- Applies only to right-angled triangles.
+- The hypotenuse is always the longest side.
+- Pythagorean triples are sets of integers that satisfy the theorem.
+- The theorem has hundreds of proofs, showing its mathematical richness.
+- Knowledge of the theorem is essential for solving geometric problems and understanding spatial relationships.
+
+## Practice/Reflection
+
+**Practice Problems**
+
+1. A right triangle has legs of lengths **9 cm** and **12 cm**. What is the length of the hypotenuse?
+2. One leg of a right triangle is **7 units**, and the hypotenuse is **25 units**. Find the length of the other leg.
+3. Is (8, 15, 17) a Pythagorean triple?
+4. A ladder is leaning against a wall. The base is **6 feet** from the wall, and the ladder reaches **8 feet** up the wall. How long is the ladder?
+5. In a rectangle, the length is **12 meters** and the width is **5 meters**. What is the length of the diagonal?
+6. An engineer needs to create a triangular support with sides **20 cm**, **21 cm**, and **29 cm**. Is the triangle a right triangle?
+
+**Answers**
+
+1. \(9^2 + 12^2 = 81 + 144 = 225\). \(\sqrt{225} = 15\) cm.
+2. \(7^2 + b^2 = 25^2\) → \(49 + b^2 = 625\) → \(b^2 = 576\) → \(b = 24\) units.
+3. \(8^2 + 15^2 = 64 + 225 = 289\). \(17^2 = 289\). Yes, it is a Pythagorean triple.
+4. \(6^2 + 8^2 = 36 + 64 = 100\). \(\sqrt{100} = 10\) feet.
+5. \(12^2 + 5^2 = 144 + 25 = 169\). \(\sqrt{169} = 13\) meters.
+6. \(20^2 + 21^2 = 400 + 441 = 841\). \(29^2 = 841\). Yes, this is a right triangle.
+
+**Reflection Questions**
+
+- Why do you think the Pythagorean Theorem appears in so many ancient cultures?
+- How might you use the theorem outside of mathematics class?
+- Can you think of a situation where the Pythagorean Theorem would not apply? Why?
+
+**Further Exploration**
+
+- Investigate other proofs of the theorem (algebraic, geometric, visual).
+- Research how the theorem is used in navigation or computer graphics.
+- Study the work of Euclid and other mathematicians on right triangles.
+
+---
+
+This lesson provides a comprehensive understanding of the **Pythagorean Theorem**, its history, proofs, and significance, ensuring students are well-prepared to apply it in both mathematical and real-world contexts.

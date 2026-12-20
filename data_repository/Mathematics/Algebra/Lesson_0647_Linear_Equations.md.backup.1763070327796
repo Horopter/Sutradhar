@@ -1,0 +1,285 @@
+# Linear Equations
+
+## Introduction
+
+**Linear equations** are a foundational concept in Algebra, forming the bedrock of much of mathematics and its applications in science, engineering, economics, and daily life[1][2][3]. A linear equation is an equation that models a straight line when graphed on a coordinate plane. Its name comes from the Latin “linearis,” meaning “pertaining to lines.”
+
+Linear equations are important because they help students understand how quantities are related, how to solve for unknowns, and how to model real-world situations mathematically. Whether analyzing the cost of goods, predicting scientific measurements, or solving problems in physics, linear equations provide the tools to interpret and solve these scenarios precisely[5][7].
+
+In this lesson, students will:
+- Learn the definition and structure of linear equations.
+- Explore the terminology, forms, and properties of linear equations.
+- Gain fluency in solving linear equations step-by-step.
+- Apply linear equations to solve mathematical problems and model real-world phenomena.
+- Practice reading, writing, and graphing equations, and interpreting their solutions.
+
+By mastering linear equations, students will develop critical thinking, problem-solving skills, and mathematical reasoning, enabling them to succeed in advanced math and various careers[1][5][7].
+
+---
+
+## Core Concepts
+
+### What Is a Linear Equation?
+
+A **linear equation** is an algebraic equation in which each term is either a constant or the product of a constant and a single variable. The highest power of the variable in a linear equation is always one (i.e., the variable is not squared, cubed, etc.).
+
+**General form of a linear equation in one variable:**
+\[
+ax + b = c
+\]
+Where:
+- \(x\) is the variable.
+- \(a, b, c\) are constants, with \(a \neq 0\).
+
+**General form of a linear equation in two variables:**
+\[
+ax + by = c
+\]
+Where:
+- \(x, y\) are variables.
+- \(a, b, c\) are constants, with at least one of \(a\) or \(b\) not zero.
+
+### Key Terminology
+
+- **Variable:** A symbol (often \(x\), \(y\), or \(z\)) representing an unknown value.
+- **Coefficient:** The number multiplied by a variable (e.g., in \(3x\), 3 is the coefficient).
+- **Constant:** A fixed value (e.g., in \(x + 4 = 7\), 4 and 7 are constants).
+- **Solution:** The value(s) of the variable(s) that make the equation true.
+- **Slope (\(m\)):** Measures the steepness of the line; change in \(y\) per unit change in \(x\).
+- **Intercept:** The value where the line crosses an axis (usually \(y\)-intercept, where \(x=0\)).
+
+### Forms of Linear Equations
+
+- **Standard Form:** \(ax + by = c\)
+- **Slope-Intercept Form:** \(y = mx + b\)
+  - \(m\) is the slope.
+  - \(b\) is the \(y\)-intercept.
+- **Point-Slope Form:** \(y - y_1 = m(x - x_1)\)
+  - \((x_1, y_1)\) is a point on the line.
+
+---
+
+## Detailed Explanations
+
+### Solving Linear Equations in One Variable
+
+**Goal:** Isolate the variable to find its value.
+
+**Step-by-Step:**
+
+1. **Simplify both sides:** Combine like terms and simplify.
+2. **Move variable terms to one side:** Use addition/subtraction.
+3. **Move constant terms to the other side.**
+4. **Isolate the variable:** Use multiplication/division.
+
+**Example 1:**
+Solve \(3x + 5 = 14\)
+
+- Subtract 5 from both sides:
+  \[
+  3x + 5 - 5 = 14 - 5 \implies 3x = 9
+  \]
+- Divide both sides by 3:
+  \[
+  \frac{3x}{3} = \frac{9}{3} \implies x = 3
+  \]
+
+**Example 2:**
+Solve \(7 - 2x = 1\)
+
+- Subtract 7 from both sides:
+  \[
+  7 - 2x - 7 = 1 - 7 \implies -2x = -6
+  \]
+- Divide both sides by -2:
+  \[
+  \frac{-2x}{-2} = \frac{-6}{-2} \implies x = 3
+  \]
+
+### Solving Linear Equations in Two Variables
+
+These equations have infinitely many solutions, represented by a line on the coordinate plane. To find a specific solution, you need more information (like a second equation).
+
+**Graphing:**
+- Convert to slope-intercept form (\(y = mx + b\)).
+- Identify the slope (\(m\)) and \(y\)-intercept (\(b\)).
+- Plot the intercept, use the slope to find another point, draw the line.
+
+**Example:**
+Graph \(2x + y = 4\).
+
+- Solve for \(y\):
+  \[
+  y = -2x + 4
+  \]
+- Slope: -2; \(y\)-intercept: 4.
+
+### Systems of Linear Equations
+
+A system consists of two or more linear equations. The solution is the point(s) where the lines intersect.
+
+**Methods:**
+- **Substitution:** Solve one equation for one variable, substitute into the other.
+- **Elimination:** Add/subtract equations to eliminate a variable.
+- **Graphing:** Plot both equations, find intersection.
+
+**Example:**
+Solve the system:
+\[
+\begin{cases}
+x + y = 5 \\
+x - y = 1
+\end{cases}
+\]
+
+- Add equations:
+  \[
+  (x + y) + (x - y) = 5 + 1 \implies 2x = 6 \implies x = 3
+  \]
+- Substitute \(x=3\) into first equation:
+  \[
+  3 + y = 5 \implies y = 2
+  \]
+- Solution: \((3, 2)\)
+
+---
+
+## Examples and Applications
+
+### Worked Math Examples
+
+**Example 1:**  
+Solve for \(x\): \(5x - 7 = 3x + 9\)
+
+- Subtract \(3x\) from both sides:
+  \[
+  5x - 7 - 3x = 3x + 9 - 3x \implies 2x - 7 = 9
+  \]
+- Add 7 to both sides:
+  \[
+  2x - 7 + 7 = 9 + 7 \implies 2x = 16
+  \]
+- Divide by 2:
+  \[
+  x = 8
+  \]
+
+**Example 2:**
+Graph \(y = \frac{1}{2}x - 3\)
+
+- Slope: \(m = \frac{1}{2}\)
+- \(y\)-intercept: \(b = -3\)
+- Plot (0, -3), then use slope to find (2, -2).
+
+### Case Studies in Science
+
+**Physics:**  
+Ohm's Law: \(V = IR\) is a linear equation describing the relationship between voltage (\(V\)), current (\(I\)), and resistance (\(R\)). If \(R=5\,\Omega\), then \(V = 5I\) is linear in \(I\)[3].
+
+**Chemistry:**  
+Charles’s Law: \(V = kT\) (at constant pressure), where \(V\) is volume, \(T\) is temperature, and \(k\) is a constant. This is a direct linear relationship.
+
+### Case Studies in History/Economics
+
+**History:**  
+Population growth in certain eras can be modeled linearly if the number increases by a fixed amount per year.
+
+**Economics:**  
+A salary with annual fixed raises:  
+If starting salary is $40,000 and annual raise is $2,000, salary after \(n\) years:  
+\[
+\text{Salary} = 40,000 + 2,000n
+\]
+This is a linear equation in \(n\).
+
+---
+
+## Real-World Applications
+
+Linear equations model countless practical problems:
+
+- **Budgeting:** If you spend $5 per notebook, total cost for \(n\) notebooks: \(5n\).
+- **Distance, Rate, Time:** \(d = rt\) (distance = rate × time) is linear.
+- **Temperature Conversion:** Celsius to Fahrenheit: \(F = \frac{9}{5}C + 32\).
+- **Business:** Profit calculation: \(\text{Profit} = \text{Revenue} - \text{Cost}\).
+- **Data analysis:** Linear regression finds the best-fit line for predicting outcomes.
+
+**Technology Example:**  
+Mobile phone plans often have a fixed monthly fee plus a charge per gigabyte of data. If monthly fee is $30, and data is $10/GB, monthly cost for \(x\) GB:  
+\[
+\text{Cost} = 30 + 10x
+\]
+This is a linear equation.
+
+**Architecture/Engineering:**  
+Planning materials for a project: If each window uses 2 meters of frame, total for \(n\) windows: \(2n\).
+
+---
+
+## Summary
+
+Linear equations are fundamental mathematical models that describe constant rates of change and form straight lines on a coordinate plane[1][3][5]. They:
+- Express relationships with variables of degree one.
+- Appear in standard, slope-intercept, and point-slope forms.
+- Are solved by isolating the variable.
+- Model real-world situations in physics, chemistry, economics, and daily life.
+
+Mastery of linear equations empowers students to solve problems, analyze data, and build a foundation for advanced mathematics[1][5][7].
+
+---
+
+## Practice/Reflection
+
+### Practice Problems
+
+1. Solve for \(x\): \(4x + 7 = 19\)
+
+2. Solve for \(y\): \(2y - 3 = 11\)
+
+3. Graph the equation \(y = -2x + 5\).  
+   - Identify the slope and \(y\)-intercept.
+
+4. Write an equation for the following scenario:  
+   A taxi company charges a $3 base fare plus $2 per mile. Let \(x\) be miles traveled, and \(y\) be total cost.
+
+5. Solve the system:
+   \[
+   \begin{cases}
+   2x + y = 7 \\
+   x - y = 1
+   \end{cases}
+   \]
+
+6. Charles’s Law in Chemistry: If \(V = 5T\), what is the volume when \(T = 20\)?
+
+7. Convert \(25^\circ \text{C}\) to Fahrenheit.
+
+### Answers
+
+1. \(4x + 7 = 19\)
+   - Subtract 7: \(4x = 12\)
+   - Divide by 4: \(x = 3\)
+
+2. \(2y - 3 = 11\)
+   - Add 3: \(2y = 14\)
+   - Divide by 2: \(y = 7\)
+
+3. Slope: \(-2\); \(y\)-intercept: 5.  
+   - Plot (0, 5), then use slope to plot (1, 3).
+
+4. \(y = 3 + 2x\)
+
+5. Add equations:
+   - \(2x + y + x - y = 7 + 1 \implies 3x = 8 \implies x = \frac{8}{3}\)
+   - Substitute \(x\) into \(x - y = 1\): \(\frac{8}{3} - y = 1\)
+   - \(y = \frac{8}{3} - 1 = \frac{5}{3}\)
+   - Solution: \(x = \frac{8}{3}, y = \frac{5}{3}\)
+
+6. \(V = 5T = 5 \times 20 = 100\)
+
+7. \(F = \frac{9}{5} \times 25 + 32 = 45 + 32 = 77^\circ \text{F}\)
+
+---
+
+**Reflect:**  
+Linear equations are everywhere, from science to economics to everyday choices. Understanding how to model, solve, and apply them is key to unlocking the power of mathematics in the real world. Practice regularly, interpret equations in context, and explore their graphical representations to deepen your mastery.

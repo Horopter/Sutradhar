@@ -1,0 +1,37 @@
+[
+
+## 6.1 Angle of Rotation and Angular Velocity
+
+](6-1-angle-of-rotation-and-angular-velocity)
+
+-   Circular motion is motion in a circular path.
+-   The angle of rotation Δθ Δθ is defined as the ratio of the arc length to the radius of curvature.
+-   The arc length Δs Δs is the distance traveled along a circular path and _r_ is the radius of curvature of the circular path.
+-   The angle of rotation Δθ Δθ is measured in units of radians (rad), where 2πrad\=360°\=1 2πrad\=360°\=1 revolution.
+-   Angular velocity ω ω is the rate of change of an angle, where a rotation Δθ Δθ occurs in a time Δt Δt .
+-   The units of angular velocity are radians per second (rad/s).
+-   Tangential speed _v_ and angular speed ω ω are related by v\=rω v\=rω , and tangential velocity has units of m/s.
+-   The direction of angular velocity is along the axis of rotation, away (toward) from you for clockwise (counterclockwise) motion.
+
+[
+
+## 6.2 Uniform Circular Motion
+
+](6-2-uniform-circular-motion)
+
+-   Centripetal acceleration **a**c is the acceleration experienced while in uniform circular motion.
+-   Centripetal acceleration force is a _center-seeking_ force that always points toward the center of rotation, perpendicular to the linear velocity, in the same direction as the net force, and in the direction opposite that of the radius vector.
+-   The standard unit for centripetal acceleration is m/s2.
+-   Centripetal force **F**c is any net force causing uniform circular motion.
+
+[
+
+## 6.3 Rotational Motion
+
+](6-3-rotational-motion)
+
+-   Kinematics is the description of motion.
+-   The kinematics of rotational motion describes the relationships between rotation angle, angular velocity, angular acceleration, and time.
+-   Torque is the effectiveness of a force to change the rotational speed of an object. Torque is the rotational analog of force.
+-   The lever arm is the distance between the point of rotation (pivot point) and the location where force is applied.
+-   Torque is maximized by applying force perpendicular to the lever arm and at a point as far as possible from the pivot point or fulcrum. If torque is zero, angular acceleration is zero.

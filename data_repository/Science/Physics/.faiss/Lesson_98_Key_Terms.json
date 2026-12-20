@@ -1,0 +1,39 @@
+{
+  "chunks": [
+    {
+      "id": "physics-Lesson_98_Key_Terms-chunk-0",
+      "text": "capacitor arrangement of objects that can store electrical energy by virtue of their geometry conductor material through which electric charge can easily move, such as metals Coulomb’s law describes the electrostatic force between charged objects, which is proportional to the charge on each object and inversely proportional to the square of the distance between the objects dielectric electrically insulating material that becomes polarized in an electric field electric field defines the force per unit charge at all locations in space around a charge distribution electric potential the electric potential energy per unit charge electric potential energy the work that a charge can do by virtue of its position in an electric field electron subatomic particle that carries one indivisible unit of negative electric charge induction creating an unbalanced charge distribution in an object by moving a charged object toward it (but without touching) insulator material through which a charge does n",
+      "chunkIndex": 0,
+      "chunkTotal": 2,
+      "startChar": 0,
+      "endChar": 1000
+    },
+    {
+      "id": "physics-Lesson_98_Key_Terms-chunk-1",
+      "text": "negative electric charge induction creating an unbalanced charge distribution in an object by moving a charged object toward it (but without touching) insulator material through which a charge does not move, such as rubber inverse-square law law that has the form of a ratio, with the denominator being the distance squared law of conservation of charge states that total charge is constant in any process polarization separation of charge induced by nearby excess charge proton subatomic particle that carries the same magnitude charge as the electron, but its charge is positive test charge positive electric charge whose with a charge magnitude so small that it does not significantly perturb any nearby charge distribution",
+      "chunkIndex": 1,
+      "chunkTotal": 2,
+      "startChar": 801,
+      "endChar": 1527
+    }
+  ],
+  "metadata": {
+    "id": "physics-Lesson_98_Key_Terms",
+    "title": "Key Terms",
+    "source": "Science/Physics/Lesson_98_Key_Terms.md",
+    "sourceFormat": "html",
+    "courseSlug": "physics",
+    "courseName": "Physics",
+    "lessonId": "Lesson_98_Key_Terms",
+    "contentType": "lesson",
+    "sourceUrl": "https://cnx.org/contents/zOZP3vRI@10.1:4EGDqDbq@10.1/Key-Terms",
+    "extractedAt": "2025-11-13T08:41:59.072Z"
+  },
+  "stats": {
+    "totalChars": 1527,
+    "totalWords": 234,
+    "chunkCount": 2
+  },
+  "markdown": "capacitor\n\narrangement of objects that can store electrical energy by virtue of their geometry\n\nconductor\n\nmaterial through which electric charge can easily move, such as metals\n\nCoulomb’s law\n\ndescribes the electrostatic force between charged objects, which is proportional to the charge on each object and inversely proportional to the square of the distance between the objects\n\ndielectric\n\nelectrically insulating material that becomes polarized in an electric field\n\nelectric field\n\ndefines the force per unit charge at all locations in space around a charge distribution\n\nelectric potential\n\nthe electric potential energy per unit charge\n\nelectric potential energy\n\nthe work that a charge can do by virtue of its position in an electric field\n\nelectron\n\nsubatomic particle that carries one indivisible unit of negative electric charge\n\ninduction\n\ncreating an unbalanced charge distribution in an object by moving a charged object toward it (but without touching)\n\ninsulator\n\nmaterial through which a charge does not move, such as rubber\n\ninverse-square law\n\nlaw that has the form of a ratio, with the denominator being the distance squared\n\nlaw of conservation of charge\n\nstates that total charge is constant in any process\n\npolarization\n\nseparation of charge induced by nearby excess charge\n\nproton\n\nsubatomic particle that carries the same magnitude charge as the electron, but its charge is positive\n\ntest charge\n\npositive electric charge whose with a charge magnitude so small that it does not significantly perturb any nearby charge distribution",
+  "html": "<div data-dynamic-style=\"true\" id=\"main-content\" tabindex=\"-1\" class=\"MainContent__ContentStyles-sc-6yy1if-0 NnXKu\"><div class=\"os-eoc os-glossary-container\" data-type=\"composite-page\" data-uuid-key=\"glossary\" id=\"composite-page-171\" data-book-content=\"true\">\n  \n  <dl id=\"fs-id1167064533191\">\n<dt>capacitor</dt>\n<dd id=\"fs-id1167062312211\">arrangement of objects that can store electrical energy by virtue of their geometry</dd>\n</dl><dl id=\"fs-id1167067197542\">\n  <dt>conductor</dt>\n  <dd id=\"fs-id1167067073702\">material through which electric charge can easily move, such as metals</dd>\n</dl><dl id=\"fs-id1167065974270\">\n  <dt>Coulomb’s law</dt>\n  <dd id=\"fs-id1167064773983\"> describes the electrostatic force between charged objects, which is proportional to the charge on each object and inversely proportional to the square of the distance between the objects</dd>\n</dl><dl id=\"fs-id1167065728430\">\n<dt>dielectric</dt>\n<dd id=\"fs-id1167065871430\">electrically insulating material that becomes polarized in an electric field</dd>\n</dl><dl id=\"fs-id1167063707498\">\n  <dt>electric field</dt>\n  <dd id=\"fs-id1167067080058\"> defines the force per unit charge at all locations in space around a charge distribution</dd>\n</dl><dl id=\"fs-id1167065755524\">\n  <dt>electric potential</dt>\n  <dd id=\"fs-id1167066122572\"> the electric potential energy per unit charge</dd>\n</dl><dl id=\"fs-id1167066122576\">\n  <dt>electric potential energy </dt>\n  <dd id=\"fs-id1167064743683\">the work that a charge can do by virtue of its position in an electric field</dd>\n</dl><dl id=\"fs-id1167067009812\">\n  <dt>electron</dt>\n  <dd id=\"fs-id1167066851576\">subatomic particle that carries one indivisible unit of negative electric charge</dd>\n</dl><dl id=\"fs-id1167067078111\">\n  <dt>induction</dt>\n  <dd id=\"fs-id1167067232359\">creating an unbalanced charge distribution in an object by moving a charged object toward it (but without touching)</dd>\n</dl><dl id=\"fs-id1167067101528\">\n  <dt>insulator</dt>\n  <dd id=\"fs-id1167066848559\">material through which a charge does not move, such as rubber</dd>\n</dl><dl id=\"fs-id1167065914233\">\n  <dt>inverse-square law</dt>\n  <dd id=\"fs-id1167064876562\"> law that has the form of a ratio, with the denominator being the distance squared</dd>\n</dl><dl id=\"fs-id1167067111126\">\n  <dt>law of conservation of charge</dt>\n  <dd id=\"fs-id1167067085646\">states that total charge is constant in any process</dd>\n</dl><dl id=\"fs-id1167067043011\">\n  <dt>polarization</dt>\n  <dd id=\"fs-id1167067305327\">separation of charge induced by nearby excess charge</dd>\n</dl><dl id=\"fs-id1167067073474\">\n  <dt>proton</dt>\n  <dd id=\"fs-id1167067064052\">subatomic particle that carries the same magnitude charge as the electron, but its charge is positive</dd>\n</dl><dl id=\"fs-id1167066868820\">\n  <dt>test charge</dt>\n  <dd id=\"fs-id1167066847385\"> positive electric charge whose with a charge magnitude so small that it does not significantly perturb any nearby charge distribution</dd>\n</dl>\n</div>\n\n</div>"
+}

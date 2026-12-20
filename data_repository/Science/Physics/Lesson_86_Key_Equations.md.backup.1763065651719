@@ -1,0 +1,55 @@
+[
+
+## 19.1 Ohm's law
+
+](19-1-ohms-law)
+
+electric current _I_ is the charge ΔQ ΔQ that passes a plane per unit time Δt Δt
+
+I\= ΔQ Δt I\= ΔQ Δt
+
+an ampere is the coulombs per unit time that pass a plane
+
+1A\=1C/s 1A\=1C/s
+
+Ohm’s law: the current _I_ is proportional to the voltage _V_, with the resistance _R_ being the constant of proportionality
+
+V\=IR V\=IR
+
+[
+
+## 19.2 Series Circuits
+
+](19-2-series-circuits)
+
+the equivalent resistance of _N_ resistors connected in series
+
+R equiv \= R 1 + R 2 +⋯+ R N R equiv \= R 1 + R 2 +⋯+ R N
+
+[
+
+## 19.3 Parallel Circuits
+
+](19-3-parallel-circuits)
+
+the equivalent resistance of _N_ resistors connected in parallel
+
+R equiv \= 1 1/ R 1 +1/ R 2 +⋯+1/ R N R equiv \= 1 1/ R 1 +1/ R 2 +⋯+1/ R N
+
+[
+
+## 19.4 Electric Power
+
+](19-4-electric-power)
+
+for a given current _I_ flowing through a potential difference _V_, the electric power dissipated
+
+P\=IV P\=IV
+
+for a given current _I_ flowing through a resistance _R_, the electric power dissipated
+
+P\= I 2 R P\= I 2 R
+
+for a given voltage difference _V_ across a resistor _R_, the electric power dissipated
+
+P\= V 2 R P\= V 2 R

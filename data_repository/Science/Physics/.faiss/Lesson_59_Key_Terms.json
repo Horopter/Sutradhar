@@ -1,0 +1,31 @@
+{
+  "chunks": [
+    {
+      "id": "physics-Lesson_59_Key_Terms-chunk-0",
+      "text": "electric field a field that tells us the force per unit charge at all locations in space around a charge distribution electromagnetic radiation (EMR) radiant energy that consists of oscillating electric and magnetic fields illuminance number of lumens per square meter, given in units of lux (lx) interference increased or decreased light intensity caused by the phase differences between waves lumens unit of measure for luminous flux luminous flux rate at which light is radiated from a source lux unit of measure for illuminance magnetic field the directional lines around a magnetic material that indicates the direction and magnitude of the magnetic force Maxwell’s equations equations that describe the interrelationship between electric and magnetic fields, and how these fields combine to form electromagnetic radiation polarized light light whose electric field component vibrates in a specific plane",
+      "chunkIndex": 0,
+      "chunkTotal": 1,
+      "startChar": 0,
+      "endChar": 909
+    }
+  ],
+  "metadata": {
+    "id": "physics-Lesson_59_Key_Terms",
+    "title": "Key Terms",
+    "source": "Science/Physics/Lesson_59_Key_Terms.md",
+    "sourceFormat": "html",
+    "courseSlug": "physics",
+    "courseName": "Physics",
+    "lessonId": "Lesson_59_Key_Terms",
+    "contentType": "lesson",
+    "sourceUrl": "https://cnx.org/contents/zOZP3vRI@10.1:PsbIPRnv@10.1/Key-Terms",
+    "extractedAt": "2025-11-13T08:41:59.022Z"
+  },
+  "stats": {
+    "totalChars": 909,
+    "totalWords": 136,
+    "chunkCount": 1
+  },
+  "markdown": "electric field\n\na field that tells us the force per unit charge at all locations in space around a charge distribution\n\nelectromagnetic radiation (EMR)\n\nradiant energy that consists of oscillating electric and magnetic fields\n\nilluminance\n\nnumber of lumens per square meter, given in units of lux (lx)\n\ninterference\n\nincreased or decreased light intensity caused by the phase differences between waves\n\nlumens\n\nunit of measure for luminous flux\n\nluminous flux\n\nrate at which light is radiated from a source\n\nlux\n\nunit of measure for illuminance\n\nmagnetic field\n\nthe directional lines around a magnetic material that indicates the direction and magnitude of the magnetic force\n\nMaxwell’s equations\n\nequations that describe the interrelationship between electric and magnetic fields, and how these fields combine to form electromagnetic radiation\n\npolarized light\n\nlight whose electric field component vibrates in a specific plane",
+  "html": "<div data-dynamic-style=\"true\" id=\"main-content\" tabindex=\"-1\" class=\"MainContent__ContentStyles-sc-6yy1if-0 NnXKu\"><div class=\"os-eoc os-glossary-container\" data-type=\"composite-page\" data-uuid-key=\"glossary\" id=\"composite-page-141\" data-book-content=\"true\">\n  \n  <dl id=\"fs-id1167065067601\">\n<dt>electric field</dt>\n<dd id=\"fs-id1167065799082\">a field that tells us the force per unit charge at all locations in space around a charge distribution</dd></dl><dl id=\"fs-id1167064688920\">\n<dt>electromagnetic radiation (EMR)</dt>\n<dd id=\"fs-id1167064749805\">radiant energy that consists of oscillating electric and magnetic fields</dd>\n</dl><dl id=\"fs-id1167067312896\">\n<dt>illuminance</dt>\n<dd id=\"fs-id1167063419051\">number of lumens per square meter, given in units of lux (lx)</dd>\n</dl><dl id=\"fs-id1167063513718\">\n<dt>interference</dt>\n<dd id=\"fs-id1167061226922\">increased or decreased light intensity caused by the phase differences between waves</dd>\n</dl><dl id=\"fs-id1167063572487\">\n<dt>lumens</dt>\n<dd id=\"fs-id1167063895938\">unit of measure for luminous flux</dd></dl><dl id=\"fs-id1167066984810\">\n<dt>luminous flux</dt>\n<dd id=\"fs-id1167063890127\">rate at which light is radiated from a source</dd></dl><dl id=\"fs-id1167063563300\">\n<dt>lux</dt>\n<dd id=\"fs-id1167067061397\">unit of measure for illuminance</dd></dl><dl id=\"fs-id1167064600077\">\n<dt>magnetic field</dt>\n<dd id=\"fs-id1167064743436\">the directional lines around a magnetic material that indicates the direction and magnitude of the magnetic force</dd>\n</dl><dl id=\"fs-id1167065979077\"><dt>Maxwell’s equations</dt>\n<dd id=\"fs-id1167064825603\">equations that describe the interrelationship between electric and magnetic fields, and how these fields combine to form electromagnetic radiation</dd>\n</dl><dl id=\"fs-id1167067321275\">\n<dt>polarized light</dt>\n<dd id=\"fs-id1167067202336\">light whose electric field component vibrates in a specific plane</dd>\n</dl>\n</div>\n\n</div>"
+}

@@ -1,0 +1,31 @@
+{
+  "chunks": [
+    {
+      "id": "physics-Lesson_109_Key_Equations-chunk-0",
+      "text": "15.2 The Behavior of Electromagnetic Radiation frequency and wavelength c = f λ c = f λ illuminance illuminance = P 4 π r 2 illuminance = P 4 π r 2",
+      "chunkIndex": 0,
+      "chunkTotal": 1,
+      "startChar": 0,
+      "endChar": 147
+    }
+  ],
+  "metadata": {
+    "id": "physics-Lesson_109_Key_Equations",
+    "title": "Key Equations",
+    "source": "Science/Physics/Lesson_109_Key_Equations.md",
+    "sourceFormat": "html",
+    "courseSlug": "physics",
+    "courseName": "Physics",
+    "lessonId": "Lesson_109_Key_Equations",
+    "contentType": "lesson",
+    "sourceUrl": "https://cnx.org/contents/zOZP3vRI@10.1:TUHFN_Dj@10.1/Key-Equations",
+    "extractedAt": "2025-11-13T08:41:59.081Z"
+  },
+  "stats": {
+    "totalChars": 147,
+    "totalWords": 32,
+    "chunkCount": 1
+  },
+  "markdown": "[\n\n## 15.2 The Behavior of Electromagnetic Radiation\n\n](15-2-the-behavior-of-electromagnetic-radiation)\n\nfrequency and wavelength\n\nc\\=fλ c\\=fλ\n\nilluminance\n\nilluminance = P 4π r 2 illuminance = P 4π r 2",
+  "html": "<div data-dynamic-style=\"true\" id=\"main-content\" tabindex=\"-1\" class=\"MainContent__ContentStyles-sc-6yy1if-0 NnXKu\"><div class=\"os-eoc os-key-equations-container\" data-type=\"composite-page\" data-uuid-key=\".key-equations\" id=\"composite-page-143\" data-book-content=\"true\">\n  \n  <section data-depth=\"1\" id=\"fs-id1167067013200\" class=\"key-equations\"><a href=\"15-2-the-behavior-of-electromagnetic-radiation\" data-page-slug=\"15-2-the-behavior-of-electromagnetic-radiation\" data-page-uuid=\"f8da9cb0-b2e4-45ea-ad83-18b6e345e09a\" data-page-fragment=\"\">\n  <h2 data-type=\"document-title\" data-rex-keep=\"true\">\n  <span class=\"os-number\">15.2</span>\n<span class=\"os-divider\"> </span>\n\n  <span class=\"os-text\" data-type=\"\" itemprop=\"\">The Behavior of Electromagnetic Radiation</span>\n</h2>\n\n</a>\n<div class=\"os-table os-unstyled-container\" id=\"fs-id1167067184447\"><table data-id=\"fs-id1167067184447\" class=\"unnumbered unstyled\" data-label=\"\"><tbody>\n<tr>\n<td>frequency and wavelength</td>\n<td> <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>c</mi><mo>=</mo><mi>f</mi><mi>λ</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>c</mi><mo>=</mo><mi>f</mi><mi>λ</mi>\n </mrow></annotation-xml></semantics></math> </td>\n</tr>\n<tr>\n<td>illuminance</td>\n<td> <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mtext>illuminance&nbsp;=</mtext><mspace width=\"0.25em\"></mspace><mfrac>\n   <mi>P</mi>\n   <mrow>\n    <mn>4</mn><mi>π</mi><msup>\n     <mi>r</mi>\n     <mn>2</mn>\n    </msup>\n\n   </mrow>\n  </mfrac>\n\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mtext>illuminance&nbsp;=</mtext><mspace width=\"0.25em\"></mspace><mfrac>\n   <mi>P</mi>\n   <mrow>\n    <mn>4</mn><mi>π</mi><msup>\n     <mi>r</mi>\n     <mn>2</mn>\n    </msup>\n\n   </mrow>\n  </mfrac>\n\n </mrow></annotation-xml></semantics></math> </td>\n</tr>\n</tbody></table></div>\n</section>\n</div>\n\n</div>"
+}

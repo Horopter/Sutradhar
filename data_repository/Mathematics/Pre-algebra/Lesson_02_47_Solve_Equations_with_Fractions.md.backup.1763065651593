@@ -1,0 +1,1149 @@
+## Learning Objectives
+
+By the end of this section, you will be able to:
+
+-   Determine whether a fraction is a solution of an equation
+-   Solve equations with fractions using the Addition, Subtraction, and Division Properties of Equality
+-   Solve equations using the Multiplication Property of Equality
+-   Translate sentences to equations and solve
+
+## Be Prepared 4.17
+
+Before you get started, take this readiness quiz. If you miss a problem, go back to the section listed and review the material.
+
+Evaluate x+4x+4 when x\=−3x\=−3  
+If you missed this problem, review [Example 3.23](3-2-add-integers).
+
+## Be Prepared 4.18
+
+Solve: 2y−3\=9.2y−3\=9.  
+If you missed this problem, review [Example 3.61](3-5-solve-equations-using-integers-the-division-property-of-equality).
+
+## Be Prepared 4.19
+
+Solve: y−3\=−9y−3\=−9  
+If you missed this problem, review [Example 4.28](4-2-multiply-and-divide-fractions).
+
+## Determine Whether a Fraction is a Solution of an Equation
+
+As we saw in [Solve Equations with the Subtraction and Addition Properties of Equality](2-3-solving-equations-using-the-subtraction-and-addition-properties-of-equality) and [Solve Equations Using Integers; The Division Property of Equality](3-5-solve-equations-using-integers-the-division-property-of-equality), a solution of an equation is a value that makes a true statement when substituted for the variable in the equation. In those sections, we found whole number and integer solutions to equations. Now that we have worked with fractions, we are ready to find fraction solutions to equations.
+
+The steps we take to determine whether a number is a solution to an equation are the same whether the solution is a whole number, an integer, or a fraction.
+
+## How To
+
+### Determine whether a number is a solution to an equation.
+
+1.  Step 1. Substitute the number for the variable in the equation.
+2.  Step 2. Simplify the expressions on both sides of the equation.
+3.  Step 3. Determine whether the resulting equation is true. If it is true, the number is a solution. If it is not true, the number is not a solution.
+
+## Example 4.95
+
+Determine whether each of the following is a solution of x−310\=12.x−310\=12.
+
+1.  ⓐ x\=1x\=1
+2.  ⓑ x\=45x\=45
+3.  ⓒ x\=−45x\=−45
+
+### Solution
+
+ⓐ
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3020de338223a20f6c0558d6b86d8f8beaeefce5)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/477fe5af19b0278f1bef677a4fdf02250ccd9f51)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3a1cf5a965b80843c69c9396e895460f2af09d99)
+
+Change to fractions with a LCD of 10.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/080219be81799f839b33668aacb62cda7ad01726)
+
+Subtract.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/8b1b1cf99cc9f1e0a0103c636b8585060b677058)
+
+Since x\=1x\=1 does not result in a true equation, 11 is not a solution to the equation.
+
+ⓑ
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/413ed31254f9ba019a77bc89d43cabfce202cde1)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/4a329df6c0423c3ae11f10cb6990b674d4f62ee8)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/23b30f8c786db5510ab71862422a0520971104f6)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/806edd2842872c2615edde79b90714ac71b1d42b)
+
+Subtract.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d30dda398ca7de8837634d78b4ab56211652470c)
+
+Since x\=45x\=45 results in a true equation, 4545 is a solution to the equation x−310\=12.x−310\=12.
+
+ⓒ
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/82119a404f86446b8404ed07b40f075ea08fedf5)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/c74bf128d51775b52339e27f154841992783a1f1)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/fa6f361d1378133dff3ecd6d65d6d509d0279d34)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/363dfda6da3b9c206d0e0aee362170ffa881185f)
+
+Subtract.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/37f564c1f7c157ec5e5673bc095446d3b1057b0d)
+
+Since x\=−45x\=−45 does not result in a true equation, −45−45 is not a solution to the equation.
+
+## Try It 4.189
+
+Determine whether each number is a solution of the given equation.
+
+x−23\=16x−23\=16:
+
+1.  ⓐ x\=1x\=1
+2.  ⓑ x\=56x\=56
+3.  ⓒ x\=−56x\=−56
+
+## Try It 4.190
+
+Determine whether each number is a solution of the given equation.
+
+y−14\=38y−14\=38:
+
+1.  ⓐ y\=1y\=1
+2.  ⓑ y\=−58y\=−58
+3.  ⓒ y\=58y\=58
+
+## Solve Equations with Fractions using the Addition, Subtraction, and Division Properties of Equality
+
+In [Solve Equations with the Subtraction and Addition Properties of Equality](2-3-solving-equations-using-the-subtraction-and-addition-properties-of-equality) and [Solve Equations Using Integers; The Division Property of Equality](3-5-solve-equations-using-integers-the-division-property-of-equality), we solved equations using the Addition, Subtraction, and Division Properties of Equality. We will use these same properties to solve equations with fractions.
+
+## Addition, Subtraction, and Division Properties of Equality
+
+For any numbers a,b,a,b, and c,c,
+
+if a\=b,a\=b, then a+c\=b+c.a+c\=b+c.
+
+Addition Property of Equality
+
+if a\=b,a\=b, then a−c\=b−c.a−c\=b−c.
+
+Subtraction Property of Equality
+
+if a\=b,a\=b, then ac\=bc,c≠0.ac\=bc,c≠0.
+
+Division Property of Equality
+
+Table 4.3
+
+In other words, when you add or subtract the same quantity from both sides of an equation, or divide both sides by the same quantity, you still have equality.
+
+## Example 4.96
+
+Solve: y+916\=516.y+916\=516.
+
+### Solution
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3c69506e134b82252aedbb8944bec241810f4390)
+
+Subtract 916916 from each side to undo the addition.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/e74c493db53bceb6436e4c83c4cb1a8c149e7a93)
+
+Simplify on each side of the equation.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a0a18070d9c278524ee1858ded33f4c65cee6406)
+
+Simplify the fraction.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/9487aefa0c0fffc14fb3041b99f6827f392a4438)
+
+Check:
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a3f9ccea9da74edbb5660800ecd9574e5e936ada)
+
+Substitute y\=−14y\=−14.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/6ba658ca943e6feef6955c897f8a93c33fe45a63)
+
+Rewrite as fractions with the LCD.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d2f450a97cc22bfe94603acf4dada0af3b477735)
+
+Add.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/13adf8f9cd341f2a67ad83c7f0511ccae0a53f96)
+
+Since y\=−14y\=−14 makes y+916\=516y+916\=516 a true statement, we know we have found the solution to this equation.
+
+## Try It 4.191
+
+Solve: y+1112\=512.y+1112\=512.
+
+## Try It 4.192
+
+Solve: y+815\=415.y+815\=415.
+
+We used the Subtraction Property of Equality in [Example 4.96](4-7-solve-equations-with-fractions#fs-id2314948). Now we’ll use the Addition Property of Equality.
+
+## Example 4.97
+
+Solve: a−59\=−89.a−59\=−89.
+
+### Solution
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3c5ecc016656bc88113b1662a2efcc7f24e06388)
+
+Add 5959 from each side to undo the subtraction.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a45ab8f515deaac92c1205f4bfb1113fed669e4b)
+
+Simplify on each side of the equation.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/416089ab528dd27e413cb2b0f9bce43c3f5a2531)
+
+Simplify the fraction.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/1287fda36f2c5fd319d09cc6b7f87675f1a428ec)
+
+Check:
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/e0c3e275c3a3e91597a915a2364c3e2693553dae)
+
+Substitute a\=−13a\=−13.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/7ac4bde92e8a2367149934ed24bb9bc850c1adc8)
+
+Change to common denominator.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/85a4240f7db1c28b68eb0bb8882f75b09822d09b)
+
+Subtract.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/18cae95794d64a83112d2f0c7a5bdee1ac81f766)
+
+Since a\=−13a\=−13 makes the equation true, we know that a\=−13a\=−13 is the solution to the equation.
+
+## Try It 4.193
+
+Solve: a−35\=−85.a−35\=−85.
+
+## Try It 4.194
+
+Solve: n−37\=−97.n−37\=−97.
+
+The next example may not seem to have a fraction, but let’s see what happens when we solve it.
+
+## Example 4.98
+
+Solve: 10q\=44.10q\=44.
+
+### Solution
+
+10q\=4410q\=44
+
+Divide both sides by 10 to undo the multiplication.
+
+10q10\=441010q10\=4410
+
+Simplify.
+
+q\=225q\=225
+
+Check:
+
+Substitute q\=225q\=225 into the original equation.
+
+10(225)\=?4410(225)\=?44
+
+Simplify.
+
+102(225)\=?44102(225)\=?44
+
+Multiply.
+
+44\=44✓44\=44✓
+
+The solution to the equation was the fraction 225.225. We leave it as an improper fraction.
+
+## Try It 4.195
+
+Solve: 12u\=−76.12u\=−76.
+
+## Try It 4.196
+
+Solve: 8m\=92.8m\=92.
+
+## Solve Equations with Fractions Using the Multiplication Property of Equality
+
+Consider the equation x4\=3.x4\=3. We want to know what number divided by 44 gives 3.3. So to “undo” the division, we will need to multiply by 4.4. The _Multiplication Property of Equality_ will allow us to do this. This property says that if we start with two equal quantities and multiply both by the same number, the results are equal.
+
+## The Multiplication Property of Equality
+
+For any numbers a,b,a,b, and c,c,
+
+ifa\=b,thenac\=bc.ifa\=b,thenac\=bc.
+
+If you multiply both sides of an equation by the same quantity, you still have equality.
+
+Let’s use the Multiplication Property of Equality to solve the equation x7\=−9.x7\=−9.
+
+## Example 4.99
+
+Solve: x7\=−9.x7\=−9.
+
+### Solution
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/78e1540d718c6e7277d70099fe3440778261f3e5)
+
+Use the Multiplication Property of Equality to multiply both sides by 77. This will isolate the variable.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/5c0fb1757a571df8277af23123a456ed1dcd5539)
+
+Multiply.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/270b26f436340a092bcb8c176cde7bbda4a597f2)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/85cf0c6d7f5d8fcdc3f529d82095078422cde1ba)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/8ae549543558919e5438838ecc884a1ef68c5b8a)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/5717caeeb9c9d35570ab4b2034bbb22b3c556f6f)
+
+The equation is true.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/17340683a116f606b8cbeca3bac8930b2a81b3bb)
+
+## Try It 4.197
+
+Solve: f5\=−25.f5\=−25.
+
+## Try It 4.198
+
+Solve: h9\=−27.h9\=−27.
+
+## Example 4.100
+
+Solve: p−8\=−40.p−8\=−40.
+
+### Solution
+
+Here, pp is divided by −8.−8. We must multiply by −8−8 to isolate p.p.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/38aff27edac242f80605dcd5602d1bd895d5ace4)
+
+Multiply both sides by −8−8
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0dbef548ff42a7f7d4576d5ec4b5af311fe09ad7)
+
+Multiply.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/9cbe0e1db090a2fc820287b074e5dfa07605f03c)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0214eec7e24b36781182f139dc6e953f4a4466d4)
+
+Check:
+
+Substitute p\=320p\=320.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/720f8b9e6048647b1a2970e0ae2d2a4b040df11c)
+
+The equation is true.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/f3bb84e4d385f479e15bba57d2e373992d9299ca)
+
+## Try It 4.199
+
+Solve: c−7\=−35.c−7\=−35.
+
+## Try It 4.200
+
+Solve: x−11\=−12.x−11\=−12.
+
+### Solve Equations with a Coefficient of −1−1
+
+Look at the equation −y\=15.−y\=15. Does it look as if yy is already isolated? But there is a negative sign in front of y,y, so it is not isolated.
+
+There are three different ways to isolate the variable in this type of equation. We will show all three ways in [Example 4.101](4-7-solve-equations-with-fractions#fs-id2165414).
+
+## Example 4.101
+
+Solve: −y\=15.−y\=15.
+
+### Solution
+
+One way to solve the equation is to rewrite −y−y as −1y,−1y, and then use the Division Property of Equality to isolate y.y.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/dd43934370adf7a8ae6efd2847ef8d19add49c99)
+
+Rewrite −y−y as −1y−1y.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/6ffa4b7669a3bff3cbafe681c925942e46395f08)
+
+Divide both sides by −1.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d8ca915ae052d9baba9f6bd476781875b29be85a)
+
+Simplify each side.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/04cdc52c1039af9fd3288c9153ce9e895f479969)
+
+Another way to solve this equation is to multiply both sides of the equation by −1.−1.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/de0f657e9f33a97fb1f1d7b9173283ba38bbc090)
+
+Multiply both sides by −1.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/833fcbece15af123a346621573698710a45d0c5b)
+
+Simplify each side.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/b29f174f8de9500a310e91193286b77ccae2bb76)
+
+The third way to solve the equation is to read −y−y as “the opposite of yy.” What number has 1515 as its opposite? The opposite of 1515 is −15.−15. So y\=−15.y\=−15.
+
+For all three methods, we isolated yy is isolated and solved the equation.
+
+Check:
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/de0f657e9f33a97fb1f1d7b9173283ba38bbc090)
+
+Substitute y\=−15y\=−15.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/dbca8a0bc85a5cc617130fa09570407203e0dc45)
+
+Simplify. The equation is true.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/6ca47dae2126845ec92603c6af790ceb34c32ce1)
+
+## Try It 4.201
+
+Solve: −y\=48.−y\=48.
+
+## Try It 4.202
+
+Solve: −c\=−23.−c\=−23.
+
+### Solve Equations with a Fraction Coefficient
+
+When we have an equation with a fraction coefficient we can use the Multiplication Property of Equality to make the coefficient equal to 1.1.
+
+For example, in the equation:
+
+34x\=2434x\=24
+
+The coefficient of xx is 34.34. To solve for x,x, we need its coefficient to be 1.1. Since the product of a number and its reciprocal is 1,1, our strategy here will be to isolate xx by multiplying by the reciprocal of 34.34. We will do this in [Example 4.102](4-7-solve-equations-with-fractions#fs-id1951438).
+
+## Example 4.102
+
+Solve: 34x\=24.34x\=24.
+
+### Solution
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/b0eda7d9c0c10bf0a02679ad1f4dcef03c8ab8e9)
+
+Multiply both sides by the reciprocal of the coefficient.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/b0e67641fc70945a22b4ec7d42adbbfcb3664c80)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a8f437f3ed504db8899d0d48af779aeb5aa5d641)
+
+Multiply.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/be3a3859b4eb5e0e015d08b3f84c99dc23c80376)
+
+Check:
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/6fcc36818c0d5377dbbaee655b7fe33dbe2197da)
+
+Substitute x\=32x\=32.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/541c10805454cfde591ec5db8367a842dccd49e6)
+
+Rewrite 3232 as a fraction.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/4b2c9450785133356de87b42edf1c7bd9bf87fb8)
+
+Multiply. The equation is true.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/77218b6266a94fb131f9f1021805f527f4e5dfd4)
+
+Notice that in the equation 34x\=24,34x\=24, we could have divided both sides by 3434 to get xx by itself. Dividing is the same as multiplying by the reciprocal, so we would get the same result. But most people agree that multiplying by the reciprocal is easier.
+
+## Try It 4.203
+
+Solve: 25n\=14.25n\=14.
+
+## Try It 4.204
+
+Solve: 56y\=15.56y\=15.
+
+## Example 4.103
+
+Solve: −38w\=72.−38w\=72.
+
+### Solution
+
+The coefficient is a negative fraction. Remember that a number and its reciprocal have the same sign, so the reciprocal of the coefficient must also be negative.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/046e41a9d9d2cd1d86630ced8b9edd259c31a5f1)
+
+Multiply both sides by the reciprocal of −38−38.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/114ed999f3370a3e253d39c0cdb5493c5f742528)
+
+Simplify; reciprocals multiply to one.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/35a2a10bce303dda66b212cdea8a0b5481b3f46d)
+
+Multiply.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/32250b4cb6ad40b650ae529c9976e7193b253749)
+
+Check:
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/f1ee0872bc004be749c5b80c7791586dd86eaebb)
+
+Let w\=−192w\=−192.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/f38b690d4a9d12d9ab61f357e78774365f46b39c)
+
+Multiply. It checks.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d7f258ea6fa6e65a8f07845fc33d62de6e9c9bb0)
+
+## Try It 4.205
+
+Solve: −47a\=52.−47a\=52.
+
+## Try It 4.206
+
+Solve: −79w\=84.−79w\=84.
+
+## Translate Sentences to Equations and Solve
+
+Now we have covered all four properties of equality—subtraction, addition, division, and multiplication. We’ll list them all together here for easy reference.
+
+**Subtraction Property of Equality:**  
+For any real numbers a, b,a, b, and c,c,  
+  
+if a\=b,a\=b, then a−c\=b−c.a−c\=b−c.
+
+**Addition Property of Equality:**  
+For any real numbers a, b,a, b, and c,c,  
+  
+if a\=b,a\=b, then a+c\=b+c.a+c\=b+c.
+
+**Division Property of Equality:**  
+For any numbers a, b,a, b, and c,c, where c≠0c≠0  
+  
+if a\=b,a\=b, then ac\=bcac\=bc
+
+**Multiplication Property of Equality:**  
+For any real numbers a, b,a, b, and cc  
+  
+if a\=b,a\=b, then ac\=bcac\=bc
+
+When you add, subtract, multiply or divide the same quantity from both sides of an equation, you still have equality.
+
+In the next few examples, we’ll translate sentences into equations and then solve the equations. It might be helpful to review the translation table in [Evaluate, Simplify, and Translate Expressions](2-2-evaluate-simplify-and-translate-expressions).
+
+## Example 4.104
+
+Translate and solve: nn divided by 66 is −24.−24.
+
+### Solution
+
+Translate.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/43d623685249a6a07335af9ad22417a79ffd2b8e)
+
+Multiply both sides by 66.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/64dbb281ea186ec4ab31dec4b7a3b65a0e3542df)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d43f89e579ad8b1820ffebd880077e4cb05df881)
+
+Check:
+
+Is −144−144 divided by 66 equal to −24−24?
+
+Translate.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/691a61485845e6c7f6f99f219316762b04fe806b)
+
+Simplify. It checks.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/fe34c671a0965d1e8bb04edb5493667767faa6b7)
+
+## Try It 4.207
+
+Translate and solve: nn divided by 77 is equal to −21.−21.
+
+## Try It 4.208
+
+Translate and solve: nn divided by 88 is equal to −56.−56.
+
+## Example 4.105
+
+Translate and solve: The quotient of qq and −5−5 is 70.70.
+
+### Solution
+
+Translate.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/662ae2e7f4ee4fc48370612c5f0ba0d2aa9addd2)
+
+Multiply both sides by −5−5.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3b2d7c8808563efc112371e82d754d169db03f72)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/b0e32aad4bf72e663ae10955cc5de9f4156dd785)
+
+Check:
+
+Is the quotient of −350−350 and −5−5 equal to 7070?
+
+Translate.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/53b0a1a63219419c92cb81fe8e6ee2059b279553)
+
+Simplify. It checks.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/4256a9855bec95b1cb31ebad71d239ad37a3ec4e)
+
+## Try It 4.209
+
+Translate and solve: The quotient of qq and −8−8 is 72.72.
+
+## Try It 4.210
+
+Translate and solve: The quotient of pp and −9−9 is 81.81.
+
+## Example 4.106
+
+Translate and solve: Two-thirds of ff is 18.18.
+
+### Solution
+
+Translate.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/c9022c73dd653635bd57b418a54ecc38b04f9002)
+
+Multiply both sides by 3232.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/184acff362b0d47ba72cbc149b36b68b333629ae)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/6a814c7fb77884e356409409e908011f7118de4d)
+
+Check:
+
+Is two-thirds of 2727 equal to 1818?
+
+Translate.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a3587ba9ef3ab2d027a1a816c1782672ee616c17)
+
+Simplify. It checks.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/4c55c5d7ee70eafc63bed9a052c6c6a50bfd47a8)
+
+## Try It 4.211
+
+Translate and solve: Two-fifths of ff is 16.16.
+
+## Try It 4.212
+
+Translate and solve: Three-fourths of ff is 21.21.
+
+## Example 4.107
+
+Translate and solve: The quotient of mm and 5656 is 34.34.
+
+### Solution
+
+The quotient of mm and 5656 is 3434.
+
+Translate.
+
+m56\=34m56\=34
+
+Multiply both sides by 5656 to isolate mm.
+
+56(m56)\=56(34)56(m56)\=56(34)
+
+Simplify.
+
+m\=5·36·4m\=5·36·4
+
+Remove common factors and multiply.
+
+m\=58m\=58
+
+Check:
+
+Is the quotient of 5858 and 5656 equal to 3434?
+
+5856\=?345856\=?34
+
+Rewrite as division.
+
+58÷56\=?3458÷56\=?34
+
+Multiply the first fraction by the reciprocal of the second.
+
+58·65\=?3458·65\=?34
+
+Simplify.
+
+34\=34✓34\=34✓
+
+Our solution checks.
+
+## Try It 4.213
+
+Translate and solve. The quotient of nn and 2323 is 512.512.
+
+## Try It 4.214
+
+Translate and solve The quotient of cc and 3838 is 49.49.
+
+## Example 4.108
+
+Translate and solve: The sum of three-eighths and xx is three and one-half.
+
+### Solution
+
+Translate.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/cbeef517f361b6d02313d39422b02ab5996251f2)
+
+Use the Subtraction Property of Equality to subtract 3838 from both sides.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/bf527f267aca212e3f43fa3a09ef821141b1ab73)
+
+Combine like terms on the left side.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/9233f0af44c53d3dfd1943a54b3f0ea4184e8ad3)
+
+Convert mixed number to improper fraction.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3aeda308382b00c2985f22a4b381fa7e63bf78c1)
+
+Convert to equivalent fractions with LCD of 8.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/39e8e5eb4c361f5bb2983ea77ec6be6d94ad90ed)
+
+Subtract.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/e31bd16fbbd2973178246f7dba8a86b31a0b8b5e)
+
+Write as a mixed number.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/eb6982ac1a9a10e2e8ca8dcf553ffc60814c8f6b)
+
+We write the answer as a mixed number because the original problem used a mixed number.
+
+Check:
+
+Is the sum of three-eighths and 318318 equal to three and one-half?
+
+38+318\=?31238+318\=?312
+
+Add.
+
+348\=?312348\=?312
+
+Simplify.
+
+312\=312✓312\=312✓
+
+The solution checks.
+
+## Try It 4.215
+
+Translate and solve: The sum of five-eighths and xx is one-fourth.
+
+## Try It 4.216
+
+Translate and solve: The difference of one-and-three-fourths and xx is five-sixths.
+
+## Media
+
+### ACCESS ADDITIONAL ONLINE RESOURCES
+
+-   [Solve One Step Equations With Fractions](http://www.openstax.org/l/24SolveOneStep)
+-   [Solve One Step Equations With Fractions by Adding or Subtracting](http://www.openstax.org/l/24OneStepAdd)
+-   [Solve One Step Equations With Fraction by Multiplying](http://www.openstax.org/l/24OneStepMulti)
+
+## Section 4.7 Exercises
+
+### Practice Makes Perfect
+
+**Determine Whether a Fraction is a Solution of an Equation**
+
+In the following exercises, determine whether each number is a solution of the given equation.
+
+498.
+
+x−25\=110x−25\=110:
+
+1.  ⓐ x\=1x\=1
+2.  ⓑ x\=12x\=12
+3.  ⓒ x\=−12x\=−12
+
+[499](chapter-4).
+
+y−13\=512y−13\=512:
+
+1.  ⓐ y\=1y\=1
+2.  ⓑ y\=34y\=34
+3.  ⓒ y\=−34y\=−34
+
+500.
+
+h+34\=25h+34\=25:
+
+1.  ⓐ h\=1h\=1
+2.  ⓑ h\=720h\=720
+3.  ⓒ h\=−720h\=−720
+
+[501](chapter-4).
+
+k+25\=56k+25\=56:
+
+1.  ⓐ k\=1k\=1
+2.  ⓑ k\=1330k\=1330
+3.  ⓒ k\=−1330k\=−1330
+
+**Solve Equations with Fractions using the Addition, Subtraction, and Division Properties of Equality**
+
+In the following exercises, solve.
+
+502.
+
+y + 1 3 \= 4 3 y + 1 3 \= 4 3
+
+[503](chapter-4).
+
+m + 3 8 \= 7 8 m + 3 8 \= 7 8
+
+504.
+
+f + 9 10 \= 2 5 f + 9 10 \= 2 5
+
+[505](chapter-4).
+
+h + 5 6 \= 1 6 h + 5 6 \= 1 6
+
+506.
+
+a − 5 8 \= − 7 8 a − 5 8 \= − 7 8
+
+[507](chapter-4).
+
+c − 1 4 \= − 5 4 c − 1 4 \= − 5 4
+
+508.
+
+x − ( − 3 20 ) \= − 11 20 x − ( − 3 20 ) \= − 11 20
+
+[509](chapter-4).
+
+z − ( − 5 12 ) \= − 7 12 z − ( − 5 12 ) \= − 7 12
+
+510.
+
+n − 1 6 \= 3 4 n − 1 6 \= 3 4
+
+[511](chapter-4).
+
+p − 3 10 \= 5 8 p − 3 10 \= 5 8
+
+512.
+
+s + ( − 1 2 ) \= − 8 9 s + ( − 1 2 ) \= − 8 9
+
+[513](chapter-4).
+
+k + ( − 1 3 ) \= − 4 5 k + ( − 1 3 ) \= − 4 5
+
+514.
+
+5 j \= 17 5 j \= 17
+
+[515](chapter-4).
+
+7 k \= 18 7 k \= 18
+
+516.
+
+−4 w \= 26 −4 w \= 26
+
+[517](chapter-4).
+
+−9 v \= 33 −9 v \= 33
+
+**Solve Equations with Fractions Using the Multiplication Property of Equality**
+
+In the following exercises, solve.
+
+518.
+
+f 4 \= −20 f 4 \= −20
+
+[519](chapter-4).
+
+b 3 \= −9 b 3 \= −9
+
+520.
+
+y 7 \= −21 y 7 \= −21
+
+[521](chapter-4).
+
+x 8 \= −32 x 8 \= −32
+
+522.
+
+p −5 \= −40 p −5 \= −40
+
+[523](chapter-4).
+
+q −4 \= −40 q −4 \= −40
+
+524.
+
+r −12 \= −6 r −12 \= −6
+
+[525](chapter-4).
+
+s −15 \= −3 s −15 \= −3
+
+526.
+
+− x \= 23 − x \= 23
+
+[527](chapter-4).
+
+− y \= 42 − y \= 42
+
+528.
+
+− h \= − 5 12 − h \= − 5 12
+
+[529](chapter-4).
+
+− k \= − 17 20 − k \= − 17 20
+
+530.
+
+4 5 n \= 20 4 5 n \= 20
+
+[531](chapter-4).
+
+3 10 p \= 30 3 10 p \= 30
+
+532.
+
+3 8 q \= −48 3 8 q \= −48
+
+[533](chapter-4).
+
+5 2 m \= −40 5 2 m \= −40
+
+534.
+
+− 2 9 a \= 16 − 2 9 a \= 16
+
+[535](chapter-4).
+
+− 3 7 b \= 9 − 3 7 b \= 9
+
+536.
+
+− 6 11 u \= −24 − 6 11 u \= −24
+
+[537](chapter-4).
+
+− 5 12 v \= −15 − 5 12 v \= −15
+
+**Mixed Practice**
+
+In the following exercises, solve.
+
+538.
+
+3 x \= 0 3 x \= 0
+
+[539](chapter-4).
+
+8 y \= 0 8 y \= 0
+
+540.
+
+4 f \= 4 5 4 f \= 4 5
+
+[541](chapter-4).
+
+7 g \= 7 9 7 g \= 7 9
+
+542.
+
+p + 2 3 \= 1 12 p + 2 3 \= 1 12
+
+[543](chapter-4).
+
+q + 5 6 \= 1 12 q + 5 6 \= 1 12
+
+544.
+
+7 8 m \= 1 10 7 8 m \= 1 10
+
+[545](chapter-4).
+
+1 4 n \= 7 10 1 4 n \= 7 10
+
+546.
+
+− 2 5 \= x + 3 4 − 2 5 \= x + 3 4
+
+[547](chapter-4).
+
+− 2 3 \= y + 3 8 − 2 3 \= y + 3 8
+
+548.
+
+11 20 \= \- f 11 20 \= \- f
+
+[549](chapter-4).
+
+8 15 \= \- d 8 15 \= \- d
+
+**Translate Sentences to Equations and Solve**
+
+In the following exercises, translate to an algebraic equation and solve.
+
+550.
+
+nn divided by eight is −16.−16.
+
+[551](chapter-4).
+
+nn divided by six is −24.−24.
+
+552.
+
+mm divided by −9−9 is −7.−7.
+
+[553](chapter-4).
+
+mm divided by −7−7 is −8.−8.
+
+554.
+
+The quotient of ff and −3−3 is −18.−18.
+
+[555](chapter-4).
+
+The quotient of ff and −4−4 is −20.−20.
+
+556.
+
+The quotient of gg and twelve is 8.8.
+
+[557](chapter-4).
+
+The quotient of gg and nine is 14.14.
+
+558.
+
+Three-fourths of qq is 12.12.
+
+[559](chapter-4).
+
+Two-fifths of qq is 20.20.
+
+560.
+
+Seven-tenths of pp is −63.−63.
+
+[561](chapter-4).
+
+Four-ninths of pp is −28.−28.
+
+562.
+
+mm divided by 44 equals negative 6.6.
+
+[563](chapter-4).
+
+The quotient of hh and 22 is 43.43.
+
+564.
+
+Three-fourths of zz is 15.15.
+
+[565](chapter-4).
+
+The quotient of aa and 2323 is 34.34.
+
+566.
+
+The sum of five-sixths and xx is 12.12.
+
+[567](chapter-4).
+
+The sum of three-fourths and xx is 18.18.
+
+568.
+
+The difference of yy and one-fourth is −18.−18.
+
+[569](chapter-4).
+
+The difference of yy and one-third is −16.−16.
+
+### Everyday Math
+
+570.
+
+**Shopping** Teresa bought a pair of shoes on sale for $48$48. The sale price was 2323 of the regular price. Find the regular price of the shoes by solving the equation 23p\=4823p\=48
+
+[571](chapter-4).
+
+**Playhouse** The table in a child’s playhouse is 3535 of an adult-size table. The playhouse table is 1818 inches high. Find the height of an adult-size table by solving the equation 35h\=18.35h\=18.
+
+### Writing Exercises
+
+572.
+
+[Example 4.100](4-7-solve-equations-with-fractions#fs-id2213976) describes three methods to solve the equation −y\=15.−y\=15. Which method do you prefer? Why?
+
+[573](chapter-4).
+
+Richard thinks the solution to the equation 34x\=2434x\=24 is 16.16. Explain why Richard is wrong.
+
+### Self Check
+
+ⓐ After completing the exercises, use this checklist to evaluate your mastery of the objectives of this section.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/84bc46a790348d0fb5041bc83762f30ff2d4b152)
+
+ⓑ Overall, after looking at the checklist, do you think you are well-prepared for the next Chapter? Why or why not?

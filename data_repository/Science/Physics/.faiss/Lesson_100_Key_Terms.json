@@ -1,0 +1,47 @@
+{
+  "chunks": [
+    {
+      "id": "physics-Lesson_100_Key_Terms-chunk-0",
+      "text": "differential interference contrast (DIC) separating a polarized light source into two beams polarized at right angles to each other and coherent with each other then, after passing through the sample, recombining and realigning the beams so they have the same plane of polarization, and then creating an interference pattern caused by the differences in their optical path and the refractive indices of the parts of the sample they passed through; the result is an image with contrast and shadowing that could not be observed with traditional optics diffraction bending of a wave around the edges of an opening or an obstacle diffraction grating many of evenly spaced slits having dimensions such that they produce an interference pattern Huygens’s principle Every point on a wavefront is a source of wavelets that spread out in the forward direction at the same speed as the wave itself; the new wavefront is a line tangent to all of the wavelets.",
+      "chunkIndex": 0,
+      "chunkTotal": 3,
+      "startChar": 0,
+      "endChar": 948
+    },
+    {
+      "id": "physics-Lesson_100_Key_Terms-chunk-1",
+      "text": "principle Every point on a wavefront is a source of wavelets that spread out in the forward direction at the same speed as the wave itself; the new wavefront is a line tangent to all of the wavelets. iridescence the effect that occurs when tiny, fingerlike structures in regular patterns act as reflection gratings, producing constructive interference that gives feathers colors not solely due to their pigmentation laser acronym for a device that produces light amplification by stimulated emission of radiation monochromatic one color monochromator device that separates the various wavelengths of incoming light and allows a beam with only a specific wavelength to pass through Rayleigh criterion two images are just resolvable when the center of the diffraction pattern of one is directly over the first minimum of the diffraction pattern of the other resolution degree to which two images can be distinguished from one another, which is limited by diffraction wavefront points on a wave surface",
+      "chunkIndex": 1,
+      "chunkTotal": 3,
+      "startChar": 749,
+      "endChar": 1748
+    },
+    {
+      "id": "physics-Lesson_100_Key_Terms-chunk-2",
+      "text": "he first minimum of the diffraction pattern of the other resolution degree to which two images can be distinguished from one another, which is limited by diffraction wavefront points on a wave surface that all share an identical, constant phase",
+      "chunkIndex": 2,
+      "chunkTotal": 3,
+      "startChar": 1548,
+      "endChar": 1792
+    }
+  ],
+  "metadata": {
+    "id": "physics-Lesson_100_Key_Terms",
+    "title": "Key Terms",
+    "source": "Science/Physics/Lesson_100_Key_Terms.md",
+    "sourceFormat": "html",
+    "courseSlug": "physics",
+    "courseName": "Physics",
+    "lessonId": "Lesson_100_Key_Terms",
+    "contentType": "lesson",
+    "sourceUrl": "https://cnx.org/contents/zOZP3vRI@10.1:QiMxcHFU@10.1/Key-Terms",
+    "extractedAt": "2025-11-13T08:41:59.073Z"
+  },
+  "stats": {
+    "totalChars": 1792,
+    "totalWords": 283,
+    "chunkCount": 3
+  },
+  "markdown": "differential interference contrast (DIC)\n\nseparating a polarized light source into two beams polarized at right angles to each other and coherent with each other then, after passing through the sample, recombining and realigning the beams so they have the same plane of polarization, and then creating an interference pattern caused by the differences in their optical path and the refractive indices of the parts of the sample they passed through; the result is an image with contrast and shadowing that could not be observed with traditional optics\n\ndiffraction\n\nbending of a wave around the edges of an opening or an obstacle\n\ndiffraction grating\n\nmany of evenly spaced slits having dimensions such that they produce an interference pattern\n\nHuygens’s principle\n\nEvery point on a wavefront is a source of wavelets that spread out in the forward direction at the same speed as the wave itself; the new wavefront is a line tangent to all of the wavelets.\n\niridescence\n\nthe effect that occurs when tiny, fingerlike structures in regular patterns act as reflection gratings, producing constructive interference that gives feathers colors not solely due to their pigmentation\n\nlaser\n\nacronym for a device that produces _light amplification by stimulated emission of radiation_\n\nmonochromatic\n\none color\n\nmonochromator\n\ndevice that separates the various wavelengths of incoming light and allows a beam with only a specific wavelength to pass through\n\nRayleigh criterion\n\ntwo images are just resolvable when the center of the diffraction pattern of one is directly over the first minimum of the diffraction pattern of the other\n\nresolution\n\ndegree to which two images can be distinguished from one another, which is limited by diffraction\n\nwavefront\n\npoints on a wave surface that all share an identical, constant phase",
+  "html": "<div data-dynamic-style=\"true\" id=\"main-content\" tabindex=\"-1\" class=\"MainContent__ContentStyles-sc-6yy1if-0 NnXKu\"><div class=\"os-eoc os-glossary-container\" data-type=\"composite-page\" data-uuid-key=\"glossary\" id=\"composite-page-161\" data-book-content=\"true\">\n  \n  <dl id=\"fs-id1167066056534\">\n<dt>differential interference contrast (DIC)</dt>\n<dd id=\"fs-id1167065039319\">separating a polarized light source into two beams polarized at right angles to each other and coherent with each other then, after passing through the sample, recombining and realigning the beams so they have the same plane of polarization, and then creating an interference pattern caused by the differences in their optical path and the refractive indices of the parts of the sample they passed through; the result is an image with contrast and shadowing that could not be observed with traditional optics</dd>\n</dl><dl id=\"fs-id1167064737770\"><dt>diffraction</dt>\n<dd id=\"fs-id1167064737774\">bending of a wave around the edges of an opening or an obstacle</dd></dl><dl id=\"fs-id1167065913002\">\n<dt>diffraction grating</dt>\n<dd id=\"fs-id1167066056529\">many of evenly spaced slits having dimensions such that they produce an interference pattern</dd>\n</dl><dl id=\"fs-id1167064737778\"><dt>Huygens’s principle</dt>\n<dd id=\"fs-id1167064737782\">Every point on a wavefront is a source of wavelets that spread out in the forward direction at the same speed as the wave itself; the new wavefront is a line tangent to all of the wavelets.</dd></dl><dl id=\"fs-id1167065001311\">\n<dt>iridescence</dt>\n<dd id=\"fs-id1167065001316\">the effect that occurs when tiny, fingerlike structures in regular patterns act as reflection gratings, producing constructive interference that gives feathers colors not solely due to their pigmentation</dd>\n</dl><dl id=\"fs-id1167062312080\">\n<dt>laser</dt>\n<dd id=\"fs-id1167064932396\">acronym for a device that produces <em data-effect=\"italics\">light amplification by stimulated emission of radiation</em></dd>\n</dl><dl id=\"fs-id1167064690862\"><dt>monochromatic</dt>\n<dd id=\"fs-id1167064690866\">one color</dd></dl><dl id=\"fs-id1167066153701\">\n<dt>monochromator</dt>\n<dd id=\"fs-id1167065024576\">device that separates the various wavelengths of incoming light and allows a beam with only a specific wavelength to pass through</dd>\n</dl><dl id=\"fs-id1167062299462\">\n<dt>Rayleigh criterion</dt>\n<dd id=\"fs-id1167064572031\">two images are just resolvable when the center of the diffraction pattern of one is directly over the first minimum of the diffraction pattern of the other</dd>\n</dl><dl id=\"fs-id1167065920207\">\n<dt>resolution</dt>\n<dd id=\"fs-id1167065823860\">degree to which two images can be distinguished from one another, which is limited by diffraction</dd>\n</dl><dl id=\"fs-id1167064690869\"><dt>wavefront</dt>\n<dd id=\"fs-id1167064690873\">points on a wave surface that all share an identical, constant phase</dd></dl>\n</div>\n\n</div>"
+}

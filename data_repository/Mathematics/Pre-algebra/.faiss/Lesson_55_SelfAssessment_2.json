@@ -1,0 +1,30 @@
+{
+  "chunks": [
+    {
+      "id": "pre-algebra-Lesson_55_SelfAssessment_2-chunk-0",
+      "text": "This self-assessment permits you to evaluate your learning of the concepts in this course thus far. You are only graded on your completion of the questions, not on your answers.",
+      "chunkIndex": 0,
+      "chunkTotal": 1,
+      "startChar": 0,
+      "endChar": 177
+    }
+  ],
+  "metadata": {
+    "id": "pre-algebra-Lesson_55_SelfAssessment_2",
+    "title": "Self-Assessment #2",
+    "source": "Mathematics/Pre-algebra/Lesson_55_SelfAssessment_2.md",
+    "sourceFormat": "html",
+    "courseSlug": "pre-algebra",
+    "courseName": "Pre-algebra",
+    "lessonId": "Lesson_55_SelfAssessment_2",
+    "contentType": "lesson",
+    "extractedAt": "2025-11-13T08:43:12.024Z"
+  },
+  "stats": {
+    "totalChars": 177,
+    "totalWords": 30,
+    "chunkCount": 1
+  },
+  "markdown": "This self-assessment permits you to evaluate your learning of the concepts in this course thus far. You are only graded on your completion of the questions, not on your answers.",
+  "html": "<p><span style=\"color: #2d3b45; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 14px; font-style: normal; font-weight: normal; text-align: start; text-indent: 0px; white-space: normal; background-color: #ffffff; display: inline !important; float: none;\">This self-assessment permits you to evaluate your learning of the concepts in this course thus far. You are only graded on your completion of the questions, not on your answers. </span></p>"
+}

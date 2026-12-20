@@ -1,0 +1,39 @@
+{
+  "chunks": [
+    {
+      "id": "physics-Lesson_35_Key_Terms-chunk-0",
+      "text": "Boltzmann constant constant with the value k = 1.38×10 −23 J/K, which is used in the ideal gas law cyclical process process in which a system is brought back to its original state at the end of every cycle entropy measurement of a system's disorder and how much energy is not available to do work in a system first law of thermodynamics states that the change in internal energy of a system equals the net energy transfer by heat into the system minus the net work done by the system heat engine machine that uses energy transfer by heat to do work heat pump machine that generates the heat transfer of energy from cold to hot ideal gas law physical law that relates the pressure and volume of a gas to the number of gas molecules or atoms, or number of moles of gas, and the absolute temperature of the gas internal energy sum of the kinetic and potential energies of a system’s constituent particles (atoms or molecules) pressure force per unit area perpendicular to the force, over which the force",
+      "chunkIndex": 0,
+      "chunkTotal": 2,
+      "startChar": 0,
+      "endChar": 1000
+    },
+    {
+      "id": "physics-Lesson_35_Key_Terms-chunk-1",
+      "text": "the gas internal energy sum of the kinetic and potential energies of a system’s constituent particles (atoms or molecules) pressure force per unit area perpendicular to the force, over which the force acts second law of thermodynamics states that the total entropy of a system either increases or remains constant in any spontaneous process; it never decreases thermal efficiency ratio of useful energy output to the energy input thermal equilibrium condition in which heat no longer transfers energy between two objects that are in contact; the two objects have the same temperature zeroth law of thermodynamics states that if two objects are in thermal equilibrium, and a third object is in thermal equilibrium with one of those objects, it is also in thermal equilibrium with the other object",
+      "chunkIndex": 1,
+      "chunkTotal": 2,
+      "startChar": 800,
+      "endChar": 1595
+    }
+  ],
+  "metadata": {
+    "id": "physics-Lesson_35_Key_Terms",
+    "title": "Key Terms",
+    "source": "Science/Physics/Lesson_35_Key_Terms.md",
+    "sourceFormat": "html",
+    "courseSlug": "physics",
+    "courseName": "Physics",
+    "lessonId": "Lesson_35_Key_Terms",
+    "contentType": "lesson",
+    "sourceUrl": "https://cnx.org/contents/zOZP3vRI@10.1:SbI7R8ih@10.1/Key-Terms",
+    "extractedAt": "2025-11-13T08:41:58.986Z"
+  },
+  "stats": {
+    "totalChars": 1595,
+    "totalWords": 277,
+    "chunkCount": 2
+  },
+  "markdown": "Boltzmann constant\n\nconstant with the value _k_ = 1.38×10−23 J/K, which is used in the ideal gas law\n\ncyclical process\n\nprocess in which a system is brought back to its original state at the end of every cycle\n\nentropy\n\nmeasurement of a system's disorder and how much energy is not available to do work in a system\n\nfirst law of thermodynamics\n\nstates that the change in internal energy of a system equals the net energy transfer by heat _into_ the system minus the net work done _by_ the system\n\nheat engine\n\nmachine that uses energy transfer by heat to do work\n\nheat pump\n\nmachine that generates the heat transfer of energy from cold to hot\n\nideal gas law\n\nphysical law that relates the pressure and volume of a gas to the number of gas molecules or atoms, or number of moles of gas, and the absolute temperature of the gas\n\ninternal energy\n\nsum of the kinetic and potential energies of a system’s constituent particles (atoms or molecules)\n\npressure\n\nforce per unit area perpendicular to the force, over which the force acts\n\nsecond law of thermodynamics\n\nstates that the total entropy of a system either increases or remains constant in any spontaneous process; it never decreases\n\nthermal efficiency\n\nratio of useful energy output to the energy input\n\nthermal equilibrium\n\ncondition in which heat no longer transfers energy between two objects that are in contact; the two objects have the same temperature\n\nzeroth law of thermodynamics\n\nstates that if two objects are in thermal equilibrium, and a third object is in thermal equilibrium with one of those objects, it is also in thermal equilibrium with the other object",
+  "html": "<div data-dynamic-style=\"true\" id=\"main-content\" tabindex=\"-1\" class=\"MainContent__ContentStyles-sc-6yy1if-0 NnXKu\"><div class=\"os-eoc os-glossary-container\" data-type=\"composite-page\" data-uuid-key=\"glossary\" id=\"composite-page-111\" data-book-content=\"true\">\n  \n  <dl id=\"fs-id1167065937404\">\n<dt>Boltzmann constant</dt>\n<dd id=\"fs-id1167066056328\">constant with the value <em data-effect=\"italics\">k</em> = 1.38×10<sup>−23</sup> J/K, which is used in the ideal gas law</dd>\n</dl><dl id=\"fs-id1167063631906\">\n  <dt>cyclical process</dt>\n  <dd id=\"fs-id1167061211448\"> process in which a system is brought back to its original state at the end of every cycle</dd>\n</dl><dl id=\"fs-id1167064922811\">\n<dt>entropy</dt>\n<dd id=\"fs-id1167065679445\">measurement of a system's disorder and how much energy is not available to do work in a system</dd>\n</dl><dl id=\"fs-id1167065869416\">\n<dt>first law of thermodynamics</dt>\n<dd id=\"fs-id1167064914658\">states that the change in internal energy of a system equals the net energy transfer by heat <em data-effect=\"italics\">into </em>the system minus the net work done <em data-effect=\"italics\">by </em>the system</dd>\n</dl><dl id=\"fs-id1167063877889\">\n  <dt>heat engine</dt>\n  <dd id=\"fs-id1167067208975\"> machine that uses energy transfer by heat to do work</dd>\n</dl><dl id=\"fs-id1167063851210\">\n  <dt>heat pump</dt>\n  <dd id=\"fs-id1167067015264\"> machine that generates the heat transfer of energy from cold to hot</dd>\n</dl><dl id=\"fs-id1167065728540\">\n<dt>ideal gas law</dt>\n<dd id=\"fs-id1167065938640\">physical law that relates the pressure and volume of a gas to the number of gas molecules or atoms, or number of moles of gas, and the absolute temperature of the gas</dd>\n</dl><dl id=\"fs-id1167065044291\">\n<dt>internal energy</dt>\n<dd id=\"fs-id1167064669786\">sum of the kinetic and potential energies of a system’s constituent particles (atoms or molecules)</dd>\n</dl><dl id=\"fs-id1167062329297\">\n<dt>pressure</dt>\n<dd id=\"fs-id1167065944765\">force per unit area perpendicular to the force, over which the force acts</dd>\n</dl><dl id=\"fs-id1167065845287\">\n<dt>second law of thermodynamics</dt>\n<dd id=\"fs-id1167065974619\">states that the total entropy of a system either increases or remains constant in any spontaneous process; it never decreases</dd>\n</dl><dl id=\"fs-id1167066944950\">\n  <dt>thermal efficiency</dt>\n  <dd id=\"fs-id1167067189809\"> ratio of useful energy output to the energy input</dd>\n</dl><dl id=\"fs-id1167067200298\">\n<dt>thermal equilibrium</dt>\n<dd id=\"fs-id1167063647290\">condition in which heat no longer transfers energy between two objects that are in contact; the two objects have the same temperature</dd>\n</dl><dl id=\"fs-id1167063852322\">\n<dt>zeroth law of thermodynamics</dt>\n<dd id=\"fs-id1167067111711\">states that if two objects are in thermal equilibrium, and a third object is in thermal equilibrium with one of those objects, it is also in thermal equilibrium with the other object</dd>\n</dl>\n</div>\n\n</div>"
+}

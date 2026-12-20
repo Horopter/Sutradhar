@@ -1,0 +1,791 @@
+## Learning Objectives
+
+By the end of this section, you will be able to:
+
+-   Identify polynomials, monomials, binomials, and trinomials
+-   Determine the degree of polynomials
+-   Add and subtract monomials
+-   Add and subtract polynomials
+-   Evaluate a polynomial for a given value
+
+## Be Prepared 10.1
+
+Before you get started, take this readiness quiz.
+
+Simplify: 8x+3x.8x+3x.  
+If you missed this problem, review [Example 2.22](2-2-evaluate-simplify-and-translate-expressions).
+
+## Be Prepared 10.2
+
+Subtract: (5n+8)−(2n−1).(5n+8)−(2n−1).  
+If you missed this problem, review [Example 7.29](7-3-distributive-property).
+
+## Be Prepared 10.3
+
+Evaluate: 4y24y2 when y\=5y\=5  
+If you missed this problem, review [Example 2.18](2-2-evaluate-simplify-and-translate-expressions).
+
+## Identify Polynomials, Monomials, Binomials, and Trinomials
+
+In [Evaluate, Simplify, and Translate Expressions](2-2-evaluate-simplify-and-translate-expressions), you learned that a term is a constant or the product of a constant and one or more variables. When it is of the form axm,axm, where aa is a constant and mm is a whole number, it is called a monomial. A monomial, or a sum and/or difference of monomials, is called a polynomial.
+
+## Polynomials
+
+polynomial—A monomial, or two or more monomials, combined by addition or subtraction
+
+monomial—A polynomial with exactly one term
+
+binomial— A polynomial with exactly two terms
+
+trinomial—A polynomial with exactly three terms
+
+Notice the roots:
+
+-   _poly_\- means many
+-   _mono_\- means one
+-   _bi_\- means two
+-   _tri_\- means three
+
+Here are some examples of polynomials:
+
+**Polynomial**
+
+b+1b+1
+
+4y2−7y+24y2−7y+2
+
+5x5−4x4+x3+8x2−9x+15x5−4x4+x3+8x2−9x+1
+
+**Monomial**
+
+55
+
+4b24b2
+
+−9x3−9x3
+
+**Binomial**
+
+3a−73a−7
+
+y2−9y2−9
+
+17x3+14x217x3+14x2
+
+**Trinomial**
+
+x2−5x+6x2−5x+6
+
+4y2−7y+24y2−7y+2
+
+5a4−3a3+a5a4−3a3+a
+
+Notice that every monomial, binomial, and trinomial is also a polynomial. They are special members of the family of polynomials and so they have special names. We use the words ‘monomial’, ‘binomial’, and ‘trinomial’ when referring to these special polynomials and just call all the rest ‘polynomials’.
+
+## Example 10.1
+
+Determine whether each polynomial is a monomial, binomial, trinomial, or other polynomial:
+
+1.  ⓐ 8x2−7x−98x2−7x−9
+2.  ⓑ −5a4−5a4
+3.  ⓒ x4−7x3−6x2+5x+2x4−7x3−6x2+5x+2
+4.  ⓓ 11−4y311−4y3
+5.  ⓔ nn
+
+### Solution
+
+Polynomial
+
+Number of terms
+
+Type
+
+ⓐ
+
+8x2−7x−98x2−7x−9
+
+3
+
+Trinomial
+
+ⓑ
+
+−5a4−5a4
+
+1
+
+Monomial
+
+ⓒ
+
+x4−7x3−6x2+5x+2x4−7x3−6x2+5x+2
+
+5
+
+Polynomial
+
+ⓓ
+
+11−4y311−4y3
+
+2
+
+Binomial
+
+ⓔ
+
+nn
+
+1
+
+Monomial
+
+## Try It 10.1
+
+Determine whether each polynomial is a monomial, binomial, trinomial, or other polynomial.
+
+1.  ⓐ zz
+2.  ⓑ 2x3−4x2−x−82x3−4x2−x−8
+3.  ⓒ 6x2−4x+16x2−4x+1
+4.  ⓓ 9−4y29−4y2
+5.  ⓔ 3x73x7
+
+## Try It 10.2
+
+Determine whether each polynomial is a monomial, binomial, trinomial, or other polynomial.
+
+1.  ⓐ y3−8y3−8
+2.  ⓑ 9x3−5x2−x9x3−5x2−x
+3.  ⓒ x4−3x2−4x−7x4−3x2−4x−7
+4.  ⓓ −y4−y4
+5.  ⓔ ww
+
+## Determine the Degree of Polynomials
+
+In this section, we will work with polynomials that have only one variable in each term. The degree of a polynomial and the degree of its terms are determined by the exponents of the variable.
+
+A monomial that has no variable, just a constant, is a special case. The degree of a constant is 00—it has no variable.
+
+## Degree of a Polynomial
+
+The degree of a term is the exponent of its variable.
+
+The degree of a constant is 0.0.
+
+The degree of a polynomial is the highest degree of all its terms.
+
+Let's see how this works by looking at several polynomials. We'll take it step by step, starting with monomials, and then progressing to polynomials with more terms.
+
+Remember: Any base written without an exponent has an implied exponent of 1.1.
+
+![A table is shown. The top row is titled “Monomials” and lists the following monomials: 5, 4 b squared, negative 9 x cubed, negative 18. The next row is titled “Degree” and lists, in blue, 0, 2, 3, and 0. The next row is titled “Binomial” and lists the following binomials: b plus 1, 3a minus 7, y squared minus 9, 17 x cubed plus 14 x squared. The next row is titled “Degree of each term,” with “term” written in blue. This row lists 1, 0, 1, 0, 2, 0, 3, 2 in blue. The next row is titled “Degree of polynomial,” with “polynomial” written in red. This row lists 1, 1, 2, 3 in red. The next row is titled “Trinomial” and lists the following trinomials: x squared minus 5x plus 6, 4 y squared minus 7y plus 2, 5 a to the fourth minus 3 a cubed plus a, and x to the fourth plus 2 x squared minus 5. The next row is titled “Degree of each term,” with “term” written in blue. This row lists 2, 1, 0, 2, 1, 0, 4, 3, 1, 4, 2, 0 in blue. The next row is titled “Degree of polynomial,” with “polynomial” written in red. This row lists 2, 2, 4, 4 in red. The next row is titled “Polynomial” and lists the following polynomials: b plus 1, 4 y squared minus 7y plus 2, and 4 x to the fourth plus x cubed plus 8 x squared minus 9x plus 1. The next row is titled “Degree of each term,” with “term” written in blue. This row lists 1, 0, 2, 1, 0, 4, 3, 2, 1, 0 in blue. The next row is titled “Degree of polynomial,” with “polynomial” written in red. This row lists 1, 2, 4 in red.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/72f0ab1e2437c7c6a3a503a42a38f26704bff259)
+
+## Example 10.2
+
+Find the degree of the following polynomials:
+
+1.  ⓐ 4x4x
+2.  ⓑ 3x3−5x+73x3−5x+7
+3.  ⓒ −11−11
+4.  ⓓ −6x2+9x−3−6x2+9x−3
+5.  ⓔ 8x+28x+2
+
+### Solution
+
+ⓐ
+
+4x4x
+
+The exponent of xx is one. x\=x1x\=x1
+
+The degree is 1.
+
+ⓑ
+
+3x3−5x+73x3−5x+7
+
+The highest degree of all the terms is 3.
+
+The degree is 3
+
+ⓒ
+
+−11−11
+
+The degree of a constant is 0.
+
+The degree is 0.
+
+ⓓ
+
+−6x2+9x−3−6x2+9x−3
+
+The highest degree of all the terms is 2.
+
+The degree is 2.
+
+ⓔ
+
+8x+28x+2
+
+The highest degree of all the terms is 1.
+
+The degree is 1.
+
+## Try It 10.3
+
+Find the degree of the following polynomials:
+
+1.  ⓐ −6y−6y
+2.  ⓑ 4x−14x−1
+3.  ⓒ 3x4+4x2−83x4+4x2−8
+4.  ⓓ 2y2+3y+92y2+3y+9
+5.  ⓔ −18−18
+
+## Try It 10.4
+
+Find the degree of the following polynomials:
+
+1.  ⓐ 4747
+2.  ⓑ 2x2−8x+22x2−8x+2
+3.  ⓒ x4−16x4−16
+4.  ⓓ y5−5y3+yy5−5y3+y
+5.  ⓔ 9a39a3
+
+Working with polynomials is easier when you list the terms in descending order of degrees. When a polynomial is written this way, it is said to be in standard form. Look back at the polynomials in [Example 10.2](10-1-add-and-subtract-polynomials#fs-id1831820). Notice that they are all written in standard form. Get in the habit of writing the term with the highest degree first.
+
+## Add and Subtract Monomials
+
+In [The Language of Algebra](2-1-use-the-language-of-algebra), you simplified expressions by combining like terms. Adding and subtracting monomials is the same as combining like terms. Like terms must have the same variable with the same exponent. Recall that when combining like terms only the coefficients are combined, never the exponents.
+
+## Example 10.3
+
+Add: 17x2+6x2.17x2+6x2.
+
+### Solution
+
+17x2+6x217x2+6x2
+
+Combine like terms.
+
+23x223x2
+
+## Try It 10.5
+
+Add: 12x2+5x2.12x2+5x2.
+
+## Try It 10.6
+
+Add: −11y2+8y2.−11y2+8y2.
+
+## Example 10.4
+
+Subtract: 11n−(−8n).11n−(−8n).
+
+### Solution
+
+11n−(−8n)11n−(−8n)
+
+Combine like terms.
+
+19n19n
+
+## Try It 10.7
+
+Subtract: 9n−(−5n).9n−(−5n).
+
+## Try It 10.8
+
+Subtract: −7a3−(−5a3).−7a3−(−5a3).
+
+## Example 10.5
+
+Simplify: a2+4b2−7a2.a2+4b2−7a2.
+
+### Solution
+
+a2+4b2−7a2a2+4b2−7a2
+
+Combine like terms.
+
+−6a2+4b2−6a2+4b2
+
+Remember, −6a2−6a2 and 4b24b2 are not like terms. The variables are not the same.
+
+## Try It 10.9
+
+Add: 3x2+3y2−5x2.3x2+3y2−5x2.
+
+## Try It 10.10
+
+Add: 2a2+b2−4a2.2a2+b2−4a2.
+
+## Add and Subtract Polynomials
+
+Adding and subtracting polynomials can be thought of as just adding and subtracting like terms. Look for like terms—those with the same variables with the same exponent. The Commutative Property allows us to rearrange the terms to put like terms together. It may also be helpful to underline, circle, or box like terms.
+
+## Example 10.6
+
+Find the sum: (4x2−5x+1)+(3x2−8x−9).(4x2−5x+1)+(3x2−8x−9).
+
+### Solution
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/9ca64228dc9391757997d93a7db98deef161e9f6)
+
+Identify like terms.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/fbde13f569553402a73d758a2d114c028b31ef38)
+
+Rearrange to get the like terms together.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/b1a1279b2a6526822284a9c7afb7e8b2d12e473e)
+
+Combine like terms.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/8dd9a686dcbbe2e8a4f9fb2a6b34f100509caf42)
+
+## Try It 10.11
+
+Find the sum: (3x2−2x+8)+(x2−6x+2).(3x2−2x+8)+(x2−6x+2).
+
+## Try It 10.12
+
+Find the sum: (7y2+4y−6)+(4y2+5y+1).(7y2+4y−6)+(4y2+5y+1).
+
+Parentheses are grouping symbols. When we add polynomials as we did in [Example 10.6](10-1-add-and-subtract-polynomials#fs-id1697416), we can rewrite the expression without parentheses and then combine like terms. But when we subtract polynomials, we must be very careful with the signs.
+
+## Example 10.7
+
+Find the difference: (7u2−5u+3)−(4u2−2).(7u2−5u+3)−(4u2−2).
+
+### Solution
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/193a2e88e37d238d7cc959106fbd50e19a188bb9)
+
+Distribute and identify like terms.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/5f21edcb2fccb68368622b7c47c58bb9fcff577c)
+
+Rearrange the terms.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3e444a5ca47a7a2e2352d858d268d88faa07b44e)
+
+Combine like terms.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/bc3a08f9260252fec705fc644886ab21e6b762a3)
+
+## Try It 10.13
+
+Find the difference: (6y2+3y−1)−(3y2−4).(6y2+3y−1)−(3y2−4).
+
+## Try It 10.14
+
+Find the difference: (8u2−7u−2)−(5u2−6u−4).(8u2−7u−2)−(5u2−6u−4).
+
+## Example 10.8
+
+Subtract: (m2−3m+8)(m2−3m+8) from (9m2−7m+4).(9m2−7m+4).
+
+### Solution
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/1a460fbf3bcdce001f9a076d0e6e0da82fa952d6)
+
+Distribute and identify like terms.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0e6acd19c29acab831336170d980d3922ffd48cc)
+
+Rearrange the terms.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/253c5b429abbd8ce8b896dc56a74e242fa321031)
+
+Combine like terms.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/97142f387143f01e36a98943d623bb2182d3451d)
+
+## Try It 10.15
+
+Subtract: (4n2−7n−3)(4n2−7n−3) from (8n2+5n−3).(8n2+5n−3).
+
+## Try It 10.16
+
+Subtract: (a2−4a−9)(a2−4a−9) from (6a2+4a−1).(6a2+4a−1).
+
+## Evaluate a Polynomial for a Given Value
+
+In [The Language of Algebra](2-1-use-the-language-of-algebra) we evaluated expressions. Since polynomials are expressions, we'll follow the same procedures to evaluate polynomials—substitute the given value for the variable into the polynomial, and then simplify.
+
+## Example 10.9
+
+Evaluate 3x2−9x+73x2−9x+7 when
+
+1.  ⓐ x\=3x\=3
+2.  ⓑ x\=−1x\=−1
+
+### Solution
+
+ⓐ x\=3x\=3
+
+3x2−9x+73x2−9x+7
+
+Substitute 3 for xx
+
+3(3)2−9(3)+73(3)2−9(3)+7
+
+Simplify the expression with the exponent.
+
+3·9−9(3)+73·9−9(3)+7
+
+Multiply.
+
+27−27+727−27+7
+
+Simplify.
+
+77
+
+ⓑ x\=−1x\=−1
+
+3x2−9x+73x2−9x+7
+
+Substitute −1 for xx
+
+3(−1)2−9(−1)+73(−1)2−9(−1)+7
+
+Simplify the expression with the exponent.
+
+3·1−9(−1)+73·1−9(−1)+7
+
+Multiply.
+
+3+9+73+9+7
+
+Simplify.
+
+1919
+
+## Try It 10.17
+
+Evaluate: 2x2+4x−32x2+4x−3 when
+
+1.  ⓐ x\=2x\=2
+2.  ⓑ x\=−3x\=−3
+
+## Try It 10.18
+
+Evaluate: 7y2−y−27y2−y−2 when
+
+1.  ⓐ y\=−4y\=−4
+2.  ⓑ y\=0y\=0
+
+## Example 10.10
+
+The polynomial −16t2+300−16t2+300 gives the height of an object tt seconds after it is dropped from a 300300 foot tall bridge. Find the height after t\=3t\=3 seconds.
+
+### Solution
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/342a690caeec06fd9cf2d96ed00274740ccbd991)
+
+Substitute 3 for tt
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/5390e6c8ca957929c418df97d233d116978b2b4d)
+
+Simplify the expression with the exponent.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/79acbd8eff1d14aca4f425b13add91cdd72fff88)
+
+Multiply.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/eebc13972f9c3dc8116d8fa2727cc4821d5a1888)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/e10ad2e6a95750b3cd4a6bc92a78ca504063603f)
+
+## Try It 10.19
+
+The polynomial −8t2+24t+4−8t2+24t+4 gives the height, in feet, of a ball tt seconds after it is tossed into the air, from an initial height of 44 feet. Find the height after t\=3t\=3 seconds.
+
+## Try It 10.20
+
+The polynomial −8t2+24t+4−8t2+24t+4 gives the height, in feet, of a ball xx seconds after it is tossed into the air, from an initial height of 44 feet. Find the height after t\=2t\=2 seconds.
+
+## Media
+
+### ACCESS ADDITIONAL ONLINE RESOURCES
+
+-   [Adding Polynomials](http://openstaxcollege.org/l/24addpolynomi)
+-   [Subtracting Polynomials](http://openstaxcollege.org/l/24subtractpoly)
+
+## Section 10.1 Exercises
+
+### Practice Makes Perfect
+
+**Identify Polynomials, Monomials, Binomials and Trinomials**
+
+In the following exercises, determine if each of the polynomials is a monomial, binomial, trinomial, or other polynomial.
+
+[1](chapter-10).
+
+5 x + 2 5 x + 2
+
+2.
+
+z 2 − 5 z − 6 z 2 − 5 z − 6
+
+[3](chapter-10).
+
+a 2 + 9 a + 18 a 2 + 9 a + 18
+
+4.
+
+−12 p 4 −12 p 4
+
+[5](chapter-10).
+
+y 3 − 8 y 2 + 2 y − 16 y 3 − 8 y 2 + 2 y − 16
+
+6.
+
+10 − 9 x 10 − 9 x
+
+[7](chapter-10).
+
+23 y 2 23 y 2
+
+8.
+
+m 4 + 4 m 3 + 6 m 2 + 4 m + 1 m 4 + 4 m 3 + 6 m 2 + 4 m + 1
+
+**Determine the Degree of Polynomials**
+
+In the following exercises, determine the degree of each polynomial.
+
+[9](chapter-10).
+
+8 a 5 − 2 a 3 + 1 8 a 5 − 2 a 3 + 1
+
+10.
+
+5 c 3 + 11 c 2 − c − 8 5 c 3 + 11 c 2 − c − 8
+
+[11](chapter-10).
+
+3 x − 12 3 x − 12
+
+12.
+
+4 y + 17 4 y + 17
+
+[13](chapter-10).
+
+−13 −13
+
+14.
+
+−22 −22
+
+**Add and Subtract Monomials**
+
+In the following exercises, add or subtract the monomials.
+
+[15](chapter-10).
+
+6x 2 + 9 x 2 6x 2 + 9 x 2
+
+16.
+
+4y 3 + 6 y 3 4y 3 + 6 y 3
+
+[17](chapter-10).
+
+−12 u + 4 u −12 u + 4 u
+
+18.
+
+−3 m + 9 m −3 m + 9 m
+
+[19](chapter-10).
+
+5 a + 7 b 5 a + 7 b
+
+20.
+
+8 y + 6 z 8 y + 6 z
+
+[21](chapter-10).
+
+Add: 4a,−3b,−8a4a,−3b,−8a
+
+22.
+
+Add: 4x,3y,−3x4x,3y,−3x
+
+[23](chapter-10).
+
+18 x − 2 x 18 x − 2 x
+
+24.
+
+13 a − 3 a 13 a − 3 a
+
+[25](chapter-10).
+
+Subtract 5x6from−12x65x6from−12x6
+
+26.
+
+Subtract 2p4from−7p42p4from−7p4
+
+**Add and Subtract Polynomials**
+
+In the following exercises, add or subtract the polynomials.
+
+[27](chapter-10).
+
+( 4 y 2 + 10 y + 3 ) + ( 8 y 2 − 6 y + 5 ) ( 4 y 2 + 10 y + 3 ) + ( 8 y 2 − 6 y + 5 )
+
+28.
+
+( 7 x 2 − 9 x + 2 ) + ( 6 x 2 − 4 x + 3 ) ( 7 x 2 − 9 x + 2 ) + ( 6 x 2 − 4 x + 3 )
+
+[29](chapter-10).
+
+( x 2 + 6 x + 8 ) + ( −4 x 2 + 11 x − 9 ) ( x 2 + 6 x + 8 ) + ( −4 x 2 + 11 x − 9 )
+
+30.
+
+( y 2 + 9 y + 4 ) + ( −2 y 2 − 5 y − 1 ) ( y 2 + 9 y + 4 ) + ( −2 y 2 − 5 y − 1 )
+
+[31](chapter-10).
+
+( 3 a 2 + 7 ) + ( a 2 − 7 a − 18 ) ( 3 a 2 + 7 ) + ( a 2 − 7 a − 18 )
+
+32.
+
+( p 2 − 5 p − 11 ) + ( 3 p 2 + 9 ) ( p 2 − 5 p − 11 ) + ( 3 p 2 + 9 )
+
+[33](chapter-10).
+
+( 6 m 2 − 9 m − 3 ) − ( 2 m 2 + m − 5 ) ( 6 m 2 − 9 m − 3 ) − ( 2 m 2 + m − 5 )
+
+34.
+
+( 3 n 2 − 4 n + 1 ) − ( 4 n 2 − n − 2 ) ( 3 n 2 − 4 n + 1 ) − ( 4 n 2 − n − 2 )
+
+[35](chapter-10).
+
+( z 2 + 8 z + 9 ) − ( z 2 − 3 z + 1 ) ( z 2 + 8 z + 9 ) − ( z 2 − 3 z + 1 )
+
+36.
+
+( z 2 − 7 z + 5 ) − ( z 2 − 8 z + 6 ) ( z 2 − 7 z + 5 ) − ( z 2 − 8 z + 6 )
+
+[37](chapter-10).
+
+( 12 s 2 − 15 s ) − ( s − 9 ) ( 12 s 2 − 15 s ) − ( s − 9 )
+
+38.
+
+( 10 r 2 − 20 r ) − ( r − 8 ) ( 10 r 2 − 20 r ) − ( r − 8 )
+
+[39](chapter-10).
+
+Find the sum of (2p3−8)(2p3−8) and (p2+9p+18)(p2+9p+18)
+
+40.
+
+Find the sum of (q2+4q+13)(q2+4q+13) and (7q3−3)(7q3−3)
+
+[41](chapter-10).
+
+Subtract (7x2−4x+2)(7x2−4x+2) from (8x2−x+6)(8x2−x+6)
+
+42.
+
+Subtract (5x2−x+12)(5x2−x+12) from (9x2−6x−20)(9x2−6x−20)
+
+[43](chapter-10).
+
+Find the difference of (w2+w−42)(w2+w−42) and (w2−10w+24)(w2−10w+24)
+
+44.
+
+Find the difference of (z2−3z−18)(z2−3z−18) and (z2+5z−20)(z2+5z−20)
+
+**Evaluate a Polynomial for a Given Value**
+
+In the following exercises, evaluate each polynomial for the given value.
+
+[45](chapter-10).
+
+Evaluate 8 y 2 − 3 y + 2 Evaluate 8 y 2 − 3 y + 2
+
+1.  ⓐ y\=5y\=5
+2.  ⓑ y\=−2y\=−2
+3.  ⓒ y\=0y\=0
+
+46.
+
+Evaluate 5 y 2 − y − 7 when: Evaluate 5 y 2 − y − 7 when:
+
+1.  ⓐ y\=−4y\=−4
+2.  ⓑ y\=1y\=1
+3.  ⓒ y\=0y\=0
+
+[47](chapter-10).
+
+Evaluate 4 − 36 x when: Evaluate 4 − 36 x when:
+
+1.  ⓐ x\=3x\=3
+2.  ⓑ x\=0x\=0
+3.  ⓒ x\=−1x\=−1
+
+48.
+
+Evaluate 16 − 36 x 2 when: Evaluate 16 − 36 x 2 when:
+
+1.  ⓐ x\=−1x\=−1
+2.  ⓑ x\=0x\=0
+3.  ⓒ x\=2x\=2
+
+[49](chapter-10).
+
+A window washer drops a squeegee from a platform 275275 feet high. The polynomial −16t2+275−16t2+275 gives the height of the squeegee tt seconds after it was dropped. Find the height after t\=4t\=4 seconds.
+
+50.
+
+A manufacturer of microwave ovens has found that the revenue received from selling microwaves at a cost of _p_ dollars each is given by the polynomial −5p2+350p.−5p2+350p. Find the revenue received when p\=50p\=50 dollars.
+
+### Everyday Math
+
+[51](chapter-10).
+
+**Fuel Efficiency** The fuel efficiency (in miles per gallon) of a bus going at a speed of xx miles per hour is given by the polynomial −1160x2+12x.−1160x2+12x. Find the fuel efficiency when x\=40mph.x\=40mph.
+
+52.
+
+**Stopping Distance** The number of feet it takes for a car traveling at xx miles per hour to stop on dry, level concrete is given by the polynomial 0.06x2+1.1x.0.06x2+1.1x. Find the stopping distance when x\=60mph.x\=60mph.
+
+### Writing Exercises
+
+[53](chapter-10).
+
+Using your own words, explain the difference between a monomial, a binomial, and a trinomial.
+
+54.
+
+Eloise thinks the sum 5x2+3x45x2+3x4 is 8x6.8x6. What is wrong with her reasoning?
+
+### Self Check
+
+ⓐ After completing the exercises, use this checklist to evaluate your mastery of the objectives of this section.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3591dd399eb99b6a63dfe71aa0df6e2ceb7b3765)
+
+ⓑ If most of your checks were:
+
+…confidently. Congratulations! You have achieved the objectives in this section. Reflect on the study skills you used so that you can continue to use them. What did you do to become confident of your ability to do these things? Be specific.
+
+…with some help. This must be addressed quickly because topics you do not master become potholes in your road to success. In math, every topic builds upon previous work. It is important to make sure you have a strong foundation before you move on. Whom can you ask for help? Your fellow classmates and instructor are good resources. Is there a place on campus where math tutors are available? Can your study skills be improved?
+
+…no—I don’t get it! This is a warning sign and you must not ignore it. You should get help right away or you will quickly be overwhelmed. See your instructor as soon as you can to discuss your situation. Together you can come up with a plan to get you the help you need.

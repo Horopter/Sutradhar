@@ -1,0 +1,84 @@
+# Introduction to Limits
+
+## Introduction
+
+Introduction to Limits is a fundamental concept in calculus, the branch of mathematics that studies rates of change and accumulation. Calculus is essential for understanding advanced mathematics, physics, engineering, economics, and many other fields.
+
+## Core Concepts
+
+### Limits
+
+A limit describes the value that a function approaches as the input approaches a certain value. Limits are the foundation of calculus.
+
+**Example**: As `x` approaches 2, what does `x²` approach?
+As `x` gets closer to 2, `x²` gets closer to 4, so the limit is 4.
+
+### Derivatives
+
+A derivative measures the rate of change of a function. It tells us how fast something is changing at a particular point.
+
+- **Notation**: The derivative of `f(x)` is written as `f'(x)` or `df/dx`
+- **Geometric meaning**: The slope of the tangent line to the curve at a point
+- **Physical meaning**: Velocity (rate of change of position) or acceleration (rate of change of velocity)
+
+### Basic Derivative Rules
+
+- **Power Rule**: If `f(x) = xⁿ`, then `f'(x) = nxⁿ⁻¹`
+- **Constant Rule**: The derivative of a constant is 0
+- **Sum Rule**: `(f + g)' = f' + g'`
+- **Product Rule**: `(fg)' = f'g + fg'`
+- **Quotient Rule**: `(f/g)' = (f'g - fg')/g²`
+
+### Integrals
+
+An integral represents the accumulation of a quantity, often visualized as the area under a curve.
+
+- **Definite Integral**: Gives a specific numerical value
+- **Indefinite Integral**: Gives a function (antiderivative)
+
+## Applications
+
+Introduction to Limits has extensive applications:
+
+- **Physics**: Describing motion, forces, and energy
+- **Engineering**: Optimizing designs and analyzing systems
+- **Economics**: Modeling supply, demand, and optimization
+- **Biology**: Modeling population growth and rates of change
+- **Medicine**: Understanding drug concentrations and rates of change
+
+## Worked Examples
+
+### Example 1: Finding a Derivative
+
+Find the derivative of `f(x) = 3x² + 2x - 5`
+
+**Solution**: 
+`f'(x) = 3(2x) + 2(1) - 0 = 6x + 2`
+
+### Example 2: Understanding Rate of Change
+
+If a car's position is given by `s(t) = t²` meters, find its velocity at `t = 3` seconds.
+
+**Solution**: 
+Velocity is the derivative: `v(t) = 2t`
+At `t = 3`: `v(3) = 2(3) = 6` meters per second
+
+## Problem-Solving Approach
+
+1. **Understand the problem**: Identify what you're being asked to find
+2. **Identify the function**: Determine the mathematical relationship
+3. **Apply calculus concepts**: Use derivatives or integrals as appropriate
+4. **Solve**: Work through the calculations
+5. **Interpret**: Explain what your answer means in context
+
+## Summary
+
+Introduction to Limits is essential for understanding how quantities change and accumulate. Mastery of calculus concepts enables problem-solving in advanced mathematics, science, engineering, and many other fields.
+
+## Key Takeaways
+
+- Calculus studies rates of change (derivatives) and accumulation (integrals)
+- Limits are the foundation of calculus
+- Derivatives measure instantaneous rates of change
+- Integrals measure accumulation or area
+- Calculus has wide applications in science, engineering, and beyond

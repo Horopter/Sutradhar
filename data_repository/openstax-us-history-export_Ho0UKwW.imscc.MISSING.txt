@@ -1,0 +1,3 @@
+The OpenStax US History cartridge is 279377184 bytes and exceeds GitHub's 100 MiB file limit.
+sha256: d30c39151cdf0ef148824807104f008aef81590dc5322fc459c4d3c7fb2c5a8b
+It is stored as a release asset on Horopter/Sutradhar.

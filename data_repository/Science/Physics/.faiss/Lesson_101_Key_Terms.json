@@ -1,0 +1,39 @@
+{
+  "chunks": [
+    {
+      "id": "physics-Lesson_101_Key_Terms-chunk-0",
+      "text": "blackbody object that absorbs all radiated energy that strikes it and also emits energy across all wavelengths of the electromagnetic spectrum Compton effect phenomenon whereby X-rays scattered from materials have decreased energy electric eye group of devices that use the photoelectric effect for detection particle-wave duality property of behaving like either a particle or a wave; the term for the phenomenon that all particles have wave-like characteristics and waves have particle-like characteristics photoelectric effect phenomenon whereby some materials eject electrons when exposed to light photoelectron electron that has been ejected from a material by a photon of light photon a quantum, or particle, of electromagnetic radiation photon momentum amount of momentum of a photon, calculated by p = h λ p = h λ quantized the fact that certain physical entities exist only with particular discrete values and not every conceivable value quantum discrete packet or bundle of a physical entit",
+      "chunkIndex": 0,
+      "chunkTotal": 2,
+      "startChar": 0,
+      "endChar": 1000
+    },
+    {
+      "id": "physics-Lesson_101_Key_Terms-chunk-1",
+      "text": "ed by p = h λ p = h λ quantized the fact that certain physical entities exist only with particular discrete values and not every conceivable value quantum discrete packet or bundle of a physical entity such as energy ultraviolet catastrophe misconception that blackbodies would radiate high frequency energy at a much higher rate than energy radiated at lower frequencies",
+      "chunkIndex": 1,
+      "chunkTotal": 2,
+      "startChar": 800,
+      "endChar": 1171
+    }
+  ],
+  "metadata": {
+    "id": "physics-Lesson_101_Key_Terms",
+    "title": "Key Terms",
+    "source": "Science/Physics/Lesson_101_Key_Terms.md",
+    "sourceFormat": "html",
+    "courseSlug": "physics",
+    "courseName": "Physics",
+    "lessonId": "Lesson_101_Key_Terms",
+    "contentType": "lesson",
+    "sourceUrl": "https://cnx.org/contents/zOZP3vRI@10.1:AiuH0VCr@10.1/Key-Terms",
+    "extractedAt": "2025-11-13T08:41:59.073Z"
+  },
+  "stats": {
+    "totalChars": 1171,
+    "totalWords": 175,
+    "chunkCount": 2
+  },
+  "markdown": "blackbody\n\nobject that absorbs all radiated energy that strikes it and also emits energy across all wavelengths of the electromagnetic spectrum\n\nCompton effect\n\nphenomenon whereby X-rays scattered from materials have decreased energy\n\nelectric eye\n\ngroup of devices that use the photoelectric effect for detection\n\nparticle-wave duality\n\nproperty of behaving like either a particle or a wave; the term for the phenomenon that all particles have wave-like characteristics and waves have particle-like characteristics\n\nphotoelectric effect\n\nphenomenon whereby some materials eject electrons when exposed to light\n\nphotoelectron\n\nelectron that has been ejected from a material by a photon of light\n\nphoton\n\na quantum, or particle, of electromagnetic radiation\n\nphoton momentum\n\namount of momentum of a photon, calculated by p\\= h λ p\\= h λ\n\nquantized\n\nthe fact that certain physical entities exist only with particular discrete values and not every conceivable value\n\nquantum\n\ndiscrete packet or bundle of a physical entity such as energy\n\nultraviolet catastrophe\n\nmisconception that blackbodies would radiate high frequency energy at a much higher rate than energy radiated at lower frequencies",
+  "html": "<div data-dynamic-style=\"true\" id=\"main-content\" tabindex=\"-1\" class=\"MainContent__ContentStyles-sc-6yy1if-0 NnXKu\"><div class=\"os-eoc os-glossary-container\" data-type=\"composite-page\" data-uuid-key=\"glossary\" id=\"composite-page-201\" data-book-content=\"true\">\n  \n  <dl id=\"fs-id1167063862572\">\n<dt>blackbody</dt>\n<dd id=\"fs-id1167067077227\">object that absorbs all radiated energy that strikes it and also emits energy across all wavelengths of the electromagnetic spectrum</dd>\n</dl><dl id=\"fs-id1167067132655\">\n<dt>Compton effect</dt>\n<dd id=\"fs-id1167067069787\"> phenomenon whereby X-rays scattered from materials have decreased energy</dd>\n</dl><dl id=\"fs-id1167066096442\">\n<dt>electric eye</dt>\n<dd id=\"fs-id1167066012599\">group of devices that use the photoelectric effect for detection</dd>\n</dl><dl id=\"fs-id1167067058772\">\n<dt>particle-wave duality</dt>\n<dd id=\"fs-id1167067215839\"> property of behaving like either a particle or a wave; the term for the phenomenon that all particles have wave-like characteristics and waves have particle-like characteristics</dd>\n</dl><dl id=\"fs-id1167064929877\">\n<dt>photoelectric effect</dt>\n<dd id=\"fs-id1167062361818\">phenomenon whereby some materials eject electrons when exposed to light</dd>\n</dl><dl id=\"fs-id1167066032931\">\n<dt>photoelectron</dt>\n<dd id=\"fs-id1167064905074\">electron that has been ejected from a material by a photon of light</dd>\n</dl><dl id=\"fs-id1167066086051\">\n<dt>photon</dt>\n<dd id=\"fs-id1167065938472\">a quantum, or particle, of electromagnetic radiation</dd>\n</dl><dl id=\"fs-id1167063606106\">\n<dt>photon momentum</dt>\n<dd id=\"fs-id1167067039122\"> amount of momentum of a photon, calculated by  <math display=\"inline\"><semantics><mrow> <mrow> <mstyle mathvariant=\"bold\" mathsize=\"normal\"><mi>p</mi></mstyle><mo>=</mo><mfrac> <mi>h</mi> <mi>λ</mi> </mfrac> </mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow> <mstyle mathvariant=\"bold\" mathsize=\"normal\"><mi>p</mi></mstyle><mo>=</mo><mfrac> <mi>h</mi> <mi>λ</mi> </mfrac> </mrow></annotation-xml></semantics></math> </dd>\n</dl><dl id=\"fs-id1167067068901\">\n<dt>quantized</dt>\n<dd id=\"fs-id1167067105534\">the fact that certain physical entities exist only with particular discrete values and not every conceivable value</dd>\n</dl><dl id=\"fs-id1167067074542\">\n<dt>quantum</dt>\n<dd id=\"fs-id1167063476207\">discrete packet or bundle of a physical entity such as energy</dd>\n</dl><dl id=\"fs-id1167063693577\">\n<dt>ultraviolet catastrophe</dt>\n<dd id=\"fs-id1167067014424\">misconception that blackbodies would radiate high frequency energy at a much higher rate than energy radiated at lower frequencies</dd>\n</dl>\n</div>\n\n</div>"
+}

@@ -1,0 +1,94 @@
+# Triangles and Angles
+
+## Introduction
+
+Triangles and Angles is a fundamental area of geometry that deals with shapes, sizes, positions, and properties of space. Geometry helps us understand the world around us, from the design of buildings to the patterns in nature.
+
+## Core Concepts
+
+### Points, Lines, and Planes
+
+- **Point**: A location in space with no size, represented by a dot
+- **Line**: A straight path that extends infinitely in both directions
+- **Plane**: A flat surface that extends infinitely in all directions
+
+### Angles
+
+An angle is formed when two rays share a common endpoint (vertex). Angles are measured in degrees:
+- **Acute angle**: Less than 90°
+- **Right angle**: Exactly 90°
+- **Obtuse angle**: Between 90° and 180°
+- **Straight angle**: Exactly 180°
+
+### Triangles
+
+A triangle is a three-sided polygon. Key properties:
+- Sum of interior angles: Always 180°
+- Types: Equilateral (all sides equal), Isosceles (two sides equal), Scalene (no sides equal)
+- Right triangles: Have one 90° angle
+
+### Pythagorean Theorem
+
+For right triangles: `a² + b² = c²`
+Where `c` is the hypotenuse (longest side) and `a` and `b` are the other two sides.
+
+**Example**: If a right triangle has sides of 3 and 4, the hypotenuse is:
+`c² = 3² + 4² = 9 + 16 = 25`
+`c = √25 = 5`
+
+## Area and Perimeter
+
+### Rectangle
+- Area: `A = length × width`
+- Perimeter: `P = 2(length + width)`
+
+### Triangle
+- Area: `A = ½ × base × height`
+- Perimeter: Sum of all three sides
+
+### Circle
+- Area: `A = πr²` (where r is the radius)
+- Circumference: `C = 2πr` or `C = πd` (where d is the diameter)
+
+## Real-World Applications
+
+Triangles and Angles is used extensively in:
+
+- **Architecture**: Designing buildings and structures
+- **Engineering**: Creating blueprints and technical drawings
+- **Art and Design**: Creating visual compositions
+- **Navigation**: Using angles and distances
+- **Sports**: Understanding field dimensions and trajectories
+- **Nature**: Observing geometric patterns in plants and animals
+
+## Problem-Solving Strategies
+
+1. **Draw a diagram**: Visual representation helps understand the problem
+2. **Identify known and unknown**: List what you know and what you need to find
+3. **Use formulas**: Apply appropriate geometric formulas
+4. **Check your work**: Verify that your answer makes sense
+
+## Worked Examples
+
+### Example 1: Finding Area
+
+A rectangle has a length of 8 cm and a width of 5 cm. Find its area.
+
+**Solution**: `A = length × width = 8 × 5 = 40 cm²`
+
+### Example 2: Pythagorean Theorem
+
+A right triangle has legs of 6 and 8. Find the hypotenuse.
+
+**Solution**: `c² = 6² + 8² = 36 + 64 = 100`, so `c = √100 = 10`
+
+## Summary
+
+Triangles and Angles provides essential tools for understanding and working with shapes, spaces, and measurements. Mastery of geometric concepts enables problem-solving in mathematics, science, engineering, and everyday life.
+
+## Key Takeaways
+
+- Geometry deals with shapes, sizes, and spatial relationships
+- Formulas help calculate area, perimeter, and other properties
+- The Pythagorean Theorem is essential for right triangles
+- Geometric thinking is valuable in many fields and everyday situations

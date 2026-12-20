@@ -1,0 +1,30 @@
+{
+  "chunks": [
+    {
+      "id": "pre-algebra-Lesson_29_A11_Anonymous_Graded_Survey_Short_Answer-chunk-0",
+      "text": "I'd love to get your feedback on how I can make this course a better learning experience. Please answer the following questions to let me know what worked for you and where you see room for improvement. Your answers are completely anonymous!",
+      "chunkIndex": 0,
+      "chunkTotal": 1,
+      "startChar": 0,
+      "endChar": 241
+    }
+  ],
+  "metadata": {
+    "id": "pre-algebra-Lesson_29_A11_Anonymous_Graded_Survey_Short_Answer",
+    "title": "A11 - Anonymous Graded Survey - Short Answer",
+    "source": "Mathematics/Pre-algebra/Lesson_29_A11_Anonymous_Graded_Survey_Short_Answer.md",
+    "sourceFormat": "html",
+    "courseSlug": "pre-algebra",
+    "courseName": "Pre-algebra",
+    "lessonId": "Lesson_29_A11_Anonymous_Graded_Survey_Short_Answer",
+    "contentType": "lesson",
+    "extractedAt": "2025-11-13T08:43:11.675Z"
+  },
+  "stats": {
+    "totalChars": 241,
+    "totalWords": 42,
+    "chunkCount": 1
+  },
+  "markdown": "I'd love to get your feedback on how I can make this course a better learning experience.\n\nPlease answer the following questions to let me know what worked for you and where you see room for improvement.\n\nYour answers are completely anonymous!",
+  "html": "<p>I'd love to get your feedback on how I can make this course a better learning experience.</p>\n<p>Please answer the following questions to let me know what worked for you and where you see room for improvement.</p>\n<p>Your answers are completely anonymous!</p>"
+}

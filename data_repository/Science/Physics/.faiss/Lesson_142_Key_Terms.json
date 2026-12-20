@@ -1,0 +1,31 @@
+{
+  "chunks": [
+    {
+      "id": "physics-Lesson_142_Key_Terms-chunk-0",
+      "text": "acceleration due to gravity acceleration of an object that is subject only to the force of gravity; near Earth’s surface this acceleration is 9.80 m/s 2 average acceleration change in velocity divided by the time interval over which it changed constant acceleration acceleration that does not change with respect to time instantaneous acceleration rate of change of velocity at a specific instant in time kinematic equations the five equations that describe constant acceleration motion in terms of time, displacement, velocity, and acceleration negative acceleration a component of acceleration in the negative direction of the component axis",
+      "chunkIndex": 0,
+      "chunkTotal": 1,
+      "startChar": 0,
+      "endChar": 643
+    }
+  ],
+  "metadata": {
+    "id": "physics-Lesson_142_Key_Terms",
+    "title": "Key Terms",
+    "source": "Science/Physics/Lesson_142_Key_Terms.md",
+    "sourceFormat": "html",
+    "courseSlug": "physics",
+    "courseName": "Physics",
+    "lessonId": "Lesson_142_Key_Terms",
+    "contentType": "lesson",
+    "sourceUrl": "https://cnx.org/contents/zOZP3vRI@10.1:RpXOpvhV@10.1/Key-Terms",
+    "extractedAt": "2025-11-13T08:41:59.130Z"
+  },
+  "stats": {
+    "totalChars": 643,
+    "totalWords": 96,
+    "chunkCount": 1
+  },
+  "markdown": "acceleration due to gravity\n\nacceleration of an object that is subject only to the force of gravity; near Earth’s surface this acceleration is 9.80 m/s2\n\naverage acceleration\n\nchange in velocity divided by the time interval over which it changed\n\nconstant acceleration\n\nacceleration that does not change with respect to time\n\ninstantaneous acceleration\n\nrate of change of velocity at a specific instant in time\n\nkinematic equations\n\nthe five equations that describe constant acceleration motion in terms of time, displacement, velocity, and acceleration\n\nnegative acceleration\n\na component of acceleration in the negative direction of the component axis",
+  "html": "<div data-dynamic-style=\"true\" id=\"main-content\" tabindex=\"-1\" class=\"MainContent__ContentStyles-sc-6yy1if-0 NnXKu\"><div class=\"os-eoc os-glossary-container\" data-type=\"composite-page\" data-uuid-key=\"glossary\" id=\"composite-page-21\" data-book-content=\"true\">\n  \n  <dl id=\"fs-idp6316192\">\n<dt>acceleration due to gravity</dt><dd id=\"fs-idp37588128\">acceleration of an object that is subject only to the force of gravity; near Earth’s surface this acceleration is 9.80 m/s<sup>2</sup></dd>\n</dl><dl id=\"fs-idm16637648\">\n<dt>average acceleration</dt><dd id=\"fs-idm23520624\">change in velocity divided by the time interval over which it changed</dd>\n</dl><dl id=\"fs-idm5429952\">\n<dt>constant acceleration</dt><dd id=\"fs-idp48805648\">acceleration that does not change with respect to time</dd>\n</dl><dl id=\"fs-idm516880\">\n<dt>instantaneous acceleration</dt> <dd id=\"fs-idm46472224\">rate of change of velocity at a specific instant in time</dd>\n</dl><dl id=\"fs-idp6209888\">\n<dt>kinematic equations</dt><dd id=\"fs-idp29475632\">the five equations that describe constant acceleration motion in terms of time, displacement, velocity, and acceleration</dd>\n</dl><dl id=\"fs-idp14365632\">\n<dt>negative acceleration</dt> <dd id=\"fs-idm23612832\">a component of acceleration in the negative direction of the component axis</dd>\n</dl>\n</div>\n\n</div>"
+}

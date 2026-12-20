@@ -1,0 +1,31 @@
+{
+  "chunks": [
+    {
+      "id": "physics-Lesson_129_Key_Equations-chunk-0",
+      "text": "21.1 Planck and Quantum Nature of Light quantum energy E = n h f E = n h f 21.2 Einstein and the Photoelectric Effect energy of a photon E = h f E = h f maximum kinetic energy of a photoelectron K E e = h f − B E K E e = h f − B E binding energy of an electron B E = h f O B E = h f O 21.3 The Dual Nature of Light momentum of a photon (deBroglie relation) p = h λ p = h λ",
+      "chunkIndex": 0,
+      "chunkTotal": 1,
+      "startChar": 0,
+      "endChar": 372
+    }
+  ],
+  "metadata": {
+    "id": "physics-Lesson_129_Key_Equations",
+    "title": "Key Equations",
+    "source": "Science/Physics/Lesson_129_Key_Equations.md",
+    "sourceFormat": "html",
+    "courseSlug": "physics",
+    "courseName": "Physics",
+    "lessonId": "Lesson_129_Key_Equations",
+    "contentType": "lesson",
+    "sourceUrl": "https://cnx.org/contents/zOZP3vRI@10.1:ur0cQS72@10.1/Key-Equations",
+    "extractedAt": "2025-11-13T08:41:59.109Z"
+  },
+  "stats": {
+    "totalChars": 372,
+    "totalWords": 98,
+    "chunkCount": 1
+  },
+  "markdown": "[\n\n## 21.1 Planck and Quantum Nature of Light\n\n](21-1-planck-and-quantum-nature-of-light)\n\nquantum energy\n\nE\\=nhf E\\=nhf\n\n[\n\n## 21.2 Einstein and the Photoelectric Effect\n\n](21-2-einstein-and-the-photoelectric-effect)\n\nenergy of a photon\n\nE\\=hf E\\=hf\n\nmaximum kinetic energy of a photoelectron\n\nK E e \\=hf−BE K E e \\=hf−BE\n\nbinding energy of an electron\n\nBE\\=h f O BE\\=h f O\n\n[\n\n## 21.3 The Dual Nature of Light\n\n](21-3-the-dual-nature-of-light)\n\nmomentum of a photon (deBroglie relation)\n\np\\= h λ p\\= h λ",
+  "html": "<div data-dynamic-style=\"true\" id=\"main-content\" tabindex=\"-1\" class=\"MainContent__ContentStyles-sc-6yy1if-0 NnXKu\"><div class=\"os-eoc os-key-equations-container\" data-type=\"composite-page\" data-uuid-key=\".key-equations\" id=\"composite-page-203\" data-book-content=\"true\">\n  \n  <section data-depth=\"1\" id=\"fs-id1167067099000\" class=\"key-equations\"><a href=\"21-1-planck-and-quantum-nature-of-light\" data-page-slug=\"21-1-planck-and-quantum-nature-of-light\" data-page-uuid=\"cee9f331-93d3-41c8-82a6-b655de75d1e8\" data-page-fragment=\"\">\n  <h2 data-type=\"document-title\" data-rex-keep=\"true\">\n  <span class=\"os-number\">21.1</span>\n<span class=\"os-divider\"> </span>\n\n  <span class=\"os-text\" data-type=\"\" itemprop=\"\">Planck and Quantum Nature of Light</span>\n</h2>\n\n</a>\n<div class=\"os-table os-unstyled-container\" id=\"fs-id1167063901200\"><table data-id=\"fs-id1167063901200\" class=\"unnumbered unstyled\" data-label=\"\"><colgroup><col data-align=\"left\"><col data-align=\"left\"></colgroup><tbody>\n<tr>\n<td>quantum energy</td>\n<td> <math display=\"inline\"><semantics><mrow> <mrow> <mi>E</mi><mo>=</mo><mi>n</mi><mi>h</mi><mi>f</mi> </mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow> <mi>E</mi><mo>=</mo><mi>n</mi><mi>h</mi><mi>f</mi> </mrow></annotation-xml></semantics></math> </td>\n</tr>\n</tbody></table></div>\n</section><section data-depth=\"1\" id=\"fs-id1167064875209\" class=\"key-equations\"><a href=\"21-2-einstein-and-the-photoelectric-effect\" data-page-slug=\"21-2-einstein-and-the-photoelectric-effect\" data-page-uuid=\"25711e6d-8cd3-447e-9cfb-644e0bf361ae\" data-page-fragment=\"\">\n  <h2 data-type=\"document-title\" data-rex-keep=\"true\">\n  <span class=\"os-number\">21.2</span>\n<span class=\"os-divider\"> </span>\n\n  <span class=\"os-text\" data-type=\"\" itemprop=\"\">Einstein and the Photoelectric Effect</span>\n</h2>\n\n</a>\n<div class=\"os-table os-unstyled-container\" id=\"fs-id1167066024440\"><table data-id=\"fs-id1167066024440\" class=\"unnumbered unstyled\" data-label=\"\"><tbody>\n<tr>\n<td>energy of a photon</td>\n<td> <math display=\"inline\"><semantics><mrow> <mrow> <mi>E</mi><mo>=</mo><mi>h</mi><mi>f</mi> </mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow> <mi>E</mi><mo>=</mo><mi>h</mi><mi>f</mi> </mrow></annotation-xml></semantics></math> </td>\n</tr>\n<tr>\n<td>maximum kinetic energy of a photoelectron</td>\n<td> <math display=\"inline\"><semantics><mrow> <mrow> <mi>K</mi><msub> <mi>E</mi> <mi>e</mi> </msub> <mo>=</mo><mi>h</mi><mi>f</mi><mo>−</mo><mi>B</mi><mi>E</mi> </mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow> <mi>K</mi><msub> <mi>E</mi> <mi>e</mi> </msub> <mo>=</mo><mi>h</mi><mi>f</mi><mo>−</mo><mi>B</mi><mi>E</mi> </mrow></annotation-xml></semantics></math> </td>\n</tr>\n<tr>\n<td>binding energy of an electron</td>\n<td> <math display=\"inline\"><semantics><mrow> <mrow> <mi>B</mi><mi>E</mi><mo>=</mo><mi>h</mi><msub> <mi>f</mi> <mi>O</mi> </msub> </mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow> <mi>B</mi><mi>E</mi><mo>=</mo><mi>h</mi><msub> <mi>f</mi> <mi>O</mi> </msub> </mrow></annotation-xml></semantics></math> </td>\n</tr>\n</tbody></table></div></section><section data-depth=\"1\" id=\"fs-id1167067053382\" class=\"key-equations\"><a href=\"21-3-the-dual-nature-of-light\" data-page-slug=\"21-3-the-dual-nature-of-light\" data-page-uuid=\"d5593b8e-c6c6-4224-b682-2b2d56b5b7be\" data-page-fragment=\"\">\n  <h2 data-type=\"document-title\" data-rex-keep=\"true\">\n  <span class=\"os-number\">21.3</span>\n<span class=\"os-divider\"> </span>\n\n  <span class=\"os-text\" data-type=\"\" itemprop=\"\">The Dual Nature of Light</span>\n</h2>\n\n</a>\n<div class=\"os-table os-unstyled-container\" id=\"fs-id1167067024178\"><table data-id=\"fs-id1167067024178\" class=\"unnumbered unstyled\" data-label=\"\"><colgroup><col data-align=\"left\"><col data-align=\"left\"></colgroup><tbody>\n<tr>\n<td>momentum of a photon (deBroglie relation)</td>\n<td> <math display=\"block\"><semantics><mrow> <mrow> <mstyle mathvariant=\"bold\" mathsize=\"normal\"><mi>p</mi></mstyle><mo>=</mo><mfrac> <mi>h</mi> <mi>λ</mi> </mfrac> </mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow> <mstyle mathvariant=\"bold\" mathsize=\"normal\"><mi>p</mi></mstyle><mo>=</mo><mfrac> <mi>h</mi> <mi>λ</mi> </mfrac> </mrow></annotation-xml></semantics></math> </td>\n</tr>\n</tbody></table></div>\n</section>\n</div>\n\n</div>"
+}

@@ -1,0 +1,391 @@
+# Quadratic Equations
+
+## Introduction
+
+A **quadratic equation** is a type of polynomial equation that plays a central role in algebra and is foundational for understanding advanced mathematics and many scientific applications. At its core, a quadratic equation is any equation that can be written in the form \( ax^2 + bx + c = 0 \), where \( a \), \( b \), and \( c \) are real numbers and \( a \neq 0 \)[1]. The presence of the \( x^2 \) term distinguishes quadratic equations from linear equations and gives rise to a rich set of mathematical properties and problem-solving techniques.
+
+Quadratic equations are important because they model a wide variety of real-life situations. They describe the paths of projectiles under gravity, the area of geometric shapes, optimization problems in economics, the physics of motion, and much more. Understanding how to solve quadratic equations allows students to analyze and predict outcomes in both mathematical and practical contexts[1][4].
+
+In this lesson, students will learn what quadratic equations are, why they are important, and the main methods used to solve them: factoring, completing the square, and the quadratic formula. Students will also discover how to interpret the solutions (roots), understand the graph of a quadratic (the parabola), and connect these concepts to real-world applications[1][4][5].
+
+By the end of this lesson, students will be able to:
+- Identify quadratic equations in standard, vertex, and factored forms.
+- Use multiple methods to solve quadratic equations.
+- Interpret the significance of solutions, including cases with no real solutions.
+- Apply quadratic equations to model and solve problems in mathematics and science.
+
+## Core Concepts
+
+### Definition and Standard Form
+
+- **Quadratic Equation:** An equation of the form \( ax^2 + bx + c = 0 \), where \( a \neq 0 \)[1].
+    - \( a, b, c \): real number coefficients
+    - \( x \): variable
+
+### Key Terminology
+
+- **Coefficient:** The numerical factor in terms like \( ax^2 \), \( bx \), or \( c \).
+- **Root/Solution/Zero:** The value(s) of \( x \) that satisfy the equation (\( ax^2 + bx + c = 0 \)).
+- **Discriminant:** The part under the square root in the quadratic formula, \( b^2 - 4ac \). Determines the nature of the roots[1].
+- **Parabola:** The graph of a quadratic function, which is a symmetric curve opening upwards (\( a > 0 \)) or downwards (\( a < 0 \))[1].
+- **Vertex:** The highest or lowest point of the parabola (minimum if \( a > 0 \), maximum if \( a < 0 \)).
+- **Axis of Symmetry:** The vertical line \( x = h \) passing through the vertex, dividing the parabola into two mirror images.
+
+### Forms of Quadratic Equations
+
+| Form                  | Equation                                  | Usefulness                          |
+|-----------------------|-------------------------------------------|-------------------------------------|
+| Standard Form         | \( ax^2 + bx + c = 0 \)                   | General use and applying formulas   |
+| Vertex Form           | \( a(x-h)^2 + k = 0 \)                    | Identifying vertex \((h, k)\)       |
+| Factored (Intercept) Form | \( a(x-p)(x-q) = 0 \)                  | Identifying roots quickly           |
+
+### The Discriminant (\( D \))
+
+- \( D = b^2 - 4ac \)
+  - If \( D > 0 \): Two distinct real roots
+  - If \( D = 0 \): One repeated real root (the vertex touches the x-axis)
+  - If \( D < 0 \): Two complex conjugate roots; no real solutions[1][4]
+
+## Detailed Explanations
+
+### 1. Factoring
+
+**Factoring** is the process of expressing the quadratic as a product of two binomials.
+
+**General Steps:**
+1. Write the equation in standard form: \( ax^2 + bx + c = 0 \).
+2. Factor the quadratic expression on the left.
+3. Set each factor equal to zero (Zero Product Property).
+4. Solve for \( x \).
+
+**Example:**
+\[
+x^2 + 5x + 6 = 0
+\]
+Factor:
+\[
+(x + 2)(x + 3) = 0
+\]
+Set each factor to zero:
+\[
+x + 2 = 0 \implies x = -2 \\
+x + 3 = 0 \implies x = -3
+\]
+**Solutions:** \( x = -2, -3 \)[1]
+
+**When to use:** Works best when \( a = 1 \) or the quadratic factors easily.
+
+### 2. Quadratic Formula
+
+The **Quadratic Formula** solves any quadratic equation:
+\[
+x = \frac{ -b \pm \sqrt{b^2 - 4ac} }{ 2a }
+\]
+**Steps:**
+1. Identify \( a, b, c \) from \( ax^2 + bx + c = 0 \).
+2. Compute the discriminant \( D = b^2 - 4ac \).
+3. Substitute values into the formula.
+4. Simplify, including evaluating the square root and performing the division.
+
+**Example:**
+\[
+x^2 - 2x - 3 = 0
+\]
+Here, \( a = 1 \), \( b = -2 \), \( c = -3 \).
+
+Compute discriminant:
+\[
+D = (-2)^2 - 4(1)(-3) = 4 + 12 = 16
+\]
+
+Plug into formula:
+\[
+x = \frac{-(-2) \pm \sqrt{16}}{2(1)} = \frac{2 \pm 4}{2}
+\]
+So,
+\[
+x_1 = \frac{2 + 4}{2} = \frac{6}{2} = 3 \\
+x_2 = \frac{2 - 4}{2} = \frac{-2}{2} = -1
+\]
+**Solutions:** \( x = 3, -1 \)[1][9]
+
+**When to use:** Always works, especially if factoring is difficult.
+
+### 3. Completing the Square
+
+**Completing the square** rewrites the quadratic into a perfect square trinomial.
+
+**Steps:**
+1. Move the constant term to the other side:
+   \[
+   x^2 + bx = -c
+   \]
+2. Take half of \( b \), square it, and add to both sides:
+   \[
+   x^2 + bx + \left( \frac{b}{2} \right)^2 = -c + \left( \frac{b}{2} \right)^2
+   \]
+3. Left side becomes a perfect square:
+   \[
+   (x + \frac{b}{2})^2 = -c + \left( \frac{b}{2} \right)^2
+   \]
+4. Take the square root of both sides, then solve for \( x \).
+
+**Example:**
+\[
+x^2 + 6x + 5 = 0
+\]
+Move constant:
+\[
+x^2 + 6x = -5
+\]
+Half of 6 is 3, squared is 9:
+\[
+x^2 + 6x + 9 = -5 + 9
+\]
+\[
+(x + 3)^2 = 4
+\]
+Take square root:
+\[
+x + 3 = \pm 2
+\]
+\[
+x = -3 \pm 2
+\]
+So,
+\[
+x_1 = -1, \quad x_2 = -5
+\]
+**Solutions:** \( x = -1, -5 \)[1]
+
+**When to use:** Useful for deriving the quadratic formula, graphing, or when \( a = 1 \).
+
+### 4. Graphical Interpretation
+
+- The graph of \( y = ax^2 + bx + c \) is a **parabola**.
+    - Opens upward if \( a > 0 \), downward if \( a < 0 \).
+    - The **vertex** is at \( x = -\frac{b}{2a} \).
+    - The **axis of symmetry**: vertical line through the vertex.
+    - The **y-intercept**: \( y = c \) (when \( x = 0 \)).
+    - The **x-intercepts**: The roots, where \( y = 0 \).
+
+## Examples and Applications
+
+### Example 1: Factoring
+
+Solve \( x^2 - 4x - 12 = 0 \) by factoring.
+
+**Step 1:** Identify factors of -12 that add to -4: -6 and 2.
+
+\[
+x^2 - 6x + 2x - 12 = 0
+\]
+Group:
+\[
+(x^2 - 6x) + (2x - 12) = 0
+\]
+\[
+x(x - 6) + 2(x - 6) = 0
+\]
+\[
+(x - 6)(x + 2) = 0
+\]
+So,
+\[
+x = 6, \quad x = -2
+\]
+
+### Example 2: Quadratic Formula
+
+Solve \( 2x^2 + 3x - 2 = 0 \).
+
+\( a = 2 \), \( b = 3 \), \( c = -2 \)
+
+\[
+D = 3^2 - 4(2)(-2) = 9 + 16 = 25
+\]
+\[
+x = \frac{-3 \pm 5}{4}
+\]
+\[
+x_1 = \frac{-3 + 5}{4} = \frac{2}{4} = 0.5 \\
+x_2 = \frac{-3 - 5}{4} = \frac{-8}{4} = -2
+\]
+
+### Example 3: Completing the Square
+
+Solve \( x^2 + 4x + 1 = 0 \).
+
+\[
+x^2 + 4x = -1
+\]
+Half of 4 is 2, square is 4:
+\[
+x^2 + 4x + 4 = -1 + 4 = 3
+\]
+\[
+(x + 2)^2 = 3
+\]
+\[
+x + 2 = \pm \sqrt{3}
+\]
+\[
+x = -2 \pm \sqrt{3}
+\]
+
+### Example 4: No Real Solutions
+
+Solve \( x^2 + 2x + 5 = 0 \).
+
+\( a = 1, b = 2, c = 5 \)
+
+\[
+D = 2^2 - 4(1)(5) = 4 - 20 = -16
+\]
+Since \( D < 0 \), no real solutions. The solutions are complex:
+\[
+x = \frac{-2 \pm \sqrt{-16}}{2}
+= \frac{-2 \pm 4i}{2}
+= -1 \pm 2i
+\]
+
+### Science Application: Projectile Motion
+
+A ball is thrown upward from the ground with an initial velocity of 20 m/s. The height \( h \) (in meters) after \( t \) seconds is given by:
+\[
+h = -4.9t^2 + 20t
+\]
+When does the ball hit the ground? Set \( h = 0 \):
+
+\[
+-4.9t^2 + 20t = 0
+\]
+\[
+t(-4.9t + 20) = 0
+\]
+So, \( t = 0 \) (launch) or \( -4.9t + 20 = 0 \)
+
+Solve for \( t \):
+\[
+-4.9t + 20 = 0 \implies 4.9t = 20 \implies t = \frac{20}{4.9} \approx 4.08 \text{ s}
+\]
+The ball hits the ground after about 4.08 seconds.
+
+### History Example: Area Problem
+
+Ancient mathematicians solved land area problems by setting up quadratic equations. For example, if a rectangular field has an area of 60 m² and the length is 4 meters longer than the width, what are the dimensions?
+
+Let width = \( x \), length = \( x + 4 \):
+
+\[
+x(x + 4) = 60 \implies x^2 + 4x - 60 = 0
+\]
+Factor:
+\[
+(x + 10)(x - 6) = 0
+\]
+So, \( x = 6 \) (Width = 6 m, Length = 10 m).
+
+## Real-World Applications
+
+Quadratic equations are used in numerous fields:
+
+- **Physics:** Trajectories of projectiles, free-fall problems, optics (parabolic mirrors).
+- **Engineering:** Designing bridges and arches (parabolic shapes).
+- **Economics:** Maximizing profit or minimizing cost (optimization problems).
+- **Biology:** Population models with breeding rates.
+- **Sports:** Predicting the path of a kicked soccer ball.
+- **Computer Graphics:** Parabolic curves for animation and design.
+
+## Summary
+
+- **Quadratic equations** are second-degree equations with a squared term (\( x^2 \)), written as \( ax^2 + bx + c = 0 \)[1].
+- They can be solved by **factoring**, **completing the square**, or the **quadratic formula**.
+- The **discriminant** \( D = b^2 - 4ac \) determines the number and type of solutions.
+- The **graph** of a quadratic is a **parabola**, with important features like **vertex**, **axis of symmetry**, and **intercepts**[1][4][6].
+- Quadratic equations model a wide variety of *real-world phenomena*, from physics to finance.
+
+## Practice/Reflection
+
+### Practice Problems
+
+1. **Solve by factoring:**
+   \[
+   x^2 - 9x + 20 = 0
+   \]
+
+2. **Use the quadratic formula:**
+   \[
+   3x^2 + 2x - 8 = 0
+   \]
+
+3. **Complete the square:**
+   \[
+   x^2 + 8x + 7 = 0
+   \]
+
+4. **Interpret the discriminant:**
+   For \( x^2 + 4x + 5 = 0 \):
+   - Find the discriminant.
+   - What does it tell you about the solutions?
+
+5. **Real-world application:**
+   A toy rocket is launched from the ground. Its height in meters after \( t \) seconds is given by \( h = -5t^2 + 30t \).
+   - When does the rocket reach the ground again?
+
+6. **Vertex form challenge:**
+   Write \( x^2 - 6x + 2 \) in vertex form and identify the vertex.
+
+### Answers
+
+1. **Factoring:**
+   \[
+   x^2 - 9x + 20 = (x - 5)(x - 4) = 0 \implies x = 5,\, 4
+   \]
+
+2. **Quadratic formula:**
+   \[
+   a = 3,\, b = 2,\, c = -8\\
+   D = 2^2 - 4 \cdot 3 \cdot (-8) = 4 + 96 = 100\\
+   x = \frac{-2 \pm 10}{6}\\
+   x_1 = \frac{8}{6} = \frac{4}{3},\quad x_2 = \frac{-12}{6} = -2
+   \]
+
+3. **Completing the square:**
+   \[
+   x^2 + 8x + 7 = 0\\
+   x^2 + 8x = -7\\
+   (x + 4)^2 = -7 + 16 = 9\\
+   (x + 4)^2 = 9\\
+   x + 4 = \pm 3\\
+   x = -4 \pm 3\\
+   x_1 = -1,\quad x_2 = -7
+   \]
+
+4. **Discriminant:**
+   \[
+   D = 4^2 - 4 \cdot 1 \cdot 5 = 16 - 20 = -4
+   \]
+   Since the discriminant is negative, there are **no real solutions**—the solutions are complex conjugates.
+
+5. **Rocket problem:**
+   \[
+   h = -5t^2 + 30t = 0\\
+   -5t^2 + 30t = 0\\
+   t(-5t + 30) = 0\\
+   t = 0,\quad -5t + 30 = 0 \implies t = 6
+   \]
+   The rocket is on the ground at \( t = 0 \) (launch) and \( t = 6 \) seconds.
+
+6. **Vertex form:**
+   \[
+   x^2 - 6x + 2\\
+   x^2 - 6x = -2\\
+   (x - 3)^2 = -2 + 9 = 7\\
+   (x - 3)^2 + (-7) = x^2 - 6x + 2\\
+   \text{Vertex: } (3, -7)
+   \]
+
+---
+
+By mastering quadratic equations, students gain a powerful tool for understanding the world mathematically and for success in more advanced STEM subjects.

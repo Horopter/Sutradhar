@@ -1,0 +1,39 @@
+{
+  "chunks": [
+    {
+      "id": "physics-Lesson_141_Section_Summary-chunk-0",
+      "text": "9.1 Work, Power, and the Work–Energy Theorem Doing work on a system or object changes its energy. The work–energy theorem states that an amount of work that changes the velocity of an object is equal to the change in kinetic energy of that object.The work–energy theorem states that an amount of work that changes the velocity of an object is equal to the change in kinetic energy of that object. Power is the rate at which work is done. 9.2 Mechanical Energy and Conservation of Energy Mechanical energy may be either kinetic (energy of motion) or potential (stored energy). Doing work on an object or system changes its energy. Total energy in a closed, isolated system is constant. 9.3 Simple Machines The six types of simple machines make work easier by changing the f d term so that force is reduced at the expense of increased distance. The ratio of output force to input force is a machine’s mechanical advantage. Combinations of two or more simple machines are called complex machines.",
+      "chunkIndex": 0,
+      "chunkTotal": 2,
+      "startChar": 0,
+      "endChar": 993
+    },
+    {
+      "id": "physics-Lesson_141_Section_Summary-chunk-1",
+      "text": "is reduced at the expense of increased distance. The ratio of output force to input force is a machine’s mechanical advantage. Combinations of two or more simple machines are called complex machines. The ratio of output work to input work is a machine’s efficiency.",
+      "chunkIndex": 1,
+      "chunkTotal": 2,
+      "startChar": 794,
+      "endChar": 1059
+    }
+  ],
+  "metadata": {
+    "id": "physics-Lesson_141_Section_Summary",
+    "title": "Section Summary",
+    "source": "Science/Physics/Lesson_141_Section_Summary.md",
+    "sourceFormat": "html",
+    "courseSlug": "physics",
+    "courseName": "Physics",
+    "lessonId": "Lesson_141_Section_Summary",
+    "contentType": "lesson",
+    "sourceUrl": "https://cnx.org/contents/zOZP3vRI@10.1:k1l9WmTY@10.1/Section-Summary",
+    "extractedAt": "2025-11-13T08:41:59.129Z"
+  },
+  "stats": {
+    "totalChars": 1059,
+    "totalWords": 183,
+    "chunkCount": 2
+  },
+  "markdown": "[\n\n## 9.1 Work, Power, and the Work–Energy Theorem\n\n](9-1-work-power-and-the-work-energy-theorem)\n\n-   Doing work on a system or object changes its energy.\n-   The work–energy theorem states that an amount of work that changes the velocity of an object is equal to the change in kinetic energy of that object.The work–energy theorem states that an amount of work that changes the velocity of an object is equal to the change in kinetic energy of that object.\n-   Power is the rate at which work is done.\n\n[\n\n## 9.2 Mechanical Energy and Conservation of Energy\n\n](9-2-mechanical-energy-and-conservation-of-energy)\n\n-   Mechanical energy may be either kinetic (energy of motion) or potential (stored energy).\n-   Doing work on an object or system changes its energy.\n-   Total energy in a closed, isolated system is constant.\n\n[\n\n## 9.3 Simple Machines\n\n](9-3-simple-machines)\n\n-   The six types of simple machines make work easier by changing the **f**_d_ term so that force is reduced at the expense of increased distance.\n-   The ratio of output force to input force is a machine’s mechanical advantage.\n-   Combinations of two or more simple machines are called complex machines.\n-   The ratio of output work to input work is a machine’s efficiency.",
+  "html": "<div data-dynamic-style=\"true\" id=\"main-content\" tabindex=\"-1\" class=\"MainContent__ContentStyles-sc-6yy1if-0 NnXKu\"><div class=\"os-eoc os-summary-container\" data-type=\"composite-page\" data-uuid-key=\".summary\" id=\"composite-page-82\" data-book-content=\"true\">\n  \n  <section data-depth=\"1\" id=\"fs-id1167065823798\" class=\"summary\"><a href=\"9-1-work-power-and-the-work-energy-theorem\" data-page-slug=\"9-1-work-power-and-the-work-energy-theorem\" data-page-uuid=\"700a89f6-f4bf-4755-ad50-77d9ab183597\" data-page-fragment=\"\">\n  <h2 data-type=\"document-title\" data-rex-keep=\"true\">\n  <span class=\"os-number\">9.1</span>\n<span class=\"os-divider\"> </span>\n\n  <span class=\"os-text\" data-type=\"\" itemprop=\"\">Work, Power, and the Work–Energy Theorem</span>\n</h2>\n\n</a>\n\n<ul id=\"fs-id1167065071942\">\n<li>Doing work on a system or object changes its energy.</li>\n<li>The work–energy theorem states that an amount of work that changes the velocity of an object is equal to the change in kinetic energy of that object.The work–energy theorem states that an amount of work that changes the velocity of an object is equal to the change in kinetic energy of that object.</li>\n<li>Power is the rate at which work is done.</li>\n</ul>\n</section><section data-depth=\"1\" id=\"fs-id1167065676464\" class=\"summary\"><a href=\"9-2-mechanical-energy-and-conservation-of-energy\" data-page-slug=\"9-2-mechanical-energy-and-conservation-of-energy\" data-page-uuid=\"b49b2df4-86b3-44a0-8da2-39b1be006cb7\" data-page-fragment=\"\">\n  <h2 data-type=\"document-title\" data-rex-keep=\"true\">\n  <span class=\"os-number\">9.2</span>\n<span class=\"os-divider\"> </span>\n\n  <span class=\"os-text\" data-type=\"\" itemprop=\"\">Mechanical Energy and Conservation of Energy</span>\n</h2>\n\n</a>\n\n    <ul id=\"fs-id1167065898436\">\n      <li>Mechanical energy may be either kinetic (energy of motion) or potential (stored energy).</li>\n      <li>Doing work on an object or system changes its energy.</li>\n      <li>Total energy in a closed, isolated system is constant.</li>\n    </ul>\n  </section><section data-depth=\"1\" id=\"fs-id1167066953844\" class=\"summary\"><a href=\"9-3-simple-machines\" data-page-slug=\"9-3-simple-machines\" data-page-uuid=\"6a0522fd-8320-42ec-b961-ab9857f3bb00\" data-page-fragment=\"\">\n  <h2 data-type=\"document-title\" data-rex-keep=\"true\">\n  <span class=\"os-number\">9.3</span>\n<span class=\"os-divider\"> </span>\n\n  <span class=\"os-text\" data-type=\"\" itemprop=\"\">Simple Machines</span>\n</h2>\n\n</a>\n\n      <ul id=\"fs-id1167063801721\">\n        <li>The six types of simple machines make work easier by changing the <strong>f</strong><em data-effect=\"italics\">d</em> term so that force is reduced at the expense of increased distance. </li>\n        <li>The ratio of output force to input force is a machine’s mechanical advantage.</li>\n        <li>Combinations of two or more simple machines are called complex machines.</li>\n        <li>The ratio of output work to input work is a machine’s efficiency.</li>\n\n      </ul>\n    </section>\n</div>\n\n</div>"
+}

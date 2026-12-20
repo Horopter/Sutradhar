@@ -1,0 +1,333 @@
+## Section Learning Objectives
+
+By the end of this section, you will be able to do the following:
+
+-   Define amplitude, frequency, period, wavelength, and velocity of a wave
+-   Relate wave frequency, period, wavelength, and velocity
+-   Solve problems involving wave properties
+
+## Teacher Support
+
+### Teacher Support
+
+The learning objectives in this section will help your students master the following standards:
+
+-   (7) Science concepts. The student knows the characteristics and behavior of waves. The student is expected to:
+    -   (B) investigate and analyze the characteristics of waves, including velocity, frequency, amplitude, and wavelength, and calculate using the relationship between wave speed, frequency, and wavelength;
+    -   (D) investigate the behaviors of waves, including reflection, refraction, diffraction, interference, resonance, and the Doppler effect.
+
+## Section Key Terms
+
+wavelength
+
+wave velocity
+
+## Teacher Support
+
+### Teacher Support
+
+\[BL\]\[OL\]\[AL\] Review amplitude, period, and frequency for simple harmonic motion.
+
+## Wave Variables
+
+In the chapter on motion in two dimensions, we defined the following variables to describe harmonic motion:
+
+-   Amplitude—maximum displacement from the equilibrium position of an object oscillating around such equilibrium position
+-   Frequency—number of events per unit of time
+-   Period—time it takes to complete one oscillation
+
+For waves, these variables have the same basic meaning. However, it is helpful to word the definitions in a more specific way that applies directly to waves:
+
+-   Amplitude—distance between the resting position and the maximum displacement of the wave
+-   Frequency—number of waves passing by a specific point per second
+-   Period—time it takes for one wave cycle to complete
+
+In addition to amplitude, frequency, and period, their wavelength and wave velocity also characterize waves. The wavelength λ λ is the distance between adjacent identical parts of a wave, parallel to the direction of propagation. The wave velocity v w v w is the speed at which the disturbance moves.
+
+## Tips For Success
+
+Wave velocity is sometimes also called the _propagation velocity_ or _propagation speed_ because the disturbance propagates from one location to another.
+
+Consider the periodic water wave in [Figure 13.7](13-2-wave-properties-speed-amplitude-frequency-and-period#Figure_13_02_Simple2). Its wavelength is the distance from crest to crest or from trough to trough. The wavelength can also be thought of as the distance a wave has traveled after one complete cycle—or one period. The time for one complete up-and-down motion is the simple water wave’s period _T_. In the figure, the wave itself moves to the right with a wave velocity _v_w. Its amplitude _X_ is the distance between the resting position and the maximum displacement—either the crest or the trough—of the wave. It is important to note that this movement of the wave is actually the _disturbance_ moving to the right, not the water itself; otherwise, the bird would move to the right. Instead, the seagull bobs up and down in place as waves pass underneath, traveling a total distance of 2_X_ in one cycle. However, as mentioned in the text feature on surfing, actual ocean waves are more complex than this simplified example.
+
+![A seagull bobs up and down on a sinusoidal-shaped periodic ocean wave with a given wave velocity of νw. The wavelength λ is shown as the distance from one crest to the next crest. The amplitude X is shown as the distance between the resting position and the crest. The total distance traveled by the seagull in one cycle or period is shown as 2X.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/cc312943957148589e115a83f8a833b8d8f1a64a)
+
+Figure 13.7 The wave has a wavelength _λ_, which is the distance between adjacent identical parts of the wave. The up-and-down disturbance of the surface propagates parallel to the surface at a speed vw.
+
+## Watch Physics
+
+### Amplitude, Period, Frequency, and Wavelength of Periodic Waves
+
+This video is a continuation of the video “Introduction to Waves” from the "Types of Waves" section. It discusses the properties of a periodic wave: amplitude, period, frequency, wavelength, and wave velocity.
+
+[Access multimedia content](http://openstax.org/books/physics/pages/13-2-wave-properties-speed-amplitude-frequency-and-period) <!-- no-selfclose -->
+
+## Tips For Success
+
+The crest of a wave is sometimes also called the _peak_.
+
+Watch Physics: Amplitude, Period, Frequency and Wavelength of Periodic Waves. This video introduces several concepts of sound; amplitude, period, frequency, and wavelength of periodic waves.
+
+[Access multimedia content](http://openstax.org/books/physics/pages/13-2-wave-properties-speed-amplitude-frequency-and-period)
+
+If you are on a boat in the trough of a wave on the ocean, and the wave amplitude is 1 m , what is the wave height from your position?
+
+1.  1 m
+    
+2.  2 m
+    
+3.  4 m
+    
+4.  8 m
+    
+
+## The Relationship between Wave Frequency, Period, Wavelength, and Velocity
+
+Since wave frequency is the number of waves per second, and the period is essentially the number of seconds per wave, the relationship between frequency and period is
+
+f\= 1 T f\= 1 T
+
+13.1
+
+or
+
+T\= 1 f , T\= 1 f ,
+
+13.2
+
+just as in the case of harmonic motion of an object. We can see from this relationship that a higher frequency means a shorter period. Recall that the unit for frequency is hertz (Hz), and that 1 Hz is one cycle—or one wave—per second.
+
+The speed of propagation _v_w is the distance the wave travels in a given time, which is one wavelength in a time of one period. In equation form, it is written as
+
+v w \= λ T v w \= λ T
+
+13.3
+
+or
+
+v w \=fλ . v w \=fλ .
+
+13.4
+
+From this relationship, we see that in a medium where _v_w is constant, the higher the frequency, the smaller the wavelength. See [Figure 13.8](#Figure_13_02_Speaker).
+
+![A smaller speaker emits a high-frequency sound wave with a small wavelength, while a larger speaker emits a lower-frequency sound wave with a larger wavelength.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ed583f5915c9539f0d501acc956208c451c37456)
+
+Figure 13.8 Because they travel at the same speed in a given medium, low-frequency sounds must have a greater wavelength than high-frequency sounds. Here, the lower-frequency sounds are emitted by the large speaker, called a woofer, while the higher-frequency sounds are emitted by the small speaker, called a tweeter.
+
+## Teacher Support
+
+### Teacher Support
+
+\[BL\] For sound, a higher frequency corresponds to a higher pitch while a lower frequency corresponds to a lower pitch. Amplitude corresponds to the loudness of the sound.
+
+\[BL\]\[OL\] Since sound at all frequencies has the same speed in air, a change in frequency means a change in wavelength.
+
+\[Figure Support\] The same speaker is capable of reproducing both high- and low-frequency sounds. However, high frequencies have shorter wavelengths and are hence best reproduced by a speaker with a small, hard, and tight cone (tweeter), whereas lower frequencies are best reproduced by a large and soft cone (woofer).
+
+These fundamental relationships hold true for all types of waves. As an example, for water waves, _v_w is the speed of a surface wave; for sound, _v_w is the speed of sound; and for visible light, _v_w is the speed of light. The amplitude _X_ is completely independent of the speed of propagation _v_w and depends only on the amount of energy in the wave.
+
+## Snap Lab
+
+### Waves in a Bowl
+
+In this lab, you will take measurements to determine how the amplitude and the period of waves are affected by the transfer of energy from a cork dropped into the water. The cork initially has some potential energy when it is held above the water—the greater the height, the higher the potential energy. When it is dropped, such potential energy is converted to kinetic energy as the cork falls. When the cork hits the water, that energy travels through the water in waves.
+
+-   Large bowl or basin
+-   Water
+-   Cork (or ping pong ball)
+-   Stopwatch
+-   Measuring tape
+
+Instructions
+
+Procedure
+
+1.  Fill a large bowl or basin with water and wait for the water to settle so there are no ripples.
+2.  Gently drop a cork into the middle of the bowl.
+3.  Estimate the wavelength and the period of oscillation of the water wave that propagates away from the cork. You can estimate the period by counting the number of ripples from the center to the edge of the bowl while your partner times it. This information, combined with the bowl measurement, will give you the wavelength when the correct formula is used.
+4.  Remove the cork from the bowl and wait for the water to settle again.
+5.  Gently drop the cork at a height that is different from the first drop.
+6.  Repeat Steps 3 to 5 to collect a second and third set of data, dropping the cork from different heights and recording the resulting wavelengths and periods.
+7.  Interpret your results.
+
+A cork is dropped into a pool of water creating waves. Does the wavelength depend upon the height above the water from which the cork is dropped?
+
+1.  No, only the amplitude is affected.
+    
+2.  Yes, the wavelength is affected.
+    
+
+## Teacher Support
+
+### Teacher Support
+
+Students can measure the bowl beforehand to help them make a better estimation of the wavelength.
+
+## Links To Physics
+
+### Geology: Physics of Seismic Waves
+
+![A town with collapsed buildings after an earthquake.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/5cb6c8f7455e98e34e59849e895c5646c4219dbe)
+
+Figure 13.9 The destructive effect of an earthquake is a palpable evidence of the energy carried in the earthquake waves. The Richter scale rating of earthquakes is related to both their amplitude and the energy they carry. (Petty Officer 2nd Class Candice Villarreal, U.S. Navy)
+
+Geologists rely heavily on physics to study earthquakes since earthquakes involve several types of wave disturbances, including disturbance of Earth’s surface and pressure disturbances under the surface. Surface earthquake waves are similar to surface waves on water. The waves under Earth’s surface have both longitudinal and transverse components. The longitudinal waves in an earthquake are called pressure waves (P-waves) and the transverse waves are called shear waves (S-waves). These two types of waves propagate at different speeds, and the speed at which they travel depends on the rigidity of the medium through which they are traveling. During earthquakes, the speed of P-waves in granite is significantly higher than the speed of S-waves. Both components of earthquakes travel more slowly in less rigid materials, such as sediments. P-waves have speeds of 4 to 7 km/s, and S-waves have speeds of 2 to 5 km/s, but both are faster in more rigid materials. The P-wave gets progressively farther ahead of the S-wave as they travel through Earth’s crust. For that reason, the time difference between the P- and S-waves is used to determine the distance to their source, the epicenter of the earthquake.
+
+We know from seismic waves produced by earthquakes that parts of the interior of Earth are liquid. Shear or transverse waves cannot travel through a liquid and are not transmitted through Earth’s core. In contrast, compression or longitudinal waves can pass through a liquid and they do go through the core.
+
+All waves carry energy, and the energy of earthquake waves is easy to observe based on the amount of damage left behind after the ground has stopped moving. Earthquakes can shake whole cities to the ground, performing the work of thousands of wrecking balls. The amount of energy in a wave is related to its amplitude. Large-amplitude earthquakes produce large ground displacements and greater damage. As earthquake waves spread out, their amplitude decreases, so there is less damage the farther they get from the source.
+
+## Grasp Check
+
+What is the relationship between the propagation speed, frequency, and wavelength of the S-waves in an earthquake?
+
+1.  The relationship between the propagation speed, frequency, and wavelength is v w \=fλ. v w \=fλ.
+2.  The relationship between the propagation speed, frequency, and wavelength is v w \= f λ . v w \= f λ .
+3.  The relationship between the propagation speed, frequency, and wavelength is v w \= λ f . v w \= λ f .
+4.  The relationship between the propagation speed, frequency, and wavelength is v w \= fλ . v w \= fλ .
+
+## Virtual Physics
+
+### Wave on a String
+
+[Access multimedia content](http://openstax.org/books/physics/pages/13-2-wave-properties-speed-amplitude-frequency-and-period) <!-- no-selfclose -->
+
+In this animation, watch how a string vibrates in slow motion by choosing the Slow Motion setting. Select the No End and Manual options, and wiggle the end of the string to make waves yourself. Then switch to the Oscillate setting to generate waves automatically. Adjust the frequency and the amplitude of the oscillations to see what happens. Then experiment with adjusting the damping and the tension.
+
+## Grasp Check
+
+Which of the settings—amplitude, frequency, damping, or tension—changes the amplitude of the wave as it propagates? What does it do to the amplitude?
+
+1.  Frequency; it decreases the amplitude of the wave as it propagates.
+2.  Frequency; it increases the amplitude of the wave as it propagates.
+3.  Damping; it decreases the amplitude of the wave as it propagates.
+4.  Damping; it increases the amplitude of the wave as it propagates.
+
+## Solving Wave Problems
+
+## Worked Example
+
+### Calculate the Velocity of Wave Propagation: Gull in the Ocean
+
+Calculate the wave velocity of the ocean wave in the previous figure if the distance between wave crests is 10.0 m and the time for a seagull to bob up and down is 5.00 s.
+
+## Strategy
+
+The values for the wavelength (λ\=10.0 m) (λ\=10.0 m) and the period ( T\=5.00s) ( T\=5.00s) are given and we are asked to find v w v w Therefore, we can use v w \= λ T v w \= λ T to find the wave velocity.
+
+Solution
+
+Enter the known values into v w \= λ T v w \= λ T
+
+v w \= 10.0 m 5.00 s \=2.00 m/s. v w \= 10.0 m 5.00 s \=2.00 m/s.
+
+13.5
+
+Discussion
+
+This slow speed seems reasonable for an ocean wave. Note that in the figure, the wave moves to the right at this speed, which is different from the varying speed at which the seagull bobs up and down.
+
+## Worked Example
+
+### Calculate the Period and the Wave Velocity of a Toy Spring
+
+The woman in [Figure 13.3](13-1-types-of-waves) creates two waves every second by shaking the toy spring up and down. (a)What is the period of each wave? (b) If each wave travels 0.9 meters after one complete wave cycle, what is the velocity of wave propagation?
+
+## Strategy FOR (A)
+
+To find the period, we solve for T\= 1 f T\= 1 f , given the value of the frequency ( f\=2 s −1 ). ( f\=2 s −1 ).
+
+Solution for (a)
+
+Enter the known value into T\= 1 f T\= 1 f
+
+T\= 1 2  s −1 \=0.5 s. T\= 1 2  s −1 \=0.5 s.
+
+13.6
+
+## Strategy FOR (B)
+
+Since one definition of wavelength is the distance a wave has traveled after one complete cycle—or one period—the values for the wavelength (λ\=0.9 m) (λ\=0.9 m) as well as the frequency are given. Therefore, we can use v w \=fλ v w \=fλ to find the wave velocity.
+
+Solution for (b)
+
+Enter the known values into v w \=fλ v w \=fλ
+
+v w \=fλ\=(2  s −1 )(0.9 m) = 1.8 m/s. v w \=fλ\=(2  s −1 )(0.9 m) = 1.8 m/s.
+
+Discussion
+
+We could have also used the equation v w \= λ T v w \= λ T to solve for the wave velocity since we already know the value of the period ( T\=0.5s) ( T\=0.5s) from our calculation in part (a), and we would come up with the same answer.
+
+## Practice Problems
+
+7.
+
+The frequency of a wave is 10 Hz. What is its period?
+
+1.  The period of the wave is 100 s.
+2.  The period of the wave is 10 s.
+3.  The period of the wave is 0.01 s.
+4.  The period of the wave is 0.1 s.
+
+8.
+
+What is the velocity of a wave whose wavelength is 2 m and whose frequency is 5 Hz?
+
+1.  20 m/s
+2.  2.5 m/s
+3.  0.4 m/s
+4.  10 m/s
+
+## Check Your Understanding
+
+## Teacher Support
+
+### Teacher Support
+
+Use these questions to assess students’ achievement of the section’s Learning Objectives. If students are struggling with a specific objective, these questions will help identify such objective and direct them to the relevant content.
+
+9.
+
+What is the amplitude of a wave?
+
+1.  A quarter of the total height of the wave
+2.  Half of the total height of the wave
+3.  Two times the total height of the wave
+4.  Four times the total height of the wave
+
+10 .
+
+What is meant by the wavelength of a wave?
+
+1.  The wavelength is the distance between adjacent identical parts of a wave, parallel to the direction of propagation.
+    
+2.  The wavelength is the distance between adjacent identical parts of a wave, perpendicular to the direction of propagation.
+    
+3.  The wavelength is the distance between a crest and the adjacent trough of a wave, parallel to the direction of propagation.
+    
+4.  The wavelength is the distance between a crest and the adjacent trough of a wave, perpendicular to the direction of propagation.
+    
+
+11 .
+
+How can you mathematically express wave frequency in terms of wave period?
+
+1.  f \= 1 T
+    
+2.  f \= ( 1 T ) 2
+    
+3.  f \= T
+    
+4.  f \= ( T ) 2
+    
+
+12.
+
+When is the wavelength directly proportional to the period of a wave?
+
+1.  When the velocity of the wave is halved
+2.  When the velocity of the wave is constant
+3.  When the velocity of the wave is doubled
+4.  When the velocity of the wave is tripled

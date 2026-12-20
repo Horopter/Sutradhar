@@ -1,0 +1,30 @@
+{
+  "chunks": [
+    {
+      "id": "pre-algebra-Lesson_25_SAMPLE_Updating_Your_Canvas_Profile-chunk-0",
+      "text": "SAMPLE - Updating Your Canvas Profile",
+      "chunkIndex": 0,
+      "chunkTotal": 1,
+      "startChar": 0,
+      "endChar": 37
+    }
+  ],
+  "metadata": {
+    "id": "pre-algebra-Lesson_25_SAMPLE_Updating_Your_Canvas_Profile",
+    "title": "SAMPLE - Updating Your Canvas Profile",
+    "source": "Mathematics/Pre-algebra/Lesson_25_SAMPLE_Updating_Your_Canvas_Profile.md",
+    "sourceFormat": "text",
+    "courseSlug": "pre-algebra",
+    "courseName": "Pre-algebra",
+    "lessonId": "Lesson_25_SAMPLE_Updating_Your_Canvas_Profile",
+    "contentType": "lesson",
+    "extractedAt": "2025-11-13T08:43:11.664Z"
+  },
+  "stats": {
+    "totalChars": 37,
+    "totalWords": 6,
+    "chunkCount": 1
+  },
+  "markdown": "SAMPLE - Updating Your Canvas Profile",
+  "html": "<h1>SAMPLE - Updating Your Canvas Profile</h1>"
+}

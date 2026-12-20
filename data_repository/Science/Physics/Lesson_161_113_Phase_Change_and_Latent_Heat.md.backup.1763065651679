@@ -1,0 +1,463 @@
+## Section Learning Objectives
+
+By the end of this section, you will be able to do the following:
+
+-   Explain changes in heat during changes of state, and describe latent heats of fusion and vaporization
+-   Solve problems involving thermal energy changes when heating and cooling substances with phase changes
+
+## Teacher Support
+
+### Teacher Support
+
+The learning objectives in this section will help your students master the following standards:
+
+-   (6) Science concepts. The student knows that changes occur within a physical system and applies the laws of conservation of energy and momentum. The student is expected to:
+    -   (E) describe how the macroscopic properties of a thermodynamic system such as temperature, specific heat, and pressure are related to the molecular level of matter, including kinetic or potential energy of atoms;
+    -   (F) contrast and give examples of different processes of thermal energy transfer, including conduction, convection, and radiation.
+
+## Section Key Terms
+
+condensation
+
+freezing
+
+latent heat
+
+sublimation
+
+latent heat of fusion
+
+latent heat of vaporization
+
+melting
+
+vaporization
+
+phase change
+
+phase diagram
+
+plasma
+
+## Teacher Support
+
+### Teacher Support
+
+Introduce this section by asking students to give examples of solids, liquids, and gases.
+
+## Phase Changes
+
+So far, we have learned that adding thermal energy by heat increases the temperature of a substance. But surprisingly, there are situations where adding energy does not change the temperature of a substance at all! Instead, the additional thermal energy acts to loosen bonds between molecules or atoms and causes a phase change. Because this energy enters or leaves a system during a phase change without causing a temperature change in the system, it is known as latent heat (latent means _hidden_).
+
+The three phases of matter that you frequently encounter are solid, liquid and gas (see [Figure 11.8](11-3-phase-change-and-latent-heat#Figure_11_03_Phases)). Solid has the least energetic state; atoms in solids are in close contact, with forces between them that allow the particles to vibrate but not change position with neighboring particles. (These forces can be thought of as springs that can be stretched or compressed, but not easily broken.)
+
+Liquid has a more energetic state, in which particles can slide smoothly past one another and change neighbors, although they are still held together by their mutual attraction.
+
+Gas has a more energetic state than liquid, in which particles are broken free of their bonds. Particles in gases are separated by distances that are large compared with the size of the particles.
+
+The most energetic state of all is plasma. Although you may not have heard much about plasma, it is actually the most common state of matter in the universe—stars are made up of plasma, as is lightning. The plasma state is reached by heating a gas to the point where particles are pulled apart, separating the electrons from the rest of the particle. This produces an ionized gas that is a combination of the negatively charged free electrons and positively charged ions, known as plasma.
+
+![A rock, representing a solid is shown in part (a), along with its tightly bound particles. In part (b), liquid water is shown with its molecules attracted to one another, but not tightly bound. In part (c) oxygen is shown with molecules far apart and bouncing off one another in random directions.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/fbc0e5916de785f9e821091e38e9db26eefbed0a)
+
+Figure 11.8 (a) Particles in a solid always have the same neighbors, held close by forces represented here by springs. These particles are essentially in contact with one another. A rock is an example of a solid. This rock retains its shape because of the forces holding its atoms or molecules together. (b) Particles in a liquid are also in close contact but can slide over one another. Forces between them strongly resist attempts to push them closer together and also hold them in close contact. Water is an example of a liquid. Water can flow, but it also remains in an open container because of the forces between its molecules. (c) Particles in a gas are separated by distances that are considerably larger than the size of the particles themselves, and they move about freely. A gas must be held in a closed container to prevent it from moving out into its surroundings. (d) The atmosphere is ionized in the extreme heat of a lightning strike.
+
+During a phase change, matter changes from one phase to another, either through the addition of energy by heat and the transition to a more energetic state, or from the removal of energy by heat and the transition to a less energetic state.
+
+Phase changes to a more energetic state include the following:
+
+-   Melting—Solid to liquid
+-   Vaporization—Liquid to gas (included boiling and evaporation)
+-   Sublimation—Solid to gas
+-   IonizationGas to plasma
+
+Phase changes to a less energetic state are as follows:
+
+-   Condensation—Gas to liquid
+-   Freezing—Liquid to solid
+-   Recombination—Plasma to gas
+-   DepositionGas to solid
+
+Energy is required to melt a solid because the bonds between the particles in the solid must be broken. Since the energy involved in a phase changes is used to break bonds, there is no increase in the kinetic energies of the particles, and therefore no rise in temperature. Similarly, energy is needed to vaporize a liquid to overcome the attractive forces between particles in the liquid. There is no temperature change until a phase change is completed. The temperature of a cup of soda and ice that is initially at 0 °C °C stays at 0 °C °C until all of the ice has melted. In the reverse of these processes—freezing and condensation—energy is released from the latent heat (see [Figure 11.9](11-3-phase-change-and-latent-heat#Figure_11_03_PhaseChng)).
+
+## Teacher Support
+
+### Teacher Support
+
+\[BL\]\[OL\] Ask students if the same amount of energy is absorbed or released in melting or freezing a particular quantity of a substance.
+
+\[AL\] Ask student how water is able to evaporate even when it is at room temperature and not at 100 °C °C .
+
+![Energy input (melting) converts solid to liquid. Energy output (freezing) converts liquid to solid. Energy input (boiling) converts liquid to gas. Energy output (condensation) converts gas to liquid. Energy input (sublimation) converts solid to gas.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/c00fa39164f58c32305b5805858b24413e444e80)
+
+Figure 11.9 (a) Energy is required to partially overcome the attractive forces between particles in a solid to form a liquid. That same energy must be removed for freezing to take place. (b) Particles are separated by large distances when changing from liquid to vapor, requiring significant energy to overcome molecular attraction. The same energy must be removed for condensation to take place. There is no temperature change until a phase change is completed. (c) Enough energy is added that the liquid state is skipped over completely as a substance undergoes sublimation.
+
+The heat, _Q_, required to change the phase of a sample of mass _m_ is
+
+Q\=m L f Q\=m L f (for melting/freezing),
+
+Q\=m L v Q\=m L v (for vaporization/condensation),
+
+where L f L f is the latent heat of fusion, and L v L v is the latent heat of vaporization. The latent heat of fusion is the amount of heat needed to cause a phase change between solid and liquid. The latent heat of vaporization is the amount of heat needed to cause a phase change between liquid and gas. L f L f and L v L v are coefficients that vary from substance to substance, depending on the strength of intermolecular forces, and both have standard units of J/kg. See [Table 11.3](11-3-phase-change-and-latent-heat#Table_11_03) for values of L f L f and L v L v of different substances.
+
+Substance
+
+Melting Point ( °C °C )
+
+_Lf_ (kJ/kg)
+
+Boiling Point ( °C °C )
+
+_Lv_ (kJ/kg)
+
+Helium
+
+‒269.7
+
+5.23
+
+‒268.9
+
+20.9
+
+Hydrogen
+
+‒259.3
+
+58.6
+
+‒252.9
+
+452
+
+Nitrogen
+
+‒210.0
+
+25.5
+
+‒195.8
+
+201
+
+Oxygen
+
+‒218.8
+
+13.8
+
+‒183.0
+
+213
+
+Ethanol
+
+‒114
+
+104
+
+78.3
+
+854
+
+Ammonia
+
+‒78
+
+332
+
+‒33.4
+
+1370
+
+Mercury
+
+‒38.9
+
+11.8
+
+357
+
+272
+
+Water
+
+0.00
+
+334
+
+100.0
+
+2256
+
+Sulfur
+
+119
+
+38.1
+
+444.6
+
+326
+
+Lead
+
+327
+
+24.5
+
+1750
+
+871
+
+Antimony
+
+631
+
+165
+
+1440
+
+561
+
+Aluminum
+
+660
+
+380
+
+2520
+
+11400
+
+Silver
+
+961
+
+88.3
+
+2193
+
+2336
+
+Gold
+
+1063
+
+64.5
+
+2660
+
+1578
+
+Copper
+
+1083
+
+134
+
+2595
+
+5069
+
+Uranium
+
+1133
+
+84
+
+3900
+
+1900
+
+Tungsten
+
+3410
+
+184
+
+5900
+
+4810
+
+Table 11.3 Latent Heats of Fusion and Vaporization, along with Melting and Boiling Points
+
+Let’s consider the example of adding heat to ice to examine its transitions through all three phases—solid to liquid to gas. A phase diagram indicating the temperature changes of water as energy is added is shown in [Figure 11.10](11-3-phase-change-and-latent-heat#Figure_11_03_WaterPhases). The ice starts out at −20 °C °C , and its temperature rises linearly, absorbing heat at a constant rate until it reaches 0 ° . ° . Once at this temperature, the ice gradually melts, absorbing 334 kJ/kg. The temperature remains constant at 0 °C °C during this phase change. Once all the ice has melted, the temperature of the liquid water rises, absorbing heat at a new constant rate. At 100 °C °C , the water begins to boil and the temperature again remains constant while the water absorbs 2256 kJ/kg during this phase change. When all the liquid has become steam, the temperature rises again at a constant rate.
+
+![A graph of change in heat per mass on the x-axis and change in temperature on the y-axis is shown. It is level during phase changes, indicating no change in temperature, and rises steeply after phase changes are completed.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/2d3584ff964037e940c4c20db3f43635a61d8fdc)
+
+Figure 11.10 A graph of temperature versus added energy. The system is constructed so that no vapor forms while ice warms to become liquid water, and so when vaporization occurs, the vapor remains in the system. The long stretches of constant temperature values at 0 °C °C and 100 °C °C reflect the large latent heats of melting and vaporization, respectively.
+
+We have seen that vaporization requires heat transfer to a substance from its surroundings. Condensation is the reverse process, where heat in transferred _away from_ a substance _to_ its surroundings. This release of latent heat increases the temperature of the surroundings. Energy must be removed from the condensing particles to make a vapor condense. This is why condensation occurs on cold surfaces: the heat transfers energy away from the warm vapor to the cold surface. The energy is exactly the same as that required to cause the phase change in the other direction, from liquid to vapor, and so it can be calculated from Q\=m L v Q\=m L v . Latent heat is also released into the environment when a liquid freezes, and can be calculated from Q\=m L f Q\=m L f .
+
+## Fun In Physics
+
+### Making Ice Cream
+
+![A woman holds a strawberry ice cream cone.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/11e1a19eb87d52dd5743604b41ae9fa413a48173)
+
+Figure 11.11 With the proper ingredients, some ice and a couple of plastic bags, you could make your own ice cream in five minutes. (ElinorD, Wikimedia Commons)
+
+Ice cream is certainly easy enough to buy at the supermarket, but for the hardcore ice cream enthusiast, that may not be satisfying enough. Going through the process of making your own ice cream lets you invent your own flavors and marvel at the physics firsthand ([Figure 11.11](11-3-phase-change-and-latent-heat#Figure_11_03_IceCream)).
+
+The first step to making homemade ice cream is to mix heavy cream, whole milk, sugar, and your flavor of choice; it could be as simple as cocoa powder or vanilla extract, or as fancy as pomegranates or pistachios.
+
+The next step is to pour the mixture into a container that is deep enough that you will be able to churn the mixture without it spilling over, and that is also freezer-safe. After placing it in the freezer, the ice cream has to be stirred vigorously every 45 minutes for four to five hours. This slows the freezing process and prevents the ice cream from turning into a solid block of ice. Most people prefer a soft creamy texture instead of one giant popsicle.
+
+As it freezes, the cream undergoes a phase change from liquid to solid. By now, we’re experienced enough to know that this means that the cream must experience a loss of heat. Where does that heat go? Due to the temperature difference between the freezer and the ice cream mixture, heat transfers thermal energy from the ice cream to the air in the freezer. Once the temperature in the freezer rises enough, the freezer is cooled by pumping excess heat outside into the kitchen.
+
+A faster way to make ice cream is to chill it by placing the mixture in a plastic bag, surrounded by another plastic bag half full of ice. (You can also add a teaspoon of salt to the outer bag to lower the temperature of the ice/salt mixture.) Shaking the bag for five minutes churns the ice cream while cooling it evenly. In this case, the heat transfers energy out of the ice cream mixture and into the ice during the phase change.
+
+This [video](http://www.openstax.org/l/28icecream) gives a demonstration of how to make home-made ice cream using ice and plastic bags.
+
+Why does the ice bag method work so much faster than the freezer method for making ice cream?
+
+1.  Ice has a smaller specific heat than the surrounding air in a freezer. Hence, it absorbs more energy from the ice-cream mixture.
+    
+2.  Ice has a smaller specific heat than the surrounding air in a freezer. Hence, it absorbs less energy from the ice-cream mixture.
+    
+3.  Ice has a greater specific heat than the surrounding air in a freezer. Hence, it absorbs more energy from the ice-cream mixture.
+    
+4.  Ice has a greater specific heat than the surrounding air in a freezer. Hence, it absorbs less energy from the ice-cream mixture.
+    
+
+## Solving Thermal Energy Problems with Phase Changes
+
+## Worked Example
+
+### Calculating Heat Required for a Phase Change
+
+Calculate a) how much energy is needed to melt 1.000 kg of ice at 0 °C °C (freezing point), and b) how much energy is required to vaporize 1.000 kg of water at 100 °C °C (boiling point).
+
+## Strategy FOR (A)
+
+Using the equation for the heat required for melting, and the value of the latent heat of fusion of water from the previous table, we can solve for part (a).
+
+Solution to (a)
+
+The energy to melt 1.000 kg of ice is
+
+Q\=m L f \=( 1.000 kg )( 334 kJ/kg )\=334 kJ. Q\=m L f \=( 1.000 kg )( 334 kJ/kg )\=334 kJ.
+
+11.18
+
+## Strategy FOR (B)
+
+To solve part (b), we use the equation for heat required for vaporization, along with the latent heat of vaporization of water from the previous table.
+
+Solution to (b)
+
+The energy to vaporize 1.000 kg of liquid water is
+
+Q\=m L v \=( 1.000 kg )( 2256 kJ/kg )\=2256 kJ. Q\=m L v \=( 1.000 kg )( 2256 kJ/kg )\=2256 kJ.
+
+11.19
+
+Discussion
+
+The amount of energy need to melt a kilogram of ice (334 kJ) is the same amount of energy needed to raise the temperature of 1.000 kg of liquid water from 0 °C °C to 79.8 °C °C . This example shows that the energy for a phase change is enormous compared to energy associated with temperature changes. It also demonstrates that the amount of energy needed for vaporization is even greater.
+
+## Worked Example
+
+### Calculating Final Temperature from Phase Change: Cooling Soda with Ice Cubes
+
+Ice cubes are used to chill a soda at 20 °C °C and with a mass of m soda \=0.25 kg m soda \=0.25 kg . The ice is at 0 °C °C and the total mass of the ice cubes is 0.018 kg. Assume that the soda is kept in a foam container so that heat loss can be ignored, and that the soda has the same specific heat as water. Find the final temperature when all of the ice has melted.
+
+## Strategy
+
+The ice cubes are at the melting temperature of 0 °C °C . Heat is transferred from the soda to the ice for melting. Melting of ice occurs in two steps: first, the phase change occurs and solid (ice) transforms into liquid water at the melting temperature; then, the temperature of this water rises. Melting yields water at 0 °C °C , so more heat is transferred from the soda to this water until they are the same temperature. Since the amount of heat leaving the soda is the same as the amount of heat transferred to the ice.
+
+Q ice \=− Q soda Q ice \=− Q soda
+
+11.20
+
+The heat transferred to the ice goes partly toward the phase change (melting), and partly toward raising the temperature after melting. Recall from the last section that the relationship between heat and temperature change is Q\=mcΔT Q\=mcΔT . For the ice, the temperature change is T f −0°C T f −0°C . The total heat transferred to the ice is therefore
+
+Q ice \= m ice L f + m ice c w ( T f −0°C). Q ice \= m ice L f + m ice c w ( T f −0°C).
+
+11.21
+
+Since the soda doesn’t change phase, but only temperature, the heat given off by the soda is
+
+Q soda \= m soda c w ( T f −20°C). Q soda \= m soda c w ( T f −20°C).
+
+11.22
+
+Since Q ice \=− Q soda Q ice \=− Q soda ,
+
+m ice L f + m ice c w ( T f −0°C)\=− m soda c w ( T f −20°C). m ice L f + m ice c w ( T f −0°C)\=− m soda c w ( T f −20°C).
+
+11.23
+
+Bringing all terms involving T f T f to the left-hand-side of the equation, and all other terms to the right-hand-side, we can solve for T f T f .
+
+T f \= m soda c w (20°C)− m ice L f ( m soda + m ice ) c w T f \= m soda c w (20°C)− m ice L f ( m soda + m ice ) c w
+
+11.24
+
+Substituting the known quantities
+
+T f \= ( 0.25 kg )( 4186 J/kg⋅°C )( 20°C )−( 0.018 kg )( 334,000 J/kg ) ( 0.25 kg + 0.018 kg )( 4186 K/kg⋅°C ) \=13°C T f \= ( 0.25 kg )( 4186 J/kg⋅°C )( 20°C )−( 0.018 kg )( 334,000 J/kg ) ( 0.25 kg + 0.018 kg )( 4186 K/kg⋅°C ) \=13°C
+
+11.25
+
+Discussion
+
+This example shows the enormous energies involved during a phase change. The mass of the ice is about 7 percent the mass of the soda, yet it causes a noticeable change in the soda’s temperature.
+
+## Tips For Success
+
+If the ice were not already at the freezing point, we would also have to factor in how much energy would go into raising its temperature up to 0 °C °C , before the phase change occurs. This would be a realistic scenario, because the temperature of ice is often below 0 °C °C .
+
+## Practice Problems
+
+11.
+
+How much energy is needed to melt 2.00 kg of ice at 0 °C ?
+
+1.  334 kJ
+2.  336 kJ
+3.  167 kJ
+4.  668 kJ
+
+12 .
+
+If 2500 kJ of energy is just enough to melt 3.0 kg of a substance, what is the substance’s latent heat of fusion?
+
+1.  7500 kJ ⋅ kg
+    
+2.  7500 kJ/kg
+    
+3.  830 kJ ⋅ kg
+    
+4.  830 kJ/kg
+    
+
+## Check Your Understanding
+
+## Teacher Support
+
+### Teacher Support
+
+Use these questions to assess student achievement of the section’s learning objectives. If students are struggling with a specific objective, these questions will help identify which and direct students to the relevant content.
+
+13 .
+
+What is latent heat?
+
+1.  It is the heat that must transfer energy to or from a system in order to cause a mass change with a slight change in the temperature of the system.
+    
+2.  It is the heat that must transfer energy to or from a system in order to cause a mass change without a temperature change in the system.
+    
+3.  It is the heat that must transfer energy to or from a system in order to cause a phase change with a slight change in the temperature of the system.
+    
+4.  It is the heat that must transfer energy to or from a system in order to cause a phase change without a temperature change in the system.
+    
+
+14.
+
+In which phases of matter are molecules capable of changing their positions?
+
+1.  gas, liquid, solid
+2.  liquid, plasma, solid
+3.  liquid, gas, plasma
+4.  plasma, gas, solid

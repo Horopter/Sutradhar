@@ -1,0 +1,668 @@
+## Learning Objectives
+
+By the end of this section, you will be able to:
+
+-   Use the simple interest formula
+-   Solve simple interest applications
+
+## Be Prepared 6.9
+
+Before you get started, take this readiness quiz.
+
+Solve 0.6y\=45.0.6y\=45.  
+If you missed this problem, review [Example 5.43](5-4-solve-equations-with-decimals).
+
+## Be Prepared 6.10
+
+Solve n1.45\=4.6.n1.45\=4.6.  
+If you missed this problem, review [Example 5.44](5-4-solve-equations-with-decimals).
+
+## Use the Simple Interest Formula
+
+Do you know that banks pay you to let them keep your money? The money you put in the bank is called the **principal**, P,P, and the bank pays you **interest**, I.I. The interest is computed as a certain percent of the principal; called the **rate of interest**, r.r. The rate of interest is usually expressed as a percent per year, and is calculated by using the decimal equivalent of the percent. The variable for time, t,t, represents the number of years the money is left in the account.
+
+## Simple Interest
+
+If an amount of money, P,P, the principal, is invested for a period of tt years at an annual interest rate r,r, the amount of interest, I,I, earned is
+
+I\=PrtI\=Prt
+
+where
+
+I\=interestP\=principalr\=ratet\=timeI\=interestP\=principalr\=ratet\=time
+
+Interest earned according to this formula is called simple interest.
+
+The formula we use to calculate simple interest is I\=Prt.I\=Prt. To use the simple interest formula we substitute in the values for variables that are given, and then solve for the unknown variable. It may be helpful to organize the information by listing all four variables and filling in the given information.
+
+## Example 6.33
+
+Find the simple interest earned after 33 years on $500$500 at an interest rate of 6%.6%.
+
+### Solution
+
+Organize the given information in a list.
+
+I \= ? P \= $500 r \= 6% t \= 3 years I \= ? P \= $500 r \= 6% t \= 3 years
+
+We will use the simple interest formula to find the interest.
+
+Write the formula.
+
+I\=PrtI\=Prt
+
+Substitute the given information. Remember to write the percent in decimal form.
+
+I\=(500)(0.06)(3)I\=(500)(0.06)(3)
+
+Simplify.
+
+I\=90I\=90
+
+Check your answer. Is $90 a reasonable interest earned on $500 in 3 years?
+
+In 3 years the money earned 18%. If we rounded to 20%, the interest would have been 500(0.20) or $100. Yes, $90 is reasonable.
+
+Write a complete sentence that answers the question.
+
+The simple interest is $90.
+
+## Try It 6.65
+
+Find the simple interest earned after 44 years on $800$800 at an interest rate of 5%.5%.
+
+## Try It 6.66
+
+Find the simple interest earned after 22 years on $700$700 at an interest rate of 4%.4%.
+
+In the next example, we will use the simple interest formula to find the principal.
+
+## Example 6.34
+
+Find the principal invested if $178$178 interest was earned in 22 years at an interest rate of 4%.4%.
+
+### Solution
+
+Organize the given information in a list.
+
+I \= $178 P \= ? r \= 4% t \= 2 years I \= $178 P \= ? r \= 4% t \= 2 years
+
+We will use the simple interest formula to find the principal.
+
+Write the formula.
+
+I\=PrtI\=Prt
+
+Substitute the given information.
+
+178\=P(0.04)(2)178\=P(0.04)(2)
+
+Divide.
+
+1780.08\=0.08P0.081780.08\=0.08P0.08
+
+Simplify.
+
+2,225\=P2,225\=P
+
+Check your answer. Is it reasonable that $2,225 would earn $178 in 2 years?
+
+I\=PrtI\=Prt
+
+178\=?2,225(0.04)(2)178\=?2,225(0.04)(2)
+
+178\=178✓178\=178✓
+
+Write a complete sentence that answers the question.
+
+The principal is $2,225.
+
+## Try It 6.67
+
+Find the principal invested if $495$495 interest was earned in 33 years at an interest rate of 6%.6%.
+
+## Try It 6.68
+
+Find the principal invested if $1,246$1,246 interest was earned in 55 years at an interest rate of 7%.7%.
+
+Now we will solve for the rate of interest.
+
+## Example 6.35
+
+Find the rate if a principal of $8,200$8,200 earned $3,772$3,772 interest in 44 years.
+
+### Solution
+
+Organize the given information.
+
+I \= $3,772 P \= $8,200 r \= ? t \= 4 years I \= $3,772 P \= $8,200 r \= ? t \= 4 years
+
+We will use the simple interest formula to find the rate.
+
+Write the formula.
+
+I\=PrtI\=Prt
+
+Substitute the given information.
+
+3,772\=8,200r(4)3,772\=8,200r(4)
+
+Multiply.
+
+3,772\=32,800r3,772\=32,800r
+
+Divide.
+
+3,77232,800\=32,800r32,8003,77232,800\=32,800r32,800
+
+Simplify.
+
+0.115\=r0.115\=r
+
+Write as a percent.
+
+11.5%\=r11.5%\=r
+
+Check your answer. Is 11.5% a reasonable rate if $3,772 was earned in 4 years?
+
+I\=PrtI\=Prt
+
+3,772\=?8,200(0.115)(4)3,772\=?8,200(0.115)(4)
+
+3,772\=3,772✓3,772\=3,772✓
+
+Write a complete sentence that answers the question.
+
+The rate was 11.5%.
+
+## Try It 6.69
+
+Find the rate if a principal of $5,000$5,000 earned $1,350$1,350 interest in 66 years.
+
+## Try It 6.70
+
+Find the rate if a principal of $9,000$9,000 earned $1,755$1,755 interest in 33 years.
+
+## Solve Simple Interest Applications
+
+Applications with simple interest usually involve either investing money or borrowing money. To solve these applications, we continue to use the same strategy for applications that we have used earlier in this chapter. The only difference is that in place of translating to get an equation, we can use the simple interest formula.
+
+We will start by solving a simple interest application to find the interest.
+
+## Example 6.36
+
+Nathaly deposited $12,500$12,500 in her bank account where it will earn 4%4% interest. How much interest will Nathaly earn in 55 years?
+
+### Solution
+
+We are asked to find the Interest, I.I.
+
+Organize the given information in a list.
+
+I \= ? P \= $12,500 r \= 4% t \= 5 years I \= ? P \= $12,500 r \= 4% t \= 5 years
+
+Write the formula.
+
+I\=PrtI\=Prt
+
+Substitute the given information.
+
+I\=(12,500)(0.04)(5)I\=(12,500)(0.04)(5)
+
+Simplify.
+
+I\=2,500I\=2,500
+
+Check your answer. Is $2,500 a reasonable interest on $12,500 over 5 years?
+
+At 4% interest per year, in 5 years the interest would be 20% of the principal. Is 20% of $12,500 equal to $2,500? Yes.
+
+Write a complete sentence that answers the question.
+
+The interest is $2,500.
+
+## Try It 6.71
+
+Areli invested a principal of $950$950 in her bank account with interest rate 3%.3%. How much interest did she earn in 55 years?
+
+## Try It 6.72
+
+Susana invested a principal of $36,000$36,000 in her bank account with interest rate 6.5%.6.5%. How much interest did she earn in 33 years?
+
+There may be times when you know the amount of interest earned on a given principal over a certain length of time, but you don't know the rate. For instance, this might happen when family members lend or borrow money among themselves instead of dealing with a bank. In the next example, we'll show how to solve for the rate.
+
+## Example 6.37
+
+Loren lent his brother $3,000$3,000 to help him buy a car. In 4 years4 years his brother paid him back the $3,000$3,000 plus $660$660 in interest. What was the rate of interest?
+
+### Solution
+
+We are asked to find the rate of interest, r.r.
+
+Organize the given information.
+
+I \= 660 P \= $3,000 r \= ? t \= 4 years I \= 660 P \= $3,000 r \= ? t \= 4 years
+
+Write the formula.
+
+I\=PrtI\=Prt
+
+Substitute the given information.
+
+660\=(3,000)r(4)660\=(3,000)r(4)
+
+Multiply.
+
+660\=(12,000)r660\=(12,000)r
+
+Divide.
+
+66012,000\=(12,000)r12,00066012,000\=(12,000)r12,000
+
+Simplify.
+
+0.055\=r0.055\=r
+
+Change to percent form.
+
+5.5%\=r5.5%\=r
+
+Check your answer. Is 5.5% a reasonable interest rate to pay your brother?
+
+I\=PrtI\=Prt
+
+660\=?(3,000)(0.055)(4)660\=?(3,000)(0.055)(4)
+
+660\=660✓660\=660✓
+
+Write a complete sentence that answers the question.
+
+The rate of interest was 5.5%.
+
+## Try It 6.73
+
+Jim lent his sister $5,000$5,000 to help her buy a house. In 33 years, she paid him the $5,000,$5,000, plus $900$900 interest. What was the rate of interest?
+
+## Try It 6.74
+
+Hang borrowed $7,500$7,500 from her parents to pay her tuition. In 55 years, she paid them $1,500$1,500 interest in addition to the $7,500$7,500 she borrowed. What was the rate of interest?
+
+There may be times when you take a loan for a large purchase and the amount of the principal is not clear. This might happen, for instance, in making a car purchase when the dealer adds the cost of a warranty to the price of the car. In the next example, we will solve a simple interest application for the principal.
+
+## Example 6.38
+
+Eduardo noticed that his new car loan papers stated that with an interest rate of 7.5%,7.5%, he would pay $6,596.25$6,596.25 in interest over 55 years. How much did he borrow to pay for his car?
+
+### Solution
+
+We are asked to find the principal, P.P.
+
+Organize the given information.
+
+I \= 6,596.25 P \= ? r \= 7.5% t \= 5 years I \= 6,596.25 P \= ? r \= 7.5% t \= 5 years
+
+Write the formula.
+
+I\=PrtI\=Prt
+
+Substitute the given information.
+
+6,596.25\=P(0.075)(5)6,596.25\=P(0.075)(5)
+
+Multiply.
+
+6,596.25\=0.375P6,596.25\=0.375P
+
+Divide.
+
+6,596.250.375\=0.375P0.3756,596.250.375\=0.375P0.375
+
+Simplify.
+
+17,590\=P17,590\=P
+
+Check your answer. Is $17,590 a reasonable amount to borrow to buy a car?
+
+I\=PrtI\=Prt
+
+6,596.25\=?(17,590)(0.075)(5)6,596.25\=?(17,590)(0.075)(5)
+
+6,596.25\=6,596.25✓6,596.25\=6,596.25✓
+
+Write a complete sentence that answers the question.
+
+The amount borrowed was $17,590.
+
+## Try It 6.75
+
+Sean's new car loan statement said he would pay $4,866.25$4,866.25 in interest from an interest rate of 8.5%8.5% over 55 years. How much did he borrow to buy his new car?
+
+## Try It 6.76
+
+In 55 years, Gloria's bank account earned $2,400$2,400 interest at 5%.5%. How much had she deposited in the account?
+
+In the simple interest formula, the rate of interest is given as an annual rate, the rate for one year. So the units of time must be in years. If the time is given in months, we convert it to years.
+
+## Example 6.39
+
+Caroline got $900$900 as graduation gifts and invested it in a 10-month10-month certificate of deposit that earned 2.1%2.1% interest. How much interest did this investment earn?
+
+### Solution
+
+We are asked to find the interest, I.I.
+
+Organize the given information.
+
+I \= ? P \= $900 r \= 2.1% t \= 10 months I \= ? P \= $900 r \= 2.1% t \= 10 months
+
+Write the formula.
+
+I\=PrtI\=Prt
+
+Substitute the given information, converting 10 months to 10121012 of a year.
+
+I\=$900(0.021)(1012)I\=$900(0.021)(1012)
+
+Multiply.
+
+I\=15.75I\=15.75
+
+Check your answer. Is $15.75 a reasonable amount of interest?
+
+If Caroline had invested the $900 for a full year at 2% interest, the amount of interest would have been $18. Yes, $15.75 is reasonable.
+
+Write a complete sentence that answers the question.
+
+The interest earned was $15.75.
+
+## Try It 6.77
+
+Adriana invested $4,500$4,500 for 88 months in an account that paid 1.9%1.9% interest. How much interest did she earn?
+
+## Try It 6.78
+
+Milton invested $2,460$2,460 for 2020 months in an account that paid 3.5%3.5% interest How much interest did he earn?
+
+## Section 6.4 Exercises
+
+### Practice Makes Perfect
+
+**Use the Simple Interest Formula**
+
+In the following exercises, use the simple interest formula to fill in the missing information.
+
+[201](chapter-6).
+
+Interest
+
+Principal
+
+Rate
+
+Time (years)
+
+$1200$1200
+
+3%3%
+
+55
+
+Table 6.5
+
+202.
+
+Interest
+
+Principal
+
+Rate
+
+Time (years)
+
+$1500$1500
+
+2%2%
+
+44
+
+Table 6.6
+
+[203](chapter-6).
+
+Interest
+
+Principal
+
+Rate
+
+Time (years)
+
+$4410$4410
+
+4.5%4.5%
+
+77
+
+Table 6.7
+
+204.
+
+Interest
+
+Principal
+
+Rate
+
+Time (years)
+
+$2112$2112
+
+3.2%3.2%
+
+66
+
+Table 6.8
+
+[205](chapter-6).
+
+Interest
+
+Principal
+
+Rate
+
+Time (years)
+
+$577.08$577.08
+
+$4580$4580
+
+22
+
+Table 6.9
+
+206.
+
+Interest
+
+Principal
+
+Rate
+
+Time (years)
+
+$528.12$528.12
+
+$3260$3260
+
+33
+
+Table 6.10
+
+In the following exercises, solve the problem using the simple interest formula.
+
+[207](chapter-6).
+
+Find the simple interest earned after 55 years on $600$600 at an interest rate of 3%.3%.
+
+208.
+
+Find the simple interest earned after 44 years on $900$900 at an interest rate of 6%.6%.
+
+[209](chapter-6).
+
+Find the simple interest earned after 22 years on $8,950$8,950 at an interest rate of 3.24%.3.24%.
+
+210.
+
+Find the simple interest earned after 33 years on $6,510$6,510 at an interest rate of 2.85%.2.85%.
+
+[211](chapter-6).
+
+Find the simple interest earned after 88 years on $15,500$15,500 at an interest rate of 11.425%.11.425%.
+
+212.
+
+Find the simple interest earned after 66 years on $23,900$23,900 at an interest rate of 12.175%.12.175%.
+
+[213](chapter-6).
+
+Find the principal invested if $656$656 interest was earned in 55 years at an interest rate of 4%.4%.
+
+214.
+
+Find the principal invested if $177$177 interest was earned in 22 years at an interest rate of 3%.3%.
+
+[215](chapter-6).
+
+Find the principal invested if $70.95$70.95 interest was earned in 33 years at an interest rate of 2.75%.2.75%.
+
+216.
+
+Find the principal invested if $636.84$636.84 interest was earned in 66 years at an interest rate of 4.35%.4.35%.
+
+[217](chapter-6).
+
+Find the principal invested if $15,222.57$15,222.57 interest was earned in 66 years at an interest rate of 10.28%.10.28%.
+
+218.
+
+Find the principal invested if $10,953.70$10,953.70 interest was earned in 55 years at an interest rate of 11.04%.11.04%.
+
+[219](chapter-6).
+
+Find the rate if a principal of $5,400$5,400 earned $432$432 interest in 22 years.
+
+220.
+
+Find the rate if a principal of $2,600$2,600 earned $468$468 interest in 66 years.
+
+[221](chapter-6).
+
+Find the rate if a principal of $11,000$11,000 earned $1,815$1,815 interest in 33 years.
+
+222.
+
+Find the rate if a principal of $8,500$8,500 earned $3,230$3,230 interest in 44 years.
+
+**Solve Simple Interest Applications**
+
+In the following exercises, solve the problem using the simple interest formula.
+
+[223](chapter-6).
+
+Casey deposited $1,450$1,450 in a bank account with interest rate 4%.4%. How much interest was earned in 22 years?
+
+224.
+
+Terrence deposited $5,720$5,720 in a bank account with interest rate 6%.6%. How much interest was earned in 44 years?
+
+[225](chapter-6).
+
+Robin deposited $31,000$31,000 in a bank account with interest rate 5.2%.5.2%. How much interest was earned in 33 years?
+
+226.
+
+Carleen deposited $16,400$16,400 in a bank account with interest rate 3.9%.3.9%. How much interest was earned in 88 years?
+
+[227](chapter-6).
+
+Hilaria borrowed $8,000$8,000 from her grandfather to pay for college. Five years later, she paid him back the $8,000,$8,000, plus $1,200$1,200 interest. What was the rate of interest?
+
+228.
+
+Kenneth lent his niece $1,200$1,200 to buy a computer. Two years later, she paid him back the $1,200,$1,200, plus $96$96 interest. What was the rate of interest?
+
+[229](chapter-6).
+
+Lebron lent his daughter $20,000$20,000 to help her buy a condominium. When she sold the condominium four years later, she paid him the $20,000,$20,000, plus $3,000$3,000 interest. What was the rate of interest?
+
+230.
+
+Pablo borrowed $50,000$50,000 to start a business. Three years later, he repaid the $50,000,$50,000, plus $9,375$9,375 interest. What was the rate of interest?
+
+[231](chapter-6).
+
+In 1010 years, a bank account that paid 5.25%5.25% earned $18,375$18,375 interest. What was the principal of the account?
+
+232.
+
+In 2525 years, a bond that paid 4.75%4.75% earned $2,375$2,375 interest. What was the principal of the bond?
+
+[233](chapter-6).
+
+Joshua's computer loan statement said he would pay $1,244.34$1,244.34 in interest for a 33 year loan at 12.4%.12.4%. How much did Joshua borrow to buy the computer?
+
+234.
+
+Margaret's car loan statement said she would pay $7,683.20$7,683.20 in interest for a 55 year loan at 9.8%.9.8%. How much did Margaret borrow to buy the car?
+
+[235](chapter-6).
+
+Caitlin invested $8,200$8,200 in an 18-month18-month certificate of deposit paying 2.7%2.7% interest. How much interest did she earn form this investment?
+
+236.
+
+Diego invested $6,100$6,100 in a 9-month9-month certificate of deposit paying 1.8%1.8% interest. How much interest did he earn form this investment?
+
+[237](chapter-6).
+
+Airin borrowed $3,900$3,900 from her parents for the down payment on a car and promised to pay them back in 1515 months at a 4%4% rate of interest. How much interest did she owe her parents?
+
+238.
+
+Yuta borrowed $840$840 from his brother to pay for his textbooks and promised to pay him back in 55 months at a 6%6% rate of interest. How much interest did Yuta owe his brother?
+
+### Everyday Math
+
+[239](chapter-6).
+
+**Interest on savings** Find the interest rate your local bank pays on savings accounts.
+
+1.  ⓐ What is the interest rate?
+2.  ⓑ Calculate the amount of interest you would earn on a principal of $8,000$8,000 for 55 years.
+
+240.
+
+**Interest on a loan** Find the interest rate your local bank charges for a car loan.
+
+1.  ⓐ What is the interest rate?
+2.  ⓑ Calculate the amount of interest you would pay on a loan of $8,000$8,000 for 55 years.
+
+### Writing Exercises
+
+[241](chapter-6).
+
+Why do banks pay interest on money deposited in savings accounts?
+
+242.
+
+Why do banks charge interest for lending money?
+
+### Self Check
+
+ⓐ After completing the exercises, use this checklist to evaluate your mastery of the objectives of this section.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/4655170234012492957d8365901237cab16393a2)
+
+ⓑ On a scale of 1–10, how would you rate your mastery of this section in light of your responses on the checklist? How can you improve this?

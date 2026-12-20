@@ -1,0 +1,134 @@
+# Linear Equations
+
+## Introduction 
+
+Linear equations are foundational components of algebra and serve as a bridge connecting elementary arithmetic to more advanced mathematical concepts. A linear equation is defined as an equation that represents a straight line when graphed on a coordinate plane. Formally, it can be expressed in the standard form \(Ax + By = C\), where \(A\), \(B\), and \(C\) are constants, and \(x\) and \(y\) are variables. Understanding linear equations is crucial not only in mathematics but also in various fields such as science, economics, and engineering, where relationships between quantities are often linear in nature.
+
+The importance of linear equations extends beyond the classroom. They are utilized in real-world scenarios to model relationships and make predictions. For instance, businesses might use linear equations to determine profit based on sales, while scientists might model the relationship between temperature and pressure in a gas. This lesson will explore the definitions, properties, and applications of linear equations, providing students with the tools needed to analyze and solve these equations effectively.
+
+In this lesson, students will learn how to identify and manipulate linear equations, understand their graphical representations, and apply them to solve problems in various contexts. By the end of this lesson, students will be equipped with skills that are vital for success in algebra and beyond, enabling them to tackle complex problems with confidence.
+
+## Core Concepts 
+
+### Definition of Linear Equations
+
+A linear equation is an algebraic equation of the form \(Ax + By = C\), where:
+- \(A\), \(B\), and \(C\) are constants (real numbers),
+- \(x\) and \(y\) are variables.
+
+The key characteristic of a linear equation is that it graphically represents a straight line on the Cartesian plane. The solutions to a linear equation are the points \((x, y)\) that satisfy the equation.
+
+### Key Terminology
+
+1. **Slope**: The slope of a line measures its steepness and direction. It is often represented by the letter \(m\) in the slope-intercept form of a linear equation, which is \(y = mx + b\). The slope can be calculated as the change in \(y\) over the change in \(x\) (rise over run).
+
+2. **Y-intercept**: The \(y\)-intercept is the point where the line crosses the \(y\)-axis. In the slope-intercept form \(y = mx + b\), \(b\) represents the \(y\)-intercept.
+
+3. **X-intercept**: The \(x\)-intercept is the point where the line crosses the \(x\)-axis. It can be found by setting \(y = 0\) in the equation and solving for \(x\).
+
+4. **Standard Form**: The standard form of a linear equation is written as \(Ax + By = C\). To convert to slope-intercept form, we solve for \(y\).
+
+5. **Graphing**: Graphing a linear equation involves plotting points that are solutions to the equation on a coordinate plane and drawing a straight line through these points.
+
+## Detailed Explanations
+
+### Types of Linear Equations
+
+1. **Standard Form**: As previously defined, the standard form is \(Ax + By = C\). For example, the equation \(3x + 2y = 6\) is in standard form.
+
+2. **Slope-Intercept Form**: The slope-intercept form is written as \(y = mx + b\). For example, the equation \(y = 2x + 3\) indicates a slope of 2 and a \(y\)-intercept of 3.
+
+3. **Point-Slope Form**: This form is useful when you have a specific point on the line and the slope. It is expressed as \(y - y_1 = m(x - x_1)\), where \((x_1, y_1)\) is a point on the line. For instance, if the slope is 2 and the point is (1, 3), the equation would be \(y - 3 = 2(x - 1)\).
+
+### Solving Linear Equations
+
+To solve a linear equation, we aim to isolate the variable. Here is a step-by-step process:
+
+1. **Identify the equation**: Start with a standard form equation, like \(3x + 2 = 11\).
+2. **Isolate the variable**: Subtract 2 from both sides: \(3x = 9\).
+3. **Solve for the variable**: Divide both sides by 3: \(x = 3\).
+
+### Graphing Linear Equations
+
+To graph a linear equation, follow these steps:
+
+1. **Convert to Slope-Intercept Form**: If necessary, rearrange the equation into the form \(y = mx + b\). For example, from the standard form \(2x + 3y = 6\):
+   - Rearranging gives \(3y = -2x + 6\) and then \(y = -\frac{2}{3}x + 2\).
+
+2. **Identify the Slope and Y-Intercept**: From the equation \(y = -\frac{2}{3}x + 2\), the slope \(m = -\frac{2}{3}\) and the \(y\)-intercept \(b = 2\).
+
+3. **Plot the Y-Intercept**: Mark the point (0, 2) on the graph.
+
+4. **Use the Slope to Find Another Point**: From (0, 2), move down 2 units and right 3 units to plot the point (3, 0).
+
+5. **Draw the Line**: Connect the points with a straight line.
+
+## Examples and Applications
+
+### Example 1: Solving a Linear Equation
+
+**Problem**: Solve the equation \(4x - 5 = 11\).
+
+**Solution**:
+1. Add 5 to both sides:  
+   \(4x - 5 + 5 = 11 + 5\)  
+   \(4x = 16\)
+
+2. Divide by 4:  
+   \(x = \frac{16}{4}\)  
+   \(x = 4\)
+
+### Example 2: Graphing a Linear Equation
+
+**Problem**: Graph the equation \(y = 2x - 1\).
+
+**Solution**:
+1. Identify the slope \(m = 2\) and the \(y\)-intercept \(b = -1\).
+2. Plot the \(y\)-intercept (0, -1).
+3. From (0, -1), use the slope to find another point: rise 2, run 1 to (1, 1).
+4. Draw the line through the two points.
+
+### Case Study: Application in Science
+
+Linear equations are often used in physics to represent relationships between variables. For instance, consider the relationship between the distance traveled by an object and time, where speed is constant. The equation \(d = vt\) (where \(d\) is distance, \(v\) is speed, and \(t\) is time) is linear. If a car travels at a speed of 60 km/h, the distance it travels over time can be modeled by the equation \(d = 60t\). 
+
+### Historical Application
+
+Linear equations have played a pivotal role in economics, particularly in the development of demand and supply models. For example, the linear demand function can be written as \(Q_d = a - bP\), where \(Q_d\) is the quantity demanded, \(P\) is the price, and \(a\) and \(b\) are constants. This linear equation helps economists predict how changes in price affect consumer behavior.
+
+## Real-World Applications 
+
+1. **Finance**: Linear equations are used to calculate profits and losses. If a company sells \(x\) units of a product at a price of \(p\) per unit, the profit can be represented as \(Profit = px - Fixed Costs\).
+
+2. **Construction**: When determining the cost of materials, linear equations can model relationships between quantities of materials and total costs. For instance, if a fence costs $15 per meter, the total cost can be represented as \(C = 15L\), where \(L\) is the length of the fence.
+
+3. **Medicine**: Linear equations can represent relationships in pharmacokinetics, where the concentration of a drug in the bloodstream may decrease linearly over time after administration.
+
+## Summary 
+
+In summary, linear equations are a crucial aspect of algebra that provide a foundation for understanding relationships between variables in various disciplines. We explored the definition and forms of linear equations, learned how to solve and graph them, and examined real-world applications in fields such as science and economics. Understanding linear equations is essential for students as it not only enhances their mathematical skills but also prepares them for real-life problem-solving situations.
+
+## Practice/Reflection 
+
+1. Solve the following linear equations:
+   - a) \(5x + 3 = 18\)
+   - b) \(2y - 7 = 13\)
+
+2. Graph the following equations:
+   - a) \(y = \frac{1}{2}x + 4\)
+   - b) \(3x - 2y = 6\)
+
+3. Create a linear equation based on the following scenario:
+   - A taxi charges a flat fee of $3 plus $2 per mile. Write an equation for the total cost \(C\) based on the number of miles \(m\) traveled.
+
+### Answers to Practice Problems
+
+1. 
+   - a) \(x = 3\)
+   - b) \(y = 10\)
+
+2. Students should plot the points accurately and draw the corresponding lines based on the equations provided.
+
+3. The linear equation would be \(C = 2m + 3\). 
+
+By engaging with these problems, students can solidify their understanding of linear equations and their applications.

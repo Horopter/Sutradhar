@@ -1,0 +1,39 @@
+{
+  "chunks": [
+    {
+      "id": "physics-Lesson_28_Key_Terms-chunk-0",
+      "text": "acceleration the rate at which velocity changes average speed distance traveled divided by time during which motion occurs average velocity displacement divided by time over which displacement occurs dependent variable the variable that changes as the independent variable changes displacement the change in position of an object against a fixed axis distance the length of the path actually traveled between an initial and a final position independent variable the variable, usually along the horizontal axis of a graph, that does not change based on human or experimental action; in physics this is usually time instantaneous speed speed at a specific instant in time instantaneous velocity velocity at a specific instant in time kinematics the study of motion without considering its causes magnitude size or amount position the location of an object at any particular time reference frame a coordinate system from which the positions of objects are described scalar a quantity that has magnitude",
+      "chunkIndex": 0,
+      "chunkTotal": 2,
+      "startChar": 0,
+      "endChar": 999
+    },
+    {
+      "id": "physics-Lesson_28_Key_Terms-chunk-1",
+      "text": "ude size or amount position the location of an object at any particular time reference frame a coordinate system from which the positions of objects are described scalar a quantity that has magnitude (and possibly sign) but no direction speed rate at which an object changes its location tangent a line that touches another at exactly one point vector a quantity that has both magnitude and direction velocity the speed and direction of an object",
+      "chunkIndex": 1,
+      "chunkTotal": 2,
+      "startChar": 800,
+      "endChar": 1246
+    }
+  ],
+  "metadata": {
+    "id": "physics-Lesson_28_Key_Terms",
+    "title": "Key Terms",
+    "source": "Science/Physics/Lesson_28_Key_Terms.md",
+    "sourceFormat": "html",
+    "courseSlug": "physics",
+    "courseName": "Physics",
+    "lessonId": "Lesson_28_Key_Terms",
+    "contentType": "lesson",
+    "sourceUrl": "https://cnx.org/contents/zOZP3vRI@10.1:LOIEg4r8@10.1/Key-Terms",
+    "extractedAt": "2025-11-13T08:41:58.977Z"
+  },
+  "stats": {
+    "totalChars": 1246,
+    "totalWords": 196,
+    "chunkCount": 2
+  },
+  "markdown": "acceleration\n\nthe rate at which velocity changes\n\naverage speed\n\ndistance traveled divided by time during which motion occurs\n\naverage velocity\n\ndisplacement divided by time over which displacement occurs\n\ndependent variable\n\nthe variable that changes as the independent variable changes\n\ndisplacement\n\nthe change in position of an object against a fixed axis\n\ndistance\n\nthe length of the path actually traveled between an initial and a final position\n\nindependent variable\n\nthe variable, usually along the horizontal axis of a graph, that does not change based on human or experimental action; in physics this is usually time\n\ninstantaneous speed\n\nspeed at a specific instant in time\n\ninstantaneous velocity\n\nvelocity at a specific instant in time\n\nkinematics\n\nthe study of motion without considering its causes\n\nmagnitude\n\nsize or amount\n\nposition\n\nthe location of an object at any particular time\n\nreference frame\n\na coordinate system from which the positions of objects are described\n\nscalar\n\na quantity that has magnitude (and possibly sign) but no direction\n\nspeed\n\nrate at which an object changes its location\n\ntangent\n\na line that touches another at exactly one point\n\nvector\n\na quantity that has both magnitude and direction\n\nvelocity\n\nthe speed and direction of an object",
+  "html": "<div data-dynamic-style=\"true\" id=\"main-content\" tabindex=\"-1\" class=\"MainContent__ContentStyles-sc-6yy1if-0 NnXKu\"><div class=\"os-eoc os-glossary-container\" data-type=\"composite-page\" data-uuid-key=\"glossary\" id=\"composite-page-11\" data-book-content=\"true\">\n  \n  <dl id=\"fs-id1167065821569\"><dt>acceleration</dt>\n<dd id=\"fs-id1167064825385\">the rate at which velocity changes</dd>\n</dl><dl id=\"fs-id1167066041322\"><dt>average speed</dt>\n<dd id=\"fs-id1167065861245\">distance traveled divided by time during which motion occurs</dd></dl><dl id=\"fs-id1167066096422\"><dt>average velocity</dt>\n<dd id=\"fs-id1167065729636\">displacement divided by time over which displacement occurs</dd></dl><dl id=\"fs-id1167067239970\"><dt>dependent variable</dt> <dd id=\"fs-id1167066859778\">the variable that changes as the independent variable changes</dd></dl><dl id=\"fs-id1167066994249\"><dt>displacement</dt> <dd id=\"fs-id1167067108153\">the change in position of an object against a fixed axis</dd></dl><dl id=\"fs-id1167063563548\"><dt>distance</dt> <dd id=\"fs-id1167066944938\">the length of the path actually traveled between an initial and a final position</dd></dl><dl id=\"fs-id1167067043916\"><dt>independent variable</dt> <dd id=\"fs-id1167066865915\">the variable, usually along the horizontal axis of a graph, that does not change based on human or experimental action; in physics this is usually time</dd></dl><dl id=\"fs-id1167064708658\"><dt>instantaneous speed</dt>\n<dd id=\"fs-id1167066001048\">speed at a specific instant in time</dd></dl><dl id=\"fs-id1167065866853\"><dt>instantaneous velocity</dt>\n<dd id=\"fs-id1167065867398\">velocity at a specific instant in time</dd></dl><dl id=\"fs-id1167063560819\"><dt>kinematics</dt> <dd id=\"fs-id1167067032174\">the study of motion without considering its causes</dd></dl><dl id=\"fs-id1167067028379\"><dt>magnitude</dt> <dd id=\"fs-id1167063535955\">size or amount</dd></dl><dl id=\"fs-id1167066984863\"><dt>position</dt> <dd id=\"fs-id1167066790078\">the location of an object at any particular time</dd></dl><dl id=\"fs-id1167066975728\"><dt>reference frame</dt> <dd id=\"fs-id1167066940039\">a coordinate system from which the positions of objects are described</dd></dl><dl id=\"fs-id1167067106156\"><dt>scalar</dt> <dd id=\"fs-id1167067192913\">a quantity that has magnitude (and possibly sign) but no direction</dd></dl><dl id=\"fs-id1167065926707\"><dt>speed</dt>\n<dd id=\"fs-id1167066137042\">rate at which an object changes its location </dd></dl><dl id=\"fs-id1167067251956\"><dt>tangent</dt> <dd id=\"fs-id1167067145292\">a line that touches another at exactly one point</dd></dl><dl id=\"fs-id1167067143060\"><dt>vector</dt> <dd id=\"fs-id1167066799686\">a quantity that has both magnitude and direction</dd></dl><dl id=\"fs-id1167066105955\"><dt>velocity</dt>\n<dd id=\"fs-id1167065886339\">the speed and direction of an object</dd></dl>\n</div>\n\n</div>"
+}

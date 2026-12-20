@@ -1,0 +1,336 @@
+# Introduction to Limits
+
+## Introduction
+
+The concept of a **limit** is one of the foundational ideas in calculus and mathematical analysis. A limit describes the behavior of a function or sequence as its input approaches a certain value, even if it never actually reaches that value[1][2][6][8]. This idea allows mathematicians to work with values that are not directly attainable, such as approaching infinity or dealing with points where a function is not directly defined.
+
+Limits are crucial because they provide the language and tools to define two of calculus’s biggest ideas: the **derivative** and the **integral**. The derivative measures how a function changes as its input changes, while the integral measures the accumulation of quantities, such as area under a curve. Both concepts rely on the formal definition of a limit to ensure mathematical rigor and precision[1][2][4].
+
+Throughout history, mathematicians like **Isaac Newton**, **Gottfried Wilhelm Leibniz**, **Augustin-Louis Cauchy**, and **Karl Weierstrass** contributed to developing the concept of limits and making calculus a precise and reliable branch of mathematics[1][2][3]. Their work replaced vague notions of "infinitesimals" with the precise and logical framework we use today, which is still the basis of modern calculus.
+
+In this lesson, you will learn what a limit is, why it is important, and how to evaluate limits both intuitively and formally. You will gain an understanding of the notation, the rules that govern limits, and their real-world applications. By the end, you will be able to solve basic limit problems and appreciate their critical role in mathematics, science, and engineering.
+
+## Core Concepts
+
+### What is a Limit?
+
+A **limit** is the value that a function (or sequence) approaches as the input (or index) approaches a given value[1][2][6][8]. Limits do not always describe what actually happens at a particular point, but rather what *would* happen if you got arbitrarily close to that point.
+
+**Notation:**  
+The limit of a function \( f(x) \) as \( x \) approaches \( a \) is written as:
+\[
+\lim_{x \to a} f(x)
+\]
+This is read as "the limit of \( f(x) \) as \( x \) approaches \( a \)"[5][8].
+
+### Key Terms
+
+- **Approaches**: Getting closer and closer to a value, but not necessarily reaching it.
+- **Left-hand limit** (\( x \to a^- \)): Approaching \( a \) from values less than \( a \).
+- **Right-hand limit** (\( x \to a^+ \)): Approaching \( a \) from values greater than \( a \).
+- **Does Not Exist (DNE)**: Sometimes a limit does not exist if the function behaves differently from the left and right, or grows without bound.
+- **One-sided Limit**: The limit from only one direction (left or right).
+- **Continuous Function**: A function is continuous at \( a \) if \( \lim_{x \to a} f(x) = f(a) \).
+
+### Formal Definition (Epsilon-Delta)
+
+The modern, rigorous definition of a limit (developed by Cauchy and Weierstrass in the 1800s) is:
+\[
+\lim_{x \to a} f(x) = L
+\]
+means that for every \( \varepsilon > 0 \) (no matter how small), there exists a \( \delta > 0 \) such that whenever \( 0 < |x - a| < \delta \), we have \( |f(x) - L| < \varepsilon \)[1][2][3].
+
+### Why Limits Matter
+
+- **Definition of Derivative**: The derivative is defined as a limit:  
+  \[
+  f'(a) = \lim_{h \to 0} \frac{f(a+h) - f(a)}{h}
+  \]
+- **Definition of Integral**: The area under a curve uses limits to sum infinitely many small pieces.
+- **Describing Behavior at Discontinuities**: Limits allow us to analyze functions at points where they may not be directly defined.
+
+## Detailed Explanations
+
+### Intuitive Understanding
+
+Imagine walking toward a wall. Even if you never actually touch the wall, you can get closer and closer. The distance you approach is like a limit: it describes the value you’re getting ever closer to, whether or not you arrive.
+
+Suppose \( f(x) = x^2 \). As \( x \) gets closer to 3, \( f(x) \) gets closer to 9. We write:
+\[
+\lim_{x \to 3} x^2 = 9
+\]
+Here, it doesn’t matter what \( f(3) \) actually is—even if the function wasn’t defined at \( x = 3 \), the limit could still exist based on nearby values[4][5][8].
+
+### Graphical Approach
+
+On a graph, the limit at \( x = a \) is the \( y \)-value the function approaches as you move along the curve toward \( x = a \) from both sides. If the graph smoothly approaches the same \( y \)-value from the left and right, the limit exists.
+
+If the function “jumps” at \( a \), or goes off to infinity, the limit does not exist (DNE).
+
+### Numerical Approach
+
+To estimate limits numerically, we compute values of \( f(x) \) for \( x \) values increasingly close to \( a \) from both sides:
+
+| \( x \)   | \( f(x) \) |
+|-----------|------------|
+| 2.9       | 8.41       |
+| 2.99      | 8.9401     |
+| 2.999     | 8.994001   |
+| 3.001     | 9.006001   |
+| 3.01      | 9.0601     |
+| 3.1       | 9.61       |
+
+As \( x \) gets closer to 3, \( f(x) \) gets closer to 9 from both sides, so the limit is 9.
+
+### One-Sided Limits
+
+A **left-hand limit** is what \( f(x) \) approaches as \( x \) approaches \( a \) from values less than \( a \) (\( x \to a^- \)), and the **right-hand limit** is as \( x \) approaches \( a \) from values greater than \( a \) (\( x \to a^+ \)). The limit exists at \( a \) only if both one-sided limits exist and are equal.
+
+### Basic Limit Rules
+
+For functions \( f(x) \) and \( g(x) \), and constants \( c \) and \( k \):
+
+- **Sum Rule:**  
+  \[
+  \lim_{x \to a} [f(x) + g(x)] = \lim_{x \to a} f(x) + \lim_{x \to a} g(x)
+  \]
+- **Difference Rule:**  
+  \[
+  \lim_{x \to a} [f(x) - g(x)] = \lim_{x \to a} f(x) - \lim_{x \to a} g(x)
+  \]
+- **Constant Multiple Rule:**  
+  \[
+  \lim_{x \to a} [k \cdot f(x)] = k \cdot \lim_{x \to a} f(x)
+  \]
+- **Product Rule:**  
+  \[
+  \lim_{x \to a} [f(x) \cdot g(x)] = \lim_{x \to a} f(x) \cdot \lim_{x \to a} g(x)
+  \]
+- **Quotient Rule:**  
+  \[
+  \lim_{x \to a} \frac{f(x)}{g(x)} = \frac{\lim_{x \to a} f(x)}{\lim_{x \to a} g(x)}, \quad \text{provided } \lim_{x \to a} g(x) \neq 0
+  \]
+- **Power Rule:**  
+  \[
+  \lim_{x \to a} [f(x)]^n = [\lim_{x \to a} f(x)]^n
+  \]
+- **Root Rule:**  
+  \[
+  \lim_{x \to a} \sqrt[n]{f(x)} = \sqrt[n]{\lim_{x \to a} f(x)}, \quad \text{if } n \text{ is even, require } \lim_{x \to a} f(x) \geq 0
+  \]
+[5]
+
+### Common Limit Types
+
+- **Finite Limits at Finite Points:**  
+  Function approaches a specific number as \( x \) approaches \( a \).
+- **Infinite Limits:**  
+  Function grows without bound as \( x \) approaches \( a \).
+- **Limits at Infinity:**  
+  Function approaches a value as \( x \) gets arbitrarily large or small.
+
+### Indeterminate Forms
+
+Some expressions, like \(\frac{0}{0}\) or \(\frac{\infty}{\infty}\), are called **indeterminate forms**. Special techniques (like factoring, rationalizing, or using L’Hospital’s Rule in advanced contexts) are needed to evaluate these.
+
+## Examples and Applications
+
+### Worked Examples: Mathematics
+
+#### Example 1: Simple Polynomial Limit
+
+Find \( \lim_{x \to 2} (3x + 1) \):
+
+**Solution:**  
+Plug \( x = 2 \) into the function:
+\[
+3(2) + 1 = 6 + 1 = 7
+\]
+So,
+\[
+\lim_{x \to 2} (3x + 1) = 7
+\]
+
+#### Example 2: Quadratic Function
+
+Find \( \lim_{x \to -1} (x^2 + 2x + 3) \):
+
+**Solution:**
+\[
+(-1)^2 + 2(-1) + 3 = 1 - 2 + 3 = 2
+\]
+
+#### Example 3: Limit Not Equal to Function Value
+
+Let
+\[
+f(x) = \begin{cases}
+2x + 1 & \text{if } x \neq 1 \\
+5 & \text{if } x = 1
+\end{cases}
+\]
+Find \( \lim_{x \to 1} f(x) \).
+
+**Solution:**  
+As \( x \) approaches 1, \( f(x) \) approaches \( 2(1) + 1 = 3 \), even though \( f(1) = 5 \).
+So,
+\[
+\lim_{x \to 1} f(x) = 3
+\]
+
+#### Example 4: Indeterminate Form
+
+Find \( \lim_{x \to 2} \frac{x^2 - 4}{x - 2} \).
+
+**Solution:**  
+Direct substitution gives \( \frac{4 - 4}{2 - 2} = \frac{0}{0} \) (indeterminate).
+
+Factor numerator:
+\[
+x^2 - 4 = (x - 2)(x + 2)
+\]
+So,
+\[
+\frac{x^2 - 4}{x - 2} = \frac{(x - 2)(x + 2)}{x - 2} = x + 2 \quad (x \neq 2)
+\]
+Now, take the limit as \( x \to 2 \):
+\[
+x + 2 \to 2 + 2 = 4
+\]
+So,
+\[
+\lim_{x \to 2} \frac{x^2 - 4}{x - 2} = 4
+\]
+
+#### Example 5: One-Sided Limits
+
+Evaluate left and right-hand limits for
+\[
+f(x) = \begin{cases}
+x + 2 & x < 1 \\
+2x & x \geq 1
+\end{cases}
+\]
+at \( x = 1 \).
+
+**Solution:**
+- Left-hand limit as \( x \to 1^- \):  
+  Use \( x + 2 \): \( 1 + 2 = 3 \)
+- Right-hand limit as \( x \to 1^+ \):  
+  Use \( 2x \): \( 2 \times 1 = 2 \)
+
+Since the left and right limits are not equal, the limit at \( x = 1 \) does **not exist**.
+
+### Case Study: Limits in Science
+
+#### Physics – Instantaneous Speed
+
+Suppose a car’s position at time \( t \) is given by \( s(t) = t^2 \) (in meters). To find the speed at exactly \( t = 3 \) seconds, we calculate the limit:
+\[
+\text{Average speed over } [3, 3+h]: \quad \frac{(3+h)^2 - 3^2}{h} = \frac{9 + 6h + h^2 - 9}{h} = \frac{6h + h^2}{h} = 6 + h
+\]
+As \( h \to 0 \), \( 6 + h \to 6 \).  
+Thus, the **instantaneous speed** at \( t = 3 \) is \( 6 \) m/s, which is the limit of the average speed as \( h \) approaches 0.
+
+#### Chemistry – Reaction Rates
+
+The **rate of change** of a reactant concentration is found using limits:
+\[
+\text{Rate} = \lim_{\Delta t \to 0} \frac{\Delta [A]}{\Delta t}
+\]
+where \( [A] \) is the concentration of substance A and \( \Delta t \) is a small time interval.
+
+#### History – Calculus Origins
+
+**Isaac Newton (1643–1727)** and **Gottfried Wilhelm Leibniz (1646–1716)** independently developed the foundations of calculus in the late 17th century, relying on the idea of quantities approaching a limit. The precise definition of limits came later, from **Augustin-Louis Cauchy (1789–1857)** and **Karl Weierstrass (1815–1897)**, who introduced the epsilon-delta definition[1][2][3].
+
+## Real-World Applications
+
+- **Engineering**: Calculating stress on structures as load approaches critical values requires limits.
+- **Medicine**: Determining rates at which medicine concentration changes in the bloodstream uses limits.
+- **Economics**: Marginal cost and marginal revenue are defined using derivatives, which in turn use limits.
+- **Computer Science**: Analysis of algorithms often involves limits as the input size grows very large.
+- **Physics**: Defining instantaneous quantities (velocity, acceleration) uses limits.
+
+For example, engineers use limits to determine the behavior of materials as forces approach safety thresholds. In finance, the change in cost for producing one more unit (marginal cost) is defined as a limit.
+
+## Summary
+
+- **Limits describe the behavior of functions as their inputs get close to a certain value, even if they do not reach it.**
+- The formal definition involves the epsilon-delta approach, ensuring mathematical rigor.
+- Limits are essential for defining derivatives and integrals—the foundation of calculus.
+- Limits can be estimated graphically, numerically, or calculated algebraically.
+- Real-world applications span science, engineering, medicine, and economics.
+- If the left-hand and right-hand limits are not equal, the limit does not exist at that point.
+- Indeterminate forms require special techniques to evaluate.
+
+## Practice/Reflection
+
+### Practice Problems
+
+**1. Evaluate the following limits:**
+
+a) \( \lim_{x \to 4} (2x - 5) \)
+
+b) \( \lim_{x \to 0} \frac{x^2}{x} \)
+
+c) \( \lim_{x \to 1} \frac{x^2 - 1}{x - 1} \)
+
+d) \( \lim_{x \to -2} (x^3 + 3x^2) \)
+
+e) \( \lim_{x \to 2} \frac{3x^2 - 12}{x - 2} \)
+
+**2. For the function**
+\[
+f(x) = \begin{cases}
+x^2 & x < 0 \\
+x + 1 & x \geq 0
+\end{cases}
+\]
+Find the left-hand and right-hand limits as \( x \to 0 \). Does the limit exist at \( x = 0 \)?
+
+**3. A function is given by**
+\[
+g(x) = \frac{1}{x}
+\]
+Find \( \lim_{x \to 0^-} g(x) \) and \( \lim_{x \to 0^+} g(x) \). Does \( \lim_{x \to 0} g(x) \) exist?
+
+**4. True or False:** If \( f(a) \) is undefined, then \( \lim_{x \to a} f(x) \) does not exist.
+
+### Answers
+
+**1. Solutions:**
+
+a) Substitute \( x = 4 \):
+\[
+2(4) - 5 = 8 - 5 = 3
+\]
+
+b) Substitute \( x = 0 \):
+\[
+\frac{0^2}{0} = \frac{0}{0}
+\]
+This is indeterminate. For \( x \neq 0 \), \( \frac{x^2}{x} = x \), so the limit as \( x \to 0 \) is 0.
+
+c) Factor numerator:
+\[
+x^2 - 1 = (x - 1)(x + 1)
+\]
+So,
+\[
+\frac{x^2 - 1}{x - 1} = x + 1 \quad (x \neq 1)
+\]
+As \( x \to 1 \), \( x + 1 \to 2 \).
+
+d) Substitute \( x = -2 \):
+\[
+(-2)^3 + 3(-2)^2 = -8 + 3 \times 4 = -8 + 12 = 4
+\]
+
+e) Factor numerator:
+\[
+3x^2 - 12 = 3(x^2 - 4) = 3(x - 2)(x + 2)
+\]
+So,
+\[
+\frac{3(x - 2)(x + 2)}{x - 2} = 3(x

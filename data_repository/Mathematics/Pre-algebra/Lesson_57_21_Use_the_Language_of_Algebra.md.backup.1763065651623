@@ -1,0 +1,1449 @@
+## Learning Objectives
+
+By the end of this section, you will be able to:
+
+-   Use variables and algebraic symbols
+-   Identify expressions and equations
+-   Simplify expressions with exponents
+-   Simplify expressions using the order of operations
+
+## Be Prepared 2.1
+
+Before you get started, take this readiness quiz.
+
+Add:43+69.Add:43+69.  
+If you missed this problem, review [Example 1.19](1-2-add-whole-numbers).
+
+## Be Prepared 2.2
+
+Multiply:(896)201.Multiply:(896)201.  
+If you missed this problem, review [Example 1.48](1-4-multiply-whole-numbers).
+
+## Be Prepared 2.3
+
+Divide:7,263÷9.Divide:7,263÷9.  
+If you missed this problem, review [Example 1.64](1-5-divide-whole-numbers).
+
+## Use Variables and Algebraic Symbols
+
+Greg and Alex have the same birthday, but they were born in different years. This year Greg is 2020 years old and Alex is 23,23, so Alex is 33 years older than Greg. When Greg was 12,12, Alex was 15.15. When Greg is 35,35, Alex will be 38.38. No matter what Greg’s age is, Alex’s age will always be 33 years more, right?
+
+In the language of algebra, we say that Greg’s age and Alex’s age are variable and the three is a constant. The ages change, or vary, so age is a variable. The 33 years between them always stays the same, so the age difference is the constant.
+
+In algebra, letters of the alphabet are used to represent variables. Suppose we call Greg’s age g.g. Then we could use g+3g+3 to represent Alex’s age. See [Table 2.1](2-1-use-the-language-of-algebra#fs-id2953912).
+
+Greg’s age
+
+Alex’s age
+
+1212
+
+1515
+
+2020
+
+2323
+
+3535
+
+3838
+
+gg
+
+g+3g+3
+
+Table 2.1
+
+Letters are used to represent variables. Letters often used for variables are x,y,a,b,andc.x,y,a,b,andc.
+
+## Variables and Constants
+
+A variable is a letter that represents a number or quantity whose value may change.
+
+A constant is a number whose value always stays the same.
+
+To write algebraically, we need some symbols as well as numbers and variables. There are several types of symbols we will be using. In [Whole Numbers](1-1-introduction-to-whole-numbers), we introduced the symbols for the four basic arithmetic operations: addition, subtraction, multiplication, and division. We will summarize them here, along with words we use for the operations and the result.
+
+**Operation**
+
+**Notation**
+
+**Say:**
+
+**The result is…**
+
+Addition
+
+a+ba+b
+
+aplusbaplusb
+
+the sum of aa and bb
+
+Subtraction
+
+a−ba−b
+
+aminusbaminusb
+
+the difference of aa and bb
+
+Multiplication
+
+a·b,(a)(b),(a)b,a(b)a·b,(a)(b),(a)b,a(b)
+
+atimesbatimesb
+
+The product of aa and bb
+
+Division
+
+a÷b,a/b,ab,baa÷b,a/b,ab,ba
+
+aa divided by bb
+
+The quotient of aa and bb
+
+In algebra, the cross symbol, ×,×, is not used to show multiplication because that symbol may cause confusion. Does 3xy3xy mean 3×y3×y (three times yy) or 3·x·y3·x·y (three times xtimesyxtimesy)? To make it clear, use • or parentheses for multiplication.
+
+We perform these operations on two numbers. When translating from symbolic form to words, or from words to symbolic form, pay attention to the words _of_ or _and_ to help you find the numbers.
+
+-   The _sum_ **_of_** 55 **_and_** 33 means add 55 plus 3,3, which we write as 5+3.5+3.
+-   The _difference_ **_of_** 99 **_and_** 22 means subtract 99 minus 2,2, which we write as 9−2.9−2.
+-   The _product_ **_of_** 44 **_and_** 88 means multiply 44 times 8,8, which we can write as 4·8.4·8.
+-   The _quotient_ **_of_** 2020 **_and_** 55 means divide 2020 by 5,5, which we can write as 20÷5.20÷5.
+
+## Example 2.1
+
+Translate from algebra to words:
+
+1.  ⓐ 12+1412+14
+2.  ⓑ (30)(5)(30)(5)
+3.  ⓒ 64÷864÷8
+4.  ⓓ x−yx−y
+
+### Solution
+
+ⓐ
+
+12+1412+14
+
+12 plus 14
+
+the sum of twelve and fourteen
+
+ⓑ
+
+(30)(5)(30)(5)
+
+30 times 5
+
+the product of thirty and five
+
+ⓒ
+
+64÷864÷8
+
+64 divided by 8
+
+the quotient of sixty-four and eight
+
+ⓓ
+
+x−yx−y
+
+xx minus yy
+
+the difference of xx and yy
+
+## Try It 2.1
+
+Translate from algebra to words.
+
+1.  ⓐ 18+1118+11
+2.  ⓑ (27)(9)(27)(9)
+3.  ⓒ 84÷784÷7
+4.  ⓓ p−qp−q
+
+## Try It 2.2
+
+Translate from algebra to words.
+
+1.  ⓐ 47−1947−19
+2.  ⓑ 72÷972÷9
+3.  ⓒ m+nm+n
+4.  ⓓ (13)(7)(13)(7)
+
+When two quantities have the same value, we say they are equal and connect them with an _equal sign_.
+
+## Equality Symbol
+
+a\=bis readais equal toba\=bis readais equal tob
+
+The symbol \=\= is called the equal sign.
+
+An inequality is used in algebra to compare two quantities that may have different values. The number line can help you understand inequalities. Remember that on the number line the numbers get larger as they go from left to right. So if we know that bb is greater than a,a, it means that bb is to the right of aa on the number line. We use the symbols “<”“<” and “>”“>” for inequalities.
+
+## Inequality
+
+a<ba<b is read aa is less than bb
+
+aa is to the left of bb on the number line
+
+![The figure shows a horizontal number line that begins with the letter a on the left then the letter b to its right.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/c376c05d545881e3dae8ead46c015fce3cb34d1d)
+
+a\>ba\>b is read aa is greater than bb
+
+aa is to the right of bb on the number line
+
+![The figure shows a horizontal number line that begins with the letter b on the left then the letter a to its right.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/38e8eed9348a7ab8dde058cb04821d37f2189244)
+
+The expressions a<banda\>ba<banda\>b can be read from left-to-right or right-to-left, though in English we usually read from left-to-right. In general,
+
+a<bis equivalent tob\>a.For example,7<11is equivalent to11\>7.a\>bis equivalent tob<a.For example,17\>4is equivalent to4<17.a<bis equivalent tob\>a.For example,7<11is equivalent to11\>7.a\>bis equivalent tob<a.For example,17\>4is equivalent to4<17.
+
+When we write an inequality symbol with a line under it, such as a≤b,a≤b, it means a<ba<b or a\=b.a\=b. We read this aa is less than or equal to b.b. Also, if we put a slash through an equal sign, ≠,≠, it means not equal.
+
+We summarize the symbols of equality and inequality in [Table 2.2](2-1-use-the-language-of-algebra#fs-id1778628).
+
+Algebraic Notation
+
+Say
+
+a\=ba\=b
+
+aa is equal to bb
+
+a≠ba≠b
+
+aa is not equal to bb
+
+a<ba<b
+
+aa is less than bb
+
+a\>ba\>b
+
+aa is greater than bb
+
+a≤ba≤b
+
+aa is less than or equal to bb
+
+a≥ba≥b
+
+aa is greater than or equal to bb
+
+Table 2.2
+
+## Symbols < < and \> \>
+
+The symbols << and \>\> each have a smaller side and a larger side.
+
+smaller side << larger side  
+larger side \>\> smaller side
+
+The smaller side of the symbol faces the smaller number and the larger faces the larger number.
+
+## Example 2.2
+
+Translate from algebra to words:
+
+1.  ⓐ 20≤3520≤35
+2.  ⓑ 11≠15−311≠15−3
+3.  ⓒ 9\>10÷29\>10÷2
+4.  ⓓ x+2<10x+2<10
+
+### Solution
+
+ⓐ
+
+20≤3520≤35
+
+20 is less than or equal to 35
+
+ⓑ
+
+11≠15−311≠15−3
+
+11 is not equal to 15 minus 3
+
+ⓒ
+
+9\>10÷29\>10÷2
+
+9 is greater than 10 divided by 2
+
+ⓓ
+
+x+2<10x+2<10
+
+xx plus 2 is less than 10
+
+## Try It 2.3
+
+Translate from algebra to words.
+
+1.  ⓐ 14≤2714≤27
+2.  ⓑ 19−2≠819−2≠8
+3.  ⓒ 12\>4÷212\>4÷2
+4.  ⓓ x−7<1x−7<1
+
+## Try It 2.4
+
+Translate from algebra to words.
+
+1.  ⓐ 19≥1519≥15
+2.  ⓑ 7\=12−57\=12−5
+3.  ⓒ 15÷3<815÷3<8
+4.  ⓓ y\-3\>6y\-3\>6
+
+## Example 2.3
+
+The information in [Figure 2.2](2-1-use-the-language-of-algebra#CNX_BMath_Figure_02_01_003) compares the fuel economy in miles-per-gallon (mpg) of several cars. Write the appropriate symbol \=,<,or\>\=,<,or\> in each expression to compare the fuel economy of the cars.
+
+![This table has two rows and six columns. The first column is a header column and it labels each row The first row is labeled “Car” and the second “Fuel economy (mpg)”. To the right of the ‘Car’ row are the labels: “Prius”, “Mini Cooper”, “Toyota Corolla”, “Versa”, “Honda Fit”. Each of these columns contains an image of the labeled car model. To the right of the “Fuel economy (mpg)” row are the algebraic equations: the letter p, the equals symbol, the number forty-eight; the letter m, the equals symbol, the number twenty-seven; the letter c, the equals symbol, the number twenty-eight; the letter v, the equals symbol, the number twenty-six; and the letter f, the equals symbol, the number twenty-seven.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/2c324ebceabef905a0167e928ced0e59e3c435b6)
+
+Figure 2.2 (credit: modification of work by Bernard Goldbach, Wikimedia Commons)
+
+1.  ⓐ MPG of Prius\_\_\_\_\_ MPG of Mini Cooper
+2.  ⓑ MPG of Versa\_\_\_\_\_ MPG of Fit
+3.  ⓒ MPG of Mini Cooper\_\_\_\_\_ MPG of Fit
+4.  ⓓ MPG of Corolla\_\_\_\_\_ MPG of Versa
+5.  ⓔ MPG of Corolla\_\_\_\_\_ MPG of Prius
+
+### Solution
+
+ⓐ
+
+MPG of Prius\_\_\_\_MPG of Mini Cooper
+
+Find the values in the chart.
+
+48\_\_\_\_27
+
+Compare.
+
+48 > 27
+
+MPG of Prius > MPG of Mini Cooper
+
+ⓑ
+
+MPG of Versa\_\_\_\_MPG of Fit
+
+Find the values in the chart.
+
+26\_\_\_\_27
+
+Compare.
+
+26 < 27
+
+MPG of Versa < MPG of Fit
+
+ⓒ
+
+MPG of Mini Cooper\_\_\_\_MPG of Fit
+
+Find the values in the chart.
+
+27\_\_\_\_27
+
+Compare.
+
+27 = 27
+
+MPG of Mini Cooper = MPG of Fit
+
+ⓓ
+
+MPG of Corolla\_\_\_\_MPG of Versa
+
+Find the values in the chart.
+
+28\_\_\_\_26
+
+Compare.
+
+28 > 26
+
+MPG of Corolla > MPG of Versa
+
+ⓔ
+
+MPG of Corolla\_\_\_\_MPG of Prius
+
+Find the values in the chart.
+
+28\_\_\_\_48
+
+Compare.
+
+28 < 48
+
+MPG of Corolla < MPG of Prius
+
+## Try It 2.5
+
+Use [Figure 2.2](2-1-use-the-language-of-algebra#CNX_BMath_Figure_02_01_003) to fill in the appropriate symbol,\=,<,or\>.symbol,\=,<,or\>.
+
+1.  ⓐ MPG of Prius\_\_\_\_\_MPG of Versa
+2.  ⓑ MPG of Mini Cooper\_\_\_\_\_ MPG of Corolla
+
+## Try It 2.6
+
+Use [Figure 2.2](2-1-use-the-language-of-algebra#CNX_BMath_Figure_02_01_003) to fill in the appropriate symbol,\=,<,or\>.symbol,\=,<,or\>.
+
+1.  ⓐ MPG of Fit\_\_\_\_\_ MPG of Prius
+2.  ⓑ MPG of Corolla \_\_\_\_\_ MPG of Fit
+
+Grouping symbols in algebra are much like the commas, colons, and other punctuation marks in written language. They indicate which expressions are to be kept together and separate from other expressions. [Table 2.3](2-1-use-the-language-of-algebra#fs-id2856176) lists three of the most commonly used grouping symbols in algebra.
+
+**Common Grouping Symbols**
+
+parentheses
+
+()()
+
+brackets
+
+\[\]\[\]
+
+braces
+
+{}{}
+
+Table 2.3
+
+Here are some examples of expressions that include grouping symbols. We will simplify expressions like these later in this section.
+
+8(14−8)21−3\[2+4(9−8)\]24÷{13−2\[1(6−5)+4\]}8(14−8)21−3\[2+4(9−8)\]24÷{13−2\[1(6−5)+4\]}
+
+## Identify Expressions and Equations
+
+What is the difference in English between a phrase and a sentence? A phrase expresses a single thought that is incomplete by itself, but a sentence makes a complete statement. “Running very fast” is a phrase, but “The football player was running very fast” is a sentence. A sentence has a subject and a verb.
+
+In algebra, we have _expressions_ and _equations_. An expression is like a phrase. Here are some examples of expressions and how they relate to word phrases:
+
+Expression
+
+Words
+
+Phrase
+
+3+53+5
+
+3plus53plus5
+
+the sum of three and five
+
+n−1n−1
+
+nn minus one
+
+the difference of nn and one
+
+6·76·7
+
+6times76times7
+
+the product of six and seven
+
+xyxy
+
+xx divided by yy
+
+the quotient of xx and yy
+
+Notice that the phrases do not form a complete sentence because the phrase does not have a verb. An equation is two expressions linked with an equal sign. When you read the words the symbols represent in an equation, you have a complete sentence in English. The equal sign gives the verb. Here are some examples of equations:
+
+Equation
+
+Sentence
+
+3+5\=83+5\=8
+
+The sum of three and five is equal to eight.
+
+n−1\=14n−1\=14
+
+nn minus one equals fourteen.
+
+6·7\=426·7\=42
+
+The product of six and seven is equal to forty-two.
+
+x\=53x\=53
+
+xx is equal to fifty-three.
+
+y+9\=2y−3y+9\=2y−3
+
+yy plus nine is equal to two yy minus three.
+
+## Expressions and Equations
+
+An expression is a number, a variable, or a combination of numbers and variables and operation symbols.
+
+An equation is made up of two expressions connected by an equal sign.
+
+## Example 2.4
+
+Determine if each is an expression or an equation:
+
+1.  ⓐ 16−6\=1016−6\=10
+2.  ⓑ 4·2+14·2+1
+3.  ⓒ x÷25x÷25
+4.  ⓓ y+8\=40y+8\=40
+
+### Solution
+
+ⓐ 16−6\=1016−6\=10
+
+This is an equation—two expressions are connected with an equal sign.
+
+ⓑ 4·2+14·2+1
+
+This is an expression—no equal sign.
+
+ⓒ x÷25x÷25
+
+This is an expression—no equal sign.
+
+ⓓ y+8\=40y+8\=40
+
+This is an equation—two expressions are connected with an equal sign.
+
+## Try It 2.7
+
+Determine if each is an expression or an equation:
+
+1.  ⓐ 23+6\=2923+6\=29
+2.  ⓑ 7·3−77·3−7
+
+## Try It 2.8
+
+Determine if each is an expression or an equation:
+
+1.  y÷14y÷14
+2.  x−6\=21x−6\=21
+
+## Simplify Expressions with Exponents
+
+To simplify a numerical expression means to do all the math possible. For example, to simplify 4·2+14·2+1 we’d first multiply 4·24·2 to get 88 and then add the 11 to get 9.9. A good habit to develop is to work down the page, writing each step of the process below the previous step. The example just described would look like this:
+
+4·2+14·2+1
+
+8+18+1
+
+99
+
+Suppose we have the expression 2·2·2·2·2·2·2·2·2.2·2·2·2·2·2·2·2·2. We could write this more compactly using exponential notation. Exponential notation is used in algebra to represent a quantity multiplied by itself several times. We write 2·2·22·2·2 as 2323 and 2·2·2·2·2·2·2·2·22·2·2·2·2·2·2·2·2 as 29.29. In expressions such as 23,23, the 22 is called the base and the 33 is called the exponent. The exponent tells us how many factors of the base we have to multiply.
+
+![The image shows the number two with the number three, in superscript, to the right of the two. The number two is labeled as “base” and the number three is labeled as “exponent”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/58678786db84053889ad0c61bd85dce8493c53bd)
+
+means multiply three factors of 2means multiply three factors of 2
+
+We say 2323 is in exponential notation and 2·2·22·2·2 is in expanded notation.
+
+## Exponential Notation
+
+For any expression an,aan,a is a factor multiplied by itself nn times if nn is a positive integer.
+
+anmeans multiplynfactors ofaanmeans multiplynfactors ofa
+
+![At the top of the image is the letter a with the letter n, in superscript, to the right of the a. The letter a is labeled as “base” and the letter n is labeled as “exponent”. Below this is the letter a with the letter n, in superscript, to the right of the a set equal to n factors of a.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/351f1500b904ea3758bce589dbad938ba198b98f)
+
+The expression anan is read aa to the nthnth power.
+
+For powers of n\=2n\=2 and n\=3,n\=3, we have special names.
+
+a2is read as"asquared"a3is read as"acubed"a2is read as"asquared"a3is read as"acubed"
+
+[Table 2.4](2-1-use-the-language-of-algebra#fs-id1830286) lists some examples of expressions written in exponential notation.
+
+Exponential Notation
+
+In Words
+
+7272
+
+77 to the second power, or 77 squared
+
+5353
+
+55 to the third power, or 55 cubed
+
+9494
+
+99 to the fourth power
+
+125125
+
+1212 to the fifth power
+
+Table 2.4
+
+## Example 2.5
+
+Write each expression in exponential form:
+
+1.  ⓐ 16·16·16·16·16·16·1616·16·16·16·16·16·16
+2.  ⓑ 9·9·9·9·99·9·9·9·9
+3.  ⓒ x·x·x·xx·x·x·x
+4.  ⓓ a·a·a·a·a·a·a·aa·a·a·a·a·a·a·a
+
+### Solution
+
+ⓐ The base 16 is a factor 7 times.
+
+167167
+
+ⓑ The base 9 is a factor 5 times.
+
+9595
+
+ⓒ The base xx is a factor 4 times.
+
+x4x4
+
+ⓓ The base aa is a factor 8 times.
+
+a8a8
+
+## Try It 2.9
+
+Write each expression in exponential form:
+
+41·41·41·41·4141·41·41·41·41
+
+## Try It 2.10
+
+Write each expression in exponential form:
+
+7·7·7·7·7·7·7·7·77·7·7·7·7·7·7·7·7
+
+## Example 2.6
+
+Write each exponential expression in expanded form:
+
+1.  ⓐ 8686
+2.  ⓑ x5x5
+
+### Solution
+
+ⓐ The base is 88 and the exponent is 6,6, so 8686 means 8·8·8·8·8·88·8·8·8·8·8
+
+ⓑ The base is xx and the exponent is 5,5, so x5x5 means x·x·x·x·xx·x·x·x·x
+
+## Try It 2.11
+
+Write each exponential expression in expanded form:
+
+1.  ⓐ 4848
+2.  ⓑ a7a7
+
+## Try It 2.12
+
+Write each exponential expression in expanded form:
+
+1.  ⓐ 8888
+2.  ⓑ b6b6
+
+To simplify an exponential expression without using a calculator, we write it in expanded form and then multiply the factors.
+
+## Example 2.7
+
+Simplify: 34.34.
+
+### Solution
+
+3434
+
+Expand the expression.
+
+3⋅3⋅3⋅33⋅3⋅3⋅3
+
+Multiply left to right.
+
+9⋅3⋅39⋅3⋅3
+
+27⋅327⋅3
+
+Multiply.
+
+8181
+
+## Try It 2.13
+
+Simplify:
+
+1.  ⓐ 5353
+2.  ⓑ 1717
+
+## Try It 2.14
+
+Simplify:
+
+1.  ⓐ 7272
+2.  ⓑ 0505
+
+## Simplify Expressions Using the Order of Operations
+
+We’ve introduced most of the symbols and notation used in algebra, but now we need to clarify the order of operations. Otherwise, expressions may have different meanings, and they may result in different values.
+
+For example, consider the expression:
+
+4+3·74+3·7
+
+Some students say it simplifies to 49.Some students say it simplifies to 25.4+3·7Since4+3gives 7.7·7And7·7is 49.494+3·7Since3·7is 21.4+21And21+4makes 25.25Some students say it simplifies to 49.Some students say it simplifies to 25.4+3·7Since4+3gives 7.7·7And7·7is 49.494+3·7Since3·7is 21.4+21And21+4makes 25.25
+
+Imagine the confusion that could result if every problem had several different correct answers. The same expression should give the same result. So mathematicians established some guidelines called the order of operations, which outlines the order in which parts of an expression must be simplified.
+
+## Order of Operations
+
+When simplifying mathematical expressions perform the operations in the following order:
+
+1\. **P**arentheses and other Grouping Symbols
+
+-   Simplify all expressions inside the parentheses or other grouping symbols, working on the innermost parentheses first.
+
+2\. **E**xponents
+
+-   Simplify all expressions with exponents.
+
+3\. **M**ultiplication and **D**ivision
+
+-   Perform all multiplication and division in order from left to right. These operations have equal priority.
+
+4\. **A**ddition and **S**ubtraction
+
+-   Perform all addition and subtraction in order from left to right. These operations have equal priority.
+
+Students often ask, “How will I remember the order?” Here is a way to help you remember: Take the first letter of each key word and substitute the silly phrase. **P**lease **E**xcuse **M**y **D**ear **A**unt **S**ally.
+
+**Order of Operations**
+
+**P**lease
+
+**P**arentheses
+
+**E**xcuse
+
+**E**xponents
+
+**M**y **D**ear
+
+**M**ultiplication and **D**ivision
+
+**A**unt **S**ally
+
+**A**ddition and **S**ubtraction
+
+It’s good that ‘**M**y **D**ear’ goes together, as this reminds us that **m**ultiplication and **d**ivision have equal priority. We do not always do multiplication before division or always do division before multiplication. We do them in order from left to right.
+
+Similarly, ‘**A**unt **S**ally’ goes together and so reminds us that **a**ddition and **s**ubtraction also have equal priority and we do them in order from left to right.
+
+## Manipulative Mathematics
+
+Doing the Manipulative Mathematics activity Game of 24 will give you practice using the order of operations.
+
+## Example 2.8
+
+Simplify the expressions:
+
+1.  ⓐ 4+3·74+3·7
+2.  ⓑ (4+3)·7(4+3)·7
+
+### Solution
+
+ⓐ
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/110f00de8831052ef2d96d75379f569ef5f5b76c)
+
+Are there any **p**arentheses? No.
+
+Are there any **e**xponents? No.
+
+Is there any **m**ultiplication or **d**ivision? Yes.
+
+Multiply first.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/748fe0fa64cd323a3514b665bce68ecce1a8176f)
+
+Add.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/227bf4f01a019585d325b876af6ea8edac90d749)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/e2d8ec26ec74e5965a3052b41613c5065e465013)
+
+ⓑ
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/9ca679cb84597ebbbeded267a6a5d75dd10208f2)
+
+Are there any **p**arentheses? Yes.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/7157a5561559a507047edbb0b5601bca95867242)
+
+Simplify inside the parentheses.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/00a5dfa6e15685cdf0c5a3aab0c9bdf6bc204714)
+
+Are there any **e**xponents? No.
+
+Is there any **m**ultiplication or **d**ivision? Yes.
+
+Multiply.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/066930aca744bd3482b67cc0f08fc6bbc99a5a18)
+
+## Try It 2.15
+
+Simplify the expressions:
+
+1.  ⓐ 12−5·212−5·2
+2.  ⓑ (12−5)·2(12−5)·2
+
+## Try It 2.16
+
+Simplify the expressions:
+
+1.  ⓐ 8+3·98+3·9
+2.  ⓑ (8+3)·9(8+3)·9
+
+## Example 2.9
+
+Simplify:
+
+1.  ⓐ 18÷9·218÷9·2
+2.  ⓑ 18·9÷218·9÷2
+
+### Solution
+
+ⓐ
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/b9a5f994306a6eae8ff134c61fabffe0df95b7c6)
+
+Are there any **p**arentheses? No.
+
+Are there any **e**xponents? No.
+
+Is there any **m**ultiplication or **d**ivision? Yes.
+
+Multiply and divide from left to right. Divide.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/584dd5c275049f2b8e3f91bfd9579c4e5a3b7df6)
+
+Multiply.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/03eafe44b9d4705f072d61a22a941c8ec29fa23e)
+
+ⓑ
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/8cad6634a9a812c524e44b5998260171bad0701e)
+
+Are there any **p**arentheses? No.
+
+Are there any **e**xponents? No.
+
+Is there any **m**ultiplication or **d**ivision? Yes.
+
+Multiply and divide from left to right.
+
+Multiply.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/e6dfc9717af71a59b5307dedfc2a18a2ed433cf7)
+
+Divide.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/8a64daa281062c5aa9a0dc9a5e2aa44a927334ed)
+
+## Try It 2.17
+
+Simplify:
+
+42÷7·342÷7·3
+
+## Try It 2.18
+
+Simplify:
+
+12·3÷412·3÷4
+
+## Example 2.10
+
+Simplify: 18÷6+4(5−2).18÷6+4(5−2).
+
+### Solution
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/1e29be8fcb3058d47178f242f63cf85706b966db)
+
+Parentheses? Yes, subtract first.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/aec36926268aea3a23cb13c9af3c52b7a012638c)
+
+Exponents? No.
+
+Multiplication or division? Yes.
+
+Divide first because we multiply and divide left to right.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/782bbd36407c5e46614b9fec0d62671ef6b0a64d)
+
+Any other multiplication or division? Yes.
+
+Multiply.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d83b316acba74a06cfb9ba81342f3220dcbdcaee)
+
+Any other multiplication or division? No.
+
+Any addition or subtraction? Yes.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/c3ea64671316029a77e7b1a59b0bf8a84c89503e)
+
+## Try It 2.19
+
+Simplify:
+
+30÷5+10(3−2)30÷5+10(3−2)
+
+## Try It 2.20
+
+Simplify:
+
+70÷10+4(6−2)70÷10+4(6−2)
+
+When there are multiple grouping symbols, we simplify the innermost parentheses first and work outward.
+
+## Example 2.11
+
+Simplify:5+23+3\[ 6−3(4−2) \].Simplify:5+23+3\[ 6−3(4−2) \].
+
+### Solution
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a6a5c759adcd31c6bf2caf13710eb0f6056ff957)
+
+Are there any parentheses (or other grouping symbol)? Yes.
+
+Focus on the parentheses that are inside the brackets.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/6c48f939ab72edd4c5b08ae617fa06c0789c8e0b)
+
+Subtract.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ca6c91437c9114df69ceee724779bf661a87b09b)
+
+Continue inside the brackets and multiply.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/09c330f79e5206036f8ef73a76871039756201c7)
+
+Continue inside the brackets and subtract.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ed1dfd9952442f9e903f718f9d705fdf686970b4)
+
+The expression inside the brackets requires no further simplification.
+
+Are there any exponents? Yes.
+
+Simplify exponents.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d774696b78fd0a83198801ec1f1d2baccd456ba2)
+
+Is there any multiplication or division? Yes.
+
+Multiply.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a6550f01642c89791384f67d281439465739c316)
+
+Is there any addition or subtraction? Yes.
+
+Add.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/1b7461d64dd124a76612b6159d8ec2387e97334e)
+
+Add.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/08af6636d9a59433f4d86f5eed6bb16569b30994)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3e3d832d8bca77c8c2b24ed6419563e91956c684)
+
+## Try It 2.21
+
+Simplify:
+
+9+53−\[ 4(9+3) \]9+53−\[ 4(9+3) \]
+
+## Try It 2.22
+
+Simplify:
+
+72−2\[4(5+1) \]72−2\[4(5+1) \]
+
+## Example 2.12
+
+Simplify: 23+34÷3−52.23+34÷3−52.
+
+### Solution
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/116f1a704ae07bf0b204e8578df22de6f0c641cd)
+
+If an expression has several exponents, they may be simplified in the same step.
+
+Simplify exponents.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d36edf34ef45685341119c895d60b562bf4832a8)
+
+Divide.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/fea7ff6b64e3e7c3020d58d13071f0868574208c)
+
+Add.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3eb7e0997bbbf4838785f1a26d241ccc0e81b48f)
+
+Subtract.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/31b149df36d8378c47d67dee2cce00c8d74e0fbd)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/5c9544e928c577ee1fc403b39a01827e7de9b462)
+
+## Try It 2.23
+
+Simplify:
+
+32+24÷2+4332+24÷2+43
+
+## Try It 2.24
+
+Simplify:
+
+62−53÷5+8262−53÷5+82
+
+## Media
+
+### ACCESS ADDITIONAL ONLINE RESOURCES
+
+-   [Order of Operations](http://openstaxcollege.org/l/24orderoperate)
+-   [Order of Operations – The Basics](http://openstaxcollege.org/l/24orderbasic)
+-   [Ex: Evaluate an Expression Using the Order of Operations](http://openstaxcollege.org/l/24Evalexpress)
+-   [Example 3: Evaluate an Expression Using The Order of Operations](http://openstaxcollege.org/l/24evalexpress3)
+
+## Section 2.1 Exercises
+
+### Practice Makes Perfect
+
+**Use Variables and Algebraic Symbols**
+
+In the following exercises, translate from algebraic notation to words.
+
+[1](chapter-2).
+
+16 − 9 16 − 9
+
+2.
+
+25 − 7 25 − 7
+
+[3](chapter-2).
+
+5 · 6 5 · 6
+
+4.
+
+3 · 9 3 · 9
+
+[5](chapter-2).
+
+28 ÷ 4 28 ÷ 4
+
+6.
+
+45 ÷ 5 45 ÷ 5
+
+[7](chapter-2).
+
+x + 8 x + 8
+
+8.
+
+x + 11 x + 11
+
+[9](chapter-2).
+
+( 2 ) ( 7 ) ( 2 ) ( 7 )
+
+10.
+
+( 4 ) ( 8 ) ( 4 ) ( 8 )
+
+[11](chapter-2).
+
+14 < 21 14 < 21
+
+12.
+
+17 < 35 17 < 35
+
+[13](chapter-2).
+
+36 ≥ 19 36 ≥ 19
+
+14.
+
+42 ≥ 27 42 ≥ 27
+
+[15](chapter-2).
+
+3 n \= 24 3 n \= 24
+
+16.
+
+6 n \= 36 6 n \= 36
+
+[17](chapter-2).
+
+y − 1 \> 6 y − 1 \> 6
+
+18.
+
+y − 4 \> 8 y − 4 \> 8
+
+[19](chapter-2).
+
+2 ≤ 18 ÷ 6 2 ≤ 18 ÷ 6
+
+20.
+
+3 ≤ 20 ÷ 4 3 ≤ 20 ÷ 4
+
+[21](chapter-2).
+
+a ≠ 7 · 4 a ≠ 7 · 4
+
+22.
+
+a ≠ 1 · 12 a ≠ 1 · 12
+
+**Identify Expressions and Equations**
+
+In the following exercises, determine if each is an expression or an equation.
+
+[23](chapter-2).
+
+9 · 6 \= 54 9 · 6 \= 54
+
+24.
+
+7 · 9 \= 63 7 · 9 \= 63
+
+[25](chapter-2).
+
+5 · 4 + 3 5 · 4 + 3
+
+26.
+
+6 · 3 + 5 6 · 3 + 5
+
+[27](chapter-2).
+
+x + 7 x + 7
+
+28.
+
+x + 9 x + 9
+
+[29](chapter-2).
+
+y − 5 \= 25 y − 5 \= 25
+
+30.
+
+y − 8 \= 32 y − 8 \= 32
+
+**Simplify Expressions with Exponents**
+
+In the following exercises, write in exponential form.
+
+[31](chapter-2).
+
+3 · 3 · 3 · 3 · 3 · 3 · 3 3 · 3 · 3 · 3 · 3 · 3 · 3
+
+32.
+
+4 · 4 · 4 · 4 · 4 · 4 4 · 4 · 4 · 4 · 4 · 4
+
+[33](chapter-2).
+
+x · x · x · x · x x · x · x · x · x
+
+34.
+
+y · y · y · y · y · y y · y · y · y · y · y
+
+In the following exercises, write in expanded form.
+
+[35](chapter-2).
+
+5 3 5 3
+
+36.
+
+8 3 8 3
+
+[37](chapter-2).
+
+2 8 2 8
+
+38.
+
+10 5 10 5
+
+**Simplify Expressions Using the Order of Operations**
+
+In the following exercises, simplify.
+
+[39](chapter-2).
+
+1.  ⓐ 3+8·53+8·5
+2.  ⓑ (3+8)·5(3+8)·5
+
+40.
+
+1.  ⓐ 2+6·32+6·3
+2.  ⓑ (2+6)·3(2+6)·3
+
+[41](chapter-2).
+
+2 3 − 12 ÷ ( 9 − 5 ) 2 3 − 12 ÷ ( 9 − 5 )
+
+42.
+
+3 2 − 18 ÷ ( 11 − 5 ) 3 2 − 18 ÷ ( 11 − 5 )
+
+[43](chapter-2).
+
+3 · 8 + 5 · 2 3 · 8 + 5 · 2
+
+44.
+
+4 · 7 + 3 · 5 4 · 7 + 3 · 5
+
+[45](chapter-2).
+
+2 + 8 ( 6 + 1 ) 2 + 8 ( 6 + 1 )
+
+46.
+
+4 + 6 ( 3 + 6 ) 4 + 6 ( 3 + 6 )
+
+[47](chapter-2).
+
+4 · 12 / 8 4 · 12 / 8
+
+48.
+
+2 · 36 / 6 2 · 36 / 6
+
+[49](chapter-2).
+
+6 + 10 / 2 + 2 6 + 10 / 2 + 2
+
+50.
+
+9 + 12 / 3 + 4 9 + 12 / 3 + 4
+
+[51](chapter-2).
+
+( 6 + 10 ) ÷ ( 2 + 2 ) ( 6 + 10 ) ÷ ( 2 + 2 )
+
+52.
+
+( 9 + 12 ) ÷ ( 3 + 4 ) ( 9 + 12 ) ÷ ( 3 + 4 )
+
+[53](chapter-2).
+
+20 ÷ 4 + 6 · 5 20 ÷ 4 + 6 · 5
+
+54.
+
+33 ÷ 3 + 8 · 2 33 ÷ 3 + 8 · 2
+
+[55](chapter-2).
+
+20 ÷ ( 4 + 6 ) · 5 20 ÷ ( 4 + 6 ) · 5
+
+56.
+
+33 ÷ ( 3 + 8 ) · 2 33 ÷ ( 3 + 8 ) · 2
+
+[57](chapter-2).
+
+4 2 + 5 2 4 2 + 5 2
+
+58.
+
+3 2 + 7 2 3 2 + 7 2
+
+[59](chapter-2).
+
+( 4 + 5 ) 2 ( 4 + 5 ) 2
+
+60.
+
+( 3 + 7 ) 2 ( 3 + 7 ) 2
+
+[61](chapter-2).
+
+3 ( 1 + 9 · 6 ) − 4 2 3 ( 1 + 9 · 6 ) − 4 2
+
+62.
+
+5 ( 2 + 8 · 4 ) − 7 2 5 ( 2 + 8 · 4 ) − 7 2
+
+[63](chapter-2).
+
+2 \[ 1 + 3 ( 10 − 2 ) \] 2 \[ 1 + 3 ( 10 − 2 ) \]
+
+64.
+
+5 \[ 2 + 4 ( 3 − 2 ) \] 5 \[ 2 + 4 ( 3 − 2 ) \]
+
+### Everyday Math
+
+65.
+
+**Basketball** In the 2014 NBA playoffs, the San Antonio Spurs beat the Miami Heat. The table below shows the heights of the starters on each team. Use this table to fill in the appropriate symbol (=,<,\>).(=,<,\>).
+
+**Spurs**
+
+**Height**
+
+**Heat**
+
+**Height**
+
+Tim Duncan
+
+83″83″
+
+Rashard Lewis
+
+82″82″
+
+Boris Diaw
+
+80″80″
+
+LeBron James
+
+80″80″
+
+Kawhi Leonard
+
+79″79″
+
+Chris Bosh
+
+83″83″
+
+Tony Parker
+
+74″74″
+
+Dwyane Wade
+
+76″76″
+
+Danny Green
+
+78″78″
+
+Ray Allen
+
+77″77″
+
+1.  ⓐ Height of Tim Duncan\_\_\_\_Height of Rashard Lewis
+2.  ⓑ Height of Boris Diaw\_\_\_\_Height of LeBron James
+3.  ⓒ Height of Kawhi Leonard\_\_\_\_Height of Chris Bosh
+4.  ⓓ Height of Tony Parker\_\_\_\_Height of Dwyane Wade
+5.  ⓔ Height of Danny Green\_\_\_\_Height of Ray Allen
+
+66.
+
+**Elevation** In Colorado there are more than 5050 mountains with an elevation of over 14,000feet.14,000feet. The table shows the ten tallest. Use this table to fill in the appropriate inequality symbol.
+
+Mountain
+
+Elevation
+
+Mt. Elbert
+
+14,433′14,433′
+
+Mt. Massive
+
+14,421′14,421′
+
+Mt. Harvard
+
+14,420′14,420′
+
+Blanca Peak
+
+14,345′14,345′
+
+La Plata Peak
+
+14,336′14,336′
+
+Uncompahgre Peak
+
+14,309′14,309′
+
+Crestone Peak
+
+14,294′14,294′
+
+Mt. Lincoln
+
+14,286′14,286′
+
+Grays Peak
+
+14,270′14,270′
+
+Mt. Antero
+
+14,269′14,269′
+
+1.  ⓐ Elevation of La Plata Peak\_\_\_\_Elevation of Mt. Antero
+2.  ⓑ Elevation of Blanca Peak\_\_\_\_Elevation of Mt. Elbert
+3.  ⓒ Elevation of Gray’s Peak\_\_\_\_Elevation of Mt. Lincoln
+4.  ⓓ Elevation of Mt. Massive\_\_\_\_Elevation of Crestone Peak
+5.  ⓔ Elevation of Mt. Harvard\_\_\_\_Elevation of Uncompahgre Peak
+
+### Writing Exercises
+
+67.
+
+Explain the difference between an expression and an equation.
+
+68.
+
+Why is it important to use the order of operations to simplify an expression?
+
+### Self Check
+
+ⓐ After completing the exercises, use this checklist to evaluate your mastery of the objectives of this section.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ae009a4d111e70ffc2b8e77ff8e2f50103c8238f)
+
+ⓑ If most of your checks were:
+
+…confidently. Congratulations! You have achieved the objectives in this section. Reflect on the study skills you used so that you can continue to use them. What did you do to become confident of your ability to do these things? Be specific.
+
+…with some help. This must be addressed quickly because topics you do not master become potholes in your road to success. In math, every topic builds upon previous work. It is important to make sure you have a strong foundation before you move on. Whom can you ask for help? Your fellow classmates and instructor are good resources. Is there a place on campus where math tutors are available? Can your study skills be improved?
+
+…no—I don’t get it! This is a warning sign and you must not ignore it. You should get help right away or you will quickly be overwhelmed. See your instructor as soon as you can to discuss your situation. Together you can come up with a plan to get you the help you need.

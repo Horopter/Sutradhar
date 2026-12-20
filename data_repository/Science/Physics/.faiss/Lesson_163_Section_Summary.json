@@ -1,0 +1,31 @@
+{
+  "chunks": [
+    {
+      "id": "physics-Lesson_163_Section_Summary-chunk-0",
+      "text": "10.1 Postulates of Special Relativity One postulate of special relativity theory is that the laws of physics are the same in all inertial frames of reference. The other postulate is that the speed of light in a vacuum is the same in all inertial frames. Einstein showed that simultaneity, or lack of it, depends on the frame of reference of the observer. 10.2 Consequences of Special Relativity Time dilates, length contracts, and momentum increases as an object approaches the speed of light. Energy and mass are interchangeable, according to the relationship E = mc 2. The laws of conservation of mass and energy are combined into the law of conservation of mass-energy.",
+      "chunkIndex": 0,
+      "chunkTotal": 1,
+      "startChar": 0,
+      "endChar": 672
+    }
+  ],
+  "metadata": {
+    "id": "physics-Lesson_163_Section_Summary",
+    "title": "Section Summary",
+    "source": "Science/Physics/Lesson_163_Section_Summary.md",
+    "sourceFormat": "html",
+    "courseSlug": "physics",
+    "courseName": "Physics",
+    "lessonId": "Lesson_163_Section_Summary",
+    "contentType": "lesson",
+    "sourceUrl": "https://cnx.org/contents/zOZP3vRI@10.1:CY8kfYXv@10.1/Section-Summary",
+    "extractedAt": "2025-11-13T08:41:59.164Z"
+  },
+  "stats": {
+    "totalChars": 672,
+    "totalWords": 112,
+    "chunkCount": 1
+  },
+  "markdown": "[\n\n## 10.1 Postulates of Special Relativity\n\n](10-1-postulates-of-special-relativity)\n\n-   One postulate of special relativity theory is that the laws of physics are the same in all inertial frames of reference.\n-   The other postulate is that the speed of light in a vacuum is the same in all inertial frames.\n-   Einstein showed that simultaneity, or lack of it, depends on the frame of reference of the observer.\n\n[\n\n## 10.2 Consequences of Special Relativity\n\n](10-2-consequences-of-special-relativity)\n\n-   Time dilates, length contracts, and momentum increases as an object approaches the speed of light.\n-   Energy and mass are interchangeable, according to the relationship _E = mc_2\\. The laws of conservation of mass and energy are combined into the law of conservation of mass-energy.",
+  "html": "<div data-dynamic-style=\"true\" id=\"main-content\" tabindex=\"-1\" class=\"MainContent__ContentStyles-sc-6yy1if-0 NnXKu\"><div class=\"os-eoc os-summary-container\" data-type=\"composite-page\" data-uuid-key=\".summary\" id=\"composite-page-92\" data-book-content=\"true\">\n  \n  <section data-depth=\"1\" id=\"fs-id1164355689614\" class=\"summary\"><a href=\"10-1-postulates-of-special-relativity\" data-page-slug=\"10-1-postulates-of-special-relativity\" data-page-uuid=\"9b86596d-b640-4477-a517-3108627f5fba\" data-page-fragment=\"\">\n  <h2 data-type=\"document-title\" data-rex-keep=\"true\">\n  <span class=\"os-number\">10.1</span>\n<span class=\"os-divider\"> </span>\n\n  <span class=\"os-text\" data-type=\"\" itemprop=\"\">Postulates of Special Relativity</span>\n</h2>\n\n</a>\n\n    <ul id=\"fs-id1164355653181\">\n      <li>One postulate of special relativity theory is that the laws of physics are the same in all inertial frames of reference.</li>\n      <li>The other postulate is that the speed of light in a vacuum is the same in all inertial frames. </li>\n      <li>Einstein showed that simultaneity, or lack of it, depends on the frame of reference of the observer.</li>\n    </ul>\n  </section><section data-depth=\"1\" id=\"fs-id1167066946741\" class=\"summary\"><a href=\"10-2-consequences-of-special-relativity\" data-page-slug=\"10-2-consequences-of-special-relativity\" data-page-uuid=\"975c1e43-93a3-448e-959b-741f321f9960\" data-page-fragment=\"\">\n  <h2 data-type=\"document-title\" data-rex-keep=\"true\">\n  <span class=\"os-number\">10.2</span>\n<span class=\"os-divider\"> </span>\n\n  <span class=\"os-text\" data-type=\"\" itemprop=\"\">Consequences of Special Relativity</span>\n</h2>\n\n</a>\n\n    <ul id=\"fs-id1167066841720\">\n      <li>Time dilates, length contracts, and momentum increases as an object approaches the speed of light.</li>\n      <li>Energy and mass are interchangeable, according to the relationship <em data-effect=\"italics\">E = mc</em>2. The laws of conservation of mass and energy are combined into the law of conservation of mass-energy. </li>\n    </ul>\n    </section>\n</div>\n\n</div>"
+}

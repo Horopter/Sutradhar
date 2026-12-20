@@ -1,0 +1,31 @@
+{
+  "chunks": [
+    {
+      "id": "physics-Lesson_127_Section_Summary-chunk-0",
+      "text": "7.1 Kepler's Laws of Planetary Motion All satellites follow elliptical orbits. The line from the satellite to the parent body sweeps out equal areas in equal time. The radius cubed divided by the period squared is a constant for all satellites orbiting the same parent body. 7.2 Newton's Law of Universal Gravitation and Einstein's Theory of General Relativity Newton’s law of universal gravitation provides a mathematical basis for gravitational force and Kepler’s laws of planetary motion. Einstein’s theory of general relativity shows that gravitational fields change the path of light and warp space and time. An object’s mass is constant, but its weight changes when acceleration due to gravity, g , changes.",
+      "chunkIndex": 0,
+      "chunkTotal": 1,
+      "startChar": 0,
+      "endChar": 713
+    }
+  ],
+  "metadata": {
+    "id": "physics-Lesson_127_Section_Summary",
+    "title": "Section Summary",
+    "source": "Science/Physics/Lesson_127_Section_Summary.md",
+    "sourceFormat": "html",
+    "courseSlug": "physics",
+    "courseName": "Physics",
+    "lessonId": "Lesson_127_Section_Summary",
+    "contentType": "lesson",
+    "sourceUrl": "https://cnx.org/contents/zOZP3vRI@10.1:nY8LT6i-@10.1/Section-Summary",
+    "extractedAt": "2025-11-13T08:41:59.108Z"
+  },
+  "stats": {
+    "totalChars": 713,
+    "totalWords": 112,
+    "chunkCount": 1
+  },
+  "markdown": "[\n\n## 7.1 Kepler's Laws of Planetary Motion\n\n](7-1-keplers-laws-of-planetary-motion)\n\n-   All satellites follow elliptical orbits.\n-   The line from the satellite to the parent body sweeps out equal areas in equal time.\n-   The radius cubed divided by the period squared is a constant for all satellites orbiting the same parent body.\n\n[\n\n## 7.2 Newton's Law of Universal Gravitation and Einstein's Theory of General Relativity\n\n](7-2-newtons-law-of-universal-gravitation-and-einsteins-theory-of-general-relativity)\n\n-   Newton’s law of universal gravitation provides a mathematical basis for gravitational force and Kepler’s laws of planetary motion.\n-   Einstein’s theory of general relativity shows that gravitational fields change the path of light and warp space and time.\n-   An object’s mass is constant, but its weight changes when acceleration due to gravity, **g**, changes.",
+  "html": "<div data-dynamic-style=\"true\" id=\"main-content\" tabindex=\"-1\" class=\"MainContent__ContentStyles-sc-6yy1if-0 NnXKu\"><div class=\"os-eoc os-summary-container\" data-type=\"composite-page\" data-uuid-key=\".summary\" id=\"composite-page-62\" data-book-content=\"true\">\n  \n  <section data-depth=\"1\" id=\"fs-id1167065057963\" class=\"summary\"><a href=\"7-1-keplers-laws-of-planetary-motion\" data-page-slug=\"7-1-keplers-laws-of-planetary-motion\" data-page-uuid=\"7825821d-3e4b-4384-b98b-d44d40c0c41b\" data-page-fragment=\"\">\n  <h2 data-type=\"document-title\" data-rex-keep=\"true\">\n  <span class=\"os-number\">7.1</span>\n<span class=\"os-divider\"> </span>\n\n  <span class=\"os-text\" data-type=\"\" itemprop=\"\">Kepler's Laws of Planetary Motion</span>\n</h2>\n\n</a>\n\n<ul id=\"fs-id1167064902250\">\n<li>All satellites follow elliptical orbits.</li>\n<li>The line from the satellite to the parent body sweeps out equal areas in equal time.</li>\n<li>The radius cubed divided by the period squared is a constant for all satellites orbiting the same parent body.</li>\n</ul>\n</section><section data-depth=\"1\" id=\"fs-id1167067316828\" class=\"summary\"><a href=\"7-2-newtons-law-of-universal-gravitation-and-einsteins-theory-of-general-relativity\" data-page-slug=\"7-2-newtons-law-of-universal-gravitation-and-einsteins-theory-of-general-relativity\" data-page-uuid=\"cef1f320-df42-4181-af2b-bd17bfd3b60c\" data-page-fragment=\"\">\n  <h2 data-type=\"document-title\" data-rex-keep=\"true\">\n  <span class=\"os-number\">7.2</span>\n<span class=\"os-divider\"> </span>\n\n  <span class=\"os-text\" data-type=\"\" itemprop=\"\">Newton's Law of Universal Gravitation and Einstein's Theory of General Relativity</span>\n</h2>\n\n</a>\n\n<ul id=\"fs-id1167063514647\"><li>Newton’s law of universal gravitation provides a mathematical basis for gravitational force and Kepler’s laws of planetary motion.</li>\n<li>Einstein’s theory of general relativity shows that gravitational fields change the path of light and warp space and time.</li>\n<li>An object’s mass is constant, but its weight changes when acceleration due to gravity, <strong>g</strong>, changes.</li>\n</ul></section>\n</div>\n\n</div>"
+}

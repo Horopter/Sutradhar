@@ -1,0 +1,939 @@
+## Learning Objectives
+
+By the end of this section, you will be able to:
+
+-   Solve equations using the Subtraction and Addition Properties of Equality
+-   Solve equations that need to be simplified
+-   Translate an equation and solve
+-   Translate and solve applications
+
+## Be Prepared 8.1
+
+Before you get started, take this readiness quiz.
+
+Solve: n−12\=16.n−12\=16.  
+If you missed this problem, review [Example 2.33](2-3-solving-equations-using-the-subtraction-and-addition-properties-of-equality).
+
+## Be Prepared 8.2
+
+Translate into algebra ‘five less than x.’x.’  
+If you missed this problem, review [Example 2.24](2-2-evaluate-simplify-and-translate-expressions).
+
+## Be Prepared 8.3
+
+Is x\=2x\=2 a solution to 5x−3\=7?5x−3\=7?  
+If you missed this problem, review [Example 2.28](2-3-solving-equations-using-the-subtraction-and-addition-properties-of-equality).
+
+We are now ready to “get to the good stuff.” You have the basics down and are ready to begin one of the most important topics in algebra: solving equations. The applications are limitless and extend to all careers and fields. Also, the skills and techniques you learn here will help improve your critical thinking and problem-solving skills. This is a great benefit of studying mathematics and will be useful in your life in ways you may not see right now.
+
+## Solve Equations Using the Subtraction and Addition Properties of Equality
+
+We began our work solving equations in previous chapters. It has been a while since we have seen an equation, so we will review some of the key concepts before we go any further.
+
+We said that solving an equation is like discovering the answer to a puzzle. The purpose in solving an equation is to find the value or values of the variable that make each side of the equation the same. Any value of the variable that makes the equation true is called a solution to the equation. It is the answer to the puzzle.
+
+## Solution of an Equation
+
+A solution of an equation is a value of a variable that makes a true statement when substituted into the equation.
+
+In the earlier sections, we listed the steps to determine if a value is a solution. We restate them here.
+
+## How To
+
+### Determine whether a number is a solution to an equation.
+
+1.  Step 1. Substitute the number for the variable in the equation.
+2.  Step 2. Simplify the expressions on both sides of the equation.
+3.  Step 3.
+    
+    Determine whether the resulting equation is true.
+    
+    -   If it is true, the number is a solution.
+    -   If it is not true, the number is not a solution.
+    
+
+## Example 8.1
+
+Determine whether y\=34y\=34 is a solution for 4y+3\=8y.4y+3\=8y.
+
+### Solution
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/98a2a77db0afe26f3229950eb21d02f37a5effc3)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/54854cdb8017be4b616951e1c88036e4613ff42e)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d03227251345ad98b4f4a7c48a48fe9d574e9457)
+
+Multiply.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a8eb32a3757b951917a6515b2dabab9702cd4c71)
+
+Add.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/c1af457cdd42569f0a97aee24d00bb2ee3dcdf86)
+
+Since y\=34y\=34 results in a true equation, 3434 is a solution to the equation 4y+3\=8y.4y+3\=8y.
+
+## Try It 8.1
+
+Is y\=23y\=23 a solution for 9y+2\=6y?9y+2\=6y?
+
+## Try It 8.2
+
+Is y\=25y\=25 a solution for 5y−3\=10y?5y−3\=10y?
+
+We introduced the Subtraction and Addition Properties of Equality in [Solving Equations Using the Subtraction and Addition Properties of Equality](2-3-solving-equations-using-the-subtraction-and-addition-properties-of-equality). In that section, we modeled how these properties work and then applied them to solving equations with whole numbers. We used these properties again each time we introduced a new system of numbers. Let’s review those properties here.
+
+## Subtraction and Addition Properties of Equality
+
+**Subtraction Property of Equality**
+
+For all real numbers a,b,a,b, and c,c, if a\=b,a\=b, then a−c\=b−c.a−c\=b−c.
+
+**Addition Property of Equality**
+
+For all real numbers a,b,a,b, and c,c, if a\=b,a\=b, then a+c\=b+c.a+c\=b+c.
+
+When you add or subtract the same quantity from both sides of an equation, you still have equality.
+
+We introduced the Subtraction Property of Equality earlier by modeling equations with envelopes and counters. [Figure 8.2](8-1-solve-equations-using-the-subtraction-and-addition-properties-of-equality#CNX_BMath_Figure_08_01_026) models the equation x+3\=8.x+3\=8.
+
+![An envelope and three yellow counters are shown on the left side. On the right side are eight yellow counters.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/430ca9d975364702c733fa055c642fb58c3df93c)
+
+Figure 8.2
+
+The goal is to isolate the variable on one side of the equation. So we ‘took away’ 33 from both sides of the equation and found the solution x\=5.x\=5.
+
+Some people picture a balance scale, as in [Figure 8.3](8-1-solve-equations-using-the-subtraction-and-addition-properties-of-equality#CNX_BMath_Figure_08_01_001), when they solve equations.
+
+![Three balance scales are shown. The top scale has one red weight on each side and is balanced. Beside it is “1 mass on each side equals balanced.” The next scale has two weights on each side and is balanced. Beside it is “2 masses on each side equals balanced.” The bottom scale has one weight on the left and two on the right. The right side is lower than the left. Beside the image is “1 mass on one side and 2 masses on the other equals unbalanced.”](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a067563ab81f72d26b28240c7d7658e036c7a181)
+
+Figure 8.3
+
+The quantities on both sides of the equal sign in an equation are equal, or balanced. Just as with the balance scale, whatever you do to one side of the equation you must also do to the other to keep it balanced.
+
+Let’s review how to use Subtraction and Addition Properties of Equality to solve equations. We need to isolate the variable on one side of the equation. And we check our solutions by substituting the value into the equation to make sure we have a true statement.
+
+## Example 8.2
+
+Solve: x\-11\=−3.x\-11\=−3.
+
+### Solution
+
+To isolate x,x, we undo the addition of 1111 by using the Subtraction Property of Equality.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/9d4af346260219b77888363085af52d7bd90e81c)
+
+We "undo" the subtraction of 11 by adding 11 to each side.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/1394d8d989b45ae1d15d3daf0c375131052ceec0)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/84d9ee50a784b4eac107ff1dff179218f53a1c52)
+
+Check:
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/01a5d18733c191a488cd04d7cb1985c7f9466fb3)
+
+Substitute x\=8x\=8.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/cc2ac759f4386e2f2f0add7aa2c677ae8785e75a)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/e5088618726468d7fd43c2dfc8044e83070d48c9)
+
+Since x\=8x\=8 makes x\-11\=−3x\-11\=−3 a true statement, we know that it is a solution to the equation.
+
+## Try It 8.3
+
+Solve: x+9\=−7.x+9\=−7.
+
+## Try It 8.4
+
+Solve: x+16\=−4.x+16\=−4.
+
+In the original equation in the previous example, 1111 was added to the xx, so we subtracted 1111 to ‘undo’ the addition. In the next example, we will need to ‘undo’ subtraction by using the Addition Property of Equality.
+
+## Example 8.3
+
+Solve: m+4\=−5.m+4\=−5.
+
+### Solution
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/f1d1dacddb82851dc622df04ed583c6943b0bdeb)
+
+Subtract 4 from each side to "undo" the addition.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/454b1eb3e6d370523bd8fe4409b0ba13204cbd4d)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/63731b7594a024b2b771b2a394c108c88329692d)
+
+Check:
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/b13e3ca21a1a3a216033f19da2e7a9c455c2a271)
+
+Substitute m\=−9m\=−9.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/b92a11008f993864402e917491e0113ed302c291)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0806618068e0e43ac394b1393104ba57050afb53)
+
+The solution to m−4\=−5m−4\=−5 is m\=−1m\=−1.
+
+## Try It 8.5
+
+Solve: n−6\=−7.n−6\=−7.
+
+## Try It 8.6
+
+Solve: x−5\=−9.x−5\=−9.
+
+Now let’s review solving equations with fractions.
+
+## Example 8.4
+
+Solve: n−38\=12.n−38\=12.
+
+### Solution
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/1efd95b3a54ed9df8383cb1861b6b43d71d1cc31)
+
+Use the Addition Property of Equality.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/c820c0915ec1563ce15fbc87195094ce2b7f9495)
+
+Find the LCD to add the fractions on the right.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a617b62505e0cc4d8aa30fc490b133f19f29ff02)
+
+Simplify
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/284fbdb62dcdf67b6a98834562b6519dce80862e)
+
+Check:
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3080c173a21ee74ee348924b4dc5413baff8f50d)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/13a2bef373c260b055b215eb8782e7b844ed9274)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/b263c7c1c86dadb19e07827ce77425b1d701d702)
+
+Subtract.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/85a51a3dcf67fa95e18712a571fa6c10566898c9)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d4727e9bd8197c9e5731b658e0dbc4fb0b95d604)
+
+The solution checks.
+
+## Try It 8.7
+
+Solve: p−13\=56.p−13\=56.
+
+## Try It 8.8
+
+Solve: q−12\=16.q−12\=16.
+
+In [Solve Equations with Decimals](5-4-solve-equations-with-decimals), we solved equations that contained decimals. We’ll review this next.
+
+## Example 8.5
+
+Solve a−3.7\=4.3.a−3.7\=4.3.
+
+### Solution
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/8b5e9fb6a73f489c9e2a11995531c550c738b5b5)
+
+Use the Addition Property of Equality.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/7082091088c9d990ca69d75d27ce41616e00113e)
+
+Add.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/c7dcd7219d54a7e6eab6d65ea3b134f8e1260067)
+
+Check:
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d4a93f2a321dd5b39d98bd1ef188287651eb5a3a)
+
+Substitute a\=8a\=8.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/8e8dd76b295bf369c2fd979b45c7809ce1fdd002)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0ba9fd9e89b6807a9b7458d7dabdc6325005ea8e)
+
+The solution checks.
+
+## Try It 8.9
+
+Solve: b−2.8\=3.6.b−2.8\=3.6.
+
+## Try It 8.10
+
+Solve: c−6.9\=7.1.c−6.9\=7.1.
+
+## Solve Equations That Need to Be Simplified
+
+In the examples up to this point, we have been able to isolate the variable with just one operation. Many of the equations we encounter in algebra will take more steps to solve. Usually, we will need to simplify one or both sides of an equation before using the Subtraction or Addition Properties of Equality. You should always simplify as much as possible before trying to isolate the variable.
+
+## Example 8.6
+
+Solve: 3x−7−2x−4\=1.3x−7−2x−4\=1.
+
+### Solution
+
+The left side of the equation has an expression that we should simplify before trying to isolate the variable.  
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/bfa331c75e6344498c95ec45802b4807b4402b56)
+
+Rearrange the terms, using the Commutative Property of Addition.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/fe070f01cd8c47a2784a774de74fab128e889fc6)
+
+Combine like terms.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/31e496c1c9105bd5baec414dcf0656e28dfa7591)
+
+Add 11 to both sides to isolate xx.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/82f5a57e66ee061c1d31bba479d0fc8c60518c04)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/7ca5934eb70b70b89acabac982ba68e9e4e55838)
+
+Check.  
+Substitute x\=12x\=12 into the original equation.  
+![The top line shows 3x minus 7 minus 2x minus 4 equals 1. Below this is 3 times a red 12 minus 7 minus 2 times a red 12 minus 4 equals 1. Next is 36 minus 7 minus 24 minus 4 equals 1. Below is 29 minus 24 minus 4 equals 1. Next is 5 minus 4 equals 1. Last is 1 equals 1.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3d7bb97e639d5adf905598c20006139a6fe68062)
+
+The solution checks.
+
+## Try It 8.11
+
+Solve: 8y−4−7y−7\=4.8y−4−7y−7\=4.
+
+## Try It 8.12
+
+Solve: 6z+5−5z−4\=3.6z+5−5z−4\=3.
+
+## Example 8.7
+
+Solve: 3(n−4)−2n\=−3.3(n−4)−2n\=−3.
+
+### Solution
+
+The left side of the equation has an expression that we should simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/aef52fa54dd601bfb73fbeb2afb753ea8f331c81)
+
+Distribute on the left.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/c3682357e929bb0b910804aeef045c05a63c2964)
+
+Use the Commutative Property to rearrange terms.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/217569090c2d8bbb753240ef0354f9db23b49e8c)
+
+Combine like terms.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ac4b355a38f4b38890ce5b8cd6afcd58eadf2ca5)
+
+Isolate _n_ using the Addition Property of Equality.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/2a3f47a1fb970b9181198141eebff8e42bb6a111)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/2258b7afcabd91698e355f58c6db5a4f0a8cb633)
+
+Check.  
+Substitute n\=9n\=9 into the original equation.  
+![The top line says 3 times parentheses n minus 4 minus 2n equals negative 3. The next line says 3 times parentheses red 9 minus 3 minus 2 times red 9 equals negative 3. The next line says 3 times 5 minus 18 equals negative 3. Below this is 15 minus 18 equals negative 3. Last is negative 3 equals negative 3.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/33d2cf5bd3cac6befd2855ccf47a6a03c229abf6)  
+The solution checks.
+
+## Try It 8.13
+
+Solve: 5(p−3)−4p\=−10.5(p−3)−4p\=−10.
+
+## Try It 8.14
+
+Solve: 4(q+2)−3q\=−8.4(q+2)−3q\=−8.
+
+## Example 8.8
+
+Solve: 2(3k−1)−5k\=−2−7.2(3k−1)−5k\=−2−7.
+
+### Solution
+
+Both sides of the equation have expressions that we should simplify before we isolate the variable.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/203c1fca40e5a5c1e4448d622314221756efb6d8)
+
+Distribute on the left, subtract on the right.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/558db471aaa83372c576e7f0f5634a5b36fa5087)
+
+Use the Commutative Property of Addition.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a5e3c47fefe78fe0ac660149d2d10f044cd4a693)
+
+Combine like terms.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/c2194bab334020564491fea271e02461a1cc02f0)
+
+Undo subtraction by using the Addition Property of Equality.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/651e266b4718dba3792e99af466a83439addf653)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/686ca44a04e1b04c36e9b21c2ddaa9b1b62f6a1d)
+
+Check.  
+Let k\=−7.k\=−7.  
+![The top line says 2 times parentheses 3k minus 1 minus 5k equals negative 2 minus 7. Below this is 2 times parentheses red negative 7 minus 1 minus 5 times red negative 7 equals negative 2 minus 7. The next line says 2 times parentheses negative 21 minus 1 minus 5 times negative 7 equals negative 9. Below that is 2 times negative 22 plus 35 equals negative 9. Next is negative 44 plus 35 equals negative 9. The last line says negative 9 equals negative 9.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/8dad806ad2a25c7c3503eb4fcbc5e6e8541c06f3)  
+The solution checks.
+
+## Try It 8.15
+
+Solve: 4(2h−3)−7h\=−6−7.4(2h−3)−7h\=−6−7.
+
+## Try It 8.16
+
+Solve: 2(5x+2)−9x\=−2+7.2(5x+2)−9x\=−2+7.
+
+## Translate an Equation and Solve
+
+In previous chapters, we translated word sentences into equations. The first step is to look for the word (or words) that translate(s) to the equal sign. [Table 8.1](8-1-solve-equations-using-the-subtraction-and-addition-properties-of-equality#fs-id1460732) reminds us of some of the words that translate to the equal sign.
+
+Equals (=)
+
+is
+
+is equal to
+
+is the same as
+
+the result is
+
+gives
+
+was
+
+will be
+
+Table 8.1
+
+Let’s review the steps we used to translate a sentence into an equation.
+
+## How To
+
+### Translate a word sentence to an algebraic equation.
+
+1.  Step 1. Locate the "equals" word(s). Translate to an equal sign.
+2.  Step 2. Translate the words to the left of the "equals" word(s) into an algebraic expression.
+3.  Step 3. Translate the words to the right of the "equals" word(s) into an algebraic expression.
+
+Now we are ready to try an example.
+
+## Example 8.9
+
+Translate and solve: five more than xx is equal to 26.26.
+
+### Solution
+
+Translate.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/724d334015ce6262e09799c67fcf92af546beb0d)
+
+Subtract 5 from both sides.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/b80f40639d229bb5c5a35d813f9a594b642393c0)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/bc391d25cb78735b267626c6c2b524be758917c6)
+
+Check:  
+Is 2626 five more than 2121?  
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0c432f13635b79fe3e422ef0fdf95f60682e74a0)  
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/424d800ad5017b013ce5c7e5a685cabfff10195c)  
+The solution checks.
+
+## Try It 8.17
+
+Translate and solve: Eleven more than xx is equal to 41.41.
+
+## Try It 8.18
+
+Translate and solve: Twelve less than yy is equal to 51.51.
+
+## Example 8.10
+
+Translate and solve: The difference of 5p5p and 4p4p is 23.23.
+
+### Solution
+
+Translate.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a141c1da056af4650450fc5172f6b11654c4f1f8)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/da36241f53a9a82766240aaf5cada52336ad1ab9)
+
+Check:  
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/17d5fc829fba650933459c3b0916ccbfaaa2cb9d)  
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/28024769b8cca131682c0aea50a8fdb4550617b1)  
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/70ca47a3f47dc85e025644b08ea4db801f4206ea)  
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d4f6d36ff1b22295267d1a4c3270ec501482f6b7)
+
+The solution checks.
+
+## Try It 8.19
+
+Translate and solve: The difference of 4x4x and 3x3x is 14.14.
+
+## Try It 8.20
+
+Translate and solve: The difference of 7a7a and 6a6a is −8.−8.
+
+## Translate and Solve Applications
+
+In most of the application problems we solved earlier, we were able to find the quantity we were looking for by simplifying an algebraic expression. Now we will be using equations to solve application problems. We’ll start by restating the problem in just one sentence, assign a variable, and then translate the sentence into an equation to solve. When assigning a variable, choose a letter that reminds you of what you are looking for.
+
+## Example 8.11
+
+The Robles family has two dogs, Buster and Chandler. Together, they weigh 7171 pounds.
+
+Chandler weighs 2828 pounds. How much does Buster weigh?
+
+### Solution
+
+Read the problem carefully.
+
+Identify what you are asked to find, and choose a variable to represent it.
+
+How much does Buster weigh?  
+Let b\=b\= Buster's weight
+
+Write a sentence that gives the information to find it.
+
+Buster's weight plus Chandler's weight equals 71 pounds.
+
+We will restate the problem, and then include the given information.
+
+Buster's weight plus 28 equals 71.
+
+Translate the sentence into an equation, using the variable bb.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/6cb3292c7eaaf92a05b73b76118387374d2fd124)
+
+Solve the equation using good algebraic techniques.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/da8b638f454d402eacb539c5bcc71afba13be7c0)  
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/acc389b10621f07f50fcb5bb2bceaadc656de01a)
+
+Check the answer in the problem and make sure it makes sense.
+
+Is 43 pounds a reasonable weight for a dog? Yes. Does Buster's weight plus Chandler's weight equal 71 pounds?
+
+43+28\=?7143+28\=?71
+
+71\=71✓71\=71✓
+
+Write a complete sentence that answers the question, "How much does Buster weigh?"
+
+Buster weighs 43 pounds
+
+## Try It 8.21
+
+Translate into an algebraic equation and solve: The Pappas family has two cats, Zeus and Athena. Together, they weigh 1313 pounds. Zeus weighs 66 pounds. How much does Athena weigh?
+
+## Try It 8.22
+
+Translate into an algebraic equation and solve: Sam and Henry are roommates. Together, they have 6868 books. Sam has 2626 books. How many books does Henry have?
+
+## How To
+
+### Devise a problem-solving strategy.
+
+1.  Step 1. Read the problem. Make sure you understand all the words and ideas.
+2.  Step 2. Identify what you are looking for.
+3.  Step 3. Name what you are looking for. Choose a variable to represent that quantity.
+4.  Step 4. Translate into an equation. It may be helpful to restate the problem in one sentence with all the important information. Then, translate the English sentence into an algebra equation.
+5.  Step 5. Solve the equation using good algebra techniques.
+6.  Step 6. Check the answer in the problem and make sure it makes sense.
+7.  Step 7. Answer the question with a complete sentence.
+
+## Example 8.12
+
+Shayla paid $24,575$24,575 for her new car. This was $875$875 less than the sticker price. What was the sticker price of the car?
+
+### Solution
+
+What are you asked to find?
+
+"What was the sticker price of the car?"
+
+Assign a variable.
+
+Let s\=s\= the sticker price of the car.
+
+Write a sentence that gives the information to find it.
+
+$24,575 is $875 less than the sticker price  
+$24,575 is $875 less than ss
+
+Translate into an equation.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/8af58450d0fe3c82c0acec69723bcd92b6a4566f)
+
+Solve.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3809f62b65b19dd8af755e89f8c5681862568b63)  
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/326bf7d535ff6366fcef9892266baac3bca94840)
+
+Check:
+
+Is $875 less than $25,450 equal to $24,575?
+
+25,450−875\=?24,57525,450−875\=?24,575
+
+24,575\=24,575✓24,575\=24,575✓
+
+Write a sentence that answers the question.
+
+The sticker price was $25,450.
+
+## Try It 8.23
+
+Translate into an algebraic equation and solve: Eddie paid $19,875$19,875 for his new car. This was $1,025$1,025 less than the sticker price. What was the sticker price of the car?
+
+## Try It 8.24
+
+Translate into an algebraic equation and solve: The admission price for the movies during the day is $7.75.$7.75. This is $3.25$3.25 less than the price at night. How much does the movie cost at night?
+
+The _Links to Literacy_ activity, "The 100-pound Problem", will provide you with another view of the topics covered in this section.
+
+## Media
+
+### ACCESS ADDITIONAL ONLINE RESOURCES
+
+-   [Solving One Step Equations By Addition and Subtraction](http://www.openstax.org/l/24Solveonestep)
+-   [Solve One Step Equations By Add and Subtract Whole Numbers (Variable on Left)](http://www.openstax.org/l/24SolveByAdd)
+-   [Solve One Step Equations By Add and Subtract Whole Numbers (Variable on Right)](http://www.openstax.org/l/24AddSubtrWhole)
+
+## Section 8.1 Exercises
+
+### Practice Makes Perfect
+
+**Solve Equations Using the Subtraction and Addition Properties of Equality**
+
+In the following exercises, determine whether the given value is a solution to the equation.
+
+[1](chapter-8).
+
+Is y\=13y\=13 a solution of 4y+2\=10y?4y+2\=10y?
+
+2.
+
+Is x\=34x\=34 a solution of 5x+3\=9x?5x+3\=9x?
+
+[3](chapter-8).
+
+Is u\=−12u\=−12 a solution of 8u−1\=6u?8u−1\=6u?
+
+4.
+
+Is v\=−13v\=−13 a solution of 9v−2\=3v?9v−2\=3v?
+
+In the following exercises, solve each equation.
+
+[5](chapter-8).
+
+x + 7 \= 12 x + 7 \= 12
+
+6.
+
+y + 5 \= −6 y + 5 \= −6
+
+[7](chapter-8).
+
+b + 1 4 \= 3 4 b + 1 4 \= 3 4
+
+8.
+
+a + 2 5 \= 4 5 a + 2 5 \= 4 5
+
+[9](chapter-8).
+
+p + 2.4 \= −9.3 p + 2.4 \= −9.3
+
+10.
+
+m + 7.9 \= 11.6 m + 7.9 \= 11.6
+
+[11](chapter-8).
+
+a − 3 \= 7 a − 3 \= 7
+
+12.
+
+m − 8 \= −20 m − 8 \= −20
+
+[13](chapter-8).
+
+x − 1 3 \= 2 x − 1 3 \= 2
+
+14.
+
+x − 1 5 \= 4 x − 1 5 \= 4
+
+[15](chapter-8).
+
+y − 3.8 \= 10 y − 3.8 \= 10
+
+16.
+
+y − 7.2 \= 5 y − 7.2 \= 5
+
+[17](chapter-8).
+
+x − 15 \= −42 x − 15 \= −42
+
+18.
+
+z + 5.2 \= −8.5 z + 5.2 \= −8.5
+
+[19](chapter-8).
+
+q + 3 4 \= 1 2 q + 3 4 \= 1 2
+
+20.
+
+p − 2 5 \= 2 3 p − 2 5 \= 2 3
+
+[21](chapter-8).
+
+y − 3 4 \= 3 5 y − 3 4 \= 3 5
+
+**Solve Equations that Need to be Simplified**
+
+In the following exercises, solve each equation.
+
+22.
+
+c + 3 − 10 \= 18 c + 3 − 10 \= 18
+
+[23](chapter-8).
+
+m + 6 − 8 \= 15 m + 6 − 8 \= 15
+
+24.
+
+9 x + 5 − 8 x + 14 \= 20 9 x + 5 − 8 x + 14 \= 20
+
+[25](chapter-8).
+
+6 x + 8 − 5 x + 16 \= 32 6 x + 8 − 5 x + 16 \= 32
+
+26.
+
+−6 x − 11 + 7 x − 5 \= −16 −6 x − 11 + 7 x − 5 \= −16
+
+[27](chapter-8).
+
+−8 n − 17 + 9 n − 4 \= −41 −8 n − 17 + 9 n − 4 \= −41
+
+28.
+
+3 ( y − 5 ) − 2 y \= −7 3 ( y − 5 ) − 2 y \= −7
+
+[29](chapter-8).
+
+4 ( y − 2 ) − 3 y \= −6 4 ( y − 2 ) − 3 y \= −6
+
+30.
+
+8 ( u + 1.5 ) − 7 u \= 4.9 8 ( u + 1.5 ) − 7 u \= 4.9
+
+[31](chapter-8).
+
+5 ( w + 2.2 ) − 4 w \= 9.3 5 ( w + 2.2 ) − 4 w \= 9.3
+
+32.
+
+−5 ( y − 2 ) + 6 y \= −7 + 4 −5 ( y − 2 ) + 6 y \= −7 + 4
+
+[33](chapter-8).
+
+−8 ( x − 1 ) + 9 x \= −3 + 9 −8 ( x − 1 ) + 9 x \= −3 + 9
+
+34.
+
+3 ( 5 n − 1 ) − 14 n + 9 \= 1 − 2 3 ( 5 n − 1 ) − 14 n + 9 \= 1 − 2
+
+[35](chapter-8).
+
+2 ( 8 m + 3 ) − 15 m − 4 \= 3 − 5 2 ( 8 m + 3 ) − 15 m − 4 \= 3 − 5
+
+36.
+
+− ( j + 2 ) + 2 j − 1 \= 5 − ( j + 2 ) + 2 j − 1 \= 5
+
+[37](chapter-8).
+
+− ( k + 7 ) + 2 k + 8 \= 7 − ( k + 7 ) + 2 k + 8 \= 7
+
+38.
+
+6 a − 5 ( a − 2 ) + 9 \= −11 6 a − 5 ( a − 2 ) + 9 \= −11
+
+[39](chapter-8).
+
+8 c − 7 ( c − 3 ) + 4 \= −16 8 c − 7 ( c − 3 ) + 4 \= −16
+
+40.
+
+8 ( 4 x + 5 ) − 5 ( 6 x ) − x \= 53 8 ( 4 x + 5 ) − 5 ( 6 x ) − x \= 53
+
+[41](chapter-8).
+
+6 ( 9 y − 1 ) − 10 ( 5 y ) − 3 y \= 22 6 ( 9 y − 1 ) − 10 ( 5 y ) − 3 y \= 22
+
+**Translate to an Equation and Solve**
+
+In the following exercises, translate to an equation and then solve.
+
+42.
+
+Five more than xx is equal to 21.21.
+
+[43](chapter-8).
+
+The sum of xx and −5−5 is 33.33.
+
+44.
+
+Ten less than mm is −14.−14.
+
+[45](chapter-8).
+
+Three less than yy is −19.−19.
+
+46.
+
+The sum of yy and −3−3 is 40.40.
+
+[47](chapter-8).
+
+Eight more than pp is equal to 52.52.
+
+48.
+
+The difference of 9x9x and 8x8x is 17.17.
+
+[49](chapter-8).
+
+The difference of 5c5c and 4c4c is 60.60.
+
+50.
+
+The difference of nn and 1616 is 12.12.
+
+[51](chapter-8).
+
+The difference of ff and 1313 is 112.112.
+
+52.
+
+The sum of −4n−4n and 5n5n is −32.−32.
+
+[53](chapter-8).
+
+The sum of −9m−9m and 10m10m is −25.−25.
+
+**Translate and Solve Applications**
+
+In the following exercises, translate into an equation and solve.
+
+54.
+
+Pilar drove from home to school and then to her aunt’s house, a total of 1818 miles. The distance from Pilar’s house to school is 77 miles. What is the distance from school to her aunt’s house?
+
+[55](chapter-8).
+
+Jeff read a total of 5454 pages in his English and Psychology textbooks. He read 4141 pages in his English textbook. How many pages did he read in his Psychology textbook?
+
+56.
+
+Pablo’s father is 33 years older than his mother. Pablo’s mother is 4242 years old. How old is his father?
+
+[57](chapter-8).
+
+Eva’s daughter is 55 years younger than her son. Eva’s son is 1212 years old. How old is her daughter?
+
+58.
+
+Allie weighs 88 pounds less than her twin sister Lorrie. Allie weighs 124124 pounds. How much does Lorrie weigh?
+
+[59](chapter-8).
+
+For a family birthday dinner, Celeste bought a turkey that weighed 55 pounds less than the one she bought for Thanksgiving. The birthday dinner turkey weighed 1616 pounds. How much did the Thanksgiving turkey weigh?
+
+60.
+
+The nurse reported that Tricia’s daughter had gained 4.24.2 pounds since her last checkup and now weighs 31.631.6 pounds. How much did Tricia’s daughter weigh at her last checkup?
+
+[61](chapter-8).
+
+Connor’s temperature was 0.70.7 degrees higher this morning than it had been last night. His temperature this morning was 101.2101.2 degrees. What was his temperature last night?
+
+62.
+
+Melissa’s math book cost $22.85$22.85 less than her art book cost. Her math book cost $93.75.$93.75. How much did her art book cost?
+
+[63](chapter-8).
+
+Ron’s paycheck this week was $17.43$17.43 less than his paycheck last week. His paycheck this week was $103.76.$103.76. How much was Ron’s paycheck last week?
+
+### Everyday Math
+
+64.
+
+**Baking** Kelsey needs 2323 cup of sugar for the cookie recipe she wants to make. She only has 1414 cup of sugar and will borrow the rest from her neighbor. Let ss equal the amount of sugar she will borrow. Solve the equation 14+s\=2314+s\=23 to find the amount of sugar she should ask to borrow.
+
+[65](chapter-8).
+
+**Construction** Miguel wants to drill a hole for a 58\-inch58\-inch screw. The screw should be 112112 inch larger than the hole. Let dd equal the size of the hole he should drill. Solve the equation d+112\=58d+112\=58 to see what size the hole should be.
+
+### Writing Exercises
+
+66.
+
+Is −18−18 a solution to the equation 3x\=16−5x?3x\=16−5x? How do you know?
+
+[67](chapter-8).
+
+Write a word sentence that translates the equation y−18\=41y−18\=41 and then make up an application that uses this equation in its solution.
+
+### Self Check
+
+ⓐ After completing the exercises, use this checklist to evaluate your mastery of the objectives of this section.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0e25dcd2f3575a81c120a742b0a655e7627fd991)
+
+ⓑ If most of your checks were:
+
+…confidently. Congratulations! You have achieved the objectives in this section. Reflect on the study skills you used so that you can continue to use them. What did you do to become confident of your ability to do these things? Be specific.
+
+…with some help. This must be addressed quickly because topics you do not master become potholes in your road to success. In math, every topic builds upon previous work. It is important to make sure you have a strong foundation before you move on. Whom can you ask for help? Your fellow classmates and instructor are good resources. Is there a place on campus where math tutors are available? Can your study skills be improved?
+
+…no—I don’t get it! This is a warning sign and you must not ignore it. You should get help right away or you will quickly be overwhelmed. See your instructor as soon as you can to discuss your situation. Together you can come up with a plan to get you the help you need.

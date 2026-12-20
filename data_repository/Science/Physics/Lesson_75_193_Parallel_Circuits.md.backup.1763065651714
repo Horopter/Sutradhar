@@ -1,0 +1,461 @@
+## Section Learning Objectives
+
+By the end of this section, you will be able to do the following:
+
+-   Interpret circuit diagrams with parallel resistors
+-   Calculate equivalent resistance of resistor combinations containing series and parallel resistors
+
+## Teacher Support
+
+### Teacher Support
+
+The learning objectives in this section will help your students master the following standards:
+
+-   (5) Science concepts. The student knows the nature of forces in the physical world. The student is expected to:
+    -   (F) design. construct, and calculate in terms of current through, potential difference across, resistance of, and power used by electric circuit elements connected in both series and parallel combinations.
+
+In addition, the High School Physics Laboratory Manual addresses content in this section in the lab titled: Circuits, as well as the following standards:
+
+-   (5) The student knows the nature of forces in the physical world. The student is expected to:
+    -   (F) design, construct, and calculate in terms of current through, potential difference across, resistance of, and power used by electric circuit elements connected in both series and parallel combinations.
+
+## Section Key Terms
+
+in parallel
+
+## Resistors in Parallel
+
+In the previous section, we learned that resistors in series are resistors that are connected one after the other. If we instead combine resistors by connecting them next to each other, as shown in [Figure 19.16](19-3-parallel-circuits#Figure_19_03_Circuit04), then the resistors are said to be connected _in parallel_. Resistors are in parallel when both ends of each resistor are connected directly together.
+
+Note that the tops of the resistors are all connected to the same wire, so the voltage at the top of the each resistor is the same. Likewise, the bottoms of the resistors are all connected to the same wire, so the voltage at the bottom of each resistor is the same. This means that the voltage drop across each resistor is the same. In this case, the voltage drop is the voltage rating _V_ of the battery, because the top and bottom wires connect to the positive and negative terminals of the battery, respectively.
+
+Although the voltage drop across each resistor is the same, we cannot say the same for the current running through each resistor. Thus, I 1 , I 2 ,and I 3 I 1 , I 2 ,and I 3 are not necessarily the same, because the resistors R 1 , R 2 ,and R 3 R 1 , R 2 ,and R 3 do not necessarily have the same resistance.
+
+Note that the three resistors in [Figure 19.16](19-3-parallel-circuits#Figure_19_03_Circuit04) provide three different paths through which the current can flow. This means that the equivalent resistance for these three resistors must be less than the smallest of the three resistors. To understand this, imagine that the smallest resistor is the only path through which the current can flow. Now add on the alternate paths by connecting other resistors in parallel. Because the current has more paths to go through, the overall resistance (i.e., the equivalent resistance) will decrease. Therefore, the equivalent resistance must be less than the smallest resistance of the parallel resistors.
+
+![On the left is a circuit diagram with three resistors connected in parallel. On the right is a circuit diagram with only one resistor that has equivalent resistance to the three resistors shown on the left.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3c96f71766692155a77393098aec65eaeb79fe12)
+
+Figure 19.16 The left circuit diagram shows three resistors in parallel. The voltage _V_ of the battery is applied across all three resistors. The currents that flow through each branch are not necessarily equal. The right circuit diagram shows an equivalent resistance that replaces the three parallel resistors.
+
+## Teacher Support
+
+### Teacher Support
+
+Emphasize that the voltage across each parallel resistor is the same, whereas the current may differ; it will be the same if a pair of resistors has the same resistance.
+
+To find the equivalent resistance R equiv R equiv of the three resistors R 1 , R 2 ,and R 3 R 1 , R 2 ,and R 3 , we apply Ohm’s law to each resistor. Because the voltage drop across each resistor is _V_, we obtain
+
+V\= I 1 R 1 , V\= I 2 R 2 , V\= I 3 R 3 V\= I 1 R 1 , V\= I 2 R 2 , V\= I 3 R 3
+
+19.21
+
+or
+
+I 1 \= V R 1 ,  I 2 \= V R 2 ,  I 3 \= V R 3 . I 1 \= V R 1 ,  I 2 \= V R 2 ,  I 3 \= V R 3 .
+
+19.22
+
+We also know from conservation of charge that the three currents I 1 , I 2 ,and I 3 I 1 , I 2 ,and I 3 must add up to give the current _I_ that goes through the battery. If this were not true, current would have to be mysteriously created or destroyed somewhere in the circuit, which is physically impossible. Thus, we have
+
+I\= I 1 + I 2 + I 3 . I\= I 1 + I 2 + I 3 .
+
+19.23
+
+Inserting the expressions for I 1 , I 2 ,and I 3 I 1 , I 2 ,and I 3 into this equation gives
+
+I\= V R 1 + V R 2 + V R 3 \=V( 1 R 1 + 1 R 2 + 1 R 3 ) I\= V R 1 + V R 2 + V R 3 \=V( 1 R 1 + 1 R 2 + 1 R 3 )
+
+19.24
+
+or
+
+V\=I( 1 1/ R 1 +1/ R 2 +1/ R 3 ) . V\=I( 1 1/ R 1 +1/ R 2 +1/ R 3 ) .
+
+19.25
+
+This formula is just Ohm’s law, with the factor in parentheses being the equivalent resistance.
+
+V\=I( 1 1/ R 1 +1/ R 2 +1/ R 3 )\=I R equiv. V\=I( 1 1/ R 1 +1/ R 2 +1/ R 3 )\=I R equiv.
+
+19.26
+
+Thus, the equivalent resistance for three resistors in parallel is
+
+R equiv \= 1 1/ R 1 +1/ R 2 +1/ R 3 . R equiv \= 1 1/ R 1 +1/ R 2 +1/ R 3 .
+
+19.27
+
+The same logic works for any number of resistors in parallel, so the general form of the equation that gives the equivalent resistance of _N_ resistors connected in parallel is
+
+R equiv \= 1 1/ R 1 +1/ R 2 +⋯+1/ R N . R equiv \= 1 1/ R 1 +1/ R 2 +⋯+1/ R N .
+
+19.28
+
+## Worked Example
+
+### Find the Current through Parallel Resistors
+
+The three circuits below are equivalent. If the voltage rating of the battery is V battery \=3V V battery \=3V, what is the equivalent resistance of the circuit and what current runs through the circuit?
+
+![Three equivalent circuit diagrams are shown, each with three resistors connected in parallel.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/771444d6a4e3a65e2fecf7fe253c4e1a7379cabb)
+
+## Strategy
+
+The three resistors are connected in parallel and the voltage drop across them is _V_battery. Thus, we can apply the equation for the equivalent resistance of resistors in parallel, which takes the form
+
+R equiv \= 1 1/ R 1 +1/ R 2 +1/ R 3 . R equiv \= 1 1/ R 1 +1/ R 2 +1/ R 3 .
+
+19.29
+
+The circuit with the equivalent resistance is shown below. Once we know the equivalent resistance, we can use Ohm’s law to find the current in the circuit.
+
+![A circuit diagram showing only one resistor that is equivalent to the three resistors shown in each of the three diagrams shown above.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a7f7e9af98ee4e6c760f5278cdae6a0bdbd861ce)
+
+Solution
+
+Inserting the given values for the resistance into the equation for equivalent resistance gives
+
+R equiv \= 1 1/ R 1 +1/ R 2 +1/ R 3 \= 1 1/ 10Ω +1/ 25Ω +1/ 15Ω \= 4.84Ω. R equiv \= 1 1/ R 1 +1/ R 2 +1/ R 3 \= 1 1/ 10Ω +1/ 25Ω +1/ 15Ω \= 4.84Ω.
+
+19.30
+
+The current through the circuit is thus
+
+V \= IR I \= V R \= 3V 4.84Ω \= 0.62A. V \= IR I \= V R \= 3V 4.84Ω \= 0.62A.
+
+19.31
+
+Discussion
+
+Although 0.62 A flows through the entire circuit, note that this current does not flow through each resistor. However, because electric charge must be conserved in a circuit, the sum of the currents going through each branch of the circuit must add up to the current going through the battery. In other words, we cannot magically create charge somewhere in the circuit and add this new charge to the current. Let’s check this reasoning by using Ohm’s law to find the current through each resistor.
+
+I 1 \= V R 1 \= 3V 10Ω \=0.30A I 2 \= V R 2 \= 3V 25Ω \=0.12A I 3 \= V R 3 \= 3V 15Ω \=0.20A I 1 \= V R 1 \= 3V 10Ω \=0.30A I 2 \= V R 2 \= 3V 25Ω \=0.12A I 3 \= V R 3 \= 3V 15Ω \=0.20A
+
+19.32
+
+As expected, these currents add up to give 0.62 A, which is the total current found going through the equivalent resistor. Also, note that the smallest resistor has the largest current flowing through it, and vice versa.
+
+## Worked Example
+
+### Reasoning with Parallel Resistors
+
+Without doing any calculation, what is the equivalent resistance of three identical resistors _R_ in parallel?
+
+## Strategy
+
+Three identical resistors _R_ in parallel make three identical paths through which the current can flow. Thus, it is three times easier for the current to flow through these resistors than to flow through a single one of them.
+
+Solution
+
+If it is three times easier to flow through three identical resistors _R_ than to flow through a single one of them, the equivalent resistance must be three times less: _R_/3.
+
+Discussion
+
+Let’s check our reasoning by calculating the equivalent resistance of three identical resistors _R_ in parallel. The equation for the equivalent resistance of resistors in parallel gives
+
+R equiv \= 1 1/R +1/R +1/R \= 1 3/R \= R 3 . R equiv \= 1 1/R +1/R +1/R \= 1 3/R \= R 3 .
+
+19.33
+
+Thus, our reasoning was correct. In general, when more paths are available through which the current can flow, the equivalent resistance decreases. For example, if we have identical resistors _R_ in parallel, the equivalent resistance would be _R_/10.
+
+## Practice Problems
+
+10.
+
+Three resistors, 10, 20, and 30 Ω, are connected in parallel. What is the equivalent resistance?
+
+1.  The equivalent resistance is 5.5 Ω
+2.  The equivalent resistance is 60 Ω
+3.  The equivalent resistance is 6 × 103 Ω
+4.  The equivalent resistance is 6 × 104 Ω
+
+11 .
+
+Watch Physics: Resistors in Parallel. This video introduces and explains how resistors work when parallel.
+
+[Access multimedia content](http://openstax.org/books/physics/pages/19-3-parallel-circuits)
+
+If a 5 \-V drop occurs across R 1 , and R 1 is connected in parallel to R 2 , what is the voltage drop across R 2 ?
+
+1.  Voltage drop across is 0 V .
+    
+2.  Voltage drop across is 2.5 V .
+    
+3.  Voltage drop across is 5 V .
+    
+4.  Voltage drop across is 10 V .
+    
+
+## Resistors in Parallel and in Series
+
+More complex connections of resistors are sometimes just combinations of series and parallel. Combinations of series and parallel resistors can be reduced to a single equivalent resistance by using the technique illustrated in [Figure 19.17](#Figure_19_03_Circuit05). Various parts are identified as either series or parallel, reduced to their equivalents, and further reduced until a single resistance is left. The process is more time consuming than difficult.
+
+![Four steps are shown to simplify a complex circuit diagram of seven resistors to one with only a single equivalent resistor. Initially, two groups of parallel resistors, circled by the blue dashed loop, are combined; then, two resistors in series, circled by the red dashed loop, are combined, which is then combined with a resistor in parallel, circled by the green dashed loop; finally, two resistors in series are combined, circled by the purple dashed loop, yielding the final diagram.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/881c59824b8b23daeadddd6ceb6055298a25b3a4)
+
+Figure 19.17 This combination of seven resistors has both series and parallel parts. Each is identified and reduced to an equivalent resistance, and these are further reduced until a single equivalent resistance is reached.
+
+## Teacher Support
+
+### Teacher Support
+
+## Misconception Alert
+
+Students may be tempted to immediately add R 1 R 1 and R 7 R 7 together because they appear to be in series. Point out that R 1 R 1 is in series with the parallel combination of R 7 R 7 and all the resistors to the right of R 7 R 7 . Thus, the equivalent resistance of this parallel combination must be found before it can be added to R 1 R 1 .
+
+## Teacher Support
+
+### Teacher Support
+
+Work through this example with students to ensure that they understand the reduction that occurs at each step.
+
+Let’s work through the four steps in [Figure 19.17](#Figure_19_03_Circuit05) to reduce the seven resistors to a single equivalent resistor. To avoid distracting algebra, we’ll assume each resistor is 10 Ω Ω . In step 1, we reduce the two sets of parallel resistors circled by the blue dashed loop. The upper set has three resistors in parallel and will be reduced to a single equivalent resistor R P1 R P1 . The lower set has two resistors in parallel and will be reduced to a single equivalent resistor R P2 R P2 . Using the equation for the equivalent resistance of resistors in parallel, we obtain
+
+R P1 \= 1 1/ R 2 +1/ R 3 +1/ R 4 \= 1 1/ 10Ω+1/ 10Ω+1/ 10Ω \= 10 3 Ω R P2 \= 1 1/ R 5 +1/ R 6 \= 1 1/ 10Ω+1/ 10Ω \= 5Ω. R P1 \= 1 1/ R 2 +1/ R 3 +1/ R 4 \= 1 1/ 10Ω+1/ 10Ω+1/ 10Ω \= 10 3 Ω R P2 \= 1 1/ R 5 +1/ R 6 \= 1 1/ 10Ω+1/ 10Ω \= 5Ω.
+
+19.34
+
+These two equivalent resistances are encircled by the red dashed loop following step 1. They are in series, so we can use the equation for the equivalent resistance of resistors in series to reduce them to a single equivalent resistance R S1 R S1 . This is done in step 2, with the result being
+
+R S1 \= R P1 + R P2 \= 10 3 Ω+5Ω\= 25 3 Ω. R S1 \= R P1 + R P2 \= 10 3 Ω+5Ω\= 25 3 Ω.
+
+19.35
+
+The equivalent resistor R S1 R S1 appears in the green dashed loop following step 2. This resistor is in parallel with resistor R 7 R 7 , so the pair can be replaced by the equivalent resistor R P3 R P3 , which is given by
+
+R P3 \= 1 1/ R S1 +1/ R 7 \= 1 3/ 25Ω +1/ 10Ω \= 50 11 Ω. R P3 \= 1 1/ R S1 +1/ R 7 \= 1 3/ 25Ω +1/ 10Ω \= 50 11 Ω.
+
+19.36
+
+This is done in step 3. The resistor R P3 R P3 is in series with the resistor R 1 R 1 , as shown in the purple dashed loop following step 3. These two resistors are combined in the final step to form the final equivalent resistor R equiv R equiv , which is
+
+R equiv \= R 1 + R P3 \=10Ω+ 50 11 Ω\= 160 11 Ω. R equiv \= R 1 + R P3 \=10Ω+ 50 11 Ω\= 160 11 Ω.
+
+19.37
+
+Thus, the entire combination of seven resistors may be replaced by a single resistor with a resistance of about 14.5 Ω Ω .
+
+That was a lot of work, and you might be asking why we do it. It’s important for us to know the equivalent resistance of the entire circuit so that we can calculate the current flowing through the circuit. Ohm’s law tells us that the current flowing through a circuit depends on the resistance of the circuit and the voltage across the circuit. But to know the current, we must first know the equivalent resistance.
+
+Here is a general approach to find the equivalent resistor for any arbitrary combination of resistors:
+
+1.  Identify a group of resistors that are only in parallel or only in series.
+2.  For resistors in series, use the equation for the equivalent resistance of resistors in series to reduce them to a single equivalent resistance. For resistors in parallel, use the equation for the equivalent resistance of resistors in parallel to reduce them to a single equivalent resistance.
+3.  Draw a new circuit diagram with the resistors from step 1 replaced by their equivalent resistor.
+4.  If more than one resistor remains in the circuit, return to step 1 and repeat. Otherwise, you are finished.
+
+## Fun In Physics
+
+### Robot
+
+Robots have captured our collective imagination for over a century. Now, this dream of creating clever machines to do our dirty work, or sometimes just to keep us company, is becoming a reality. _Robotics_ has become a huge field of research and development, with some technology already being commercialized. Think of the small autonomous vacuum cleaners, for example.
+
+[Figure 19.18](#Figure_19_03_Robots) shows just a few of the multitude of different forms robots can take. The most advanced humanoid robots can walk, pour drinks, even dance (albeit not very gracefully). Other robots are bio-inspired, such as the _dogbot_ shown in the middle photograph of [Figure 19.18](#Figure_19_03_Robots). This robot can carry hundreds of pounds of load over rough terrain. The photograph on the right in [Figure 19.18](#Figure_19_03_Robots) shows the inner workings of an _M-block,_ developed by the Massachusetts Institute of Technology. These simple-looking blocks contain inertial wheels and electromagnets that allow them to spin and flip into the air and snap together in a variety of shapes. By communicating wirelessly between themselves, they self-assemble into a variety of shapes, such as desks, chairs, and someday maybe even buildings.
+
+All robots involve an immense amount of physics and engineering. The simple act of pouring a drink has only recently been mastered by robots, after over 30 years of research and development! The balance and timing that we humans take for granted is in fact a very tricky act to follow, requiring excellent balance, dexterity, and feedback. To master this requires sensors to detect balance, computing power to analyze the data and communicate the appropriate compensating actions, and joints and actuators to implement the required actions.
+
+In addition to sensing gravity or acceleration, robots can contain multiple different sensors to detect light, sound, temperature, smell, taste, etc. These devices are all based on the physical principles that you are studying in this text. For example, the optics used for robotic vision are similar to those used in your digital cameras: pixelated semiconducting detectors in which light is converted into electrical signals. To detect temperature, simple thermistors may be used, which are resistors whose resistance changes depending on temperature.
+
+Building a robot today is much less arduous than it was a few years ago. Numerous companies now offer kits for building robots. These range in complexity something suitable for elementary school children to something that would challenge the best professional engineers. If interested, you may find these easily on the Internet and start making your own robot today.
+
+![A “dogbot” in the general shape of a dog is shown](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/7775bbf37f3a53abdf853924fe24ae2384acc8ea)
+
+Figure 19.18 Robots come in many shapes and sizes, from the classic _humanoid_ type to _dogbots_ to small cubes that self-assemble to perform a variety of tasks.
+
+## Watch Physics
+
+### Resistors in Parallel
+
+This video shows a lecturer discussing a simple circuit with a battery and a pair of resistors in parallel. He emphasizes that electrons flow in the direction opposite to that of the positive current and also makes use of the fact that the voltage is the same at all points on an ideal wire. The derivation is quite similar to what is done in this text, but the lecturer goes through it well, explaining each step.
+
+[Access multimedia content](http://openstax.org/books/physics/pages/19-3-parallel-circuits) <!-- no-selfclose -->
+
+## Grasp Check
+
+True or false—In a circuit diagram, we can assume that the voltage is the same at every point in a given wire.
+
+1.  false
+2.  true
+
+## Watch Physics
+
+### Resistors in Series and in Parallel
+
+This video shows how to calculate the equivalent resistance of a circuit containing resistors in parallel and in series. The lecturer uses the same approach as outlined above for finding the equivalent resistance.
+
+[Access multimedia content](http://openstax.org/books/physics/pages/19-3-parallel-circuits) <!-- no-selfclose -->
+
+## Grasp Check
+
+Imagine connected _N_ identical resistors in parallel. Each resistor has a resistance of _R_. What is the equivalent resistance for this group of parallel resistors?
+
+1.  The equivalent resistance is (_R_)_N_.
+2.  The equivalent resistance is NR.
+3.  The equivalent resistance is R N . R N .
+4.  The equivalent resistance is N R . N R .
+
+## Worked Example
+
+### Find the Current through a Complex Resistor Circuit
+
+The battery in the circuit below has a voltage rating of 10 V. What current flows through the circuit and in what direction?
+
+![A circuit diagram showing six resistors, some in series and others parallel.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ad5c1cfe1e339313b677d7aea74fa9e709a79907)
+
+## Strategy
+
+Apply the Strategy for finding equivalent resistance to replace all the resistors with a single equivalent resistance, then use Ohm’s law to find the current through the equivalent resistor.
+
+Solution
+
+The resistor combination R 4 R 4 and R 5 R 5 can be reduced to an equivalent resistance of
+
+R P1 \= 1 1/ R 4 +1/ R 5 \= 1 1/ 45Ω +1/ 60Ω \=25.71ΩR. R P1 \= 1 1/ R 4 +1/ R 5 \= 1 1/ 45Ω +1/ 60Ω \=25.71ΩR.
+
+19.38
+
+Replacing R 4 R 4 and R 5 R 5 with this equivalent resistance gives the circuit below.
+
+![The same circuit diagram from above but with the two parallel resistors combined.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/e296623e2c8a3e4b5c0125e0b86198e836608df8)
+
+We now replace the two upper resistors R 2 R 2 and R 3 R 3 by the equivalent resistor R S1 R S1 and the two lower resistors R P1 R P1 and R 6 R 6 by their equivalent resistor R S2 R S2 . These resistors are in series, so we add them together to find the equivalent resistance.
+
+R S1 \= R 2 + R 3 \= 50Ω+30Ω \= 80Ω R S2 \= R P1 + R 6 \= 25.71Ω+20Ω \= 45.71Ω R S1 \= R 2 + R 3 \= 50Ω+30Ω \= 80Ω R S2 \= R P1 + R 6 \= 25.71Ω+20Ω \= 45.71Ω
+
+19.39
+
+Replacing the relevant resistors with their equivalent resistor gives the circuit below.
+
+![The same circuit diagram as above, but with two pairs of resistors in series combined.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/51ba29deff44c9ceaad8e1daf1a24ffabad82958)
+
+Now replace the two resistors R S1  and  R S2 R S1  and  R S2 , which are in parallel, with their equivalent resistor R P2 R P2 . The resistance of R P2 R P2 is
+
+R P2 \= 1 1/ R S1 +1/ R S2 \= 1 1/80Ω+1/45.71Ω \=29.09Ω. R P2 \= 1 1/ R S1 +1/ R S2 \= 1 1/80Ω+1/45.71Ω \=29.09Ω.
+
+19.40
+
+Updating the circuit diagram by replacing R S1  and  R S2 R S1  and  R S2 with this equivalent resistance gives the circuit below.
+
+![The same circuit diagram shown above but with the two resistors in series combined.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0e600488525ebeabdb73e335541e814d707ab520)
+
+Finally, we combine resistors R 1  and  R P2 R 1  and  R P2 , which are in series. The equivalent resistance is R S3 \= R 1 + R P2 \=75Ω+29.09Ω\=104.09Ω. R S3 \= R 1 + R P2 \=75Ω+29.09Ω\=104.09Ω. The final circuit is shown below.
+
+![The final circuit diagram showing the final two resistors combined.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/cd2ea786813579639c75bfd9c80301f2f623a838)
+
+We now use Ohm’s law to find the current through the circuit.
+
+V \= I R S3 I \= V R S3 \= 10V 104.09Ω \= 0.096A V \= I R S3 I \= V R S3 \= 10V 104.09Ω \= 0.096A
+
+19.41
+
+The current goes from the positive terminal of the battery to the negative terminal of the battery, so it flows clockwise in this circuit.
+
+Discussion
+
+This calculation may seem rather long, but with a little practice, you can combine some steps. Note also that extra significant digits were carried through the calculation. Only at the end was the final result rounded to two significant digits.
+
+## Worked Example
+
+### Strange-Looking Circuit Diagrams
+
+Occasionally, you may encounter circuit diagrams that are not drawn very neatly, such as the diagram shown below. This circuit diagram looks more like how a real circuit might appear on the lab bench. What is the equivalent resistance for the resistors in this diagram, assuming each resistor is 10 Ω Ω and the voltage rating of the battery is 12 V.
+
+![A circuit diagram with curved lines between all components instead of straight lines.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/73813f28358f16f9260398769c2d81c4f1ac953f)
+
+## Strategy
+
+Let’s redraw this circuit diagram to make it clearer. Then we’ll apply the Strategy outlined above to calculate the equivalent resistance.
+
+Solution
+
+To redraw the diagram, consider the figure below. In the upper circuit, the blue resistors constitute a path from the positive terminal of the battery to the negative terminal. In parallel with this circuit are the red resistors, which constitute another path from the positive to negative terminal of the battery. The blue and red paths are shown more cleanly drawn in the lower circuit diagram. Note that, in both the upper and lower circuit diagrams, the blue and red paths connect the positive terminal of the battery to the negative terminal of the battery.
+
+![The circuit diagram above redrawn with straight lines. In the upper circuit, the blue resistors constitute a path from the positive terminal of the battery to the negative terminal. In parallel with this circuit are the red resistors, which constitute another path from the positive to negative terminal of the battery.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/f2e82cf47a121bfd479cffb8667fa36298362aad)
+
+Now it is easier to see that R 1  and  R 2 R 1  and  R 2 are in parallel, and the parallel combination is in series with R 4 R 4 . This combination in turn is in parallel with the series combination of R 3  and  R 5 R 3  and  R 5 . First, we calculate the blue branch, which contains R 1 , R 2 , and  R 4 R 1 , R 2 , and  R 4 . The equivalent resistance is
+
+R blue \= 1 1/ R 1 +1/ R 2 + R 4 \= 1 1/ 10 Ω+1/ 10Ω +10Ω\=15Ω. R blue \= 1 1/ R 1 +1/ R 2 + R 4 \= 1 1/ 10 Ω+1/ 10Ω +10Ω\=15Ω.
+
+19.42
+
+where we show the contribution from the parallel combination of resistors and from the series combination of resistors. We now calculate the equivalent resistance of the red branch, which is
+
+R red \= R 3 + R 5 \=10Ω+10Ω\=20Ω. R red \= R 3 + R 5 \=10Ω+10Ω\=20Ω.
+
+19.43
+
+Inserting these equivalent resistors into the circuit gives the circuit below.
+
+![The same circuit diagram but with the red resistors combined and the blue resistors combined.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/458fcfeaabeb1c0ead97c5631cf09a3f1fff1a5b)
+
+These two resistors are in parallel, so they can be replaced by a single equivalent resistor with a resistance of
+
+R equiv \= 1 1/ R blue +1/ R red \= 1 1/ 15Ω +1/ 20Ω \=8.6Ω. R equiv \= 1 1/ R blue +1/ R red \= 1 1/ 15Ω +1/ 20Ω \=8.6Ω.
+
+19.44
+
+The final equivalent circuit is show below.
+
+![The simplified circuit diagram with one resistor equivalent to the original five resistors.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/e199fad071af866219d0ea619056d4bfe91cd508)
+
+Discussion
+
+Finding the equivalent resistance was easier with a clear circuit diagram. This is why we try to make clear circuit diagrams, where the resistors in parallel are lined up parallel to each other and at the same horizontal position on the diagram.
+
+We can now use Ohm’s law to find the current going through each branch to this circuit. Consider the circuit diagram with R blue R blue and R red R red . The voltage across each of these branches is 12 V (i.e., the voltage rating of the battery). The current in the blue branch is
+
+I blue \= V R blue \= 12V 15Ω \=0.80A. I blue \= V R blue \= 12V 15Ω \=0.80A.
+
+19.45
+
+The current across the red branch is
+
+I red \= V R red \= 12V 20Ω \=0.60A. I red \= V R red \= 12V 20Ω \=0.60A.
+
+19.46
+
+The current going through the battery must be the sum of these two currents (can you see why?), or 1.4 A.
+
+## Practice Problems
+
+12.
+
+What is the formula for the equivalent resistance of two parallel resistors with resistance _R_1 and _R_2?
+
+1.  Equivalent resistance of two parallel resistors R eqv \= R 1 + R 2 R eqv \= R 1 + R 2
+2.  Equivalent resistance of two parallel resistors R eqv \= R 1 × R 2 R eqv \= R 1 × R 2
+3.  Equivalent resistance of two parallel resistors R eqv \= R 1 \- R 2 R eqv \= R 1 \- R 2
+4.  Equivalent resistance of two parallel resistors R eqv \= 1 1/ R 1 +1/ R 2 R eqv \= 1 1/ R 1 +1/ R 2
+
+13.
+
+![This shows a vertical parallel circuit. In the middle of either side there are resistors. The left resistor is labeled R1 = 35Ω. The right resistor is labeled R1 = 55Ω](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/e8d58c6db9da0e300629ab312c46c0448f3ea2d5)
+
+Figure 19.19
+
+What is the equivalent resistance for the two resistors shown?
+
+1.  The equivalent resistance is 20 Ω
+2.  The equivalent resistance is 21 Ω
+3.  The equivalent resistance is 90 Ω
+4.  The equivalent resistance is 1,925 Ω
+
+## Check Your Understanding
+
+14.
+
+The voltage drop across parallel resistors is \_\_\_\_\_\_\_\_.
+
+1.  the same for all resistors
+2.  greater for the larger resistors
+3.  less for the larger resistors
+4.  greater for the smaller resistors
+
+15.
+
+Consider a circuit of parallel resistors. The smallest resistor is 25 Ω . What is the upper limit of the equivalent resistance?
+
+1.  The upper limit of the equivalent resistance is 2.5 Ω.
+2.  The upper limit of the equivalent resistance is 25 Ω.
+3.  The upper limit of the equivalent resistance is 100 Ω.
+4.  There is no upper limit.

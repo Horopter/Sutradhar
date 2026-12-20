@@ -1,0 +1,539 @@
+## Learning Objectives
+
+By the end of this section, you will be able to:
+
+-   Solve equations using the Division and Multiplication Properties of Equality
+-   Solve equations that need to be simplified
+
+## Be Prepared 8.4
+
+Before you get started, take this readiness quiz.
+
+Simplify: −7(1−7).−7(1−7).  
+If you missed this problem, review [Example 4.28](4-2-multiply-and-divide-fractions).
+
+## Be Prepared 8.5
+
+What is the reciprocal of −38?−38?  
+If you missed this problem, review [Example 4.29](4-2-multiply-and-divide-fractions).
+
+## Be Prepared 8.6
+
+Evaluate 9x+29x+2 when x\=−3.x\=−3.  
+If you missed this problem, review [Example 3.56](3-4-multiply-and-divide-integers).
+
+## Solve Equations Using the Division and Multiplication Properties of Equality
+
+We introduced the Multiplication and Division Properties of Equality in [Solve Equations Using Integers; The Division Property of Equality](3-5-solve-equations-using-integers-the-division-property-of-equality) and [Solve Equations with Fractions](4-7-solve-equations-with-fractions). We modeled how these properties worked using envelopes and counters and then applied them to solving equations (See [Solve Equations Using Integers; The Division Property of Equality](3-5-solve-equations-using-integers-the-division-property-of-equality)). We restate them again here as we prepare to use these properties again.
+
+## Division and Multiplication Properties of Equality
+
+Division Property of Equality: For all real numbers a,b,c,a,b,c, and c≠0,c≠0, if a\=b,a\=b, then ac\=bc.ac\=bc.
+
+Multiplication Property of Equality: For all real numbers a,b,c,a,b,c, if a\=b,a\=b, then ac\=bc.ac\=bc.
+
+When you divide or multiply both sides of an equation by the same quantity, you still have equality.
+
+Let’s review how these properties of equality can be applied in order to solve equations. Remember, the goal is to ‘undo’ the operation on the variable. In the example below the variable is multiplied by 4,4, so we will divide both sides by 44 to ‘undo’ the multiplication.
+
+## Example 8.13
+
+Solve: 4x\=−28.4x\=−28.
+
+### Solution
+
+We use the Division Property of Equality to divide both sides by 4.4.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/96e6f6482f01767dbf8587175b1d4d4ce02cc234)
+
+Divide both sides by 4 to undo the multiplication.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/edaf3da6d3c7d8a72c88d2e01a7fdbc0779b83fa)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/12660d52291605d694389e7484f0b8a3cd8c350c)
+
+Check your answer. Let x\=−7x\=−7.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/fe56288a1c38a7bd6b44cfcd539a53c0fd601d83)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0538c9309a9a0d67c1134e47b034442cb3534434)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3b6c888d50ee25a8f9cbc53b047fadc43a63e82f)
+
+Since this is a true statement, x\=−7x\=−7 is a solution to 4x\=−28.4x\=−28.
+
+## Try It 8.25
+
+Solve: 3y\=−48.3y\=−48.
+
+## Try It 8.26
+
+Solve: 4z\=−52.4z\=−52.
+
+In the previous example, to ‘undo’ multiplication, we divided. How do you think we ‘undo’ division?
+
+## Example 8.14
+
+Solve: a−7\=−42.a−7\=−42.
+
+### Solution
+
+Here aa is divided by −7.−7. We can multiply both sides by −7−7 to isolate a.a.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ac0490e3a1feb23773052304defbc68636ece487)
+
+Multiply both sides by −7−7.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/51de4b0207204a2588a646aa49a3bf725698770f)  
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/f762f90269f700232d254e651265d9f524658d84)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/9f3041f765f83c17502b738c5f60305c81c18a28)
+
+Check your answer. Let a\=294a\=294.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/6e404eeea2f8d29e3b62ad9e290f915e59749412)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/e900f3879d884ae8fe5d05fcc707d6b4e143a9c0)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/2e169d35bf21a1182fa5892095da488d51e76c6c)
+
+## Try It 8.27
+
+Solve: b−6\=−24.b−6\=−24.
+
+## Try It 8.28
+
+Solve: c−8\=−16.c−8\=−16.
+
+## Example 8.15
+
+Solve: −r\=2.−r\=2.
+
+### Solution
+
+Remember −r−r is equivalent to −1r.−1r.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/61ec88dd7c90c24a6171f4c945413bb17d1febca)
+
+Rewrite −r−r as −1r−1r.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d5a4c624994ac062b9e3cae364f79e90d076f9eb)
+
+Divide both sides by −1−1.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/6260dada0a8379bfba99c7dffb073d227e529f5b)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/5301643ccc3ed640c590fff33232283843af0abe)
+
+Check.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/e23afb15b5e6b51288e4e15f8e1c32b322651010)
+
+Substitute r\=−2r\=−2
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/feb0c2a1179a7e7f49aa9598a9074df5d1aefa8e)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/2a7fc7d60165d7ca101946861a4bf7651deff802)
+
+In [Solve Equations with Fractions](4-7-solve-equations-with-fractions), we saw that there are two other ways to solve −r\=2.−r\=2.
+
+We could multiply both sides by −1.−1.
+
+We could take the opposite of both sides.
+
+## Try It 8.29
+
+Solve: −k\=8.−k\=8.
+
+## Try It 8.30
+
+Solve: −g\=3.−g\=3.
+
+## Example 8.16
+
+Solve: 23x\=18.23x\=18.
+
+### Solution
+
+Since the product of a number and its reciprocal is 1,1, our strategy will be to isolate xx by multiplying by the reciprocal of 23.23.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/c969b1c0a9861f00e38d6d60ae265bd73de36388)
+
+Multiply by the reciprocal of 2323.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a458087d929052673dd06429f47876731add325f)
+
+Reciprocals multiply to one.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/bddc2b28e6e2551fc0a32f330124ee70ed8d2d9a)
+
+Multiply.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/de64975b54adea24cd876078de5eb015e1733484)
+
+Check your answer. Let x\=27x\=27
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/9edbf254de91a2bd0ac5c38ec96910d2d30ada22)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/003e5936fd46a97a818560c7be71c5dcef44d232)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/86f4463964f27106f5c79a8f3d68cfc10ba61c08)
+
+Notice that we could have divided both sides of the equation 23x\=1823x\=18 by 2323 to isolate x.x. While this would work, multiplying by the reciprocal requires fewer steps.
+
+## Try It 8.31
+
+Solve: 25n\=14.25n\=14.
+
+## Try It 8.32
+
+Solve: 56y\=15.56y\=15.
+
+## Solve Equations That Need to be Simplified
+
+Many equations start out more complicated than the ones we’ve just solved. First, we need to simplify both sides of the equation as much as possible
+
+## Example 8.17
+
+Solve: 8x+9x−5x\=−3+15.8x+9x−5x\=−3+15.
+
+### Solution
+
+Start by combining like terms to simplify each side.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/5bf1bbc0c3dbf18cbe639df705a7e5481054156e)
+
+Combine like terms.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/68632d3cebe77ed0ed4b390d410e13a13bd6a49b)
+
+Divide both sides by 12 to isolate x.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/e706b2888d7493e5166e874ea45c42c66ec04074)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/10fcf3f145ce2f5dd758b95317bf81d2d1f59ec3)
+
+Check your answer. Let x\=1x\=1
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/93ed185c92023d2e45124bb1d96322dc068c9363)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/92a8714e410df334e769971715867ea166f7c044)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/84578f23ac84a37542708f15ce1c05530a613bb4)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/2e78e65a635ae2f8e11ae78dc13d4ced9652f5f5)
+
+## Try It 8.33
+
+Solve: 7x+6x−4x\=−8+26.7x+6x−4x\=−8+26.
+
+## Try It 8.34
+
+Solve: 11n−3n−6n\=7−17.11n−3n−6n\=7−17.
+
+## Example 8.18
+
+Solve: 11−20\=17y−8y−6y.11−20\=17y−8y−6y.
+
+### Solution
+
+Simplify each side by combining like terms.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/32277e8170d8d73658da4b7cee324700e0c3914d)
+
+Simplify each side.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/55ad0e7946293a9ec5d2635e822f98e34620d33f)
+
+Divide both sides by 3 to isolate y.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/5ae9906a9dde74b5192376452887be6192ea3cb0)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ec71720cc0d4a93af0db4317a5c74c1d67bc946b)
+
+Check your answer. Let y\=−3y\=−3
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/dda7d4ce99667181030876078cba87a0aaa1d4c1)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a48182e90cd22b04351133ed51158e3b6260a29a)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0771b1ac8c56468a4612da63bca3f6128bf8c352)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/7b59b34faa5ed235b377129179e84a9ee3754543)
+
+Notice that the variable ended up on the right side of the equal sign when we solved the equation. You may prefer to take one more step to write the solution with the variable on the left side of the equal sign.
+
+## Try It 8.35
+
+Solve: 18−27\=15c−9c−3c.18−27\=15c−9c−3c.
+
+## Try It 8.36
+
+Solve: 18−22\=12x−x−4x.18−22\=12x−x−4x.
+
+## Example 8.19
+
+Solve: −3(n−2)−6\=21.−3(n−2)−6\=21.
+
+### Solution
+
+Remember—always simplify each side first.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/2ad853e7caae3cb1e6729baccea9dbe73bc4c00f)
+
+Distribute.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3b9fb6322adef0515c8030ac869a87b4104676fb)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/8a071f9dd022bff1041c99ad4c75812ea6ee53be)
+
+Divide both sides by -3 to isolate n.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/9a7d3b5b440c801aed8530e1355f427e3200e3a6)  
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/c43927dc47b8ad4e2673efb9f902ca0c132e5806)
+
+Check your answer. Let n\=−7n\=−7.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ea41653656c5f11cff4dcf92f4c930eadc5eb327)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/47045158eff0746d0cf26119955ee91738fd7bd5)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/2043e4b24a0d65bbff7d542a0779671700bedfd4)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/7b73557915438957f05fe020cdf35edca99a1bb6)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d3a133cf8867bf58f23a18a4242ea2f7a5155db6)
+
+## Try It 8.37
+
+Solve: −4(n−2)−8\=24.−4(n−2)−8\=24.
+
+## Try It 8.38
+
+Solve: −6(n−2)−12\=30.−6(n−2)−12\=30.
+
+## Links To Literacy
+
+The _Links to Literacy_ activity, "Everybody Wins" will provide you with another view of the topics covered in this section.
+
+## Media
+
+### ACCESS ADDITIONAL ONLINE RESOURCES
+
+-   [Solving One Step Equation by Mult/Div. Integers (Var on Left)](http://www.openstax.org/l/24OneStepMultiL)
+-   [Solving One Step Equation by Mult/Div. Integers (Var on Right)](http://www.openstax.org/l/24OneStepMultiR)
+-   [Solving One Step Equation in the Form: −_x_ = −_a_](http://www.openstax.org/l/24xa)
+
+## Section 8.2 Exercises
+
+### Practice Makes Perfect
+
+**Solve Equations Using the Division and Multiplication Properties of Equality**
+
+In the following exercises, solve each equation for the variable using the Division Property of Equality and check the solution.
+
+68.
+
+8 x \= 32 8 x \= 32
+
+[69](chapter-8).
+
+7 p \= 63 7 p \= 63
+
+70.
+
+−5 c \= 55 −5 c \= 55
+
+[71](chapter-8).
+
+−9 x \= −27 −9 x \= −27
+
+72.
+
+−90 \= 6 y −90 \= 6 y
+
+[73](chapter-8).
+
+−72 \= 12 y −72 \= 12 y
+
+74.
+
+−16 p \= −64 −16 p \= −64
+
+[75](chapter-8).
+
+−8 m \= −56 −8 m \= −56
+
+76.
+
+0.25 z \= 3.25 0.25 z \= 3.25
+
+[77](chapter-8).
+
+0.75 a \= 11.25 0.75 a \= 11.25
+
+78.
+
+−3 x \= 0 −3 x \= 0
+
+[79](chapter-8).
+
+4 x \= 0 4 x \= 0
+
+In the following exercises, solve each equation for the variable using the Multiplication Property of Equality and check the solution.
+
+80.
+
+x 4 \= 15 x 4 \= 15
+
+[81](chapter-8).
+
+z 2 \= 14 z 2 \= 14
+
+82.
+
+−20 \= q −5 −20 \= q −5
+
+[83](chapter-8).
+
+c −3 \= −12 c −3 \= −12
+
+84.
+
+y 9 \= −6 y 9 \= −6
+
+[85](chapter-8).
+
+q 6 \= −8 q 6 \= −8
+
+86.
+
+m −12 \= 5 m −12 \= 5
+
+[87](chapter-8).
+
+−4 \= p −20 −4 \= p −20
+
+88.
+
+2 3 y \= 18 2 3 y \= 18
+
+[89](chapter-8).
+
+3 5 r \= 15 3 5 r \= 15
+
+90.
+
+− 5 8 w \= 40 − 5 8 w \= 40
+
+[91](chapter-8).
+
+24 \= − 3 4 x 24 \= − 3 4 x
+
+92.
+
+− 2 5 \= 1 10 a − 2 5 \= 1 10 a
+
+[93](chapter-8).
+
+− 1 3 q \= − 5 6 − 1 3 q \= − 5 6
+
+**Solve Equations That Need to be Simplified**
+
+In the following exercises, solve the equation.
+
+94.
+
+8 a + 3 a − 6 a \= −17 + 27 8 a + 3 a − 6 a \= −17 + 27
+
+[95](chapter-8).
+
+6 y − 3 y + 12 y \= −43 + 28 6 y − 3 y + 12 y \= −43 + 28
+
+96.
+
+−9 x − 9 x + 2 x \= 50 − 2 −9 x − 9 x + 2 x \= 50 − 2
+
+[97](chapter-8).
+
+−5 m + 7 m − 8 m \= −6 + 36 −5 m + 7 m − 8 m \= −6 + 36
+
+98.
+
+100 − 16 \= 4 p − 10 p − p 100 − 16 \= 4 p − 10 p − p
+
+[99](chapter-8).
+
+−18 − 7 \= 5 t − 9 t − 6 t −18 − 7 \= 5 t − 9 t − 6 t
+
+100.
+
+7 8 n − 3 4 n \= 9 + 2 7 8 n − 3 4 n \= 9 + 2
+
+[101](chapter-8).
+
+5 12 q + 1 2 q \= 25 − 3 5 12 q + 1 2 q \= 25 − 3
+
+102.
+
+0.25 d + 0.10 d \= 6 − 0.75 0.25 d + 0.10 d \= 6 − 0.75
+
+[103](chapter-8).
+
+0.05 p − 0.01 p \= 2 + 0.24 0.05 p − 0.01 p \= 2 + 0.24
+
+### Everyday Math
+
+104.
+
+**Balloons** Ramona bought 1818 balloons for a party. She wants to make 33 equal bunches. Find the number of balloons in each bunch, b,b, by solving the equation 3b\=18.3b\=18.
+
+[105](chapter-8).
+
+**Teaching** Connie’s kindergarten class has 2424 children. She wants them to get into 44 equal groups. Find the number of children in each group, g,g, by solving the equation 4g\=24.4g\=24.
+
+106.
+
+**Ticket price** Daria paid $36.25$36.25 for 55 children’s tickets at the ice skating rink. Find the price of each ticket, p,p, by solving the equation 5p\=36.25.5p\=36.25.
+
+[107](chapter-8).
+
+**Unit price** Nishant paid $12.96$12.96 for a pack of 1212 juice bottles. Find the price of each bottle, b,b, by solving the equation 12b\=12.96.12b\=12.96.
+
+108.
+
+**Fuel economy** Tania’s SUV gets half as many miles per gallon (mpg) as her husband’s hybrid car. The SUV gets 18 mpg.18 mpg. Find the miles per gallons, m,m, of the hybrid car, by solving the equation 12m\=18.12m\=18.
+
+[109](chapter-8).
+
+**Fabric** The drill team used 1414 yards of fabric to make flags for one-third of the members. Find how much fabric, f,f, they would need to make flags for the whole team by solving the equation 13f\=14.13f\=14.
+
+### Writing Exercises
+
+110.
+
+Frida started to solve the equation −3x\=36−3x\=36 by adding 33 to both sides. Explain why Frida’s method will result in the correct solution.
+
+[111](chapter-8).
+
+Emiliano thinks x\=40x\=40 is the solution to the equation 12x\=80.12x\=80. Explain why he is wrong.
+
+### Self Check
+
+ⓐ After completing the exercises, use this checklist to evaluate your mastery of the objectives of this section.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/7e6eedf2d8dc111a602d2620f9498425bf327315)
+
+ⓑ After reviewing this checklist, what will you do to become confident for all objectives?

@@ -1,0 +1,855 @@
+## Learning Objectives
+
+By the end of this section, you will be able to:
+
+-   Determine whether an integer is a solution of an equation
+-   Solve equations with integers using the Addition and Subtraction Properties of Equality
+-   Model the Division Property of Equality
+-   Solve equations using the Division Property of Equality
+-   Translate to an equation and solve
+
+## Be Prepared 3.10
+
+Before you get started, take this readiness quiz.
+
+Evaluatex+4whenx\=−4.Evaluatex+4whenx\=−4.  
+If you missed this problem, review [Example 3.22](3-2-add-integers).
+
+## Be Prepared 3.11
+
+Solve:y−6\=10.Solve:y−6\=10.  
+If you missed this problem, review [Example 2.33](2-3-solving-equations-using-the-subtraction-and-addition-properties-of-equality).
+
+## Be Prepared 3.12
+
+Translate into an algebraic expression 55 _less than_ x.x.  
+If you missed this problem, review [Table 1.3](1-3-subtract-whole-numbers).
+
+## Determine Whether a Number is a Solution of an Equation
+
+In [Solve Equations with the Subtraction and Addition Properties of Equality](2-3-solving-equations-using-the-subtraction-and-addition-properties-of-equality), we saw that a solution of an equation is a value of a variable that makes a true statement when substituted into that equation. In that section, we found solutions that were whole numbers. Now that we’ve worked with integers, we’ll find integer solutions to equations.
+
+The steps we take to determine whether a number is a solution to an equation are the same whether the solution is a whole number or an integer.
+
+## How To
+
+### How to determine whether a number is a solution to an equation.
+
+1.  Step 1. Substitute the number for the variable in the equation.
+2.  Step 2. Simplify the expressions on both sides of the equation.
+3.  Step 3.
+    
+    Determine whether the resulting equation is true.
+    
+    -   If it is true, the number is a solution.
+    -   If it is not true, the number is not a solution.
+    
+
+## Example 3.60
+
+Determine whether each of the following is a solution of 2x−5\=−13:2x−5\=−13:  
+
+1.  ⓐ x\=4x\=4
+2.  ⓑ x\=−4x\=−4
+3.  ⓒ x\=−9.x\=−9.
+
+### Solution
+
+ⓐ Substitute 4 for x in the equation to determine if it is true.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3ffeda3fb2b7a9e58d2802dea8d61d84243f2826)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/5ebcc13a17d447d0fc5a0a4e22c75630573f5aea)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d92252afe597378b9c50f87ee7a09b01d361ba28)
+
+Multiply.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/83cc0a5d5f1c8253d16ba120aa6d062ab0180da4)
+
+Subtract.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/f3a06ab30625cdcff1a61800c198d7a36718169a)
+
+Since x\=4x\=4 does not result in a true equation, 44 is not a solution to the equation.
+
+ⓑ Substitute −4 for x in the equation to determine if it is true.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/8ec61a61266132e3016300e888e0b3d41e787383)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/20a77c0e3f0114a96d3b3eb56a9e96b0484be1b8)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0c0d12fdd1546dfa0aeea22d7db5b98837ebf73b)
+
+Multiply.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/8d24c0d6a52d3859365ed4205b6ea8302aa53901)
+
+Subtract.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/22158743ac35a7f13a7cbad32140cbc00d6cd19d)
+
+Since x\=−4x\=−4 results in a true equation, −4−4 is a solution to the equation.
+
+ⓒ Substitute −9 for x in the equation to determine if it is true.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/cc0da93b1fb6b262e5e76f4a97a7d2b597bb15ee)
+
+Substitute −9 for x.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/870e6f39a14e71a55f5333181960d64f8be639b9)
+
+Multiply.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/79c9167ddd7ff5ebdd37d3b7b69e7aa2d4028b96)
+
+Subtract.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/5ee399c14e7353b890b44a1198d0331797fa49a1)
+
+Since x\=−9x\=−9 does not result in a true equation, −9−9 is not a solution to the equation.
+
+## Try It 3.119
+
+Determine whether each of the following is a solution of 2x−8\=−14:2x−8\=−14:
+
+1.  ⓐ x\=−11x\=−11
+2.  ⓑ x\=11x\=11
+3.  ⓒ x\=−3x\=−3
+
+## Try It 3.120
+
+Determine whether each of the following is a solution of 2y+3\=−11:2y+3\=−11:
+
+1.  ⓐ y\=4y\=4
+2.  ⓑ y\=−4y\=−4
+3.  ⓒ y\=−7y\=−7
+
+## Solve Equations with Integers Using the Addition and Subtraction Properties of Equality
+
+In [Solve Equations with the Subtraction and Addition Properties of Equality](2-3-solving-equations-using-the-subtraction-and-addition-properties-of-equality), we solved equations similar to the two shown here using the Subtraction and Addition Properties of Equality. Now we can use them again with integers.
+
+![This figure has two columns. The first column has the equation x plus 4 equals 12. Underneath there is x plus 4 minus 4 equals 12 minus 4. Under this there is x equals 8. The second column has the equation y minus 5 equals 9. Underneath there is the equation y minus 5 plus 5 equals 9 plus 5. Under this there is y equals 14.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/bd61cdcbb64d00a6c5a5389694ab2c71496cf3fe)
+
+When you add or subtract the same quantity from both sides of an equation, you still have equality.
+
+## Properties of Equalities
+
+Subtraction Property of Equality
+
+Addition Property of Equality
+
+For any numbersa,b,c,For any numbersa,b,c,  
+ifa\=bthena−c\=b−c.ifa\=bthena−c\=b−c.
+
+For any numbersa,b,c,For any numbersa,b,c,  
+ifa\=bthena+c\=b+c.ifa\=bthena+c\=b+c.
+
+## Example 3.61
+
+Solve: y+9\=5.y+9\=5.
+
+### Solution
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/86ffb279514a60e103c6ff7f185184dd66970d7a)
+
+Subtract 9 from each side to undo the addition.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/cd92c9b8b7ab4790290a7854355c90ad1de88fb0)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ce7216047840ab61f416fae92077c7f977ad7357)
+
+Check the result by substituting −4−4 into the original equation.
+
+y+9\=5y+9\=5
+
+Substitute −4 for y
+
+−4+9\=?5−4+9\=?5
+
+5\=5✓5\=5✓
+
+Since y\=−4y\=−4 makes y+9\=5y+9\=5 a true statement, we found the solution to this equation.
+
+## Try It 3.121
+
+Solve:
+
+y+11\=7y+11\=7
+
+## Try It 3.122
+
+Solve:
+
+y+15\=−4y+15\=−4
+
+## Example 3.62
+
+Solve: a−6\=−8a−6\=−8
+
+### Solution
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3c2356481b06d22f9a8de9cec6a871d2e1771319)
+
+Add 6 to each side to undo the subtraction.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/bb081afd5cbf351194da1408ae698dc55e1d68c4)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/37dab0e08e31081981a40aaed28217c93afa39e3)
+
+Check the result by substituting −2−2 into the original equation:
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/899ee534a1e74d3a1588abf7f91184045479ec20)
+
+Substitute −2−2 for aa
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/c2f24a5f4ff2e188ac5ef096d8a9dfe337a26db3)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3025b653259d792006b9100aea2cb1cd2c30e4b5)
+
+The solution to a−6\=−8a−6\=−8 is −2.−2.
+
+Since a\=−2a\=−2 makes a−6\=−8a−6\=−8 a true statement, we found the solution to this equation.
+
+## Try It 3.123
+
+Solve:
+
+a−2\=−8a−2\=−8
+
+## Try It 3.124
+
+Solve:
+
+n−4\=−8n−4\=−8
+
+## Model the Division Property of Equality
+
+All of the equations we have solved so far have been of the form x+a\=bx+a\=b or x−a\=b.x−a\=b. We were able to isolate the variable by adding or subtracting the constant term. Now we’ll see how to solve equations that involve division.
+
+We will model an equation with envelopes and counters in [Figure 3.21](3-5-solve-equations-using-integers-the-division-property-of-equality#CNX_BMath_Figure_03_05_001).
+
+![This image has two columns. In the first column are two identical envelopes. In the second column there are six blue circles, randomly placed.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/fba74a4f5d85a97b30fce11acda518d8756b0093)
+
+Figure 3.21
+
+Here, there are two identical envelopes that contain the same number of counters. Remember, the left side of the workspace must equal the right side, but the counters on the left side are “hidden” in the envelopes. So how many counters are in each envelope?
+
+To determine the number, separate the counters on the right side into 22 groups of the same size. So 66 counters divided into 22 groups means there must be 33 counters in each group (since 6÷2\=3).6÷2\=3).
+
+What equation models the situation shown in [Figure 3.22](3-5-solve-equations-using-integers-the-division-property-of-equality#CNX_BMath_Figure_03_05_002)? There are two envelopes, and each contains xx counters. Together, the two envelopes must contain a total of 66 counters. So the equation that models the situation is 2x\=6.2x\=6.
+
+![This image has two columns. In the first column are two identical envelopes. In the second column there are six blue circles, randomly placed. Under the figure is two times x equals 6.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/abebbaba27002183d1f075d59a599f2072fb163a)
+
+Figure 3.22
+
+We can divide both sides of the equation by 22 as we did with the envelopes and counters.
+
+![This figure has two rows. The first row has the equation 2x divided by 2 equals 6 divided by 2. The second row has the equation x equals 3.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/31601ba212cb26871eb6a0877921bacc8de54644)
+
+We found that each envelope contains 3 counters.3 counters. Does this check? We know 2·3\=6,2·3\=6, so it works. Three counters in each of two envelopes does equal six.
+
+[Figure 3.23](3-5-solve-equations-using-integers-the-division-property-of-equality#CNX_BMath_Figure_03_05_003) shows another example.
+
+![This image has two columns. In the first column are three envelopes. In the second column there are four rows of  three blue circles. Underneath the image is the equation 3x equals 12.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/32f0286491ce4d3c93d4da426e3c99ea541e8458)
+
+Figure 3.23
+
+Now we have 33 identical envelopes and 12 counters.12 counters. How many counters are in each envelope? We have to separate the 12 counters12 counters into 3 groups.3 groups. Since 12÷3\=4,12÷3\=4, there must be 4 counters4 counters in each envelope. See [Figure 3.24](3-5-solve-equations-using-integers-the-division-property-of-equality#CNX_BMath_Figure_03_05_004).
+
+![This image has two columns. In the first column are four envelopes. In the second column there are twelve blue circles.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0eeed57f8ca1ff593ee0662b0ee36cbf4ece2f1f)
+
+Figure 3.24
+
+The equation that models the situation is 3x\=12.3x\=12. We can divide both sides of the equation by 3.3.
+
+![This image shows the equation 3x divided by 3 equals 12 divided by 3. Below this equation is the equation x equals 4.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/76d8248173788077115a6d5c8db983a12e3c834e)
+
+Does this check? It does because 3·4\=12.3·4\=12.
+
+## Manipulative Mathematics
+
+Doing the Manipulative Mathematics activity “Division Property of Equality” will help you develop a better understanding of how to solve equations using the Division Property of Equality.
+
+## Example 3.63
+
+Write an equation modeled by the envelopes and counters, and then solve it.
+
+![This image has two columns. In the first column are four envelopes. In the second column there are 8 blue circles.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/839d65626464d20fb5ad091dd91abefc8c46bfa8)
+
+### Solution
+
+There are 4 envelopes,4 envelopes, or 44 unknown values, on the left that match the 8 counters8 counters on the right. Let’s call the unknown quantity in the envelopes x.x.  
+
+Write the equation.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/463e8d107f69015393d8d4dde52c61b437ffad81)
+
+Divide both sides by 4.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/42ac9c7895068238da66ab53760b42c5f50e59a9)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/9d4a247f349d6eac39d63ad29acb98c0e28fb319)
+
+There are 2 counters2 counters in each envelope.
+
+## Try It 3.125
+
+Write the equation modeled by the envelopes and counters. Then solve it.  
+
+![This image has two columns. In the first column are four envelopes. In the second column there are 12 blue circles.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3769a0d37c69d1864c74552c4c77769d4ba2fad6)
+
+## Try It 3.126
+
+Write the equation modeled by the envelopes and counters. Then solve it.  
+
+![This image has two columns. In the first column are three envelopes. In the second column there are six blue circles.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/99e8e697aca5ac7bdd817b617e24f86c0f85d6cb)
+
+## Solve Equations Using the Division Property of Equality
+
+The previous examples lead to the Division Property of Equality. When you divide both sides of an equation by any nonzero number, you still have equality.
+
+## Division Property of Equality
+
+For any numbers a,b,c,and c≠0, If a\=bthen ac\=bc. For any numbers a,b,c,and c≠0, If a\=bthen ac\=bc.
+
+## Example 3.64
+
+Solve:7x\=−49.Solve:7x\=−49.
+
+### Solution
+
+To isolate x,x, we need to undo multiplication.  
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/62c55104da52536e3af94b08775637d780630cef)
+
+Divide each side by 7.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/5788f3e9da46245282214916c63915dac9bf7f3d)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/e47f601fbeb685a8b88d2d00c1faaccee53dfc18)
+
+Check the solution.
+
+7x\=−497x\=−49
+
+Substitute −7 for x.
+
+7(−7)\=?−497(−7)\=?−49
+
+−49\=−49✓−49\=−49✓
+
+Therefore, −7−7 is the solution to the equation.
+
+## Try It 3.127
+
+Solve:
+
+8a\=568a\=56
+
+## Try It 3.128
+
+Solve:
+
+11n\=12111n\=121
+
+## Example 3.65
+
+Solve: −3y\=63.−3y\=63.
+
+### Solution
+
+To isolate y,y, we need to undo the multiplication.  
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/b9334feb17cdcef80edcbb932960348763b3c7dc)
+
+Divide each side by −3.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/af8f920889d9043f85f38a783b9b913d7c51fb98)
+
+Simplify
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/169cf4420beb66b951cf2f0029c727e3cf9aac31)
+
+Check the solution.
+
+−3y\=63−3y\=63
+
+Substitute −21 for y.
+
+−3(−21)\=?63−3(−21)\=?63
+
+63\=63✓63\=63✓
+
+Since this is a true statement, y\=−21y\=−21 is the solution to the equation.
+
+## Try It 3.129
+
+Solve:
+
+−8p\=96−8p\=96
+
+## Try It 3.130
+
+Solve:
+
+−12m\=108−12m\=108
+
+## Translate to an Equation and Solve
+
+In the past several examples, we were given an equation containing a variable. In the next few examples, we’ll have to first translate word sentences into equations with variables and then we will solve the equations.
+
+## Example 3.66
+
+Translate and solve: five more than xx is equal to −3.−3.
+
+### Solution
+
+five more than xx is equal to −3−3
+
+Translate
+
+x+5\=−3x+5\=−3
+
+Subtract 55 from both sides.
+
+x+5−5\=−3−5x+5−5\=−3−5
+
+Simplify.
+
+x\=−8x\=−8
+
+Check the answer by substituting it into the original equation.
+
+x + 5 \= −3 −8 + 5 \= ? −3 −3 \= −3 ✓ x + 5 \= −3 −8 + 5 \= ? −3 −3 \= −3 ✓
+
+## Try It 3.131
+
+Translate and solve:
+
+Seven more than xx is equal to −2−2.
+
+## Try It 3.132
+
+Translate and solve:
+
+Eleven more thanyis equal to 2.Eleven more thanyis equal to 2.
+
+## Example 3.67
+
+Translate and solve: the difference of nn and 66 is −10.−10.
+
+### Solution
+
+the difference of nn and 66 is −10−10
+
+Translate.
+
+n−6\=−10n−6\=−10
+
+Add 66 to each side.
+
+n−6+6\=−10+6n−6+6\=−10+6
+
+Simplify.
+
+n\=−4n\=−4
+
+Check the answer by substituting it into the original equation.
+
+n − 6 \= −10 −4 − 6 \= ? −10 −10 \= −10 ✓ n − 6 \= −10 −4 − 6 \= ? −10 −10 \= −10 ✓
+
+## Try It 3.133
+
+Translate and solve:
+
+The difference of pp and 22 is −4−4.
+
+## Try It 3.134
+
+Translate and solve:
+
+The difference of qq and 77 is −3−3.
+
+## Example 3.68
+
+Translate and solve: the number 108108 is the product of −9−9 and y.y.
+
+### Solution
+
+the number of 108108 is the product of −9−9 and yy
+
+Translate.
+
+108\=−9y108\=−9y
+
+Divide by −9−9.
+
+108−9\=−9y−9108−9\=−9y−9
+
+Simplify.
+
+−12\=y−12\=y
+
+Check the answer by substituting it into the original equation.
+
+108 \= −9 y 108 \= ? −9 ( −12 ) 108 \= 108 ✓ 108 \= −9 y 108 \= ? −9 ( −12 ) 108 \= 108 ✓
+
+## Try It 3.135
+
+Translate and solve:
+
+The number 132132 is the product of −12−12 and yy.
+
+## Try It 3.136
+
+Translate and solve:
+
+The number 117117 is the product of −13−13 and zz.
+
+## Media
+
+### ACCESS ADDITIONAL ONLINE RESOURCES
+
+-   [One-Step Equations With Adding Or Subtracting](http://openstaxcollege.org/l/24onestepaddsub)
+-   [One-Step Equations With Multiplying Or Dividing](http://openstaxcollege.org/l/24onestepmuldiv)
+
+## Section 3.5 Exercises
+
+### Practice Makes Perfect
+
+**Determine Whether a Number is a Solution of an Equation**
+
+In the following exercises, determine whether each number is a solution of the given equation.
+
+[285](chapter-3).
+
+4x−2\=64x−2\=6
+
+1.  ⓐ x\=−2x\=−2
+2.  ⓑ x\=−1x\=−1
+3.  ⓒ x\=2x\=2
+
+286.
+
+4y−10\=−144y−10\=−14
+
+1.  ⓐ y\=−6y\=−6
+2.  ⓑ y\=−1y\=−1
+3.  ⓒ y\=1y\=1
+
+[287](chapter-3).
+
+9a+27\=−639a+27\=−63
+
+1.  ⓐ a\=6a\=6
+2.  ⓑ a\=−6a\=−6
+3.  ⓒ a\=−10a\=−10
+
+288.
+
+7c+42\=−567c+42\=−56
+
+1.  ⓐ c\=2c\=2
+2.  ⓑ c\=−2c\=−2
+3.  ⓒ c\=−14c\=−14
+
+**Solve Equations Using the Addition and Subtraction Properties of Equality**
+
+In the following exercises, solve for the unknown.
+
+[289](chapter-3).
+
+n + 12 \= 5 n + 12 \= 5
+
+290.
+
+m + 16 \= 2 m + 16 \= 2
+
+[291](chapter-3).
+
+p + 9 \= −8 p + 9 \= −8
+
+292.
+
+q + 5 \= −6 q + 5 \= −6
+
+[293](chapter-3).
+
+u − 3 \= −7 u − 3 \= −7
+
+294.
+
+v − 7 \= −8 v − 7 \= −8
+
+[295](chapter-3).
+
+h − 10 \= −4 h − 10 \= −4
+
+296.
+
+k − 9 \= −5 k − 9 \= −5
+
+[297](chapter-3).
+
+x + ( −2 ) \= −18 x + ( −2 ) \= −18
+
+298.
+
+y + ( −3 ) \= −10 y + ( −3 ) \= −10
+
+[299](chapter-3).
+
+r − ( −5 ) \= −9 r − ( −5 ) \= −9
+
+300.
+
+s − ( −2 ) \= −11 s − ( −2 ) \= −11
+
+**Model the Division Property of Equality**
+
+In the following exercises, write the equation modeled by the envelopes and counters and then solve it.
+
+[301](chapter-3).
+
+![No Alt Text](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/473caa99691ac551af35a9ce241df90bbdea3333)
+
+302.
+
+![No Alt Text](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/9feb59eb27fedd1b26279ac9d0fbff7943fead9b)
+
+[303](chapter-3).
+
+![No Alt Text](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ea78a597096596526ba6e75c7212e5a33463404f)
+
+304.
+
+![No Alt Text](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/e92174af2b421e57244924fd705ba649a94e9c65)
+
+**Solve Equations Using the Division Property of Equality**
+
+In the following exercises, solve each equation using the division property of equality and check the solution.
+
+[305](chapter-3).
+
+5 x \= 45 5 x \= 45
+
+306.
+
+4 p \= 64 4 p \= 64
+
+[307](chapter-3).
+
+−7 c \= 56 −7 c \= 56
+
+308.
+
+−9 x \= 54 −9 x \= 54
+
+[309](chapter-3).
+
+−14 p \= −42 −14 p \= −42
+
+310.
+
+−8 m \= −40 −8 m \= −40
+
+[311](chapter-3).
+
+−120 \= 10 q −120 \= 10 q
+
+312.
+
+−75 \= 15 y −75 \= 15 y
+
+[313](chapter-3).
+
+24 x \= 480 24 x \= 480
+
+314.
+
+18 n \= 540 18 n \= 540
+
+[315](chapter-3).
+
+−3 z \= 0 −3 z \= 0
+
+316.
+
+4 u \= 0 4 u \= 0
+
+**Translate to an Equation and Solve**
+
+In the following exercises, translate and solve.
+
+[317](chapter-3).
+
+Four more than nn is equal to 1.
+
+318.
+
+Nine more than mm is equal to 5.
+
+[319](chapter-3).
+
+The sum of eight and pp is −3−3.
+
+320.
+
+The sum of two and qq is −7−7.
+
+[321](chapter-3).
+
+The difference of aa and three is −14−14.
+
+322.
+
+The difference of bb and 55 is −2−2.
+
+[323](chapter-3).
+
+The number −42 is the product of −7 and xx.
+
+324.
+
+The number −54 is the product of −9 and yy.
+
+[325](chapter-3).
+
+The product of -15 and ff is 75.
+
+326.
+
+The product of −18 and gg is 36.
+
+[327](chapter-3).
+
+−6 plus cc is equal to 4.
+
+328.
+
+−2 plus dd is equal to 1.
+
+[329](chapter-3).
+
+Nine less than mm is −4.
+
+330.
+
+Thirteen less than nn is −10−10.
+
+**Mixed Practice**
+
+In the following exercises, solve.
+
+[331](chapter-3).
+
+1.  ⓐ x+2\=10x+2\=10
+2.  ⓑ 2x\=102x\=10
+
+332.
+
+1.  ⓐ y+6\=12y+6\=12
+2.  ⓑ 6y\=126y\=12
+
+[333](chapter-3).
+
+1.  ⓐ −3p\=27−3p\=27
+2.  ⓑ p−3\=27p−3\=27
+
+334.
+
+1.  ⓐ −2q\=34−2q\=34
+2.  ⓑ q−2\=34q−2\=34
+
+[335](chapter-3).
+
+a − 4 \= 16 a − 4 \= 16
+
+336.
+
+b − 1 \= 11 b − 1 \= 11
+
+[337](chapter-3).
+
+−8 m \= −56 −8 m \= −56
+
+338.
+
+−6 n \= −48 −6 n \= −48
+
+[339](chapter-3).
+
+−39 \= u + 13 −39 \= u + 13
+
+340.
+
+−100 \= v + 25 −100 \= v + 25
+
+[341](chapter-3).
+
+11 r \= −99 11 r \= −99
+
+342.
+
+15 s \= −300 15 s \= −300
+
+[343](chapter-3).
+
+100 \= 20 d 100 \= 20 d
+
+344.
+
+250 \= 25 n 250 \= 25 n
+
+[345](chapter-3).
+
+−49 \= x − 7 −49 \= x − 7
+
+346.
+
+64 \= y − 4 64 \= y − 4
+
+### Everyday Math
+
+[347](chapter-3).
+
+**Cookie packaging** A package of 51 cookies51 cookies has 33 equal rows of cookies. Find the number of cookies in each row, c,c, by solving the equation 3c\=51.3c\=51.
+
+348.
+
+**Kindergarten class** Connie’s kindergarten class has 24 children.24 children. She wants them to get into 44 equal groups. Find the number of children in each group, g,g, by solving the equation 4g\=24.4g\=24.
+
+### Writing Exercises
+
+[349](chapter-3).
+
+Is modeling the Division Property of Equality with envelopes and counters helpful to understanding how to solve the equation 3x\=15?3x\=15? Explain why or why not.
+
+350.
+
+Suppose you are using envelopes and counters to model solving the equations x+4\=12x+4\=12 and 4x\=12.4x\=12. Explain how you would solve each equation.
+
+[351](chapter-3).
+
+Frida started to solve the equation −3x\=36−3x\=36 by adding 33 to both sides. Explain why Frida’s method will not solve the equation.
+
+352.
+
+Raoul started to solve the equation 4y\=404y\=40 by subtracting 44 from both sides. Explain why Raoul’s method will not solve the equation.
+
+### Self Check
+
+ⓐ After completing the exercises, use this checklist to evaluate your mastery of the objectives of this section.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/92e112e4db337248e28a84e9119a4440abd4aef1)
+
+ⓑ Overall, after looking at the checklist, do you think you are well-prepared for the next Chapter? Why or why not?
