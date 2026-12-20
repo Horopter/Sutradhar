@@ -1,5 +1,26 @@
 # Sutradhar - Three-Layer Architecture
 
+## Versions
+
+This is the canonical Sutradhar repository. Later local copies are stored as version branches:
+
+| Version | Branch | Tag | Source | What it contains |
+|---|---|---|---|---|
+| 1.0 | `main` | `v1.0` | `Sutradhar` | Published November 2025 Masterbolt tree |
+| 1.1 | `version/1.1-update-september` | `v1.1` | local `Update_September` | September 2026 application tree with expanded agents, tests, and data access |
+| 1.2 | `version/1.2-local-backup` | `v1.2` | `Sutradhar-local-backup` | October 2026 snapshot of the same later source, plus logo files |
+| 1.3 | `version/1.3-masterbolt-school` | `v1.3` | backup filtered branch | November 2026 masterbolt.school static redirect site |
+
+`sutradhar-demo` was empty and had no code to import.
+
+The 279 MiB OpenStax US History cartridge from version 1.1 is a GitHub release asset.
+
+```sh
+git checkout v1.1
+```
+
+See `VERSIONS.md` for the comparison notes.
+
 ## Overview
 
 Sutradhar is now a three-layer architecture:
