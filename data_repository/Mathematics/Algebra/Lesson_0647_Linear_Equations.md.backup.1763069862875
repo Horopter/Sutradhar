@@ -1,0 +1,187 @@
+# Linear Equations
+
+## Introduction
+
+Linear equations are foundational concepts in algebra that represent relationships between variables. At their core, a linear equation is a mathematical statement that shows how two expressions are equal, typically written in the form \( ax + b = c \), where \( a \), \( b \), and \( c \) are constants and \( x \) is the variable. The significance of linear equations extends beyond mere mathematical curiosity; they are essential tools in various fields, including science, engineering, economics, and everyday decision-making. Understanding linear equations equips students with the skills to model real-world situations, analyze data, and make informed predictions.
+
+Throughout this lesson, students will delve into the world of linear equations. They will learn how to identify, analyze, and graph these equations, as well as solve them using various methods. Students will also explore the concept of slope and y-intercept, which are critical in understanding the behavior of linear relationships. By the end of the lesson, students will appreciate the ubiquity of linear equations in their lives and be prepared to tackle more complex algebraic concepts.
+
+## Core Concepts
+
+### Definition of a Linear Equation
+
+A linear equation is an equation of the first degree, meaning it involves only the first power of the variable. The general form of a linear equation in one variable is:
+
+\[ ax + b = 0 \]
+
+where:
+- \( a \) is the coefficient of \( x \) (and \( a \neq 0 \)),
+- \( b \) is a constant.
+
+In two variables, the standard form of a linear equation is:
+
+\[ Ax + By + C = 0 \]
+
+where:
+- \( A \), \( B \), and \( C \) are constants,
+- \( A \) and \( B \) cannot both be zero.
+
+### Key Terminology
+
+- **Slope (m)**: The slope of a line measures its steepness and direction. It is calculated as the change in \( y \) (rise) over the change in \( x \) (run), represented mathematically as:
+
+  \[ m = \frac{y_2 - y_1}{x_2 - x_1} \]
+
+- **Y-Intercept (b)**: The y-intercept is the point where the line crosses the y-axis. It occurs when \( x = 0 \) and is represented as \( (0, b) \).
+
+- **Slope-Intercept Form**: A linear equation can be expressed in slope-intercept form as:
+
+  \[ y = mx + b \]
+
+  where \( m \) is the slope and \( b \) is the y-intercept.
+
+- **Standard Form**: The standard form of a linear equation is written as:
+
+  \[ Ax + By = C \]
+
+  This form is particularly useful for understanding the relationships between the coefficients and can easily be converted to slope-intercept form.
+
+## Detailed Explanations
+
+### Solving Linear Equations
+
+To solve a linear equation means to find the value of the variable that makes the equation true. Here is a step-by-step guide to solving a simple linear equation:
+
+**Example**: Solve for \( x \) in the equation \( 3x + 6 = 15 \).
+
+1. **Isolate the Variable**: Start by moving the constant term to the other side of the equation. Subtract 6 from both sides:
+   
+   \[
+   3x + 6 - 6 = 15 - 6
+   \]
+   
+   This simplifies to:
+   
+   \[
+   3x = 9
+   \]
+
+2. **Divide by the Coefficient**: Next, divide both sides by 3 to solve for \( x \):
+   
+   \[
+   x = \frac{9}{3} = 3
+   \]
+
+So, the solution to the equation \( 3x + 6 = 15 \) is \( x = 3 \).
+
+### Graphing Linear Equations
+
+To graph a linear equation, follow these steps:
+
+1. **Identify the Slope and Y-Intercept**: If the equation is in slope-intercept form \( y = mx + b \), you can immediately identify \( m \) (slope) and \( b \) (y-intercept).
+
+2. **Plot the Y-Intercept**: Start by plotting the y-intercept on the graph. This is the point where the line crosses the y-axis, noted as \( (0, b) \).
+
+3. **Use the Slope to Find Another Point**: From the y-intercept, use the slope to find another point. For example, if the slope is \( \frac{2}{3} \), move up 2 units and right 3 units from the y-intercept to find the next point.
+
+4. **Draw the Line**: Connect the points with a straight line, extending it in both directions.
+
+### Example of Graphing
+
+**Example**: Graph the equation \( y = \frac{2}{3}x + 1 \).
+
+1. **Identify the Y-Intercept**: Here, \( b = 1 \). Plot the point \( (0, 1) \).
+
+2. **Use the Slope**: The slope \( m = \frac{2}{3} \) means that from \( (0, 1) \), move up 2 units and right 3 units to get to the point \( (3, 3) \).
+
+3. **Draw the Line**: Plot the second point and draw a line through both points, extending the line beyond them.
+
+## Examples and Applications
+
+### Worked Examples
+
+1. **Solving a Two-Step Equation**:
+
+   Solve \( 4x - 7 = 21 \).
+
+   Step 1: Add 7 to both sides:
+
+   \[
+   4x - 7 + 7 = 21 + 7
+   \]
+   \[
+   4x = 28
+   \]
+
+   Step 2: Divide by 4:
+
+   \[
+   x = \frac{28}{4} = 7
+   \]
+
+2. **Graphing a Linear Equation**:
+
+   Graph the equation \( y = -x + 4 \).
+
+   - Y-Intercept: \( (0, 4) \)
+   - Slope: \( -1 \) (down 1 unit, right 1 unit)
+
+   Start at \( (0, 4) \) and move to \( (1, 3) \). Plot the line through these points.
+
+### Case Studies
+
+1. **Science**: In physics, linear equations describe relationships like distance, speed, and time. For instance, if an object travels at a constant speed, the distance \( d \) can be expressed as:
+
+   \[
+   d = vt
+   \]
+
+   where \( v \) is the speed and \( t \) is the time. If \( v = 5 \) m/s, the equation becomes \( d = 5t \).
+
+2. **Economics**: Linear equations are used to model supply and demand. If the price \( p \) of a product affects the quantity \( q \) demanded, this relationship can often be expressed as a linear equation, such as \( q = -2p + 100 \), allowing businesses to predict sales.
+
+## Real-World Applications
+
+1. **Budgeting**: Individuals and businesses use linear equations to manage budgets. For instance, if a person earns a fixed monthly salary and spends a consistent amount each month, a linear equation can model their savings over time.
+
+2. **Construction**: Engineers use linear equations in designing structures. For example, the relationship between the height of a building and the number of floors can be expressed as a linear equation, allowing for easy calculations of materials needed.
+
+3. **Travel Planning**: When planning trips, travelers can use linear equations to calculate the total cost based on miles driven, fuel efficiency, and fuel costs, helping them budget effectively.
+
+## Summary
+
+In this lesson, we explored the concept of linear equations, defining them and discussing their importance in various fields. We covered key terminology, such as slope and y-intercept, and learned how to solve and graph linear equations. Through worked examples and real-world applications, we illustrated the practical uses of linear equations, demonstrating their relevance in everyday life and various professional fields. By mastering linear equations, students gain essential skills for further studies in mathematics and related disciplines.
+
+## Practice/Reflection
+
+### Practice Problems
+
+1. Solve the following linear equations:
+   - a) \( 5x + 10 = 35 \)
+   - b) \( 2x - 3 = 11 \)
+   - c) \( -4x + 12 = 0 \)
+
+2. Graph the following linear equations:
+   - a) \( y = 3x - 2 \)
+   - b) \( y = -\frac{1}{2}x + 5 \)
+
+3. Real-World Application: A car rental company charges a flat fee of $20 plus $0.50 per mile driven. Write a linear equation that represents the total cost \( C \) of renting a car for \( m \) miles driven. Calculate the cost for driving 100 miles.
+
+### Answers to Practice Problems
+
+1. Solutions:
+   - a) \( x = 5 \)
+   - b) \( x = 7 \)
+   - c) \( x = 3 \)
+
+2. Graph:
+   - a) The line will cross the y-axis at -2 and have a slope of 3.
+   - b) The line will cross the y-axis at 5 and have a slope of -0.5.
+
+3. The linear equation would be \( C = 20 + 0.50m \). For 100 miles:
+
+   \[
+   C = 20 + 0.50(100) = 20 + 50 = 70
+   \]
+
+Thus, the total cost for driving 100 miles would be $70.

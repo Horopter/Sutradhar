@@ -1,0 +1,711 @@
+## Learning Objectives
+
+By the end of this section, you will be able to:
+
+-   Solve equations with fraction coefficients
+-   Solve equations with decimal coefficients
+
+## Be Prepared 8.10
+
+Before you get started, take this readiness quiz.
+
+Multiply: 8·38.8·38.  
+If you missed this problem, review [Example 4.28](4-2-multiply-and-divide-fractions)
+
+## Be Prepared 8.11
+
+Find the LCD of 56and14.56and14.  
+If you missed this problem, review [Example 4.63](4-5-add-and-subtract-fractions-with-different-denominators)
+
+## Be Prepared 8.12
+
+Multiply: 4.784.78 by 100.100.  
+If you missed this problem, review [Example 5.18](5-2-decimal-operations)
+
+## Solve Equations with Fraction Coefficients
+
+Let’s use the General Strategy for Solving Linear Equations introduced earlier to solve the equation 18x+12\=14.18x+12\=14.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/89cf105e4a95ec8ca7733da6f0f7390b761381f4)
+
+To isolate the xx term, subtract 1212 from both sides.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/dfedb0d8e52d1370faf23edfd94f0e770add0e4b)
+
+Simplify the left side.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/686e9f37c79c187318cf4e7338376166ebca5881)
+
+Change the constants to equivalent fractions with the LCD.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/aa8affc0fe0c51bb70e62bc79493e5ae1781b0f1)
+
+Subtract.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/58c618e60b817d9080baa2c26dcae75e7dff2f58)
+
+Multiply both sides by the reciprocal of 1818.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ccab3dfd38e466e184999547ec1b9829e9d4611e)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/eb54653c92b0a7a558308af9a52d89af2b842982)
+
+This method worked fine, but many students don’t feel very confident when they see all those fractions. So we are going to show an alternate method to solve equations with fractions. This alternate method eliminates the fractions.
+
+We will apply the Multiplication Property of Equality and multiply both sides of an equation by the least common denominator of _all_ the fractions in the equation. The result of this operation will be a new equation, equivalent to the first, but with no fractions. This process is called _clearing the equation of fractions_. Let’s solve the same equation again, but this time use the method that clears the fractions.
+
+## Example 8.37
+
+Solve: 18x+12\=14.18x+12\=14.
+
+### Solution
+
+Find the least common denominator of _all_ the fractions in the equation.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/b3a84c16949f96dfd5eb4618345154051f566ce4)
+
+Multiply both sides of the equation by that LCD, 8. This clears the fractions.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/9be56ba025fbb5a0546f229c78cf828711aac183)
+
+Use the Distributive Property.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3535424429223d274939fa023781fcb453d8e2e5)
+
+Simplify — and notice, no more fractions!
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/e8cf74c0437d2180a1957f0a6103e23d6cc4a472)
+
+Solve using the General Strategy for Solving Linear Equations.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/9c242115548e799be7cf3845e018be325ca585be)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d2cc9e8bc9f01e2ec5d8beacfc1e35c9a1936163)
+
+Check: Let x\=−2x\=−2  
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d0f81e090f4e40c85abf1117e648f2a8409d772e)
+
+## Try It 8.73
+
+Solve: 14x+12\=58.14x+12\=58.
+
+## Try It 8.74
+
+Solve: 16y−13\=16.16y−13\=16.
+
+Notice in [Example 8.37](8-4-solve-equations-with-fraction-or-decimal-coefficients#fs-id1360468) that once we cleared the equation of fractions, the equation was like those we solved earlier in this chapter. We changed the problem to one we already knew how to solve! We then used the General Strategy for Solving Linear Equations.
+
+## How To
+
+### Solve equations with fraction coefficients by clearing the fractions.
+
+1.  Step 1. Find the least common denominator of _all_ the fractions in the equation.
+2.  Step 2. Multiply both sides of the equation by that LCD. This clears the fractions.
+3.  Step 3. Solve using the General Strategy for Solving Linear Equations.
+
+## Example 8.38
+
+Solve: 7\=12x+34x−23x.7\=12x+34x−23x.
+
+### Solution
+
+We want to clear the fractions by multiplying both sides of the equation by the LCD of all the fractions in the equation.  
+
+Find the least common denominator of _all_ the fractions in the equation.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/7f8f2e049471590899eb50c96a8dc87552e93a17)
+
+Multiply both sides of the equation by 12.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/f5768bc4fa1aed231bf5816094b239ad0bbae47b)
+
+Distribute.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/6973cd0c157e3b768434ac51a1a31855498d712e)
+
+Simplify — and notice, no more fractions!
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/c58c782c0e41a9e34065e74df30551e640e8b8db)
+
+Combine like terms.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d0dbaf0b1c43ec996a8b785c35108e6ae5285b64)
+
+Divide by 7.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/af453f879af2fe38353b0cae1ccd6f6d1551b854)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/2c8f447ad65e61e867044c163d8faaedf0f4a4e9)
+
+Check: Let x\=12.x\=12.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/5f2f4458a638c9756da0f6a1ea4e12a601f99359)
+
+## Try It 8.75
+
+Solve: 6\=12v+25v−34v.6\=12v+25v−34v.
+
+## Try It 8.76
+
+Solve: −1\=12u+14u−23u.−1\=12u+14u−23u.
+
+In the next example, we’ll have variables and fractions on both sides of the equation.
+
+## Example 8.39
+
+Solve: x+13\=16x−12.x+13\=16x−12.
+
+### Solution
+
+Find the LCD of all the fractions in the equation.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/943db36df8195003fbaae8282d3f262380b4927f)
+
+Multiply both sides by the LCD.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0f1e92a3605a4c352d0071823901facca3f9a1da)
+
+Distribute.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/f001526946ab51ad3fb607d227fa212006da6d7c)
+
+Simplify — no more fractions!
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/2b38a536be7c4549251a9a368c95dd88c51a5b21)
+
+Subtract xx from both sides.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/64fddac020a00ab7d61e7487b22fa74bb49002f3)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/450b308c509e903a94720b30f9777b7af12f0123)
+
+Subtract 2 from both sides.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/1ef5fbfce7859baa3b428f7de58b3b56c4064dee)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/82ebf8db0cf967c65bf6722a8c2c1a4c5f355ab8)
+
+Divide by 5.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/1c0154a458f6af5923424855bd0a1b9f8c6e50dd)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/dc53fa179ce2ef3b32fca67677e9c79a8ac64671)
+
+Check: Substitute x\=−1.x\=−1.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/1a1f407f8e6355fa64794dbf04f800cc91ab4e09)
+
+## Try It 8.77
+
+Solve: a+34\=38a−12.a+34\=38a−12.
+
+## Try It 8.78
+
+Solve: c+34\=12c−14.c+34\=12c−14.
+
+In [Example 8.40](8-4-solve-equations-with-fraction-or-decimal-coefficients#fs-id1341867), we’ll start by using the Distributive Property. This step will clear the fractions right away!
+
+## Example 8.40
+
+Solve: 1\=12(4x+2).1\=12(4x+2).
+
+### Solution
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/84bd34b41f083361cecb5abb668b123cd3f5671a)
+
+Distribute.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/2e657521642501280bc46773be8abcb33f71efa5)
+
+Simplify. Now there are no fractions to clear!
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/6326b6a7ffe41f05f6385248a64ec9c93e970cbd)
+
+Subtract 1 from both sides.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/005b76f5022bc70f8e27af843d0078147ec97e13)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/acd08a301ffb9fd7b1df48a02839801368b4fee6)
+
+Divide by 2.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/2078afc5f8db0a9504172f4c0e1da9ca29a7f574)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/50126947c424452e90e66d615f2e655c684643b7)
+
+Check: Let x\=0.x\=0.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/469f7b6169a2b3f7c6263c888ba02e69787498c1)
+
+## Try It 8.79
+
+Solve: −11\=12(6p+2).−11\=12(6p+2).
+
+## Try It 8.80
+
+Solve: 8\=13(9q+6).8\=13(9q+6).
+
+Many times, there will still be fractions, even after distributing.
+
+## Example 8.41
+
+Solve: 12(y−5)\=14(y−1).12(y−5)\=14(y−1).
+
+### Solution
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/9b48688035e86bc322d6a40c3a39add2d55e1d6a)
+
+Distribute.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/b70abdcc55e74fba34b5cd997f263ad9430f1857)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/877cf4fbc04d08080bf4aaef8b32e42772c9e111)
+
+Multiply by the LCD, 4.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/9034137c1890d70c5024200e3643eb46db51916b)
+
+Distribute.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/7a6b59de603d7caa89efd520bf9e4a42743ac2a3)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/c155dce69cd234dc748002a3ab166fa9eaa16c3a)
+
+Collect the yy terms to the left.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/1fb4816d42c5aac3779b260679d0099f9fe6afa3)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/e0267c99e297caca4c87f5ca9a6cb8ab610f32e8)
+
+Collect the constants to the right.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/1a91710519906335e844696f9866fb682649a0c3)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/2bd4c17ed55077d3955451ff4bdfa45d0f3899fd)
+
+Check: Substitute 99 for y.y.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/82a267add60ae4b5ea26d1f7444aeb876b070835)
+
+## Try It 8.81
+
+Solve: 15(n+3)\=14(n+2).15(n+3)\=14(n+2).
+
+## Try It 8.82
+
+Solve: 12(m−3)\=14(m−7).12(m−3)\=14(m−7).
+
+## Solve Equations with Decimal Coefficients
+
+Some equations have decimals in them. This kind of equation will occur when we solve problems dealing with money and percent. But decimals are really another way to represent fractions. For example, 0.3\=3100.3\=310 and 0.17\=17100.0.17\=17100. So, when we have an equation with decimals, we can use the same process we used to clear fractions—multiply both sides of the equation by the least common denominator.
+
+## Example 8.42
+
+Solve: 0.8x−5\=7.0.8x−5\=7.
+
+### Solution
+
+The only decimal in the equation is 0.8.0.8. Since 0.8\=810,0.8\=810, the LCD is 10.10. We can multiply both sides by 1010 to clear the decimal.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/baad03d80bd0e8bd69fb782bd71d897ec305c156)
+
+Multiply both sides by the LCD.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/50819502036e7c86e2c412b2f60d85f2592e221a)
+
+Distribute.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/221c8fee1a47a597ac54a5ef86e6d50f7d81c7ed)
+
+Multiply, and notice, no more decimals!
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/f53371841854d5fe3c7f38315639cf078747f5a2)
+
+Add 50 to get all constants to the right.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/072d9e6a0b131596ea31f2bd92b804c239d3ff8b)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d984a087e3988d4bd3784097a9acd1bab6019a0c)
+
+Divide both sides by 8.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/8d0f0bc5825e20ed96a86d8e37c2e942e9bec958)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/840aea3c7a347ae5b9aa012c3f223cf82dc94acc)
+
+Check: Let x\=15.x\=15.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/7d4b096c0358482a2a8e23df8ebf9252377caebe)
+
+## Try It 8.83
+
+Solve: 0.6x−1\=11.0.6x−1\=11.
+
+## Try It 8.84
+
+Solve: 1.2x−3\=9.1.2x−3\=9.
+
+## Example 8.43
+
+Solve: 0.06x+0.02\=0.25x−1.5.0.06x+0.02\=0.25x−1.5.
+
+### Solution
+
+Look at the decimals and think of the equivalent fractions.
+
+0.06 \= 6 100 , 0.02 \= 2 100 , 0.25 \= 25 100 , 1.5 \= 1 5 10 0.06 \= 6 100 , 0.02 \= 2 100 , 0.25 \= 25 100 , 1.5 \= 1 5 10
+
+Notice, the LCD is 100.100.
+
+By multiplying by the LCD we will clear the decimals.  
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/728de7987f9da2282be5b04b17303330c9454e34)
+
+Multiply both sides by 100.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/386398357bdae27db222e284f7fcab93751e7711)
+
+Distribute.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/b0673c810d12fd5430c4a920b83e529fa704fe42)
+
+Multiply, and now no more decimals.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/7713433976970a63ad027ff80e2ba9c6830ca056)
+
+Collect the variables to the right.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3f2c75b4c7e2c33b3b52718dc8b6bc90840a0684)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/c3d5c0305445d52ea517f626b571bc315d819866)
+
+Collect the constants to the left.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0252176786d29012cd38dd47152a4294d21028db)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/041558e91b09b0db33278eaa57618a6c2b337a0e)
+
+Divide by 19.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/4563b870e22ca6dd7d4278bd6ee1b318c84ee292)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/2a3601ba495c8e357703cc5ef8bc3ec6bf4c2883)
+
+Check: Let x\=8.x\=8.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/fbe266816218bb942fc3d24064142c8ead30c241)
+
+## Try It 8.85
+
+Solve: 0.14h+0.12\=0.35h−2.4.0.14h+0.12\=0.35h−2.4.
+
+## Try It 8.86
+
+Solve: 0.65k−0.1\=0.4k−0.35.0.65k−0.1\=0.4k−0.35.
+
+The next example uses an equation that is typical of the ones we will see in the money applications in the next chapter. Notice that we will distribute the decimal first before we clear all decimals in the equation.
+
+## Example 8.44
+
+Solve: 0.25x+0.05(x+3)\=2.85.0.25x+0.05(x+3)\=2.85.
+
+### Solution
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d43d1a68bafe50f52e61545e08e08f6ab6584c77)
+
+Distribute first.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/13b38da489fbe2b1cded35d59c699761036accce)
+
+Combine like terms.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a73fa754ea06c469c20ab4c1054319c0d8cee5c0)
+
+To clear decimals, multiply by 100.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/8a491d94903f8726473a314d28e282070c5ac6a0)
+
+Distribute.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a7b2cb17046ccee21b0216e68e151332627e3f14)
+
+Subtract 15 from both sides.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/9d7abee4d464977c436e4654bd99e0792a0aa47a)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/20bba5328c82b5a636459d6eedf2deb82521cc26)
+
+Divide by 30.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/81ce1619f29462dbbfa25b6e901d12b8de69b0dc)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/2c2b7abc47c21f136ca75e728e8b9e2c1e5dd3ce)
+
+Check: Let x\=9.x\=9.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/8105d9625d9a81dd732fe18b83796eff7b285d24)
+
+## Try It 8.87
+
+Solve: 0.25n+0.05(n+5)\=2.95.0.25n+0.05(n+5)\=2.95.
+
+## Try It 8.88
+
+Solve: 0.10d+0.05(d−5)\=2.15.0.10d+0.05(d−5)\=2.15.
+
+## Media
+
+### ACCESS ADDITIONAL ONLINE RESOURCES
+
+-   [Solve an Equation with Fractions with Variable Terms on Both Sides](http://www.openstax.org/l/24FracVariTerm)
+-   [Ex 1: Solve an Equation with Fractions with Variable Terms on Both Sides](http://www.openstax.org/l/24Ex1VariTerms)
+-   [Ex 2: Solve an Equation with Fractions with Variable Terms on Both Sides](http://www.openstax.org/l/24Ex2VariTerms)
+-   [Solving Multiple Step Equations Involving Decimals](http://www.openstax.org/l/24EquawithDec)
+-   [Ex: Solve a Linear Equation With Decimals and Variables on Both Sides](http://www.openstax.org/l/24LinEquaDec)
+-   [Ex: Solve an Equation with Decimals and Parentheses](http://www.openstax.org/l/24DecParens)
+
+## Section 8.4 Exercises
+
+### Practice Makes Perfect
+
+**Solve equations with fraction coefficients**
+
+In the following exercises, solve the equation by clearing the fractions.
+
+[209](chapter-8).
+
+1 4 x − 1 2 \= − 3 4 1 4 x − 1 2 \= − 3 4
+
+210.
+
+3 4 x − 1 2 \= 1 4 3 4 x − 1 2 \= 1 4
+
+[211](chapter-8).
+
+5 6 y − 2 3 \= − 3 2 5 6 y − 2 3 \= − 3 2
+
+212.
+
+5 6 y − 1 3 \= − 7 6 5 6 y − 1 3 \= − 7 6
+
+[213](chapter-8).
+
+1 2 a + 3 8 \= 3 4 1 2 a + 3 8 \= 3 4
+
+214.
+
+5 8 b + 1 2 \= − 3 4 5 8 b + 1 2 \= − 3 4
+
+[215](chapter-8).
+
+2 \= 1 3 x − 1 2 x + 2 3 x 2 \= 1 3 x − 1 2 x + 2 3 x
+
+216.
+
+2 \= 3 5 x − 1 3 x + 2 5 x 2 \= 3 5 x − 1 3 x + 2 5 x
+
+[217](chapter-8).
+
+1 4 m − 4 5 m + 1 2 m \= −1 1 4 m − 4 5 m + 1 2 m \= −1
+
+218.
+
+5 6 n − 1 4 n − 1 2 n \= −2 5 6 n − 1 4 n − 1 2 n \= −2
+
+[219](chapter-8).
+
+x + 1 2 \= 2 3 x − 1 2 x + 1 2 \= 2 3 x − 1 2
+
+220.
+
+x + 3 4 \= 1 2 x − 5 4 x + 3 4 \= 1 2 x − 5 4
+
+[221](chapter-8).
+
+1 3 w + 5 4 \= w − 1 4 1 3 w + 5 4 \= w − 1 4
+
+222.
+
+3 2 z + 1 3 \= z − 2 3 3 2 z + 1 3 \= z − 2 3
+
+[223](chapter-8).
+
+1 2 x − 1 4 \= 1 12 x + 1 6 1 2 x − 1 4 \= 1 12 x + 1 6
+
+224.
+
+1 2 a − 1 4 \= 1 6 a + 1 12 1 2 a − 1 4 \= 1 6 a + 1 12
+
+[225](chapter-8).
+
+1 3 b + 1 5 \= 2 5 b − 3 5 1 3 b + 1 5 \= 2 5 b − 3 5
+
+226.
+
+1 3 x + 2 5 \= 1 5 x − 2 5 1 3 x + 2 5 \= 1 5 x − 2 5
+
+[227](chapter-8).
+
+1 \= 1 6 ( 12 x − 6 ) 1 \= 1 6 ( 12 x − 6 )
+
+228.
+
+1 \= 1 5 ( 15 x − 10 ) 1 \= 1 5 ( 15 x − 10 )
+
+[229](chapter-8).
+
+1 4 ( p − 7 ) \= 1 3 ( p + 5 ) 1 4 ( p − 7 ) \= 1 3 ( p + 5 )
+
+230.
+
+1 5 ( q + 3 ) \= 1 2 ( q − 3 ) 1 5 ( q + 3 ) \= 1 2 ( q − 3 )
+
+[231](chapter-8).
+
+1 2 ( x + 4 ) \= 3 4 1 2 ( x + 4 ) \= 3 4
+
+232.
+
+1 3 ( x + 5 ) \= 5 6 1 3 ( x + 5 ) \= 5 6
+
+**Solve Equations with Decimal Coefficients**
+
+In the following exercises, solve the equation by clearing the decimals.
+
+[233](chapter-8).
+
+0.6 y + 3 \= 9 0.6 y + 3 \= 9
+
+234.
+
+0.4 y − 4 \= 2 0.4 y − 4 \= 2
+
+[235](chapter-8).
+
+3.6 j − 2 \= 5.2 3.6 j − 2 \= 5.2
+
+236.
+
+2.1 k + 3 \= 7.2 2.1 k + 3 \= 7.2
+
+[237](chapter-8).
+
+0.4 x + 0.6 \= 0.5 x − 1.2 0.4 x + 0.6 \= 0.5 x − 1.2
+
+238.
+
+0.7 x + 0.4 \= 0.6 x + 2.4 0.7 x + 0.4 \= 0.6 x + 2.4
+
+[239](chapter-8).
+
+0.23 x + 1.47 \= 0.37 x − 1.05 0.23 x + 1.47 \= 0.37 x − 1.05
+
+240.
+
+0.48 x + 1.56 \= 0.58 x − 0.64 0.48 x + 1.56 \= 0.58 x − 0.64
+
+[241](chapter-8).
+
+0.9 x − 1.25 \= 0.75 x + 1.75 0.9 x − 1.25 \= 0.75 x + 1.75
+
+242.
+
+1.2 x − 0.91 \= 0.8 x + 2.29 1.2 x − 0.91 \= 0.8 x + 2.29
+
+[243](chapter-8).
+
+0.05 n + 0.10 ( n + 8 ) \= 2.15 0.05 n + 0.10 ( n + 8 ) \= 2.15
+
+244.
+
+0.05 n + 0.10 ( n + 7 ) \= 3.55 0.05 n + 0.10 ( n + 7 ) \= 3.55
+
+[245](chapter-8).
+
+0.10 d + 0.25 ( d + 5 ) \= 4.05 0.10 d + 0.25 ( d + 5 ) \= 4.05
+
+246.
+
+0.10 d + 0.25 ( d + 7 ) \= 5.25 0.10 d + 0.25 ( d + 7 ) \= 5.25
+
+[247](chapter-8).
+
+0.05 ( q − 5 ) + 0.25 q \= 3.05 0.05 ( q − 5 ) + 0.25 q \= 3.05
+
+248.
+
+0.05 ( q − 8 ) + 0.25 q \= 4.10 0.05 ( q − 8 ) + 0.25 q \= 4.10
+
+### Everyday Math
+
+[249](chapter-8).
+
+**Coins** Taylor has $2.00$2.00 in dimes and pennies. The number of pennies is 22 more than the number of dimes. Solve the equation 0.10d+0.01(d+2)\=20.10d+0.01(d+2)\=2 for d,d, the number of dimes.
+
+250.
+
+**Stamps** Travis bought $9.45$9.45 worth of 49-cent49-cent stamps and 21-cent21-cent stamps. The number of 21-cent21-cent stamps was 55 less than the number of 49-cent49-cent stamps. Solve the equation 0.49s+0.21(s−5)\=9.450.49s+0.21(s−5)\=9.45 for s,s, to find the number of 49-cent49-cent stamps Travis bought.
+
+### Writing Exercises
+
+[251](chapter-8).
+
+Explain how to find the least common denominator of 38,16,and23.38,16,and23.
+
+252.
+
+If an equation has several fractions, how does multiplying both sides by the LCD make it easier to solve?
+
+[253](chapter-8).
+
+If an equation has fractions only on one side, why do you have to multiply both sides of the equation by the LCD?
+
+254.
+
+In the equation 0.35x+2.1\=3.85,0.35x+2.1\=3.85, what is the LCD? How do you know?
+
+### Self Check
+
+ⓐ After completing the exercises, use this checklist to evaluate your mastery of the objectives of this section.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/1b3e0a37c1506401b3efe9374cd1a96595aa775c)
+
+ⓑ Overall, after looking at the checklist, do you think you are well-prepared for the next Chapter? Why or why not?

@@ -1,0 +1,1019 @@
+## Learning Objectives
+
+By the end of this section, you will be able to:
+
+-   Recognize the relation between the solutions of an equation and its graph
+-   Graph a linear equation by plotting points
+-   Graph vertical and horizontal lines
+
+## Be Prepared 11.4
+
+Before you get started, take this readiness quiz.
+
+Evaluate: 3x+23x+2 when x\=−1.x\=−1.  
+If you missed this problem, review [Example 3.56](3-4-multiply-and-divide-integers).
+
+## Be Prepared 11.5
+
+Solve the formula: 5x+2y\=205x+2y\=20 for y.y.  
+If you missed this problem, review [Example 9.62](9-7-solve-a-formula-for-a-specific-variable).
+
+## Be Prepared 11.6
+
+Simplify: 38(−24).38(−24).  
+If you missed this problem, review [Example 4.28](4-2-multiply-and-divide-fractions).
+
+## Recognize the Relation Between the Solutions of an Equation and its Graph
+
+In [Use the Rectangular Coordinate System](11-1-use-the-rectangular-coordinate-system), we found a few solutions to the equation 3x+2y\=63x+2y\=6. They are listed in the table below. So, the ordered pairs (0,3)(0,3), (2,0)(2,0), (1,32)(1,32), (4,−3)(4,−3), are some solutions to the equation3x+2y\=63x+2y\=6. We can plot these solutions in the rectangular coordinate system as shown on the graph at right.
+
+![...](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/90ae0e1efbb4a4ef4e1802150cb96931b236e18d)
+
+Notice how the points line up perfectly? We connect the points with a straight line to get the graph of the equation 3x+2y\=63x+2y\=6. Notice the arrows on the ends of each side of the line. These arrows indicate the line continues.
+
+![...](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/c4bd7cabbe5cefe264602cb5a800f902526895d4)
+
+Every point on the line is a solution of the equation. Also, every solution of this equation is a point on this line. Points not on the line are _not_ solutions!
+
+Notice that the point whose coordinates are (−2,6)(−2,6) is on the line shown in [Figure 11.8](11-2-graphing-linear-equations#eip-id1172591702296). If you substitute x\=−2x\=−2 and y\=6y\=6 into the equation, you find that it is a solution to the equation.
+
+![...](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/de4d63636214cd108b7e1ac455abd195e3705482)
+
+Figure 11.8
+
+So (4,1)(4,1) is not a solution to the equation 3x+2y\=63x+2y\=6 . Therefore the point (4,1)(4,1) is not on the line.
+
+This is an example of the saying,” A picture is worth a thousand words.” The line shows you all the solutions to the equation. Every point on the line is a solution of the equation. And, every solution of this equation is on this line. This line is called the _graph_ of the equation 3x+2y\=63x+2y\=6.
+
+## Graph of a Linear Equation
+
+The graph of a linear equation Ax+By\=CAx+By\=C is a straight line.
+
+-   Every point on the line is a solution of the equation.
+-   Every solution of this equation is a point on this line.
+
+## Example 11.15
+
+The graph of y\=2x−3y\=2x−3 is shown below.
+
+![...](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d78a826246c244ab244de11a02a2a35b7d7c7b1e)
+
+For each ordered pair decide
+
+1.  ⓐ Is the ordered pair a solution to the equation?
+2.  ⓑ Is the point on the line?
+
+1.  (a) (0,3)(0,3)
+2.  (b) (3,3)(3,3)
+3.  (c) (2,−3)(2,−3)
+4.  (d) (−1,−5)(−1,−5)
+
+### Solution
+
+Substitute the xx\- and yy\-values into the equation to check if the ordered pair is a solution to the equation.
+
+ⓐ  
+
+![...](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0884bfb3d067ce17b30b0033960225e97af86631)
+
+ⓑ Plot the points A: (0,−3)(0,−3) B: (3,3)(3,3) C: (2,−3)(2,−3) and D: (−1,−5)(−1,−5).  
+The points (0,−3)(0,−3), (3,3)(3,3), and (−1,−5)(−1,−5) are on the line y\=2x−3y\=2x−3, and the point (2,−3)(2,−3) is not on the line.
+
+![...](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/15adcb4cadbb0751461867f4f07d986450c927c9)
+
+The points which are solutions to y\=2x−3y\=2x−3 are on the line, but the point which is not a solution is not on the line.
+
+## Try It 11.29
+
+The graph of y\=3x−1y\=3x−1 is shown.
+
+For each ordered pair, decide
+
+1.  ⓐ is the ordered pair a solution to the equation?
+2.  ⓑ is the point on the line?
+
+![...](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ce68997fa250d294748a7c863756adc54fbe1324)
+
+1.  (0,−1)(0,−1)
+2.  (2,2)(2,2)
+3.  (3,−1)(3,−1)
+4.  (−1,−4)(−1,−4)
+
+## Graph a Linear Equation by Plotting Points
+
+There are several methods that can be used to graph a linear equation. The method we used at the start of this section to graph is called plotting points, or the Point-Plotting Method.
+
+Let’s graph the equation y\=2x+1y\=2x+1 by plotting points.
+
+We start by finding three points that are solutions to the equation. We can choose any value for xx or y,y, and then solve for the other variable.
+
+Since yy is isolated on the left side of the equation, it is easier to choose values for x.x. We will use 0,1,0,1, and \-2\-2 for xx for this example. We substitute each value of xx into the equation and solve for y.y.
+
+![The figure shows three algebraic substitutions into an equation. The first substitution is for x = -2, with -2 shown in blue. The next line is y = 2 x + 1. The next line is y = 2 open parentheses -2, shown in blue, closed parentheses, + 1. The next line is y = - 4 + 1. The next line is y = -3. The last line is “ordered pair -2, -3”. The second  substitution is for x = 0, with 0 shown in blue. The next line is y = 2 x + 1. The next line is y = 2 open parentheses 0, shown in blue, closed parentheses, + 1. The next line is y = 0 + 1. The next line is y = 1. The last line is “ordered pair 0, 2”. The third substitution is for x = 1, with 1 shown in blue. The next line is y = 2 x + 1. The next line is y = 2 open parentheses 1, shown in blue, closed parentheses, + 1. The next line is y = 2 + 1. The next line is y = 3. The last line is “ordered pair -1, 3”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/01fdc8c865a59252fb916a251970d89c9c404507)
+
+We can organize the solutions in a table. See [Table 11.2](11-2-graphing-linear-equations#fs-id1313230).
+
+y\=2x+1y\=2x+1
+
+xx
+
+yy
+
+(x,y)(x,y)
+
+00
+
+11
+
+(0,1)(0,1)
+
+11
+
+33
+
+(1,3)(1,3)
+
+−2−2
+
+−3−3
+
+(−2,−3)(−2,−3)
+
+Table 11.2
+
+Now we plot the points on a rectangular coordinate system. Check that the points line up. If they did not line up, it would mean we made a mistake and should double-check all our work. See [Figure 11.9](11-2-graphing-linear-equations#CNX_BMath_Figure_11_02_028).
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -7 to 7. Three labeled points are shown, “ordered pair -2, -3”, “ordered pair 0, 1”, and ordered pair 1, 3”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/f1b04517036953badb61b4a272039b4e70db18bc)
+
+Figure 11.9
+
+Draw the line through the three points. Extend the line to fill the grid and put arrows on both ends of the line. The line is the graph of y\=2x+1.y\=2x+1.
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -7 to 7. A line passes through three labeled points, “ordered pair -2, -3”, “ordered pair 0, 1”, and ordered pair 1, 3”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/efd756c757727790657a263dca4fde1fd2f816bc)
+
+Figure 11.10
+
+## How To
+
+### Graph a linear equation by plotting points.
+
+1.  Step 1. Find three points whose coordinates are solutions to the equation. Organize them in a table.
+2.  Step 2. Plot the points on a rectangular coordinate system. Check that the points line up. If they do not, carefully check your work.
+3.  Step 3. Draw the line through the points. Extend the line to fill the grid and put arrows on both ends of the line.
+
+It is true that it only takes two points to determine a line, but it is a good habit to use three points. If you plot only two points and one of them is incorrect, you can still draw a line but it will not represent the solutions to the equation. It will be the wrong line. If you use three points, and one is incorrect, the points will not line up. This tells you something is wrong and you need to check your work. See [Figure 11.11](11-2-graphing-linear-equations#CNX_BMath_Figure_11_02_029).
+
+![There are two figures. Figure a shows three points that are all contained on a straight line. There is a line with arrows that passed through the three points. Figure b shows 3 points that are not all arranged in a straight line. ](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/7bbe65e56b1a0a010c640e3b6585b8b8e9724bc2)
+
+Figure 11.11 Look at the difference between (a) and (b). All three points in (a) line up so we can draw one line through them. The three points in (b) do not line up. We cannot draw a single straight line through all three points.
+
+## Example 11.16
+
+Graph the equation y\=−3x.y\=−3x.
+
+### Solution
+
+Find three points that are solutions to the equation. It’s easier to choose values for x,x, and solve for y.y. Do you see why?
+
+![The figure shows three algebraic substitutions into an equation. The first substitution is for x = 0, with 0 shown in blue. The next line is y = -3 x. The next line is y = -3 open parentheses 0, shown in blue, closed parentheses. The next line is y = 0. The last line is “ordered pair 0, 0 “. The second substitution is for x = 1, with 0 shown in blue. The next line is y = -3 x. The next line is y = -3 open parentheses 1, shown in blue, closed parentheses. The next line is y = -3. The last line is “ordered pair 1, -3”. The third substitution is for x = -2, with -2 shown in blue. The next line is y = -3 x. The next line is y = -3 open parentheses -2, shown in blue, closed parentheses. The next line is y = 6. The last line is “ordered pair -2, 6 “.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d7ca415e08c4f75fc365a9df8249bc7537b9f6c7)
+
+List the points in a table.
+
+y\=−3xy\=−3x
+
+xx
+
+yy
+
+(x,y)(x,y)
+
+00
+
+00
+
+(0,0)(0,0)
+
+11
+
+33
+
+(1,−3)(1,−3)
+
+−2−2
+
+66
+
+(−2,6)(−2,6)
+
+Plot the points, check that they line up, and draw the line as shown.
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -7 to 7. A line passes through three labeled points, “ordered pair -2, 6”, “ordered pair 0, 0”, and ordered pair 1, -3”. The line is labeled y = -3 x.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/7e82e7fd53ced5548e0faf2d309752719838b5f2)
+
+## Try It 11.30
+
+Graph the equation by plotting points: y\=−4x.y\=−4x.
+
+## Try It 11.31
+
+Graph the equation by plotting points: y\=x.y\=x.
+
+When an equation includes a fraction as the coefficient of x,x, we can substitute any numbers for x.x. But the math is easier if we make ‘good’ choices for the values of x.x. This way we will avoid fraction answers, which are hard to graph precisely.
+
+## Example 11.17
+
+Graph the equation y\=12x+3.y\=12x+3.
+
+### Solution
+
+Find three points that are solutions to the equation. Since this equation has the fraction 1212 as a coefficient of x,x, we will choose values of xx carefully. We will use zero as one choice and multiples of 22 for the other choices.
+
+![The figure shows three algebraic substitutions into an equation. The first substitution is for x = 0, with 0 shown in blue. The next line is y = 1 over 2 x + 3. The next line is y = 1 over 2 open parentheses 0, shown in blue, closed parentheses, + 3.  The next line is y = 3. The last line is “ordered pair 0, 3”. The second substitution is for x = 2, with 2 shown in blue. The next line is y = 1 over 2 x + 3. The next line is y = 1 over 2 open parentheses 2, shown in blue, closed parentheses, + 3.  The next line is y = 4. The last line is “ordered pair 2, 4”. The third substitution is for x = 4, with 4 shown in blue. The next line is y = 1 over 2 x + 3. The next line is y = 1 over 2 open parentheses 4, shown in blue, closed parentheses, + 3.  The next line is y = 5. The last line is “ordered pair 4, 5”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/477c70bca0b07b799319d940f612c3bee132f1a7)
+
+The points are shown in the table.
+
+y\=12x+3y\=12x+3
+
+xx
+
+yy
+
+(x,y)(x,y)
+
+00
+
+33
+
+(0,3)(0,3)
+
+22
+
+44
+
+(2,4)(2,4)
+
+44
+
+55
+
+(4,5)(4,5)
+
+Plot the points, check that they line up, and draw the line as shown.
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -7 to 7. A line passes through three labeled points, “ordered pair 0, 3”, “ordered pair 2, 4”, and ordered pair 4, 5”. The line is labeled y = 1 over 2 x + 3.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/2431b52e0f014ad247eb67055a8902ae7fad1661)
+
+## Try It 11.32
+
+Graph the equation: y\=13x−1.y\=13x−1.
+
+## Try It 11.33
+
+Graph the equation: y\=14x+2.y\=14x+2.
+
+So far, all the equations we graphed had yy given in terms of x.x. Now we’ll graph an equation with xx and yy on the same side.
+
+## Example 11.18
+
+Graph the equation x+y\=5.x+y\=5.
+
+### Solution
+
+Find three points that are solutions to the equation. Remember, you can start with _any_ value of xx or y.y.
+
+![The figure shows three algebraic substitutions into an equation. The first substitution is for x = 0, with 0 shown in blue. The next line is x + y = 5. The next line is 0, shown in blue + y = 5. The next line is y = 5. The last line is “ordered pair 0, 5”. The second substitution is for x = 1, with 1 shown in blue. The next line is x + y = 5. The next line is 1, shown in blue + y = 5. The next line is y = 4. The last line is “ordered pair 1, 4”. The third substitution is for x = 4, with 4 shown in blue. The next line is x + y = 5. The next line is 4, shown in blue + y = 5. The next line is y = 1. The last line is “ordered pair 4, 1”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ae0a1f16ed5e8453dfbe6a2f6e5f928d77b7856b)
+
+We list the points in a table.
+
+x+y\=5x+y\=5
+
+xx
+
+yy
+
+(x,y)(x,y)
+
+00
+
+55
+
+(0,5)(0,5)
+
+11
+
+44
+
+(1,4)(1,4)
+
+44
+
+11
+
+(4,1)(4,1)
+
+Then plot the points, check that they line up, and draw the line.
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -7 to 7. A line passes through three labeled points, “ordered pair 0, 5”, “ordered pair 1, 4”, and ordered pair 4, 1”. The line is labeled x + y = 5.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/91e1366e33dd59eee742ecf0ebb24ca9302cdebf)
+
+## Try It 11.34
+
+Graph the equation: x+y\=−2.x+y\=−2.
+
+## Try It 11.35
+
+Graph the equation: x−y\=6.x−y\=6.
+
+In the previous example, the three points we found were easy to graph. But this is not always the case. Let’s see what happens in the equation 2x+y\=3.2x+y\=3. If yy is 0,0, what is the value of x?x?
+
+![This figure shows an algebraic substitution. The first line is 2 x + y = 3. The second line is 2 x + 0, with 0 shown in red. The third line is 2 x = 3. The last line is x = 3 over 2.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/bd277f6212223fadf29f6df6d9d5d5f49d55272a)
+
+The solution is the point (32,0).(32,0). This point has a fraction for the xx\-coordinate. While we could graph this point, it is hard to be precise graphing fractions. Remember in the example y\=12x+3,y\=12x+3, we carefully chose values for xx so as not to graph fractions at all. If we solve the equation 2x+y\=32x+y\=3 for y,y, it will be easier to find three solutions to the equation.
+
+2x+y\=32x+y\=3
+
+y\=−2x+3y\=−2x+3
+
+Now we can choose values for xx that will give coordinates that are integers. The solutions for x\=0,x\=1,x\=0,x\=1, and x\=−1x\=−1 are shown.
+
+y\=−2x+3y\=−2x+3
+
+xx
+
+yy
+
+(x,y)(x,y)
+
+00
+
+33
+
+(0,3)(0,3)
+
+11
+
+11
+
+(1,1)(1,1)
+
+−1−1
+
+55
+
+(\-1,5)(\-1,5)
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -7 to 7. A line passes through three labeled points, “ordered pair -1, 5”, “ordered pair 0, 3”, and ordered pair 1, 1”. The line is labeled 2 x + y = 3.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/dd6911b8c1a7be7ccfba6b5716b8f22aa42d0c04)
+
+## Example 11.19
+
+Graph the equation 3x+y\=−1.3x+y\=−1.
+
+### Solution
+
+Find three points that are solutions to the equation.
+
+First, solve the equation for y.y.
+
+3x+y\=−1 y\=−3x−1 3x+y\=−1 y\=−3x−1
+
+We’ll let xx be 0,1,0,1, and −1−1 to find three points. The ordered pairs are shown in the table. Plot the points, check that they line up, and draw the line.
+
+y\=−3x−1y\=−3x−1
+
+xx
+
+yy
+
+(x,y)(x,y)
+
+00
+
+−1−1
+
+(0,−1)(0,−1)
+
+11
+
+−4−4
+
+(1,−4)(1,−4)
+
+−1−1
+
+22
+
+(−1,2)(−1,2)
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -7 to 7. A line passes through three labeled points, “ordered pair -1, 2”, “ordered pair 0, -1”, and ordered pair 1, -4”. The line is labeled 3 x + y = -1.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/c4b346b0041e2b78e31d5b44dd69a1af2e28aca2)
+
+If you can choose any three points to graph a line, how will you know if your graph matches the one shown in the answers in the book? If the points where the graphs cross the x\-x\- and yy\-axes are the same, the graphs match.
+
+## Try It 11.36
+
+Graph each equation: 2x+y\=2.2x+y\=2.
+
+## Try It 11.37
+
+Graph each equation: 4x+y\=−3.4x+y\=−3.
+
+## Graph Vertical and Horizontal Lines
+
+Can we graph an equation with only one variable? Just xx and no y,y, or just yy without an x?x? How will we make a table of values to get the points to plot?
+
+Let’s consider the equation x\=−3.x\=−3. The equation says that xx is always equal to −3,−3, so its value does not depend on y.y. No matter what yy is, the value of xx is always −3.−3.
+
+To make a table of solutions, we write −3−3 for all the xx values. Then choose any values for y.y. Since xx does not depend on y,y, you can chose any numbers you like. But to fit the size of our coordinate graph, we’ll use 1,2,1,2, and 33 for the yy\-coordinates as shown in the table.
+
+x\=−3x\=−3
+
+xx
+
+yy
+
+(x,y)(x,y)
+
+−3−3
+
+11
+
+(−3,1)(−3,1)
+
+−3−3
+
+22
+
+(−3,2)(−3,2)
+
+−3−3
+
+33
+
+(−3,3)(−3,3)
+
+Then plot the points and connect them with a straight line. Notice in [Figure 11.12](11-2-graphing-linear-equations#CNX_BMath_Figure_11_02_015) that the graph is a vertical line.
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -7 to 7. A vertical line passes through three labeled points, “ordered pair -3, 3”, “ordered pair -3, 2”, and ordered pair -3, 1”. The line is labeled x = -3.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a4799e92af0503b997093080f51c9626b869a991)
+
+Figure 11.12
+
+## Vertical Line
+
+A vertical line is the graph of an equation that can be written in the form x\=a.x\=a.
+
+The line passes through the xx\-axis at (a,0)(a,0).
+
+## Example 11.20
+
+Graph the equation x\=2.x\=2. What type of line does it form?
+
+### Solution
+
+The equation has only variable, x,x, and xx is always equal to 2.2. We make a table where xx is always 22 and we put in any values for y.y.
+
+x\=2x\=2
+
+xx
+
+yy
+
+(x,y)(x,y)
+
+22
+
+11
+
+(2,1)(2,1)
+
+22
+
+22
+
+(2,2)(2,2)
+
+22
+
+33
+
+(2,3)(2,3)
+
+Plot the points and connect them as shown.
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -7 to 7. A vertical line passes through three labeled points, “ordered pair 2, 3”, “ordered pair 2, 2”, and ordered pair 2, 1”. The line is labeled x = 2.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/7040f3187a8949b9ce4c66912db9b26d3e17aba3)
+
+The graph is a vertical line passing through the xx\-axis at 2.2.
+
+## Try It 11.38
+
+Graph the equation: x\=5.x\=5.
+
+## Try It 11.39
+
+Graph the equation: x\=−2.x\=−2.
+
+What if the equation has yy but no xx? Let’s graph the equation y\=4.y\=4. This time the yy\-value is a constant, so in this equation yy does not depend on x.x.
+
+To make a table of solutions, write 44 for all the yy values and then choose any values for x.x.
+
+We’ll use 0,2,0,2, and 44 for the xx\-values.
+
+y\=4y\=4
+
+xx
+
+yy
+
+(x,y)(x,y)
+
+00
+
+44
+
+(0,4)(0,4)
+
+22
+
+44
+
+(2,4)(2,4)
+
+44
+
+44
+
+(4,4)(4,4)
+
+Plot the points and connect them, as shown in [Figure 11.13](11-2-graphing-linear-equations#CNX_BMath_Figure_11_02_016). This graph is a horizontal line passing through the y\-axisy\-axis at 4.4.
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -7 to 7. A horizontal  line passes through three labeled points, “ordered pair 0, 4”, “ordered pair 2, 4”, and ordered pair 4, 4”. The line is labeled y = 4.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/890985c6b8c5cb62200f1bac72671cb9af8aa38a)
+
+Figure 11.13
+
+## Horizontal Line
+
+A horizontal line is the graph of an equation that can be written in the form y\=b.y\=b.
+
+The line passes through the y\-axisy\-axis at (0,b).(0,b).
+
+## Example 11.21
+
+Graph the equation y\=−1.y\=−1.
+
+### Solution
+
+The equation y\=−1y\=−1 has only variable, y.y. The value of yy is constant. All the ordered pairs in the table have the same yy\-coordinate, −1−1. We choose 0,3,0,3, and −3−3 as values for x.x.
+
+y\=−1y\=−1
+
+xx
+
+yy
+
+(x,y)(x,y)
+
+−3−3
+
+−1−1
+
+(−3,−1)(−3,−1)
+
+00
+
+−1−1
+
+(0,−1)(0,−1)
+
+33
+
+−1−1
+
+(3,−1)(3,−1)
+
+The graph is a horizontal line passing through the yy\-axis at –1–1 as shown.
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -7 to 7. A horizontal  line passes through three labeled points, “ordered pair -3, -1”, “ordered pair 0, -1”, and ordered pair 3, -1”. The line is labeled y = -1.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/416915a8da9db64202fb0cffab50882d74b224cf)
+
+## Try It 11.40
+
+Graph the equation: y\=−4.y\=−4.
+
+## Try It 11.41
+
+Graph the equation: y\=3.y\=3.
+
+The equations for vertical and horizontal lines look very similar to equations like y\=4x.y\=4x. What is the difference between the equations y\=4xy\=4x and y\=4?y\=4?
+
+The equation y\=4xy\=4x has both xx and y.y. The value of yy depends on the value of x.x. The y\-coordinatey\-coordinate changes according to the value of x.x.
+
+The equation y\=4y\=4 has only one variable. The value of yy is constant. The y\-coordinatey\-coordinate is always 4.4. It does not depend on the value of x.x.
+
+![There are two tables. This first table is titled y = 4 x, which is shown in blue. It has 4 rows and 3 columns. The first row is a header row and it labels each column “x”, “y”, and  “ordered pair x, y”. Under the column “x” are the values  0, 1, and 2. Under the column “y” are the values  0, 4, and 8. Under the column “ordered pair x, y” are the values “ordered pair 0, 0”, “ordered pair 1, 4”, and “ordered pair 2, 8”. This second table is titled y = 4 , which is shown in red. It has 4 rows and 3 columns. The first row is a header row and it labels each column “x”, “y”, and  “ordered pair x, y”. Under the column “x” are the values  0, 1, and 2. Under the column “y” are the values  4, 4, and 4. Under the column “ordered pair x, y” are the values “ordered pair 0, 4”, “ordered pair 1, 4”, and “ordered pair 2, 4”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/b09da8e0c9cbf58897892032d722e3e5ba774f56)
+
+The graph shows both equations.
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -7 to 7. A horizontal line passes through “ordered pair 0, 4” and “ordered pair 1, 4” and is labeled y = 4. A second line passes through “ordered pair 0, 0” and “ordered pair 1, 4” and is labeled y = 4 x. The two lines intersect at “ordered pair 1, 4”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/6a00df73da08394a1dfdd8ad00e6847f9db11bb5)
+
+Notice that the equation y\=4xy\=4x gives a slanted line whereas y\=4y\=4 gives a horizontal line.
+
+## Example 11.22
+
+Graph y\=−3xy\=−3x and y\=−3y\=−3 in the same rectangular coordinate system.
+
+### Solution
+
+Find three solutions for each equation. Notice that the first equation has the variable x,x, while the second does not. Solutions for both equations are listed.  
+
+![There are two tables. This first table is titled y = -3 x, which is shown in red. It has 4 rows and 3 columns. The first row is a header row and it labels each column “x”, “y”, and  “ordered pair x, y”. Under the column “x” are the values  0, 1, and 2. Under the column “y” are the values  0, -3, and -6. Under the column “ordered pair x, y” are the values “ordered pair 0, 0”, “ordered pair 1, -3”, and “ordered pair 2, -6”. This second table is titled y = -3 , which is shown in red. It has 4 rows and 3 columns. The first row is a header row and it labels each column “x”, “y”, and  “ordered pair x, y”. Under the column “x” are the values  0, 1, and 2. Under the column “y” are the values  -3, -3, and -3. Under the column “ordered pair x, y” are the values “ordered pair 0, -3”, “ordered pair 1, -3”, and “ordered pair 2, -3”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/34ace54ecea996494c0a0d778ff8898ab81cf666)
+
+The graph shows both equations.  
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -7 to 7. A horizontal line passes through “ordered pair 0, -3” and “ordered pair 1, -3” and is labeled y = -3. A second line passes through “ordered pair 0, 0” and “ordered pair 1, -3” and is labeled y = -3 x. The two lines intersect at “ordered pair 1, -3”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/09ea3d5108c2fcfdd0732a09e0a6dbf92cbc3c5c)
+
+## Try It 11.42
+
+Graph the equations in the same rectangular coordinate system: y\=−4xy\=−4x and y\=−4.y\=−4.
+
+## Try It 11.43
+
+Graph the equations in the same rectangular coordinate system: y\=3y\=3 and y\=3x.y\=3x.
+
+## Media
+
+### ACCESS ADDITIONAL ONLINE RESOURCES
+
+-   [Use a Table of Values](http://www.openstax.org/l/24tabofval)
+-   [Graph a Linear Equation Involving Fractions](http://www.openstax.org/l/24graphlineq)
+-   [Graph Horizontal and Vertical Lines](http://www.openstax.org/l/24graphhorvert)
+
+## Section 11.2 Exercises
+
+### Practice Makes Perfect
+
+**Recognize the Relation Between the Solutions of an Equation and its Graph**
+
+In each of the following exercises, an equation and its graph is shown. For each ordered pair, decide
+
+1.  ⓐ is the ordered pair a solution to the equation?
+2.  ⓑ is the point on the line?
+
+[39](chapter-11).
+
+y\=x+2y\=x+2  
+
+![...](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/eb9e510b0543c22bf4daacab65703bf4e94aedb7)
+
+1.  (0,2)(0,2)
+2.  (1,2)(1,2)
+3.  (−1,1)(−1,1)
+4.  ( − 3 , 1 ) ( − 3 , 1 )
+
+40.
+
+y\=x−4y\=x−4  
+
+![...](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/4901385258e3cc522b04d3767702bf23c5c7b9d3)
+
+1.  (0,−4)(0,−4)
+2.  (3,−1)(3,−1)
+3.  (2,2)(2,2)
+4.  ( 1 , − 5 ) ( 1 , − 5 )
+
+[41](chapter-11).
+
+y\=12x−3y\=12x−3  
+
+![...](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ddaf7c31f25ba7d96f2b58cf9dc694e427d4055a)
+
+1.  (0,−3)(0,−3)
+2.  (2,−2)(2,−2)
+3.  (−2,−4)(−2,−4)
+4.  ( 4 , 1 ) ( 4 , 1 )
+
+42.
+
+y\=13x+2y\=13x+2  
+
+![...](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/4921b9b2a01b5c0e809741530c98a7400cd03d68)
+
+1.  (0,2)(0,2)
+2.  (3,3)(3,3)
+3.  (−3,2)(−3,2)
+4.  ( − 6 , 0 ) ( − 6 , 0 )
+
+**Graph a Linear Equation by Plotting Points**
+
+In the following exercises, graph by plotting points.
+
+[43](chapter-11).
+
+y \= 3 x − 1 y \= 3 x − 1
+
+44.
+
+y \= 2 x + 3 y \= 2 x + 3
+
+[45](chapter-11).
+
+y \= −2 x + 2 y \= −2 x + 2
+
+46.
+
+y \= −3 x + 1 y \= −3 x + 1
+
+[47](chapter-11).
+
+y \= x + 2 y \= x + 2
+
+48.
+
+y \= x − 3 y \= x − 3
+
+[49](chapter-11).
+
+y \= − x − 3 y \= − x − 3
+
+50.
+
+y \= − x − 2 y \= − x − 2
+
+[51](chapter-11).
+
+y \= 2 x y \= 2 x
+
+52.
+
+y \= 3 x y \= 3 x
+
+[53](chapter-11).
+
+y \= −4 x y \= −4 x
+
+54.
+
+y \= −2 x y \= −2 x
+
+[55](chapter-11).
+
+y \= 1 2 x + 2 y \= 1 2 x + 2
+
+56.
+
+y \= 1 3 x − 1 y \= 1 3 x − 1
+
+[57](chapter-11).
+
+y \= 4 3 x − 5 y \= 4 3 x − 5
+
+58.
+
+y \= 3 2 x − 3 y \= 3 2 x − 3
+
+[59](chapter-11).
+
+y \= − 2 5 x + 1 y \= − 2 5 x + 1
+
+60.
+
+y \= − 4 5 x − 1 y \= − 4 5 x − 1
+
+[61](chapter-11).
+
+y \= − 3 2 x + 2 y \= − 3 2 x + 2
+
+62.
+
+y \= − 5 3 x + 4 y \= − 5 3 x + 4
+
+[63](chapter-11).
+
+x + y \= 6 x + y \= 6
+
+64.
+
+x + y \= 4 x + y \= 4
+
+[65](chapter-11).
+
+x + y \= −3 x + y \= −3
+
+66.
+
+x + y \= −2 x + y \= −2
+
+[67](chapter-11).
+
+x − y \= 2 x − y \= 2
+
+68.
+
+x − y \= 1 x − y \= 1
+
+[69](chapter-11).
+
+x − y \= −1 x − y \= −1
+
+70.
+
+x − y \= −3 x − y \= −3
+
+[71](chapter-11).
+
+− x + y \= 4 − x + y \= 4
+
+72.
+
+− x + y \= 3 − x + y \= 3
+
+[73](chapter-11).
+
+− x − y \= 5 − x − y \= 5
+
+74.
+
+− x − y \= 1 − x − y \= 1
+
+[75](chapter-11).
+
+3 x + y \= 7 3 x + y \= 7
+
+76.
+
+5 x + y \= 6 5 x + y \= 6
+
+[77](chapter-11).
+
+2 x + y \= −3 2 x + y \= −3
+
+78.
+
+4 x + y \= −5 4 x + y \= −5
+
+[79](chapter-11).
+
+2 x + 3 y \= 12 2 x + 3 y \= 12
+
+80.
+
+3 x − 4 y \= 12 3 x − 4 y \= 12
+
+[81](chapter-11).
+
+1 3 x + y \= 2 1 3 x + y \= 2
+
+82.
+
+1 2 x + y \= 3 1 2 x + y \= 3
+
+**Graph Vertical and Horizontal lines**
+
+In the following exercises, graph the vertical and horizontal lines.
+
+[83](chapter-11).
+
+x \= 4 x \= 4
+
+84.
+
+x \= 3 x \= 3
+
+[85](chapter-11).
+
+x \= −2 x \= −2
+
+86.
+
+x \= −5 x \= −5
+
+[87](chapter-11).
+
+y \= 3 y \= 3
+
+88.
+
+y \= 1 y \= 1
+
+[89](chapter-11).
+
+y \= −5 y \= −5
+
+90.
+
+y \= −2 y \= −2
+
+[91](chapter-11).
+
+x \= 7 3 x \= 7 3
+
+92.
+
+x \= 5 4 x \= 5 4
+
+In the following exercises, graph each pair of equations in the same rectangular coordinate system.
+
+[93](chapter-11).
+
+y\=−12xy\=−12x and y\=−12y\=−12
+
+94.
+
+y\=−13xy\=−13x and y\=−13y\=−13
+
+[95](chapter-11).
+
+y\=2xy\=2x and y\=2y\=2
+
+96.
+
+y\=5xy\=5x and y\=5y\=5
+
+**Mixed Practice**
+
+In the following exercises, graph each equation.
+
+[97](chapter-11).
+
+y\=4xy\=4x
+
+98.
+
+y\=2xy\=2x
+
+[99](chapter-11).
+
+y\=−12x+3y\=−12x+3
+
+100.
+
+y\=14x−2y\=14x−2
+
+[101](chapter-11).
+
+y\=−xy\=−x
+
+102.
+
+y\=xy\=x
+
+[103](chapter-11).
+
+x−y\=3x−y\=3
+
+104.
+
+x+y\=−5x+y\=−5
+
+[105](chapter-11).
+
+4x+y\=24x+y\=2
+
+106.
+
+2x+y\=62x+y\=6
+
+[107](chapter-11).
+
+y\=−1y\=−1
+
+108.
+
+y\=5y\=5
+
+[109](chapter-11).
+
+2x+6y\=122x+6y\=12
+
+110.
+
+5x+2y\=105x+2y\=10
+
+[111](chapter-11).
+
+x\=3x\=3
+
+112.
+
+x\=−4x\=−4
+
+### Everyday Math
+
+[113](chapter-11).
+
+**Motor home cost** The Robinsons rented a motor home for one week to go on vacation. It cost them $594$594 plus $0.32$0.32 per mile to rent the motor home, so the linear equation y\=594+0.32xy\=594+0.32x gives the cost, y,y, for driving xx miles. Calculate the rental cost for driving 400,800,and1,200400,800,and1,200 miles, and then graph the line.
+
+114.
+
+**Weekly earning** At the art gallery where he works, Salvador gets paid $200$200 per week plus 15%15% of the sales he makes, so the equation y\=200+0.15xy\=200+0.15x gives the amount yy he earns for selling xx dollars of artwork. Calculate the amount Salvador earns for selling $900, $1,600,and$2,000,$900, $1,600,and$2,000, and then graph the line.
+
+### Writing Exercises
+
+[115](chapter-11).
+
+Explain how you would choose three x\-valuesx\-values to make a table to graph the line y\=15x−2.y\=15x−2.
+
+116.
+
+What is the difference between the equations of a vertical and a horizontal line?
+
+### Self Check
+
+ⓐ After completing the exercises, use this checklist to evaluate your mastery of the objectives of this section.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/b8b4a88717a9353f6b54a819faa4a5643520970e)
+
+ⓑ After reviewing this checklist, what will you do to become confident for all objectives?

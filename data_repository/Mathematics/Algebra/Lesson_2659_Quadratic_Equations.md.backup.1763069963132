@@ -1,0 +1,249 @@
+# Quadratic Equations
+
+## Introduction
+
+A **quadratic equation** is a second-degree polynomial equation in a single variable, most commonly written in the form \( ax^2 + bx + c = 0 \), where \( a, b, c \) are constants and \( a \neq 0 \)[1]. Quadratics are a foundational topic in Algebra, typically introduced in the U.S. during **Algebra 1** courses, which are often taught to students in grades 8–10 depending on track and district[1]. These equations are essential because they not only build upon the linear equations learned earlier but also unlock the ability to model and solve problems involving curves, optimization, and physical phenomena (such as projectile motion)[1][4].
+
+Quadratic equations are important for several reasons. They appear in various real-world contexts, from calculating the maximum height of a ball thrown in the air to determining the profit a business can make at different production levels. They also form the basis for more advanced mathematical topics, including polynomial functions, complex numbers, and calculus[1][3][4]. 
+
+In this lesson, students will learn:
+- What defines a quadratic equation and how to recognize different forms.
+- Key terminology and graphical features of quadratics.
+- Multiple methods for solving quadratic equations, including factoring, the quadratic formula, and completing the square.
+- How quadratics relate to real-world scenarios in math, science, and history.
+- How to apply quadratic equations to practical problems and analyze solutions.
+
+By the end, you will have a comprehensive understanding of how to interpret, solve, and apply quadratic equations, preparing you for higher mathematics and practical problem-solving.
+
+## Core Concepts
+
+### Definitions and Key Terminology
+
+- **Quadratic Equation:** An equation of the form \( ax^2 + bx + c = 0 \), where \( a \neq 0 \). The term "quadratic" comes from "quadratus," meaning "square" in Latin, because the highest power of the variable is 2[1].
+- **Polynomial of Degree 2:** Quadratics are polynomials where the highest exponent of the variable is 2.
+- **Roots/Solutions/Zeros:** The values of \( x \) that satisfy the equation \( ax^2 + bx + c = 0 \). These are also called the *x-intercepts* of the graph.
+- **Parabola:** The graph of a quadratic function \( f(x) = ax^2 + bx + c \) is a *U-shaped* curve called a parabola[1].
+- **Vertex:** The highest or lowest point on the parabola. For \( f(x) = ax^2 + bx + c \), the vertex is at \( \left( -\frac{b}{2a}, f\left(-\frac{b}{2a}\right) \right) \).
+- **Axis of Symmetry:** The vertical line that passes through the vertex, given by \( x = -\frac{b}{2a} \).
+- **Y-intercept:** The point where the parabola crosses the y-axis (when \( x = 0 \)), at \( (0, c) \).
+- **Discriminant:** The expression \( b^2 - 4ac \) inside the quadratic formula, which determines the nature of the roots.
+- **Standard Form:** \( ax^2 + bx + c = 0 \).
+- **Vertex Form:** \( a(x - h)^2 + k = 0 \), where \( (h, k) \) is the vertex[1].
+- **Factored Form:** \( a(x - p)(x - q) = 0 \), where \( p \) and \( q \) are the roots.
+
+### Graphical Features
+
+- If \( a > 0 \), the parabola opens **upward**; if \( a < 0 \), it opens **downward**[1].
+- The roots (solutions) are the x-values where the parabola crosses the x-axis.
+- The vertex represents the maximum or minimum value of the quadratic function, depending on the direction of the parabola.
+
+## Detailed Explanations
+
+### Forms of Quadratic Equations
+
+Quadratic equations can be presented in several equivalent forms:
+- **Standard Form:** \( ax^2 + bx + c = 0 \)
+- **Vertex Form:** \( a(x - h)^2 + k = 0 \)
+- **Factored Form:** \( a(x - p)(x - q) = 0 \)
+
+Converting between these forms is a key skill:
+- To find **vertex form** from standard form, use *completing the square*.
+- To find **factored form**, factor the quadratic or use the roots found by other methods.
+
+### Methods of Solving Quadratic Equations
+
+There are three main methods:
+
+#### 1. **Factoring**
+
+If the quadratic factors neatly, this is the fastest solution method. You look for two numbers that multiply to \( ac \) and add to \( b \).
+
+**Example:**
+Solve \( x^2 + 5x + 6 = 0 \)
+- Factor: \( (x + 2)(x + 3) = 0 \)
+- Set each factor to zero: \( x + 2 = 0 \) or \( x + 3 = 0 \)
+- Solutions: \( x = -2 \), \( x = -3 \)[1]
+
+Factoring works best when all coefficients are integers and the quadratic is "factorable".
+
+#### 2. **Quadratic Formula**
+
+The quadratic formula solves any quadratic equation:
+\[
+x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
+\]
+Where:
+- \( a, b, c \) are coefficients from the standard form[1][9].
+- The symbol \( \pm \) means two solutions: one with plus, one with minus.
+
+**Discriminant (\( b^2-4ac \)):**
+- If \( > 0 \): Two real solutions.
+- If \( = 0 \): One repeated real solution.
+- If \( < 0 \): Two complex solutions.
+
+#### 3. **Completing the Square**
+
+This method rearranges the equation so the variable appears in a perfect square:
+
+**Example:**
+Solve \( x^2 - 2x - 3 = 0 \)
+- Move constant: \( x^2 - 2x = 3 \)
+- Add \( (-2/2)^2 = 1 \) to both sides: \( x^2 - 2x + 1 = 3 + 1 \)
+- \( (x - 1)^2 = 4 \)
+- Take square roots: \( x - 1 = \pm 2 \)
+- Solutions: \( x = 3 \), \( x = -1 \)[1]
+
+Completing the square is especially useful for deriving the quadratic formula and for graphing.
+
+### Step-by-Step Process: Using the Quadratic Formula
+
+Suppose you need to solve \( 2x^2 - 4x - 6 = 0 \):
+
+1. Identify coefficients: \( a = 2 \), \( b = -4 \), \( c = -6 \).
+2. Plug into formula:
+\[
+x = \frac{-(-4) \pm \sqrt{(-4)^2 - 4 \cdot 2 \cdot (-6)}}{2 \cdot 2}
+\]
+3. Calculate:
+\[
+x = \frac{4 \pm \sqrt{16 + 48}}{4}
+\]
+\[
+x = \frac{4 \pm \sqrt{64}}{4}
+\]
+\[
+x = \frac{4 \pm 8}{4}
+\]
+4. \( x_1 = \frac{4 + 8}{4} = 3 \), \( x_2 = \frac{4 - 8}{4} = -1 \)
+
+### Step-by-Step Process: Completing the Square
+
+Solve \( x^2 + 6x + 5 = 0 \):
+
+1. \( x^2 + 6x = -5 \)
+2. Take half of 6, square it: \( (6/2)^2 = 9 \)
+3. Add 9 to both sides: \( x^2 + 6x + 9 = -5 + 9 \)
+4. \( (x + 3)^2 = 4 \)
+5. \( x + 3 = \pm 2 \)
+6. \( x = -3 \pm 2 \), so \( x = -1, -5 \)
+
+## Examples and Applications
+
+### Worked Examples (Math)
+
+#### Example 1: Factoring
+
+Solve \( x^2 - 7x + 12 = 0 \):
+
+- Factors of 12 that add to -7: -3 and -4.
+- \( (x - 3)(x - 4) = 0 \)
+- Solutions: \( x = 3 \), \( x = 4 \)
+
+#### Example 2: Quadratic Formula
+
+Solve \( x^2 + 4x + 1 = 0 \):
+
+- \( a = 1, b = 4, c = 1 \)
+- \( x = \frac{-4 \pm \sqrt{16 - 4}}{2} = \frac{-4 \pm \sqrt{12}}{2} \)
+- \( \sqrt{12} = 2\sqrt{3} \)
+- Solutions: \( x = \frac{-4 \pm 2\sqrt{3}}{2} = -2 \pm \sqrt{3} \)
+
+#### Example 3: Completing the Square
+
+Solve \( x^2 + 2x - 8 = 0 \):
+
+- \( x^2 + 2x = 8 \)
+- Half of 2 is 1, square is 1.
+- Add 1: \( x^2 + 2x + 1 = 8 + 1 = 9 \)
+- \( (x + 1)^2 = 9 \)
+- \( x + 1 = \pm 3 \)
+- \( x = 2 \), \( x = -4 \)
+
+### Case Study: Science
+
+**Projectile Motion:** The height \( h \) of a ball thrown upward can be modeled as
+\[
+h = -16t^2 + vt + h_0
+\]
+Where \( t \) is time (seconds), \( v \) is initial velocity, \( h_0 \) is initial height. To find when the ball hits the ground (\( h = 0 \)), solve the quadratic equation for \( t \)[1][4].
+
+### Case Study: History
+
+**Ancient Roots:** Quadratic equations appeared as early as **2000 BCE** in Babylonian mathematics, where scholars solved problems equivalent to quadratics using geometric methods.
+
+## Real-World Applications
+
+Quadratic equations are fundamental in many fields:
+
+- **Physics:** Projectile motion, optics, engineering structures.
+- **Business:** Maximizing profit, minimizing cost, determining break-even points with quadratic revenue or cost functions.
+- **Biology:** Population models where growth rates change over time.
+- **Sports:** Calculating the arc of a basketball shot or the best angle for a soccer kick.
+- **Architecture:** Designing parabolic arches for bridges and buildings.
+
+**Example:**
+An engineer designs a parabolic bridge arch. The equation \( y = -0.02x^2 + 3x \) models the arch's shape. To find the maximum height (vertex), use:
+\[
+x = -\frac{b}{2a} = -\frac{3}{2 \times -0.02} = 75
+\]
+Plug back for \( y \):
+\[
+y = -0.02(75)^2 + 3(75) = -112.5 + 225 = 112.5
+\]
+So, the highest point is at \( (75, 112.5) \) feet.
+
+## Summary
+
+Quadratic equations are second-degree polynomial equations, written as \( ax^2 + bx + c = 0 \), and their solutions are where the graph (parabola) crosses the x-axis[1]. Key concepts include roots, vertex, axis of symmetry, and discriminant. The three main methods to solve quadratics are **factoring**, the **quadratic formula**, and **completing the square**[1][4].
+
+Quadratics appear in math, science, history, and everyday life, modeling everything from the path of a ball to maximizing profits. Understanding quadratics prepares students for more advanced math and helps solve practical problems involving curved relationships.
+
+## Practice/Reflection
+
+### Practice Problems
+
+1. **Factoring:** Solve \( x^2 - 5x + 6 = 0 \).
+2. **Quadratic Formula:** Solve \( 2x^2 + 3x - 2 = 0 \).
+3. **Completing the Square:** Solve \( x^2 + 4x + 1 = 0 \).
+4. **Application:** The height of a toy rocket is modeled by \( h = -4.9t^2 + 19.6t \). When does the rocket reach the ground? (Set \( h = 0 \) and solve for \( t \).)
+5. **Vertex Identification:** For \( f(x) = -x^2 + 6x - 7 \), find the vertex.
+6. **Discriminant:** For \( x^2 + 2x + 5 = 0 \), find the discriminant and describe the nature of the roots.
+
+### Answers
+
+1. **Factoring:** \( x^2 - 5x + 6 = 0 \)  
+   Factors: \( (x - 2)(x - 3) = 0 \)  
+   Solutions: \( x = 2, x = 3 \)
+
+2. **Quadratic Formula:** \( 2x^2 + 3x - 2 = 0 \)  
+   \( a = 2, b = 3, c = -2 \)  
+   Discriminant: \( 3^2 - 4(2)(-2) = 9 + 16 = 25 \)  
+   \( x = \frac{-3 \pm \sqrt{25}}{4} = \frac{-3 \pm 5}{4} \)  
+   Solutions: \( x = \frac{2}{4} = 0.5 \), \( x = \frac{-8}{4} = -2 \)
+
+3. **Completing the Square:** \( x^2 + 4x + 1 = 0 \)  
+   \( x^2 + 4x = -1 \)  
+   Half of 4 is 2, square is 4.  
+   \( x^2 + 4x + 4 = -1 + 4 = 3 \)  
+   \( (x + 2)^2 = 3 \)  
+   \( x + 2 = \pm \sqrt{3} \)  
+   \( x = -2 \pm \sqrt{3} \)
+
+4. **Application:** \( 0 = -4.9t^2 + 19.6t \)  
+   \( 0 = t(-4.9t + 19.6) \)  
+   \( t = 0 \) or \( -4.9t + 19.6 = 0 \)  
+   \( -4.9t = -19.6 \)  
+   \( t = 4 \) seconds
+
+5. **Vertex Identification:** \( f(x) = -x^2 + 6x - 7 \)  
+   Vertex \( x = -\frac{6}{2 \times -1} = 3 \)  
+   \( f(3) = -(3)^2 + 6(3) - 7 = -9 + 18 - 7 = 2 \)  
+   Vertex: \( (3, 2) \)
+
+6. **Discriminant:** \( x^2 + 2x + 5 = 0 \)  
+   Discriminant: \( 2^2 - 4(1)(5) = 4 - 20 = -16 \)  
+   Negative discriminant: Two complex roots
+
+---
+
+Reflect on how you solved each problem and which method you prefer. Consider where you might see quadratic equations in your life, studies, or future career. Quadratics are more than just "math problems"—they are a tool for understanding the world.

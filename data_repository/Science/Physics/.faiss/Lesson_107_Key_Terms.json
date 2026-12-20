@@ -1,0 +1,39 @@
+{
+  "chunks": [
+    {
+      "id": "physics-Lesson_107_Key_Terms-chunk-0",
+      "text": "angular momentum the product of the moment of inertia and angular velocity change in momentum the difference between the final and initial values of momentum; the mass times the change in velocity elastic collision collision in which objects separate after impact and kinetic energy is conserved impulse average net external force multiplied by the time the force acts; equal to the change in momentum impulse–momentum theorem the impulse, or change in momentum, is the product of the net external force and the time over which the force acts inelastic collision collision in which kinetic energy is not conserved isolated system system in which the net external force is zero law of conservation of momentum when the net external force is zero, the total momentum of the system is conserved or constant linear momentum the product of a system's mass and velocity perfectly inelastic collision collision in which objects stick together after impact and kinetic energy is not conserved point masses st",
+      "chunkIndex": 0,
+      "chunkTotal": 2,
+      "startChar": 0,
+      "endChar": 1000
+    },
+    {
+      "id": "physics-Lesson_107_Key_Terms-chunk-1",
+      "text": "ant linear momentum the product of a system's mass and velocity perfectly inelastic collision collision in which objects stick together after impact and kinetic energy is not conserved point masses structureless particles that cannot rotate or spin recoil backward movement of an object caused by the transfer of momentum from another object in a collision",
+      "chunkIndex": 1,
+      "chunkTotal": 2,
+      "startChar": 800,
+      "endChar": 1156
+    }
+  ],
+  "metadata": {
+    "id": "physics-Lesson_107_Key_Terms",
+    "title": "Key Terms",
+    "source": "Science/Physics/Lesson_107_Key_Terms.md",
+    "sourceFormat": "html",
+    "courseSlug": "physics",
+    "courseName": "Physics",
+    "lessonId": "Lesson_107_Key_Terms",
+    "contentType": "lesson",
+    "sourceUrl": "https://cnx.org/contents/zOZP3vRI@10.1:a9Z8vqyU@10.1/Key-Terms",
+    "extractedAt": "2025-11-13T08:41:59.080Z"
+  },
+  "stats": {
+    "totalChars": 1156,
+    "totalWords": 185,
+    "chunkCount": 2
+  },
+  "markdown": "angular momentum\n\nthe product of the moment of inertia and angular velocity\n\nchange in momentum\n\nthe difference between the final and initial values of momentum; the mass times the change in velocity\n\nelastic collision\n\ncollision in which objects separate after impact and kinetic energy is conserved\n\nimpulse\n\naverage net external force multiplied by the time the force acts; equal to the change in momentum\n\nimpulse–momentum theorem\n\nthe impulse, or change in momentum, is the product of the net external force and the time over which the force acts\n\ninelastic collision\n\ncollision in which kinetic energy is not conserved\n\nisolated system\n\nsystem in which the net external force is zero\n\nlaw of conservation of momentum\n\nwhen the net external force is zero, the total momentum of the system is conserved or constant\n\nlinear momentum\n\nthe product of a system's mass and velocity\n\nperfectly inelastic collision\n\ncollision in which objects stick together after impact and kinetic energy is not conserved\n\npoint masses\n\nstructureless particles that cannot rotate or spin\n\nrecoil\n\nbackward movement of an object caused by the transfer of momentum from another object in a collision",
+  "html": "<div data-dynamic-style=\"true\" id=\"main-content\" tabindex=\"-1\" class=\"MainContent__ContentStyles-sc-6yy1if-0 NnXKu\"><div class=\"os-eoc os-glossary-container\" data-type=\"composite-page\" data-uuid-key=\"glossary\" id=\"composite-page-71\" data-book-content=\"true\">\n  \n  <dl id=\"fs-id1167067036232\"><dt>angular momentum</dt> <dd id=\"fs-id1167066863076\">the product of the moment of inertia and angular velocity</dd></dl><dl id=\"fs-id1167066999626\"><dt>change in momentum</dt> <dd id=\"fs-id1167066828351\">the difference between the final and initial values of momentum; the mass times the change in velocity</dd></dl><dl id=\"fs-id1167064876594\"><dt>elastic collision</dt> <dd id=\"fs-id1167066091116\">collision in which objects separate after impact and kinetic energy is conserved</dd></dl><dl id=\"fs-id1167066826968\"><dt>impulse</dt> <dd id=\"fs-id1167066851569\">average net external force multiplied by the time the force acts; equal to the change in momentum</dd></dl><dl id=\"fs-id1167066849891\"><dt>impulse–momentum theorem</dt> <dd id=\"fs-id1167066840426\">the impulse, or change in momentum, is the product of the net external force and the time over which the force acts</dd></dl><dl id=\"fs-id1167066091119\"><dt>inelastic collision</dt> <dd id=\"fs-id1167065852236\">collision in which kinetic energy is not conserved</dd></dl><dl id=\"fs-id1167066851277\"><dt>isolated system</dt> <dd id=\"fs-id1167066852861\">system in which the net external force is zero</dd></dl><dl id=\"fs-id1167066864800\"><dt>law of conservation of momentum</dt> <dd id=\"fs-id1167066835423\">when the net external force is zero, the total momentum of the system is conserved or constant</dd></dl><dl id=\"fs-id1167067035720\"><dt>linear momentum</dt> <dd id=\"fs-id1167067108062\">the product of a system's mass and velocity</dd></dl><dl id=\"def-00001\"><dt>perfectly inelastic collision</dt> <dd>collision in which objects stick together after impact and kinetic energy is not conserved</dd></dl><dl id=\"fs-id1167065852240\"><dt>point masses</dt> <dd id=\"fs-id1167065852126\">structureless particles that cannot rotate or spin</dd></dl><dl id=\"fs-id1167065852129\"><dt>recoil</dt> <dd id=\"fs-id1167064994027\">backward movement of an object caused by the transfer of momentum from another object in a collision</dd></dl>\n</div>\n\n</div>"
+}

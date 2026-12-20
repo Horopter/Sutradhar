@@ -1,0 +1,1039 @@
+## Learning Objectives
+
+By the end of this section, you will be able to:
+
+-   Identify the intercepts on a graph
+-   Find the intercepts from an equation of a line
+-   Graph a line using the intercepts
+-   Choose the most convenient method to graph a line
+
+## Be Prepared 11.7
+
+Before you get started, take this readiness quiz.
+
+Solve: 3x+4y\=−123x+4y\=−12 for xx when y\=0.y\=0.  
+If you missed this problem, review [Example 9.62](9-7-solve-a-formula-for-a-specific-variable).
+
+## Be Prepared 11.8
+
+Is the point (0,−5)(0,−5) on the x\-axisx\-axis or y\-axis?y\-axis?  
+If you missed this problem, review [Example 11.5](11-1-use-the-rectangular-coordinate-system).
+
+## Be Prepared 11.9
+
+Which ordered pairs are solutions to the equation 2x−y\=6?2x−y\=6?  
+ⓐ (6,0)(6,0)ⓑ (0,−6)(0,−6)ⓒ (4,−2).(4,−2).  
+If you missed this problem, review [Example 11.8](11-1-use-the-rectangular-coordinate-system).
+
+## Identify the Intercepts on a Graph
+
+Every linear equation has a unique line that represents all the solutions of the equation. When graphing a line by plotting points, each person who graphs the line can choose any three points, so two people graphing the line might use different sets of points.
+
+At first glance, their two lines might appear different since they would have different points labeled. But if all the work was done correctly, the lines will be exactly the same line. One way to recognize that they are indeed the same line is to focus on where the line crosses the axes. Each of these points is called an intercept of the line.
+
+## Intercepts of a Line
+
+Each of the points at which a line crosses the x\-axisx\-axis and the y\-axisy\-axis is called an intercept of the line.
+
+Let’s look at the graph of the lines shown in [Figure 11.14](11-3-graphing-with-intercepts#CNX_BMath_Figure_11_03_001).
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -7 to 7. A line passes through two labeled points, “ordered pair 0, 6” and ordered pair 3, 0”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/fbbbf993f00653d74a5c40a18bdd66136f16cada)
+
+Figure 11.14
+
+First, notice where each of these lines crosses the _x_\- axis:
+
+**Figure:**
+
+**The line crosses the x-axis at:**
+
+**Ordered pair of this point**
+
+42
+
+3
+
+(3,0)
+
+43
+
+4
+
+(4,0)
+
+44
+
+5
+
+(5,0)
+
+45
+
+0
+
+(0,0)
+
+Do you see a pattern?
+
+For each row, the _y-_ coordinate of the point where the line crosses the _x-_ axis is zero. The point where the line crosses the _x-_ axis has the form (a,0)(a,0); and is called the _x-intercept_ of the line. The **x-** intercept occurs when y is zero.
+
+Now, let's look at the points where these lines cross the y-axis.
+
+**Figure:**
+
+**The line crosses the y-axis at:**
+
+**Ordered pair for this point**
+
+42
+
+6
+
+(0,6)
+
+43
+
+\-3
+
+(0,-3)
+
+44
+
+\-5
+
+(0,-5)
+
+45
+
+0
+
+(0,0)
+
+## _x-_ intercept and _y-_ intercept of a line
+
+The x\-interceptx\-intercept is the point, (a, 0),(a,0), where the graph crosses the x\-axis.x\-axis. The x\-interceptx\-intercept occurs when yy is zero.
+
+The y\-intercepty\-intercept is the point, (0, b),(0,b), where the graph crosses the y\-axis.y\-axis.
+
+The y\-intercepty\-intercept occurs when xx is zero.
+
+## Example 11.23
+
+Find the x\- andy\-interceptsx\- andy\-intercepts of each line:
+
+ⓐ x+2y\=4x+2y\=4
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -7 to 7. A line passes through the points “ordered pair 0, 2” and “ordered pair 4, 0”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/b73ad9c766662d76cbfb58a23b19b6bb78e063df)
+
+ⓑ 3x−y\=63x−y\=6
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -7 to 7. A line passes through the points “ordered pair 0, -6” and “ordered pair 2, 0”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/59e4f1a8a1be937f16858b7913b61f42b3e0ba70)
+
+ⓒ x+y\=−5x+y\=−5
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -7 to 7. A line passes through the points “ordered pair 0, -5” and “ordered pair -5, 0”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/1bdb43c6c32a5a73cca9c259686f7abd336228d3)
+
+### Solution
+
+ⓐ
+
+The graph crosses the _x_\-axis at the point (4, 0).
+
+The _x_\-intercept is (4, 0).
+
+The graph crosses the _y_\-axis at the point (0, 2).
+
+The _y_\-intercept is (0, 2).
+
+ⓑ
+
+The graph crosses the _x_\-axis at the point (2, 0).
+
+The _x_\-intercept is (2, 0)
+
+The graph crosses the _y_\-axis at the point (0, −6).
+
+The _y_\-intercept is (0, −6).
+
+ⓒ
+
+The graph crosses the _x_\-axis at the point (−5, 0).
+
+The _x_\-intercept is (−5, 0).
+
+The graph crosses the _y_\-axis at the point (0, −5).
+
+The _y_\-intercept is (0, −5).
+
+## Try It 11.44
+
+Find the x\-x\- and y\-interceptsy\-intercepts of the graph: x−y\=2.x−y\=2.
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -7 to 7. A line passes through the points “ordered pair 0, 2” and “ordered pair 2, 0”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/50fa297d842d79a34e453992c50e2d33810e8510)
+
+## Try It 11.45
+
+Find the x\-x\- and y\-interceptsy\-intercepts of the graph: 2x+3y\=6.2x+3y\=6.
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -7 to 7. A line passes through the points “ordered pair 0, 2” and “ordered pair 3, 0”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/b4ea54eb3dfbae128cea6e4a9d34fbfe67169244)
+
+## Find the Intercepts from an Equation of a Line
+
+Recognizing that the x\-interceptx\-intercept occurs when yy is zero and that the y\-intercepty\-intercept occurs when xx is zero gives us a method to find the intercepts of a line from its equation. To find the x\-intercept,x\-intercept, let y\=0y\=0 and solve for x.x. To find the y\-intercept,y\-intercept, let x\=0x\=0 and solve for y.y.
+
+## Find the _x_ and _y_ from the Equation of a Line
+
+Use the equation to find:
+
+-   the _x-_intercept of the line, let y\=0y\=0 and solve for _x_.
+-   the _y-_intercept of the line, let x\=0x\=0 and solve for _y_.
+
+**x**
+
+**y**
+
+0
+
+0
+
+## Example 11.24
+
+Find the intercepts of 2x+y\=62x+y\=6
+
+### Solution
+
+We'll fill in [Figure 11.15](11-3-graphing-with-intercepts#eip-id1172468369486).
+
+![...](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/410c9fdcfd9804d7d0ef4f02d15ee989ceaa30b6)
+
+Figure 11.15
+
+To find the x- intercept, let y\=0y\=0:
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/c9dace92ff64af1f0e88317bc3983780428f0031)
+
+Substitute 0 for _y_.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/885df3eddfa4585b05109e8c9b6f1db11881064a)
+
+Add.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3ccd0ec958ce265d0ab66ea4880d8c32f2a718e8)
+
+Divide by 2.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/bb1ffaa312b6a95380e425d16c91549047fcc373)
+
+The _x_\-intercept is (3, 0).
+
+To find the y- intercept, let x\=0x\=0:
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/f1a60dc5fb7206a95593f6b4a689d611e0070a6a)
+
+Substitute 0 for _x_.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/65bac21ba81d81ffee433ca4e043edb1c1201942)
+
+Multiply.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/9daf436c9f4c70c148f1f009d1fbb167358bf34a)
+
+Add.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3cc98cad8d3b20f2732fb293c6b9e449399693fc)
+
+The _y_\-intercept is (0, 6).
+
+![...](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/8370ae8b3d3be1b87471f6c46726b24e246cc1c4)
+
+Figure 11.16
+
+The intercepts are the points (3,0)(3,0) and (0,6)(0,6).
+
+## Try It 11.46
+
+Find the intercepts: 3x+y\=123x+y\=12
+
+## Try It 11.47
+
+Find the intercepts: x+4y\=8x+4y\=8
+
+## Example 11.25
+
+Find the intercepts of 4x−3y\=12.4x−3y\=12.
+
+### Solution
+
+To find the x\-intercept,x\-intercept, let y\=0.y\=0.
+
+4x−3y\=124x−3y\=12
+
+Substitute 0 for y.y.
+
+4x−3·0\=124x−3·0\=12
+
+Multiply.
+
+4x−0\=124x−0\=12
+
+Subtract.
+
+4x\=124x\=12
+
+Divide by 4.
+
+x\=3x\=3
+
+The x\-interceptx\-intercept is (3, 0).(3,0).
+
+To find the y\-intercept,y\-intercept, let x\=0.x\=0.
+
+4x−3y\=124x−3y\=12
+
+Substitute 0 for x.x.
+
+4·0−3y\=124·0−3y\=12
+
+Multiply.
+
+0−3y\=120−3y\=12
+
+Simplify.
+
+−3y\=12−3y\=12
+
+Divide by −3.
+
+y\=−4y\=−4
+
+The y\-intercepty\-intercept is (0,−4).(0,−4).
+
+The intercepts are the points (−3,0)(−3,0) and (0,−4).(0,−4).
+
+4x−3y\=124x−3y\=12
+
+x
+
+y
+
+33
+
+00
+
+00
+
+−4−4
+
+## Try It 11.48
+
+Find the intercepts of the line: 3x−4y\=12.3x−4y\=12.
+
+## Try It 11.49
+
+Find the intercepts of the line: 2x−4y\=8.2x−4y\=8.
+
+## Graph a Line Using the Intercepts
+
+To graph a linear equation by plotting points, you can use the intercepts as two of your three points. Find the two intercepts, and then a third point to ensure accuracy, and draw the line. This method is often the quickest way to graph a line.
+
+## Example 11.26
+
+Graph −x+2y\=6−x+2y\=6 using intercepts.
+
+### Solution
+
+First, find the x\-intercept.x\-intercept. Let y\=0,y\=0,
+
+− x + 2 y \= 6 − x + 2 ( 0 ) \= 6 − x \= 6 x \= −6 − x + 2 y \= 6 − x + 2 ( 0 ) \= 6 − x \= 6 x \= −6
+
+The x\-interceptx\-intercept is (–6, 0).(–6,0).
+
+Now find the y\-intercept.y\-intercept. Let x\=0.x\=0.
+
+− x + 2 y \= 6 −0 + 2 y \= 6 2 y \= 6 y \= 3 − x + 2 y \= 6 −0 + 2 y \= 6 2 y \= 6 y \= 3
+
+The y\-intercepty\-intercept is (0, 3).(0,3).
+
+Find a third point. We’ll use x\=2,x\=2,
+
+− x + 2 y \= 6 −2 + 2 y \= 6 2 y \= 8 y \= 4 − x + 2 y \= 6 −2 + 2 y \= 6 2 y \= 8 y \= 4
+
+A third solution to the equation is (2, 4).(2,4).
+
+Summarize the three points in a table and then plot them on a graph.
+
+−x+2y\=6−x+2y\=6
+
+_**x**_
+
+_**y**_
+
+_**(x,y)**_
+
+−6−6
+
+00
+
+(−6,0)(−6,0)
+
+00
+
+33
+
+(0,3)(0,3)
+
+22
+
+44
+
+(2,4)(2,4)
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -10 to 10. Three labeled points are shown at “ordered pair -6, 0”, “ordered pair 0, 3” and “ordered pair 2, 4”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/2c23b29fbb15f071f4f6b18468d87604868c4627)
+
+Do the points line up? Yes, so draw line through the points.  
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -10 to 10. Three labeled points are shown at “ordered pair -6, 0”, “ordered pair 0, 3” and “ordered pair 2, 4”.  A line passes through the three labeled points.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/49207b392d90f08783bdaa3ec844d27719b8b9b5)
+
+## Try It 11.50
+
+Graph the line using the intercepts: x−2y\=4.x−2y\=4.
+
+## Try It 11.51
+
+Graph the line using the intercepts: −x+3y\=6.−x+3y\=6.
+
+## How To
+
+### Graph a line using the intercepts.
+
+1.  Step 1.
+    
+    Find the x\-x\- and y-interceptsy-intercepts of the line.
+    
+    -   Let y\=0y\=0 and solve for xx
+    -   Let x\=0x\=0 and solve for y.y.
+    
+2.  Step 2. Find a third solution to the equation.
+3.  Step 3. Plot the three points and then check that they line up.
+4.  Step 4. Draw the line.
+
+## Example 11.27
+
+Graph 4x−3y\=124x−3y\=12 using intercepts.
+
+### Solution
+
+Find the intercepts and a third point.
+
+![The figure shows 3 solutions to the equation 4 x - 3 y = 12. The first is titled “x-intercept, let y = 0”. The first line is 4 x - 3 y = 12. The second line shows 0 in red substituted for y, reading 4 x - 3 open parentheses 0 closed parentheses = 12. The third line is 4 x = 12. The last line is x = 3. The second solution is titled “y-intercept, let x = 0”. The first line is 4 x - 3 y = 12. The second line shows 0 in red substituted for x, reading 4 open parentheses 0 closed parentheses - 3 y = 12. The third line is -3 y = 12. The last line is y = -4. The third solution is titled “third point, let y = 4”. The first line is 4 x - 3 y = 12. The second line shows 4 in red substituted for y, reading 4 x - 3 open parentheses 4 closed parentheses = 12. The third line is 4 x - 12 = 12. The last line is x = 6.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/9d513968bae47b1bd8e593314afcb805548c18d5)
+
+We list the points and show the graph.
+
+4x−3y\=124x−3y\=12
+
+xx
+
+yy
+
+(x,y)(x,y)
+
+33
+
+00
+
+(3,0)(3,0)
+
+00
+
+−4−4
+
+(0,−4)(0,−4)
+
+66
+
+44
+
+(6,4)(6,4)
+
+![The graph shows the x y-coordinate plane. Both axes run from -7 to 7. Three unlabeled points are drawn at  “ordered pair 0, -4”, “ordered pair 3, 0” and “ordered pair  6, 4”.  A line passes through the points.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ed0383563eba24da63d30abdeaa6ee88b96a0872)
+
+## Try It 11.52
+
+Graph the line using the intercepts: 5x−2y\=10.5x−2y\=10.
+
+## Try It 11.53
+
+Graph the line using the intercepts: 3x−4y\=12.3x−4y\=12.
+
+## Example 11.28
+
+Graph y\=5xy\=5x using the intercepts.
+
+### Solution
+
+![The figure shows 2 solutions to y = 5 x. The first solution is titled “x-intercept; Let y = 0.” The first line is y = 5 x. The second line is 0, shown in red, = 5 x. The third line is 0 = x. The fourth line is x = 0. The last line is “The x-intercept is “ordered pair 0, 0”. The second  solution is titled “y-intercept; Let x = 0.” The first line is y = 5 x. The second line is  y = 5 open parentheses 0, shown in red, closed parentheses. The third line is y = 0. The last line is “The y-intercept is “ordered pair 0, 0”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/db66a1a6da5215a45386a9ee1797e135e9dcd9b1)
+
+This line has only one intercept! It is the point (0,0).(0,0).
+
+To ensure accuracy, we need to plot three points. Since the intercepts are the same point, we need two more points to graph the line. As always, we can choose any values for x,x, so we’ll let xx be 11 and −1.−1.  
+
+![The figure shows two substitutions in the equation y = 5 x. In the first substitution,  the first line is y = 5 x. The second line is y = 5 open parentheses 1, shown in red, closed parentheses. The third line is y =5. The last line is “ordered pair 1, 5”.  In the second substitution,  the first line is y = 5 x. The second line is y = 5 open parentheses -1, shown in red, closed parentheses. The third line is y = -5. The last line is “ordered pair -1, -5”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/320139325e786ee6d6a54696f5f50c0ac384585c)
+
+Organize the points in a table.
+
+y\=5xy\=5x
+
+xx
+
+yy
+
+(x,y)(x,y)
+
+00
+
+00
+
+(0,0)(0,0)
+
+11
+
+55
+
+(1,5)(1,5)
+
+−1−1
+
+−5−5
+
+(−1,−5)(−1,−5)
+
+Plot the three points, check that they line up, and draw the line.
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -10 to 10.  A line passes through three labeled points, “ordered pair -1, -5”, “ordered pair 0, 0”, and ordered pair 1, 5”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/460b46dd0e133813ea027531d8c92009a65afac5)
+
+## Try It 11.54
+
+Graph using the intercepts: y\=4x.y\=4x.
+
+## Try It 11.55
+
+Graph using the intercepts: y\=−x.y\=−x.
+
+## Choose the Most Convenient Method to Graph a Line
+
+While we could graph any linear equation by plotting points, it may not always be the most convenient method. This table shows six of equations we’ve graphed in this chapter, and the methods we used to graph them.
+
+**Equation**
+
+**Method**
+
+#1
+
+y\=2x+1y\=2x+1
+
+Plotting points
+
+#2
+
+y\=12x+3y\=12x+3
+
+Plotting points
+
+#3
+
+x\=−7x\=−7
+
+Vertical line
+
+#4
+
+y\=4y\=4
+
+Horizontal line
+
+#5
+
+2x+y\=62x+y\=6
+
+Intercepts
+
+#6
+
+4x−3y\=124x−3y\=12
+
+Intercepts
+
+What is it about the form of equation that can help us choose the most convenient method to graph its line?
+
+Notice that in equations #1 and #2, _y_ is isolated on one side of the equation, and its coefficient is 1. We found points by substituting values for _x_ on the right side of the equation and then simplifying to get the corresponding _y-_ values.
+
+Equations #3 and #4 each have just one variable. Remember, in this kind of equation the value of that one variable is constant; it does not depend on the value of the other variable. Equations of this form have graphs that are vertical or horizontal lines.
+
+In equations #5 and #6, both _x_ and _y_ are on the same side of the equation. These two equations are of the form Ax+By\=CAx+By\=C. We substituted y\=0y\=0 and x\=0x\=0 to find the _x-_ and _y-_ intercepts, and then found a third point by choosing a value for _x_ or _y_.
+
+This leads to the following strategy for choosing the most convenient method to graph a line.
+
+## How To
+
+### Choose the most convenient method to graph a line.
+
+1.  Step 1.
+    
+    If the equation has only one variable. It is a vertical or horizontal line.
+    
+    -   x\=ax\=a is a vertical line passing through the x\-axisx\-axis at aa
+    -   y\=by\=b is a horizontal line passing through the y\-axisy\-axis at b.b.
+    
+2.  Step 2.
+    
+    If yy is isolated on one side of the equation. Graph by plotting points.
+    
+    -   Choose any three values for xx and then solve for the corresponding y\-y\- values.
+    
+3.  Step 3.
+    
+    If the equation is of the form Ax+By\=C,Ax+By\=C, find the intercepts.
+    
+    -   Find the x\-x\- and y\-y\- intercepts and then a third point.
+    
+
+## Example 11.29
+
+Identify the most convenient method to graph each line:
+
+1.  ⓐ y\=−3y\=−3
+2.  ⓑ 4x−6y\=12 4x−6y\=12
+3.  ⓒ x\=2x\=2
+4.  ⓓ y\=25x−1y\=25x−1
+
+### Solution
+
+ⓐ y\=−3y\=−3
+
+This equation has only one variable, y.y. Its graph is a horizontal line crossing the y\-axisy\-axis at −3.−3.
+
+ⓑ 4x−6y\=124x−6y\=12
+
+This equation is of the form Ax+By\=C.Ax+By\=C. Find the intercepts and one more point.
+
+ⓒ x\=2x\=2
+
+There is only one variable, x.x. The graph is a vertical line crossing the x\-axisx\-axis at 2.2.
+
+ⓓ y\=25x−1y\=25x−1
+
+Since yy is isolated on the left side of the equation, it will be easiest to graph this line by plotting three points.
+
+## Try It 11.56
+
+Identify the most convenient method to graph each line:
+
+1.  ⓐ 3x+2y\=123x+2y\=12
+2.  ⓑ y\=4y\=4
+3.  ⓒ y\=15x−4y\=15x−4
+4.  ⓓ x\=−7x\=−7
+
+## Try It 11.57
+
+Identify the most convenient method to graph each line:
+
+1.  ⓐ x\=6x\=6
+2.  ⓑ y\=−34x+1y\=−34x+1
+3.  ⓒ y\=−8y\=−8
+4.  ⓓ 4x−3y\=−14x−3y\=−1
+
+## Media
+
+### ACCESS ADDITIONAL ONLINE RESOURCES
+
+-   [Graph by Finding Intercepts](http://www.openstax.org/l/24findinter)
+-   [Use Intercepts to Graph](http://www.openstax.org/l/24useintercept)
+-   [State the Intercepts from a Graph](http://www.openstax.org/l/24statintercept)
+
+## Section 11.3 Exercises
+
+### Practice Makes Perfect
+
+**Identify the Intercepts on a Graph**
+
+In the following exercises, find the x\-x\- and y\-y\- intercepts.
+
+[117](chapter-11).
+
+![The graph shows the x y-coordinate plane. The axes run from -10 to 10.  A line passes through the points “ordered pair 0, 3” and “ordered pair 3, 0”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/8f747d903ed33ecd0266f2b3b007ac3746371998)
+
+118.
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -10 to 10.  A line passes through the points “ordered pair 0, 2” and “ordered pair 2, 0”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/7a288cd4963963f2792ccd7c736d4a5ba9897faa)
+
+[119](chapter-11).
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -10 to 10.  A line passes through the points “ordered pair 0, -5” and “ordered pair 5, 0”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a16919a408b21c16238440660030f3b162788317)
+
+120.
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -10 to 10.  A line passes through the points “ordered pair 0, -1” and “ordered pair 1, 0”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/05e69445a0538dc1dd4330e8d5a8e58ac7ed1380)
+
+[121](chapter-11).
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -10 to 10.  A line passes through the points “ordered pair 0, -2” and “ordered pair -2, 0”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0d1d37b7ac960f7bdf15e59d4bf9d079fbf14dd3)
+
+122.
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -10 to 10.  A line passes through the points “ordered pair 0, -3” and “ordered pair -3, 0”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/56ce506a416f6e74e1e415a635a2e181a84a5c79)
+
+[123](chapter-11).
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -10 to 10.  A line passes through the points “ordered pair 0, 1” and “ordered pair -1, 0”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/bf9acdadadcb92f8330da2853cbfcef1c55c1c1d)
+
+124.
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -10 to 10.  A line passes through the points “ordered pair 0, 5” and “ordered pair -5, 0”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/87d711b8e5e415da90e963eb142666a64b8fa92f)
+
+[125](chapter-11).
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -7 to 7.  A line passes through the points “ordered pair 0, 0” and “ordered pair 4, 2”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/cc7deea267444ef61bd4c3d1cfbd47d87452420a)
+
+126.
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -10 to 10.  A line passes through the points “ordered pair 0, 0” and “ordered pair 1, 1”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/b667a4a02276efed050fe80bd8682c78c59d4885)
+
+**Find the xx and yy Intercepts from an Equation of a Line**
+
+In the following exercises, find the intercepts.
+
+[127](chapter-11).
+
+x + y \= 4 x + y \= 4
+
+128.
+
+x + y \= 3 x + y \= 3
+
+[129](chapter-11).
+
+x + y \= −2 x + y \= −2
+
+130.
+
+x + y \= −5 x + y \= −5
+
+[131](chapter-11).
+
+x − y \= 5 x − y \= 5
+
+132.
+
+x − y \= 1 x − y \= 1
+
+[133](chapter-11).
+
+x − y \= −3 x − y \= −3
+
+134.
+
+x − y \= −4 x − y \= −4
+
+[135](chapter-11).
+
+x + 2 y \= 8 x + 2 y \= 8
+
+136.
+
+x + 2 y \= 10 x + 2 y \= 10
+
+[137](chapter-11).
+
+3 x + y \= 6 3 x + y \= 6
+
+138.
+
+3 x + y \= 9 3 x + y \= 9
+
+[139](chapter-11).
+
+x −3 y \= 12 x −3 y \= 12
+
+140.
+
+x −2 y \= 8 x −2 y \= 8
+
+[141](chapter-11).
+
+4 x − y \= 8 4 x − y \= 8
+
+142.
+
+5 x − y \= 5 5 x − y \= 5
+
+[143](chapter-11).
+
+2 x + 5 y \= 10 2 x + 5 y \= 10
+
+144.
+
+2 x + 3 y \= 6 2 x + 3 y \= 6
+
+[145](chapter-11).
+
+3 x −2 y \= 12 3 x −2 y \= 12
+
+146.
+
+3 x −5 y \= 30 3 x −5 y \= 30
+
+[147](chapter-11).
+
+y \= 1 3 x −1 y \= 1 3 x −1
+
+148.
+
+y \= 1 4 x −1 y \= 1 4 x −1
+
+[149](chapter-11).
+
+y \= 1 5 x + 2 y \= 1 5 x + 2
+
+150.
+
+y \= 1 3 x + 4 y \= 1 3 x + 4
+
+[151](chapter-11).
+
+y \= 3 x y \= 3 x
+
+152.
+
+y \= −2 x y \= −2 x
+
+[153](chapter-11).
+
+y \= −4 x y \= −4 x
+
+154.
+
+y \= 5 x y \= 5 x
+
+**Graph a Line Using the Intercepts**
+
+In the following exercises, graph using the intercepts.
+
+[155](chapter-11).
+
+− x + 5 y \= 10 − x + 5 y \= 10
+
+156.
+
+− x + 4 y \= 8 − x + 4 y \= 8
+
+[157](chapter-11).
+
+x + 2 y \= 4 x + 2 y \= 4
+
+158.
+
+x + 2 y \= 6 x + 2 y \= 6
+
+[159](chapter-11).
+
+x + y \= 2 x + y \= 2
+
+160.
+
+x + y \= 5 x + y \= 5
+
+[161](chapter-11).
+
+x + y \= 3 x + y \= 3
+
+162.
+
+x + y \= −1 x + y \= −1
+
+[163](chapter-11).
+
+x − y \= 1 x − y \= 1
+
+164.
+
+x − y \= 2 x − y \= 2
+
+[165](chapter-11).
+
+x − y \= −4 x − y \= −4
+
+166.
+
+x − y \= −3 x − y \= −3
+
+[167](chapter-11).
+
+4 x + y \= 4 4 x + y \= 4
+
+168.
+
+3 x + y \= 3 3 x + y \= 3
+
+[169](chapter-11).
+
+3 x − y \= −6 3 x − y \= −6
+
+170.
+
+2 x − y \= −8 2 x − y \= −8
+
+[171](chapter-11).
+
+2 x + 4 y \= 12 2 x + 4 y \= 12
+
+172.
+
+3 x + 2 y \= 12 3 x + 2 y \= 12
+
+[173](chapter-11).
+
+3 x −2 y \= 6 3 x −2 y \= 6
+
+174.
+
+5 x −2 y \= 10 5 x −2 y \= 10
+
+[175](chapter-11).
+
+2 x −5 y \= −20 2 x −5 y \= −20
+
+176.
+
+3 x −4 y \= −12 3 x −4 y \= −12
+
+[177](chapter-11).
+
+y \= −2 x y \= −2 x
+
+178.
+
+y \= −4 x y \= −4 x
+
+[179](chapter-11).
+
+y \= x y \= x
+
+180.
+
+y \= 3 x y \= 3 x
+
+**Choose the Most Convenient Method to Graph a Line**
+
+In the following exercises, identify the most convenient method to graph each line.
+
+[181](chapter-11).
+
+x \= 2 x \= 2
+
+182.
+
+y \= 4 y \= 4
+
+[183](chapter-11).
+
+y \= 5 y \= 5
+
+184.
+
+x \= −3 x \= −3
+
+[185](chapter-11).
+
+y \= −3 x + 4 y \= −3 x + 4
+
+186.
+
+y \= −5 x + 2 y \= −5 x + 2
+
+[187](chapter-11).
+
+x − y \= 5 x − y \= 5
+
+188.
+
+x − y \= 1 x − y \= 1
+
+[189](chapter-11).
+
+y \= 2 3 x −1 y \= 2 3 x −1
+
+190.
+
+y \= 4 5 x −3 y \= 4 5 x −3
+
+[191](chapter-11).
+
+y \= −3 y \= −3
+
+192.
+
+y \= −1 y \= −1
+
+[193](chapter-11).
+
+3 x −2 y \= −12 3 x −2 y \= −12
+
+194.
+
+2 x −5 y \= −10 2 x −5 y \= −10
+
+[195](chapter-11).
+
+y \= − 1 4 x + 3 y \= − 1 4 x + 3
+
+196.
+
+y \= − 1 3 x + 5 y \= − 1 3 x + 5
+
+### Everyday Math
+
+[197](chapter-11).
+
+**Road trip** Damien is driving from Chicago to Denver, a distance of 1,0001,000 miles. The x\-axisx\-axis on the graph below shows the time in hours since Damien left Chicago. The y\-axisy\-axis represents the distance he has left to drive.
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from - to .  A line passes through the labeled points “ordered pair 0, 1000” and “ordered pair 15, 0”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/dfa97c9fef6e162b7828342a13cbf28b04b35dfe)
+
+ⓐ Find the x\-x\- and y\-y\- intercepts
+
+ⓑ Explain what the x\-x\- and y\-y\- intercepts mean for Damien.
+
+198.
+
+**Road trip** Ozzie filled up the gas tank of his truck and went on a road trip. The x\-axisx\-axis on the graph shows the number of miles Ozzie drove since filling up. The y\-axisy\-axis represents the number of gallons of gas in the truck’s gas tank.
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from - to .  A line passes through labeled points “ordered pair 0, 16” and “ordered pair 300, 0”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3254f433dc77ddffc6152ebeaa6898e4763d11e7)
+
+ⓐ Find the x\-x\- and y\-y\- intercepts.
+
+ⓑ Explain what the x\-x\- and y\-y\- intercepts mean for Ozzie.
+
+### Writing Exercises
+
+[199](chapter-11).
+
+How do you find the x\-interceptx\-intercept of the graph of 3x−2y\=6?3x−2y\=6?
+
+200.
+
+How do you find the y\-intercepty\-intercept of the graph of 5x−y\=10?5x−y\=10?
+
+[201](chapter-11).
+
+Do you prefer to graph the equation 4x+y\=−44x+y\=−4 by plotting points or intercepts? Why?
+
+202.
+
+Do you prefer to graph the equation y\=23x−2y\=23x−2 by plotting points or intercepts? Why?
+
+### Self Check
+
+ⓐ After completing the exercises, use this checklist to evaluate your mastery of the objectives of this section.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d8f7cf9c31540ea042f56f995ee0e5260a8d7e66)
+
+ⓑ What does this checklist tell you about your mastery of this section? What steps will you take to improve?

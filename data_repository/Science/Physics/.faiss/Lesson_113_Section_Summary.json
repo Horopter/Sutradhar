@@ -1,0 +1,39 @@
+{
+  "chunks": [
+    {
+      "id": "physics-Lesson_113_Section_Summary-chunk-0",
+      "text": "16.1 Reflection The angle of reflection equals the angle of incidence. Plane mirrors and convex mirrors reflect virtual, erect images. Concave mirrors reflect light to form real, inverted images or virtual, erect images, depending on the location of the object. Image distance, height, and other characteristics can be calculated using the lens/mirror equation and the magnification equation. 16.2 Refraction The index of refraction for a material is given by the speed of light in a vacuum divided by the speed of light in that material. Snell’s law states the relationship between indices of refraction, the incident angle, and the angle of refraction. The critical angle, θ c θ c , determines whether total internal refraction can take place, and can be calculated according to θ c = s i n − 1 ( n 2 n 1 ) θ c = s i n − 1 ( n 2 n 1 ) . 16.3 Lenses The characteristics of images formed by concave and convex lenses can be predicted using ray tracing.",
+      "chunkIndex": 0,
+      "chunkTotal": 2,
+      "startChar": 0,
+      "endChar": 952
+    },
+    {
+      "id": "physics-Lesson_113_Section_Summary-chunk-1",
+      "text": "n be calculated according to θ c = s i n − 1 ( n 2 n 1 ) θ c = s i n − 1 ( n 2 n 1 ) . 16.3 Lenses The characteristics of images formed by concave and convex lenses can be predicted using ray tracing. Characteristics include real versus virtual, inverted versus upright, and size. The human eye and corrective lenses can be explained using geometric optics. Characteristics of images formed by lenses can be calculated using the mirror/lens equation.",
+      "chunkIndex": 1,
+      "chunkTotal": 2,
+      "startChar": 752,
+      "endChar": 1202
+    }
+  ],
+  "metadata": {
+    "id": "physics-Lesson_113_Section_Summary",
+    "title": "Section Summary",
+    "source": "Science/Physics/Lesson_113_Section_Summary.md",
+    "sourceFormat": "html",
+    "courseSlug": "physics",
+    "courseName": "Physics",
+    "lessonId": "Lesson_113_Section_Summary",
+    "contentType": "lesson",
+    "sourceUrl": "https://cnx.org/contents/zOZP3vRI@10.1:1HTgZ6WF@10.1/Section-Summary",
+    "extractedAt": "2025-11-13T08:41:59.085Z"
+  },
+  "stats": {
+    "totalChars": 1202,
+    "totalWords": 206,
+    "chunkCount": 2
+  },
+  "markdown": "[\n\n## 16.1 Reflection\n\n](16-1-reflection)\n\n-   The angle of reflection equals the angle of incidence.\n-   Plane mirrors and convex mirrors reflect virtual, erect images. Concave mirrors reflect light to form real, inverted images or virtual, erect images, depending on the location of the object.\n-   Image distance, height, and other characteristics can be calculated using the lens/mirror equation and the magnification equation.\n\n[\n\n## 16.2 Refraction\n\n](16-2-refraction)\n\n-   The index of refraction for a material is given by the speed of light in a vacuum divided by the speed of light in that material.\n-   Snell’s law states the relationship between indices of refraction, the incident angle, and the angle of refraction.\n-   The critical angle, θ c θ c , determines whether total internal refraction can take place, and can be calculated according to θ c \\= si n −1 ( n 2 n 1 ) θ c \\= si n −1 ( n 2 n 1 ) .\n\n[\n\n## 16.3 Lenses\n\n](16-3-lenses)\n\n-   The characteristics of images formed by concave and convex lenses can be predicted using ray tracing. Characteristics include real versus virtual, inverted versus upright, and size.\n-   The human eye and corrective lenses can be explained using geometric optics.\n-   Characteristics of images formed by lenses can be calculated using the mirror/lens equation.",
+  "html": "<div data-dynamic-style=\"true\" id=\"main-content\" tabindex=\"-1\" class=\"MainContent__ContentStyles-sc-6yy1if-0 NnXKu\"><div class=\"os-eoc os-summary-container\" data-type=\"composite-page\" data-uuid-key=\".summary\" id=\"composite-page-152\" data-book-content=\"true\">\n  \n  <section data-depth=\"1\" id=\"fs-id1167066028058\" class=\"summary\"><a href=\"16-1-reflection\" data-page-slug=\"16-1-reflection\" data-page-uuid=\"558c0399-176a-49a9-a4f1-d3b6a16175d6\" data-page-fragment=\"\">\n  <h2 data-type=\"document-title\" data-rex-keep=\"true\">\n  <span class=\"os-number\">16.1</span>\n<span class=\"os-divider\"> </span>\n\n  <span class=\"os-text\" data-type=\"\" itemprop=\"\">Reflection</span>\n</h2>\n\n</a>\n\n<ul id=\"fs-id1167064818568\">\n<li>The angle of reflection equals the angle of incidence.</li>\n<li>Plane mirrors and convex mirrors reflect virtual, erect images. Concave mirrors reflect light to form real, inverted images or virtual, erect images, depending on the location of the object.</li>\n<li>Image distance, height, and other characteristics can be calculated using the lens/mirror equation and the magnification equation.</li>\n</ul>\n</section><section data-depth=\"1\" id=\"fs-id1167065746620\" class=\"summary\"><a href=\"16-2-refraction\" data-page-slug=\"16-2-refraction\" data-page-uuid=\"cce1289f-8a3c-4353-9036-2180e34b55b0\" data-page-fragment=\"\">\n  <h2 data-type=\"document-title\" data-rex-keep=\"true\">\n  <span class=\"os-number\">16.2</span>\n<span class=\"os-divider\"> </span>\n\n  <span class=\"os-text\" data-type=\"\" itemprop=\"\">Refraction</span>\n</h2>\n\n</a>\n\n<ul id=\"fs-id1167066098137\"><li>The index of refraction for a material is given by the speed of light in a vacuum divided by the speed of light in that material.</li>\n<li>Snell’s law states the relationship between indices of refraction, the incident angle, and the angle of refraction.</li>\n<li>The critical angle,  <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>θ</mi>\n   <mtext>c</mtext>\n  </msub>\n  </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>θ</mi>\n   <mtext>c</mtext>\n  </msub>\n  </mrow></annotation-xml></semantics></math>, determines whether total internal refraction can take place, and can be calculated according to  <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>θ</mi>\n   <mi>c</mi>\n  </msub>\n  <mo>=</mo><mtext>&nbsp;</mtext><mi>s</mi><mi>i</mi><msup>\n   <mi>n</mi>\n   <mrow>\n    <mo>−</mo><mn>1</mn></mrow>\n  </msup>\n  <mo stretchy=\"false\">(</mo><mfrac><mrow><msub>\n   <mi>n</mi>\n   <mn>2</mn>\n  </msub></mrow>\n  <mrow><msub>\n   <mi>n</mi>\n   <mn>1</mn>\n  </msub></mrow></mfrac>\n  <mo stretchy=\"false\">)</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>θ</mi>\n   <mi>c</mi>\n  </msub>\n  <mo>=</mo><mtext>&nbsp;</mtext><mi>s</mi><mi>i</mi><msup>\n   <mi>n</mi>\n   <mrow>\n    <mo>−</mo><mn>1</mn></mrow>\n  </msup>\n  <mo stretchy=\"false\">(</mo><mfrac><mrow><msub>\n   <mi>n</mi>\n   <mn>2</mn>\n  </msub></mrow>\n  <mrow><msub>\n   <mi>n</mi>\n   <mn>1</mn>\n  </msub></mrow></mfrac>\n  <mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math> .</li>\n</ul></section><section data-depth=\"1\" id=\"fs-id1167063102580\" class=\"summary\"><a href=\"16-3-lenses\" data-page-slug=\"16-3-lenses\" data-page-uuid=\"e202e0db-9d73-4300-b3c7-20f022d60fd0\" data-page-fragment=\"\">\n  <h2 data-type=\"document-title\" data-rex-keep=\"true\">\n  <span class=\"os-number\">16.3</span>\n<span class=\"os-divider\"> </span>\n\n  <span class=\"os-text\" data-type=\"\" itemprop=\"\">Lenses</span>\n</h2>\n\n</a>\n\n<ul id=\"fs-id1167063102111\">\n<li>The characteristics of images formed by concave and convex lenses can be predicted using ray tracing. Characteristics include real versus virtual, inverted versus upright, and size.</li>\n<li>The human eye and corrective lenses can be explained using geometric optics.</li>\n<li>Characteristics of images formed by lenses can be calculated using the mirror/lens equation.</li>\n</ul>\n</section>\n</div>\n\n</div>"
+}

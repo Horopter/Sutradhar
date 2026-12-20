@@ -1,0 +1,302 @@
+# Polynomials
+
+## Introduction
+
+A **polynomial** is a fundamental algebraic expression that consists of variables (also known as indeterminates) and coefficients, combined using only addition, subtraction, multiplication, and non-negative integer exponents[3][6]. The term "polynomial" comes from the Greek word *poly* meaning "many" and the Latin word *nomen* meaning "name," signifying a sum of many terms[3]. Polynomials form the backbone of algebra and are essential for describing mathematical relationships, modeling real-world phenomena, and solving various types of equations.
+
+Polynomials date back to the mathematical traditions of ancient Egypt and Babylon, where people solved equations similar to polynomials as early as 2000 BCE[2]. Over centuries, mathematicians like Diophantus, al-Khwarizmi, and René Descartes developed the notation and methods we use today. The study of polynomials has led to many important discoveries, including the Fundamental Theorem of Algebra, which asserts that every non-zero, single-variable polynomial equation with complex coefficients has as many roots as its degree[1].
+
+Understanding polynomials is crucial for students because these expressions appear throughout mathematics and its applications. Mastery of polynomials enables students to solve equations, analyze functions, and understand higher-level topics such as calculus, physics, and engineering. In this lesson, students will explore the definition, properties, and operations of polynomials, learn to factor and solve polynomial equations, and see how polynomials are used in real-world scenarios.
+
+By the end of this lesson, students will:
+- Define and identify polynomials and their key components.
+- Perform addition, subtraction, multiplication, and division of polynomials.
+- Factor polynomials and solve polynomial equations.
+- Apply polynomials to problems in mathematics, science, and everyday life.
+
+## Core Concepts
+
+### Definition
+
+A **polynomial** is an expression of the form:
+
+\[
+P(x) = a_nx^n + a_{n-1}x^{n-1} + \dots + a_1x + a_0
+\]
+
+where:
+- \(x\) is the variable (indeterminate),
+- \(a_n, a_{n-1}, \ldots, a_1, a_0\) are constants called **coefficients**,
+- \(n\) is a non-negative integer called the **degree** of the polynomial,
+- \(a_n \neq 0\).
+
+**Example:** \(4x^3 - 2x^2 + 7x - 5\) is a polynomial of degree 3.
+
+### Key Terminology
+
+- **Term:** A product of a constant and a variable raised to an exponent. Example: \(6x^2\).
+- **Coefficient:** The numerical factor in each term. In \(6x^2\), 6 is the coefficient.
+- **Variable/Indeterminate:** The symbol representing an unknown number, typically \(x\), \(y\), etc.[6].
+- **Degree:** The highest exponent of the variable in the polynomial. For \(4x^3 - 2x^2 + 7x - 5\), the degree is 3.
+- **Constant Term:** The term in a polynomial with no variable, such as \(-5\) in the above example.
+- **Monomial:** A polynomial with one term (e.g., \(8x^3\)).
+- **Binomial:** A polynomial with two terms (e.g., \(x^2 + 4x\)).
+- **Trinomial:** A polynomial with three terms (e.g., \(x^2 + 4x + 5\)).
+- **Zero Polynomial:** The polynomial where all coefficients are zero (\(0\)), which has no defined degree.
+
+### Types of Polynomials
+
+- **Linear Polynomial:** Degree 1 (e.g., \(2x + 3\))
+- **Quadratic Polynomial:** Degree 2 (e.g., \(x^2 - 4x + 7\))
+- **Cubic Polynomial:** Degree 3 (e.g., \(x^3 + 2x^2 - x + 1\))
+- **Quartic Polynomial:** Degree 4 (e.g., \(x^4 - 3x^2 + 2\))
+
+## Detailed Explanations
+
+### Operations on Polynomials
+
+#### Addition and Subtraction
+
+To add or subtract polynomials, combine **like terms** (terms with the same variable and exponent).
+
+**Example:**
+\[
+(3x^2 + 5x + 2) + (2x^2 - 3x + 7)
+\]
+Step 1: Group like terms:
+\[
+(3x^2 + 2x^2) + (5x - 3x) + (2 + 7)
+\]
+Step 2: Add coefficients:
+\[
+5x^2 + 2x + 9
+\]
+
+#### Multiplication
+
+Multiply each term in one polynomial by each term in the other, then combine like terms.
+
+**Example:**
+\[
+(x + 2)(x^2 + 3x + 4)
+\]
+Step 1: Distribute \(x\):
+\[
+x \cdot x^2 + x \cdot 3x + x \cdot 4 = x^3 + 3x^2 + 4x
+\]
+Step 2: Distribute 2:
+\[
+2 \cdot x^2 + 2 \cdot 3x + 2 \cdot 4 = 2x^2 + 6x + 8
+\]
+Step 3: Combine:
+\[
+x^3 + 3x^2 + 4x + 2x^2 + 6x + 8 = x^3 + 5x^2 + 10x + 8
+\]
+
+#### Division (Long Division)
+
+Polynomial long division is a method to divide one polynomial by another, similar to numerical long division.
+
+**Example:**
+Divide \(2x^3 + 3x^2 - x + 5\) by \(x + 2\):
+
+Step 1: Divide leading terms: \(2x^3 \div x = 2x^2\)
+Step 2: Multiply \(x + 2\) by \(2x^2\): \(2x^3 + 4x^2\)
+Step 3: Subtract: \((2x^3 + 3x^2) - (2x^3 + 4x^2) = -x^2\)
+Step 4: Bring down \(-x\): \(-x^2 - x\)
+Step 5: Divide: \(-x^2 \div x = -x\)
+Step 6: Multiply: \(-x \cdot (x + 2) = -x^2 - 2x\)
+Step 7: Subtract: \((-x^2 - x) - (-x^2 - 2x) = x\)
+Step 8: Bring down \(+5\): \(x + 5\)
+Step 9: Divide: \(x \div x = 1\)
+Step 10: Multiply: \(1 \cdot (x + 2) = x + 2\)
+Step 11: Subtract: \((x + 5) - (x + 2) = 3\)
+
+Final Answer:
+\[
+2x^3 + 3x^2 - x + 5 = (x + 2)(2x^2 - x + 1) + 3
+\]
+
+### Factoring Polynomials
+
+Factoring rewrites a polynomial as a product of simpler polynomials.
+
+#### Common Factoring Techniques
+
+- **Factoring Out the Greatest Common Factor (GCF):**
+  - Example: \(12x^3 + 8x^2 = 4x^2(3x + 2)\)
+- **Factoring Quadratics:**
+  - Example: \(x^2 + 5x + 6 = (x + 2)(x + 3)\)
+- **Difference of Squares:**
+  - Example: \(x^2 - 9 = (x - 3)(x + 3)\)
+- **Sum/Difference of Cubes:**
+  - Example: \(x^3 - 8 = (x - 2)(x^2 + 2x + 4)\)
+
+### Zeros and Roots of Polynomials
+
+A **root** (or zero) of a polynomial \(P(x)\) is a value \(r\) such that \(P(r) = 0\). The Fundamental Theorem of Algebra states that a polynomial of degree \(n\) has exactly \(n\) roots (including complex and repeated roots)[1][3].
+
+**Quadratic Formula:**
+For \(ax^2 + bx + c = 0\):
+\[
+x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
+\]
+
+### Graphs of Polynomials
+
+Polynomials can be graphed by plotting points for selected values of \(x\) and connecting them smoothly. The shape depends on degree and coefficients:
+- Linear: Straight line
+- Quadratic: Parabola
+- Cubic: S-shaped curve
+
+**Descartes introduced the concept of graphing polynomial equations in 1637, which revolutionized mathematics[2].**
+
+## Examples and Applications
+
+### Worked Examples in Mathematics
+
+#### Example 1: Addition
+
+\[
+(2x^2 + 3x - 4) + (x^2 - 5x + 6)
+\]
+Combine like terms:
+\[
+2x^2 + x^2 = 3x^2\\
+3x - 5x = -2x\\
+-4 + 6 = 2
+\]
+Result:
+\[
+3x^2 - 2x + 2
+\]
+
+#### Example 2: Multiplication
+
+\[
+(x + 3)(x - 2)
+\]
+Expand:
+\[
+x \cdot x = x^2\\
+x \cdot (-2) = -2x\\
+3 \cdot x = 3x\\
+3 \cdot (-2) = -6
+\]
+Combine:
+\[
+x^2 + 3x - 2x - 6 = x^2 + x - 6
+\]
+
+#### Example 3: Factoring
+
+Factor \(x^2 + 6x + 9\):
+
+Look for two numbers that multiply to 9 and add to 6: 3 and 3
+
+\[
+x^2 + 6x + 9 = (x + 3)(x + 3) = (x + 3)^2
+\]
+
+#### Example 4: Solving a Polynomial Equation
+
+Solve \(x^2 - 4x + 4 = 0\):
+
+Factor:
+\[
+x^2 - 4x + 4 = (x - 2)^2
+\]
+Set equal to zero:
+\[
+(x - 2)^2 = 0 \implies x = 2
+\]
+
+### Case Studies in Science and History
+
+- **Physics:** The equation for the height of a projectile is a quadratic polynomial: \(h(t) = -16t^2 + vt + s\), where \(v\) is initial velocity and \(s\) initial height.
+- **Biology:** Population models often use polynomials to predict growth or decline under various conditions.
+- **History:** The quadratic formula was first generalized by Bhaskara in the 7th century AD[2].
+
+## Real-World Applications
+
+- **Finance:** Compound interest and loan repayments often involve polynomial equations.
+- **Engineering:** Polynomials model physical systems, such as bridge stability or electronics circuits.
+- **Computer Science:** Algorithms for encryption, error checking, and graphics use polynomials.
+- **Medicine:** Dosage calculations and statistical models often rely on polynomials.
+- **Economics:** Cost, revenue, and profit functions are often polynomial functions.
+
+## Summary
+
+Polynomials are versatile algebraic expressions consisting of variables raised to whole-number exponents and multiplied by coefficients. Their history spans thousands of years, with contributions from mathematicians such as Diophantus, al-Khwarizmi, Descartes, and Gauss[1][2][3]. The study of polynomials includes understanding terminology, performing operations, factoring, finding roots, and graphing. Polynomials underpin many mathematical concepts and have extensive applications in science, engineering, finance, and everyday life.
+
+## Practice/Reflection
+
+### Practice Problems
+
+1. **Add:** \((5x^2 - 3x + 7) + (2x^2 + 4x - 1)\)
+2. **Subtract:** \((4x^3 + 2x^2 - x) - (x^3 - 3x^2 + 2x)\)
+3. **Multiply:** \((x + 5)(x - 2)\)
+4. **Factor:** \(x^2 - 9\)
+5. **Solve:** \(2x^2 - 8x = 0\)
+6. **Long Division:** Divide \(x^3 + 2x^2 - x + 1\) by \(x + 1\).
+7. **Find the roots:** \(x^2 + 2x - 15 = 0\)
+8. **Graphing:** Sketch the graph of \(y = x^3 - x\).
+9. **Real-World:** If a company's profit is modeled by \(P(x) = -2x^2 + 12x - 20\), for which values of \(x\) is the profit zero?
+
+### Solutions
+
+1. \(5x^2 + 2x^2 = 7x^2\), \(-3x + 4x = x\), \(7 - 1 = 6\)  
+   **Answer:** \(7x^2 + x + 6\)
+
+2. \(4x^3 - x^3 = 3x^3\), \(2x^2 - (-3x^2) = 5x^2\), \(-x - 2x = -3x\)  
+   **Answer:** \(3x^3 + 5x^2 - 3x\)
+
+3. Expand: \(x \cdot x = x^2\), \(x \cdot -2 = -2x\), \(5 \cdot x = 5x\), \(5 \cdot -2 = -10\)  
+   Add: \(x^2 + 3x - 10\)  
+   **Answer:** \(x^2 + 3x - 10\)
+
+4. Difference of squares:  
+   \(x^2 - 9 = (x - 3)(x + 3)\)
+
+5. Factor: \(2x(x - 4) = 0\)  
+   Set each factor to zero: \(x = 0\), \(x - 4 = 0 \implies x = 4\)
+
+6. Use long division:  
+   - \(x^3 \div x = x^2\)  
+   - \(x^2(x + 1) = x^3 + x^2\)  
+   - Subtract: \(x^3 + 2x^2 - x + 1 - (x^3 + x^2) = x^2 - x + 1\)  
+   - \(x^2 \div x = x\); \(x(x + 1) = x^2 + x\)  
+   - Subtract: \(x^2 - x + 1 - (x^2 + x) = -2x + 1\)  
+   - \(-2x \div x = -2\); \(-2(x + 1) = -2x - 2\)  
+   - Subtract: \(-2x + 1 - (-2x - 2) = 3\)  
+   **Answer:** \(x^2 + x - 2\) remainder \(3\)
+
+7. Quadratic formula: \(a = 1, b = 2, c = -15\)
+   \[
+   x = \frac{-2 \pm \sqrt{(2)^2 - 4(1)(-15)}}{2(1)} = \frac{-2 \pm \sqrt{4 + 60}}{2} = \frac{-2 \pm \sqrt{64}}{2}
+   \]
+   \(\sqrt{64} = 8\)
+   \[
+   x = \frac{-2 \pm 8}{2}
+   \]
+   \(x_1 = \frac{6}{2} = 3\), \(x_2 = \frac{-10}{2} = -5\)
+
+8. For \(y = x^3 - x\), plot points (e.g., \(x = -2, -1, 0, 1, 2\)), observe S-shaped curve crossing origin.
+
+9. Set \(P(x) = 0\):
+   \[
+   -2x^2 + 12x - 20 = 0
+   \]
+   Divide by -2:
+   \[
+   x^2 - 6x + 10 = 0
+   \]
+   Use quadratic formula:
+   \[
+   x = \frac{6 \pm \sqrt{36 - 40}}{2}
+   \]
+   \(\sqrt{-4}\) is imaginary. No real solutions; profit never reaches zero for real \(x\).
+
+---
+
+This lesson provides a comprehensive understanding of polynomials, equipping students with the tools for mastery in algebra and beyond.

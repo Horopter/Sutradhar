@@ -1,0 +1,322 @@
+# Linear Equations
+
+## Introduction
+
+A **linear equation** is a fundamental concept in algebra that forms the foundation for more advanced mathematical topics. At its core, a linear equation describes a relationship between two variables where the highest power of the variable is one. This means that when you graph a linear equation, you get a straight line. Linear equations are crucial because they model a wide range of real-life situations, from predicting expenses, analyzing trends, to understanding scientific relationships.
+
+Understanding linear equations is essential for all students because they appear across many disciplines—mathematics, science, economics, and engineering. For example, scientists use linear equations to model phenomena like speed and velocity. Economists use them to analyze supply and demand, and engineers apply them to solve construction and design problems. Even in everyday life, you might use a linear equation to calculate the total cost of groceries or to plan a road trip budget.
+
+In this lesson, you will learn the meaning and structure of linear equations, how to solve them, and how to interpret their solutions. You will discover how these equations can be expressed in different forms, how to graph them, and how to apply them to real-world problems. Additionally, you will explore systems of linear equations—situations where more than one linear equation is involved.
+
+By the end of this lesson, you will be able to:
+- Define and recognize linear equations in one and two variables.
+- Solve linear equations using algebraic techniques.
+- Graph linear equations and interpret their solutions.
+- Apply linear equations to real-world scenarios and other subjects like science and history.
+- Solve and interpret systems of linear equations.
+
+---
+
+## Core Concepts
+
+### What Is a Linear Equation?
+
+A **linear equation** is an algebraic equation in which each term is either a constant or the product of a constant and a single variable. The general form for a linear equation in one variable is:
+
+\[
+ax + b = 0
+\]
+
+where:
+- \( a \) and \( b \) are constants (with \( a \neq 0 \)),
+- \( x \) is the variable.
+
+For two variables, the standard form is:
+
+\[
+ax + by = c
+\]
+
+where:
+- \( a, b, c \) are real numbers (with at least one of \( a \) or \( b \) not zero),
+- \( x \) and \( y \) are variables.
+
+### Key Terminology
+
+- **Variable:** A symbol (often \( x \) or \( y \)) that represents an unknown value.
+- **Coefficient:** A number multiplying a variable in an equation (e.g., in \( 3x \), 3 is the coefficient).
+- **Constant:** A value that does not change (e.g., in \( x + 4 = 7 \), 4 and 7 are constants).
+- **Solution:** A value for the variable(s) that makes the equation true.
+- **Graph of a Linear Equation:** The set of all points \((x, y)\) that satisfy the equation; it forms a straight line in the coordinate plane.
+- **Slope (\( m \)):** A measure of how steep the line is; it tells how much \( y \) changes for a unit change in \( x \).
+- **Y-intercept (\( b \)):** The point where the line crosses the \( y \)-axis.
+
+### Forms of Linear Equations
+
+**Slope-Intercept Form:**  
+\[
+y = mx + b
+\]
+- \( m \): slope
+- \( b \): y-intercept
+
+**Standard Form:**
+\[
+Ax + By = C
+\]
+- \( A, B, C \): real numbers, \( A \) and \( B \) not both zero
+
+**Point-Slope Form:**
+\[
+y - y_1 = m(x - x_1)
+\]
+- \( (x_1, y_1) \): a specific point on the line
+- \( m \): slope
+
+---
+
+## Detailed Explanations
+
+### Solving Linear Equations in One Variable
+
+To solve a linear equation like \( 3x + 7 = 22 \), the goal is to isolate the variable on one side of the equation.
+
+**Step-by-step process:**
+1. **Simplify both sides** (if needed): Combine like terms on each side.
+2. **Isolate the variable term:** Move all terms with the variable to one side and constants to the other using addition or subtraction.
+3. **Solve for the variable:** If the variable has a coefficient other than 1, divide both sides by the coefficient.
+
+**Example:**
+\[
+3x + 7 = 22
+\]
+
+1. Subtract 7 from both sides:
+   \[
+   3x = 15
+   \]
+2. Divide both sides by 3:
+   \[
+   x = 5
+   \]
+Check: \( 3 \times 5 + 7 = 15 + 7 = 22 \)
+
+### Solving Linear Equations in Two Variables
+
+A linear equation in two variables, such as \( 2x + 3y = 12 \), has infinitely many solutions—each corresponding to a point \((x, y)\) on its graph.
+
+To find solutions:
+- Assign a value to one variable and solve for the other.
+
+**Example:**
+
+Let \( x = 0 \):
+\[
+2(0) + 3y = 12 \implies 3y = 12 \implies y = 4
+\]
+
+Let \( y = 0 \):
+\[
+2x + 3(0) = 12 \implies 2x = 12 \implies x = 6
+\]
+
+So, two solutions: \( (0, 4) \) and \( (6, 0) \).
+
+### Graphing Linear Equations
+
+The graph of a linear equation in two variables is a straight line. You need at least two points to draw the line, but three points help check accuracy.
+
+**Steps:**
+1. Find the y-intercept (\( b \)) by setting \( x = 0 \).
+2. Find the x-intercept by setting \( y = 0 \).
+3. Plot both intercepts and draw the line through them.
+
+**Slope (\( m \))** can also be used:
+- From a point (\( x_1, y_1 \)), move "rise over run": up/down by the numerator, right/left by the denominator.
+
+### Systems of Linear Equations
+
+A **system** involves two or more linear equations with the same variables. The solution(s) are the point(s) where the lines intersect.
+
+**Common methods to solve:**
+- **Graphing:** Draw both lines and see where they cross.
+- **Substitution:** Solve one equation for a variable, plug into the other.
+- **Elimination:** Add or subtract equations to eliminate a variable.
+
+**Types of solutions:**
+- **One solution:** Lines intersect at one point.
+- **No solution:** Lines are parallel.
+- **Infinite solutions:** Lines are the same (coincident).
+
+---
+
+## Examples and Applications
+
+### Mathematics Worked Example 1: Solving a Linear Equation
+
+Solve \( 4x - 3 = 21 \).
+
+**Step 1:** Add 3 to both sides:
+\[
+4x = 24
+\]
+
+**Step 2:** Divide both sides by 4:
+\[
+x = 6
+\]
+
+**Answer:** \( x = 6 \)
+
+### Worked Example 2: Graphing a Linear Equation
+
+Graph \( y = 2x + 1 \):
+
+- **Y-intercept:** \( (0, 1) \)
+- **Slope:** 2 (rise 2, run 1)
+
+Plot \( (0, 1) \). From there, up 2 units and right 1 unit to \( (1, 3) \). Draw a straight line through these points.
+
+### Worked Example 3: Science Application (Physics – Speed Formula)
+
+The formula for speed is \( v = at \), where:
+- \( v \): velocity (m/s)
+- \( a \): acceleration (m/s²)
+- \( t \): time (s)
+
+Suppose a car starts from rest and accelerates at \( 3 \,\text{m/s}^2 \) for \( t \) seconds:
+\[
+v = 3t
+\]
+
+This is a linear equation. If \( t = 5 \), then \( v = 3 \times 5 = 15\,\text{m/s} \).
+
+### Worked Example 4: History Application (Population Growth)
+
+Suppose a population grew by a fixed number each year. In 1900, the population was 2,000. It increases by 300 people each year.
+
+Let \( y \) be the population after \( x \) years since 1900.
+
+\[
+y = 300x + 2000
+\]
+
+After 10 years (\( x = 10 \)):
+
+\[
+y = 300(10) + 2000 = 3000 + 2000 = 5000
+\]
+
+---
+
+## Real-World Applications
+
+Linear equations model countless real-life situations:
+
+- **Budgeting:** If you spend $2 per day on lunch, your weekly cost \( C \) is \( C = 2d \), where \( d \) is the number of days.
+- **Cell phone plans:** A plan with a $10 monthly fee plus $0.05 per text: \( T = 10 + 0.05n \), where \( n \) is the number of texts.
+- **Chemistry:** Mixing two solutions, where total concentration changes linearly with volume.
+- **Business:** Profit calculations, such as \( P = 5x - 200 \), where \( x \) is items sold and $200 is fixed cost.
+- **Travel:** Distance traveled at constant speed \( d = rt \), where \( r \) is rate and \( t \) is time.
+
+**Case Study:**
+A taxi company charges a $3 flat fee plus $2 per mile. Write the equation for the total fare \( F \) for \( m \) miles:
+
+\[
+F = 2m + 3
+\]
+
+If a trip is 8 miles:
+
+\[
+F = 2(8) + 3 = 16 + 3 = 19
+\]
+
+**Environmental Science Application:**
+If a tree grows 0.5 meters per year, and is 2 meters tall at planting, height \( h \) after \( t \) years:
+
+\[
+h = 0.5t + 2
+\]
+
+After 6 years: \( h = 0.5 \times 6 + 2 = 3 + 2 = 5 \) meters.
+
+---
+
+## Summary
+
+Linear equations are equations of degree one, meaning variables are to the first power and their graphs are straight lines. They can be expressed in different forms—standard, slope-intercept, and point-slope. Solving linear equations involves isolating the variable through algebraic operations. When two variables are involved, the solutions form a line on the coordinate plane. Systems of linear equations involve multiple lines and can have one solution, no solution, or infinitely many solutions.
+
+Linear equations are foundational for algebra and are widely used in mathematics, science, business, and everyday life. Mastery of linear equations equips students with critical problem-solving skills applicable far beyond the classroom.
+
+---
+
+## Practice / Reflection
+
+### Solve the following linear equations:
+
+1. \( 2x + 5 = 13 \)
+2. \( 7 - 3y = 1 \)
+3. \( 4a - 8 = 0 \)
+4. \( 5b + 9 = 29 \)
+5. \( 8z = 48 \)
+
+### Graph the following equations. Identify slope and y-intercept.
+
+6. \( y = -x + 4 \)
+7. \( y = \frac{1}{2}x - 3 \)
+8. \( y = 3x \)
+9. \( 2x + y = 6 \) (rewrite in slope-intercept form first)
+
+### Word Problems
+
+10. A gym charges a $50 sign-up fee plus $20 per month. Write an equation for the total cost \( C \) after \( m \) months. How much after 6 months?
+
+11. In 2010, a city had a population of 100,000. It grows by 4,000 people each year. Write an equation for the population \( P \) after \( t \) years since 2010. What will the population be in 2022?
+
+12. A taxi ride costs $3 for the first mile and $2 for each additional mile. Write an equation for the total cost \( T \) for \( m \) miles (where \( m \geq 1 \)). What is the cost for a 5-mile ride?
+
+### Systems of Linear Equations
+
+13. Solve the system:
+    - \( x + y = 10 \)
+    - \( x - y = 2 \)
+
+14. Solve the system:
+    - \( 2a + 3b = 12 \)
+    - \( a - b = 1 \)
+
+---
+
+### Answers
+
+1. \( 2x + 5 = 13 \implies 2x = 8 \implies x = 4 \)
+2. \( 7 - 3y = 1 \implies -3y = -6 \implies y = 2 \)
+3. \( 4a - 8 = 0 \implies 4a = 8 \implies a = 2 \)
+4. \( 5b + 9 = 29 \implies 5b = 20 \implies b = 4 \)
+5. \( 8z = 48 \implies z = 6 \)
+
+6. **Slope:** -1, **y-intercept:** 4  
+7. **Slope:** 0.5, **y-intercept:** -3  
+8. **Slope:** 3, **y-intercept:** 0  
+9. \( 2x + y = 6 \implies y = -2x + 6 \), **Slope:** -2, **y-intercept:** 6
+
+10. \( C = 20m + 50 \); for 6 months: \( C = 20 \times 6 + 50 = 120 + 50 = 170 \)
+
+11. \( P = 4000t + 100,000 \); from 2010 to 2022 is 12 years:  
+\( P = 4000 \times 12 + 100,000 = 48,000 + 100,000 = 148,000 \)
+
+12. \( T = 3 + 2(m-1) \) for \( m \geq 1 \); for 5 miles: \( T = 3 + 2(5-1) = 3 + 8 = 11 \)
+
+13.  
+Add equations:  
+\( (x + y) + (x - y) = 10 + 2 \implies 2x = 12 \implies x = 6 \)  
+Then \( 6 + y = 10 \implies y = 4 \)  
+**Solution:** \( x = 6, y = 4 \)
+
+14.  
+From \( a - b = 1 \implies a = b + 1 \)  
+Substitute into first equation:  
+\( 2(b + 1) + 3b = 12 \implies 2b + 2 + 3b = 12 \implies 5b = 10 \implies b = 2 \)  
+Then \( a = 2 + 1 = 3 \)  
+**Solution:** \( a = 3, b = 2 \)

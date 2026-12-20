@@ -1,0 +1,103 @@
+# Quadratic Equations
+
+## Introduction
+Quadratic equations are a fundamental concept in algebra that students encounter as they progress through their mathematics education. A quadratic equation is any equation that can be expressed in the standard form \( ax^2 + bx + c = 0 \), where \( a \), \( b \), and \( c \) are constants, and \( a \neq 0 \). The significance of quadratic equations stretches beyond mere academic exercises; they model a variety of real-world phenomena, from projectile motion in physics to designing parabolic structures in engineering.
+
+Understanding quadratic equations is crucial for students as they serve as a gateway to higher-level mathematics, including calculus and advanced algebra topics. In this lesson, students will learn to identify quadratic equations, solve them using multiple methods, and apply their knowledge to real-world situations. By the end of this lesson, students will have a comprehensive understanding of quadratic equations, including their properties, solutions, and significance in various fields.
+
+## Core Concepts
+### Definition of a Quadratic Equation
+A quadratic equation is defined as a polynomial equation of degree two. The standard form is given by:
+\[ 
+ax^2 + bx + c = 0 
+\]
+Here, \( a \), \( b \), and \( c \) are constants with \( a \neq 0 \). The variable \( x \) is the unknown that we aim to solve for.
+
+### Key Terminology
+- **Coefficient**: Numerical factors in the equation. For instance, in \( 3x^2 + 2x - 5 \), 3 is the coefficient of \( x^2 \), 2 is the coefficient of \( x \), and -5 is the constant term.
+- **Roots or Solutions**: Values of \( x \) that satisfy the equation. They can be real or complex numbers.
+- **Discriminant**: The expression \( D = b^2 - 4ac \) provides insight into the nature of the roots. If \( D > 0 \), there are two distinct real roots; if \( D = 0 \), there is one real root (or a repeated root); if \( D < 0 \), there are two complex roots.
+- **Vertex**: The highest or lowest point of the parabola represented by the quadratic equation. The vertex form of a quadratic equation is \( y = a(x - h)^2 + k \), where \( (h, k) \) is the vertex of the parabola.
+- **Axis of Symmetry**: A vertical line that divides the parabola into two mirror-image halves. The axis of symmetry can be found using the formula \( x = -\frac{b}{2a} \).
+
+## Detailed Explanations
+### Solving Quadratic Equations
+There are several methods for solving quadratic equations:
+1. **Factoring**: This method involves expressing the quadratic in factored form, \( (px + q)(rx + s) = 0 \), and then using the zero-product property to find the roots.
+   - Example: Solve \( x^2 - 5x + 6 = 0 \).
+     - Factoring gives \( (x - 2)(x - 3) = 0 \).
+     - Thus, \( x = 2 \) or \( x = 3 \).
+
+2. **Completing the Square**: This technique rewrites the equation in the form \( (x - p)^2 = q \).
+   - Example: Solve \( x^2 + 6x + 5 = 0 \).
+     - Rearranging gives \( x^2 + 6x = -5 \).
+     - Completing the square: \( x^2 + 6x + 9 = 4 \) (adding 9 to both sides).
+     - This yields \( (x + 3)^2 = 4 \).
+     - Taking square roots gives \( x + 3 = 2 \) or \( x + 3 = -2 \), leading to \( x = -1 \) or \( x = -5 \).
+
+3. **Quadratic Formula**: The formula \( x = \frac{-b \pm \sqrt{D}}{2a} \) can be used to find the roots directly.
+   - Example: Solve \( 2x^2 + 4x - 6 = 0 \).
+     - Here, \( a = 2 \), \( b = 4 \), \( c = -6 \).
+     - Calculate the discriminant: \( D = 4^2 - 4(2)(-6) = 16 + 48 = 64 \).
+     - Applying the quadratic formula: \( x = \frac{-4 \pm \sqrt{64}}{2(2)} \).
+     - This simplifies to \( x = \frac{-4 \pm 8}{4} \), yielding \( x = 1 \) and \( x = -3 \).
+
+### Graphing Quadratic Equations
+Quadratic equations can be graphically represented as parabolas. The direction of the parabola (opening upwards or downwards) depends on the coefficient \( a \):
+- If \( a > 0 \), the parabola opens upwards.
+- If \( a < 0 \), the parabola opens downwards.
+
+The vertex and axis of symmetry are key features in graphing quadratics:
+- The vertex can be found using \( x = -\frac{b}{2a} \) to determine the \( x \)-coordinate, followed by substituting this back into the equation to find the \( y \)-coordinate.
+- The axis of symmetry is given by the vertical line \( x = -\frac{b}{2a} \).
+
+## Examples and Applications
+### Worked Examples
+1. **Factoring Example**:
+   - Solve the equation \( x^2 - 7x + 10 = 0 \).
+     - Factor as \( (x - 2)(x - 5) = 0 \).
+     - Solutions: \( x = 2, x = 5 \).
+
+2. **Completing the Square Example**:
+   - Solve \( x^2 + 8x + 12 = 0 \).
+     - Rearrange: \( x^2 + 8x = -12 \).
+     - Complete the square: \( (x + 4)^2 = 4 \).
+     - Solutions: \( x + 4 = 2 \) or \( x + 4 = -2 \) leading to \( x = -2 \) or \( x = -6 \).
+
+3. **Quadratic Formula Example**:
+   - Solve \( 3x^2 + 2x - 5 = 0 \).
+     - Here, \( a = 3, b = 2, c = -5 \).
+     - Discriminant: \( D = 2^2 - 4(3)(-5) = 4 + 60 = 64 \).
+     - Solutions: \( x = \frac{-2 \pm 8}{6} \) leading to \( x = 1 \) and \( x = -\frac{5}{3} \).
+
+### Case Studies
+- **Physics**: The motion of a projectile can be modeled by a quadratic equation. For instance, the height \( h \) of a projectile can be represented as \( h(t) = -16t^2 + v_0t + h_0 \), where \( v_0 \) is the initial velocity and \( h_0 \) is the initial height.
+- **Engineering**: The design of parabolic reflectors (used in satellite dishes) involves understanding the properties of parabolas, which are defined by quadratic functions.
+
+## Real-World Applications
+Quadratic equations find applications in various fields:
+1. **Finance**: Quadratic equations can model profit and loss scenarios, where the maximum profit corresponds to the vertex of the parabola.
+2. **Biology**: Population modeling can involve quadratic equations to predict population growth under certain constraints.
+3. **Sports**: In sports, the trajectory of a ball can be modeled using quadratic equations, allowing coaches to optimize performance based on the physics of motion.
+
+## Summary
+In this lesson, we have explored the world of quadratic equations, from their definition and key terminology to solving techniques and real-world applications. We learned how to solve quadratic equations through factoring, completing the square, and using the quadratic formula. We examined the significance of the discriminant and how it affects the nature of the solutions. Additionally, we highlighted how quadratic equations apply to various fields, including physics, biology, and finance.
+
+Understanding quadratic equations is integral for students as they continue to explore higher mathematics and its applications in real life. Mastery of this topic will not only prepare students for advanced studies but also enhance their problem-solving skills.
+
+## Practice/Reflection
+### Practice Problems
+1. Solve the quadratic equation \( x^2 + 3x - 10 = 0 \) by factoring.
+2. Use the quadratic formula to solve \( 4x^2 - 12x + 9 = 0 \).
+3. Complete the square for the equation \( x^2 - 6x + 8 = 0 \) and find the roots.
+4. A projectile is launched with an initial velocity of 40 ft/s from a height of 5 ft. The height \( h(t) \) can be modeled by the equation \( h(t) = -16t^2 + 40t + 5 \). Determine the time \( t \) when the projectile hits the ground (i.e., \( h(t) = 0 \)).
+5. Analyze the graph of the quadratic function \( y = -2x^2 + 8x - 5 \) to find the vertex and the axis of symmetry.
+
+### Answers
+1. \( x = 2 \) or \( x = -5 \).
+2. \( x = \frac{12 \pm 0}{8} = \frac{3}{2} \) (one repeated root).
+3. Roots: \( x = 4 \) or \( x = 2 \) (after completing the square).
+4. Solve \( -16t^2 + 40t + 5 = 0 \) using the quadratic formula to find \( t \).
+5. Vertex: \( (2, 3) \); Axis of symmetry: \( x = 2 \).
+
+By engaging with these problems, students will solidify their understanding of quadratic equations and their applications in various contexts.

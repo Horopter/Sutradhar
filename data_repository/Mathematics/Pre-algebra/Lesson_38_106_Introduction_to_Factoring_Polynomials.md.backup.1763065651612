@@ -1,0 +1,836 @@
+## Learning Objectives
+
+By the end of this section, you will be able to:
+
+-   Find the greatest common factor of two or more expressions
+-   Factor the greatest common factor from a polynomial
+
+## Be Prepared 10.15
+
+Before you get started, take this readiness quiz.
+
+Factor 5656 into primes.  
+If you missed this problem, review [Example 2.48](2-5-prime-factorization-and-the-least-common-multiple).
+
+## Be Prepared 10.16
+
+Multiply: −3(6a+11).−3(6a+11).  
+If you missed this problem, review [Example 7.25](7-3-distributive-property).
+
+## Be Prepared 10.17
+
+Multiply: 4x2(x2+3x−1).4x2(x2+3x−1).  
+If you missed this problem, review [Example 10.32](10-3-multiply-polynomials).
+
+## Find the Greatest Common Factor of Two or More Expressions
+
+Earlier we multiplied factors together to get a product. Now, we will be reversing this process; we will start with a product and then break it down into its factors. Splitting a product into factors is called factoring.
+
+![On the left, the equation 8 times 7 equals 56 is shown. 8 and 7 are labeled factors, 56 is labeled product. On the right, the equation 2x times parentheses x plus 3 equals 2 x squared plus 6x is shown. 2x and x plus 3 are labeled factors, 2 x squared plus 6x is labeled product. There is an arrow on top pointing to the right that says “multiply” in red. There is an arrow on the bottom pointing to the left that says “factor” in red.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/fe25b782e8ed39a61ae4f11748b177b2227f5339)
+
+In [The Language of Algebra](2-1-use-the-language-of-algebra) we factored numbers to find the least common multiple (LCM) of two or more numbers. Now we will factor expressions and find the _greatest common factor_ of two or more expressions. The method we use is similar to what we used to find the LCM.
+
+## Greatest Common Factor
+
+The greatest common factor (GCF) of two or more expressions is the largest expression that is a factor of all the expressions.
+
+First we will find the greatest common factor of two numbers.
+
+## Example 10.80
+
+Find the greatest common factor of 2424 and 36.36.
+
+### Solution
+
+**Step 1:** Factor each coefficient into primes. Write all variables with exponents in expanded form.
+
+Factor 24 and 36.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/dfd61c18769abf901f0cf4c7ad31c2d31fa13f5f)
+
+**Step 2:** List all factors--matching common factors in a column.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ff0d5dabd5469b3d94dbfb1ff0cf0185cb1fdc61)
+
+In each column, circle the common factors.
+
+Circle the 2, 2, and 3 that are shared by both numbers.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/4225c93176ba92029e2f8c15927f06f4a959d1b5)
+
+**Step 3:** Bring down the common factors that all expressions share.
+
+Bring down the 2, 2, 3 and then multiply.
+
+**Step 4:** Multiply the factors.
+
+The GCF of 24 and 36 is 12.
+
+Notice that since the GCF is a factor of both numbers, 2424 and 3636 can be written as multiples of 12.12.
+
+24 \= 12 · 2 36 \= 12 · 3 24 \= 12 · 2 36 \= 12 · 3
+
+## Try It 10.159
+
+Find the greatest common factor: 54,36.54,36.
+
+## Try It 10.160
+
+Find the greatest common factor: 48,80.48,80.
+
+In the previous example, we found the greatest common factor of constants. The greatest common factor of an algebraic expression can contain variables raised to powers along with coefficients. We summarize the steps we use to find the greatest common factor.
+
+## How To
+
+### Find the greatest common factor.
+
+1.  Step 1. Factor each coefficient into primes. Write all variables with exponents in expanded form.
+2.  Step 2. List all factors—matching common factors in a column. In each column, circle the common factors.
+3.  Step 3. Bring down the common factors that all expressions share.
+4.  Step 4. Multiply the factors.
+
+## Example 10.81
+
+Find the greatest common factor of 5xand15.5xand15.
+
+### Solution
+
+Factor each number into primes.  
+Circle the common factors in each column.  
+Bring down the common factors.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/4cffc2ad6d16b26491adfa0aa94fc1c0e3951b7a)
+
+The GCF of 5x and 15 is 5.
+
+## Try It 10.161
+
+Find the greatest common factor: 7y,14.7y,14.
+
+## Try It 10.162
+
+Find the greatest common factor: 22,11m.22,11m.
+
+In the examples so far, the greatest common factor was a constant. In the next two examples we will get variables in the greatest common factor.
+
+## Example 10.82
+
+Find the greatest common factor of 12x212x2 and 18x3.18x3.
+
+### Solution
+
+Factor each coefficient into primes and write  
+the variables with exponents in expanded form.  
+Circle the common factors in each column.  
+Bring down the common factors.  
+Multiply the factors.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ca578f9b915a4d3c2b87816f7cdafbf0eee96867)
+
+The GCF of12x2and18x3is6x2The GCF of12x2and18x3is6x2
+
+## Try It 10.163
+
+Find the greatest common factor: 16x2,24x3.16x2,24x3.
+
+## Try It 10.164
+
+Find the greatest common factor: 27y3,18y4.27y3,18y4.
+
+## Example 10.83
+
+Find the greatest common factor of 14x3,8x2,10x.14x3,8x2,10x.
+
+### Solution
+
+Factor each coefficient into primes and write  
+the variables with exponents in expanded form.  
+Circle the common factors in each column.  
+Bring down the common factors.  
+Multiply the factors.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/21bc30405cd51891a0b3a1b2c6aad64031e3d103)
+
+The GCF of14x3and8x2, and10xis2xThe GCF of14x3and8x2, and10xis2x
+
+## Try It 10.165
+
+Find the greatest common factor: 21x3,9x2,15x.21x3,9x2,15x.
+
+## Try It 10.166
+
+Find the greatest common factor: 25m4,35m3,20m2.25m4,35m3,20m2.
+
+## Factor the Greatest Common Factor from a Polynomial
+
+Just like in arithmetic, where it is sometimes useful to represent a number in factored form (for example, 1212 as 2·6or3·4),2·6or3·4), in algebra it can be useful to represent a polynomial in factored form. One way to do this is by finding the greatest common factor of all the terms. Remember that you can multiply a polynomial by a monomial as follows:
+
+2(x + 7)factors 2·x + 2·7 2x + 14product 2(x + 7)factors 2·x + 2·7 2x + 14product
+
+Here, we will start with a product, like 2x+14,2x+14, and end with its factors, 2(x+7).2(x+7). To do this we apply the Distributive Property “in reverse”.
+
+## Distributive Property
+
+If a,b,ca,b,c are real numbers, then
+
+a(b+c)\=ab+acandab+ac\=a(b+c)a(b+c)\=ab+acandab+ac\=a(b+c)
+
+The form on the left is used to multiply. The form on the right is used to factor.
+
+So how do we use the Distributive Property to factor a polynomial? We find the GCF of all the terms and write the polynomial as a product!
+
+## Example 10.84
+
+Factor: 2x+14.2x+14.
+
+### Solution
+
+**Step 1:** Find the GCF of all the terms of the polynomial.
+
+Find the GCF of 2x and 14.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3fc29aab19e52d5ed87a7023a2f594e44e19bfc8)
+
+**Step 2:** Rewrite each term as a product using the GCF.
+
+Rewrite 2x and 14 as products of their GCF, 2.  
+2x\=2⋅x2x\=2⋅x  
+14\=2⋅714\=2⋅7
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/7181ed2f002eacb915ce6fa9a3d88671975293d3)
+
+**Step 3:** Use the Distributive Property 'in reverse' to factor the expression.
+
+2(x+7)2(x+7)
+
+**Step 4:** Check by multiplying the factors.
+
+Check:  
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d3d2c16f43472ed83c3a197af8ca86c46d9acf5e)
+
+## Try It 10.167
+
+Factor: 4x+12.4x+12.
+
+## Try It 10.168
+
+Factor: 6a+24.6a+24.
+
+Notice that in [Example 10.84](10-6-introduction-to-factoring-polynomials#fs-id1783810), we used the word _factor_ as both a noun and a verb:
+
+Noun7is a factor of14Verbfactor2from2x+14Noun7is a factor of14Verbfactor2from2x+14
+
+## How To
+
+### Factor the greatest common factor from a polynomial.
+
+1.  Step 1. Find the GCF of all the terms of the polynomial.
+2.  Step 2. Rewrite each term as a product using the GCF.
+3.  Step 3. Use the Distributive Property ‘in reverse’ to factor the expression.
+4.  Step 4. Check by multiplying the factors.
+
+## Example 10.85
+
+Factor: 3a+3.3a+3.
+
+### Solution
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/26ec19c13febd5e71a57e0ab0fe60c13c34c2a3e)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/cff37259866caeea4922223026c3724d17f78701)
+
+Rewrite each term as a product using the GCF.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/b56935f1c7b524096e181062c768c94540e6056f)
+
+Use the Distributive Property 'in reverse' to factor the GCF.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/514dc3dd88741023913e921054898fa6ed5886cf)
+
+Check by multiplying the factors to get the original polynomial.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/2812194b2677ad931622adcd4dad82adb36f57c6)
+
+## Try It 10.169
+
+Factor: 9a+9.9a+9.
+
+## Try It 10.170
+
+Factor: 11x+11.11x+11.
+
+The expressions in the next example have several factors in common. Remember to write the GCF as the product of all the common factors.
+
+## Example 10.86
+
+Factor: 12x−60.12x−60.
+
+### Solution
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/49cb43315b6c9ee62929d1fe2d2762665573d1c8)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/c68b2cae94dd224e73aaea5e40408550ae1bbc8b)
+
+Rewrite each term as a product using the GCF.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/c3fc62a257b444e3762399156bc95a3d395460d8)
+
+Factor the GCF.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ee9aa806a0a46c15315dc068fe2aa2d4f51cbf55)
+
+Check by multiplying the factors.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/f45806fc28c073ec613fe1173e00d484dbfa116f)
+
+## Try It 10.171
+
+Factor: 11x−44.11x−44.
+
+## Try It 10.172
+
+Factor: 13y−52.13y−52.
+
+Now we’ll factor the greatest common factor from a trinomial. We start by finding the GCF of all three terms.
+
+## Example 10.87
+
+Factor: 3y2+6y+9.3y2+6y+9.
+
+### Solution
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/60f6de307f937dedb1a328736fcfd79b92d206e6)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/9be6a5328e48dab0600d381c446ff6b8b8a352f8)
+
+Rewrite each term as a product using the GCF.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/36f6d72b8404f9d5913039c0c41705c35f675c4e)
+
+Factor the GCF.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/2223536e2a54c0eeb7b975262791fe090ab424f6)
+
+Check by multiplying.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/c2bd5afcb99985fefd44dcf070433eaade82a0fb)
+
+## Try It 10.173
+
+Factor: 4y2+8y+12.4y2+8y+12.
+
+## Try It 10.174
+
+Factor: 6x2+42x−12.6x2+42x−12.
+
+In the next example, we factor a variable from a binomial.
+
+## Example 10.88
+
+Factor: 6x2+5x.6x2+5x.
+
+### Solution
+
+6x2+5x6x2+5x
+
+Find the GCF of 6x26x2 and 5x5x and the math that goes with it.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/730d01c45766cbbb2bb604d69fe2b3185122b34e)
+
+Rewrite each term as a product.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/33cc54bcc9be3923318c0597d88f1a4b734b8dde)
+
+Factor the GCF.
+
+x(6x+5)x(6x+5)
+
+Check by multiplying.
+
+x(6x+5)x(6x+5)  
+x⋅6x+x⋅5x⋅6x+x⋅5  
+6x2+5x✓6x2+5x✓
+
+## Try It 10.175
+
+Factor: 9x2+7x.9x2+7x.
+
+## Try It 10.176
+
+Factor: 5a2−12a.5a2−12a.
+
+When there are several common factors, as we’ll see in the next two examples, good organization and neat work helps!
+
+## Example 10.89
+
+Factor: 4x3−20x2.4x3−20x2.
+
+### Solution
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a11bf965de9516f1ff949d811b4be3953e783a99)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/f2d632cc0eb7ac06bad95ed4a64ec8d407462673)
+
+Rewrite each term.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a1b7dae3d3ccef9ce0bd08db637f5adbed75ea28)
+
+Factor the GCF.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/b6029f67d1db03184d779fe4081ce8121aa71420)
+
+Check.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/439190cb2a216a41105ba4149b220f076189ef87)
+
+## Try It 10.177
+
+Factor: 2x3+12x2.2x3+12x2.
+
+## Try It 10.178
+
+Factor: 6y3−15y2.6y3−15y2.
+
+## Example 10.90
+
+Factor: 21y2+35y.21y2+35y.
+
+### Solution
+
+Find the GCF of 21y221y2 and 35y35y
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0dd586acb9324859f23dc7663b26fb2b0b910d0b)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/86a2532335924c5d76f151dec151ab7444d4ca88)
+
+Rewrite each term.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/5952b9e7702f3c552f009dacffd32fbcc80e9ab4)
+
+Factor the GCF.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0390d2d1050678b91eae6f7f9aca9f7108c8b077)
+
+## Try It 10.179
+
+Factor: 18y2+63y.18y2+63y.
+
+## Try It 10.180
+
+Factor: 32k2+56k.32k2+56k.
+
+## Example 10.91
+
+Factor: 14x3+8x2−10x.14x3+8x2−10x.
+
+### Solution
+
+Previously, we found the GCF of 14x3,8x2,and10x14x3,8x2,and10x to be 2x.2x.
+
+14x3+8x2−10x14x3+8x2−10x
+
+Rewrite each term using the GCF, 2x.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/8cc51136c2579febf0a973e9dce0a6f96f5857d6)
+
+Factor the GCF.
+
+2x(7x2+4x−5)2x(7x2+4x−5)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/6d0c6f21d653727556ccc24d0d675ba00f754c09)
+
+## Try It 10.181
+
+Factor: 18y3−6y2−24y.18y3−6y2−24y.
+
+## Try It 10.182
+
+Factor: 16x3+8x2−12x.16x3+8x2−12x.
+
+When the leading coefficient, the coefficient of the first term, is negative, we factor the negative out as part of the GCF.
+
+## Example 10.92
+
+Factor: −9y−27.−9y−27.
+
+### Solution
+
+When the leading coefficient is negative, the GCF will be negative. Ignoring the signs of the terms, we first find the GCF of 9_y_ and 27 is 9.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/bd35e6030b07a474028e0d3517a95a6e0d9b9209)
+
+Since the expression −9y−27 has a negative leading coefficient, we use −9 as the GCF.
+
+−9y − 27−9y − 27
+
+Rewrite each term using the GCF.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/f81ec670ea5c465b6c9464f3b5a3abe6b08f3f72)
+
+Factor the GCF.
+
+−9(y+3)−9(y+3)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/90fa745cd0a3b01cbc25b7afeb2e3669312804d8)
+
+## Try It 10.183
+
+Factor: −5y−35.−5y−35.
+
+## Try It 10.184
+
+Factor: −16z−56.−16z−56.
+
+Pay close attention to the signs of the terms in the next example.
+
+## Example 10.93
+
+Factor: −4a2+16a.−4a2+16a.
+
+### Solution
+
+The leading coefficient is negative, so the GCF will be negative.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/b698a13a4b3d668ee293552333d80dfe918a3906)
+
+Since the leading coefficient is negative, the GCF is negative, −4_a_.
+
+−4a2+16a−4a2+16a
+
+Rewrite each term.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/6eda761fbdf350e641632efdb6c29247203f6b2a)
+
+Factor the GCF.
+
+−4a(a−4)−4a(a−4)
+
+Check on your own by multiplying.
+
+## Try It 10.185
+
+Factor: −7a2+21a.−7a2+21a.
+
+## Try It 10.186
+
+Factor: −6x2+x.−6x2+x.
+
+## Media
+
+### ACCESS ADDITIONAL ONLINE RESOURCES
+
+-   [Factor GCF](http://www.openstax.org/l/24factorgcf)
+-   [Factor a Binomial](http://www.openstax.org/l/24factorbinomi)
+-   [Identify GCF](http://www.openstax.org/l/24identifygcf)
+
+## Section 10.6 Exercises
+
+### Practice Makes Perfect
+
+**Find the Greatest Common Factor of Two or More Expressions**
+
+In the following exercises, find the greatest common factor.
+
+422.
+
+40 , 56 40 , 56
+
+[423](chapter-10).
+
+45 , 75 45 , 75
+
+424.
+
+72 , 162 72 , 162
+
+[425](chapter-10).
+
+150 , 275 150 , 275
+
+426.
+
+3 x , 12 3 x , 12
+
+[427](chapter-10).
+
+4 y , 28 4 y , 28
+
+428.
+
+10 a , 50 10 a , 50
+
+[429](chapter-10).
+
+5 b , 30 5 b , 30
+
+430.
+
+16 y , 24 y 2 16 y , 24 y 2
+
+[431](chapter-10).
+
+9 x , 15 x 2 9 x , 15 x 2
+
+432.
+
+18 m 3 , 36 m 2 18 m 3 , 36 m 2
+
+[433](chapter-10).
+
+12 p 4 , 48 p 3 12 p 4 , 48 p 3
+
+434.
+
+10 x , 25 x 2 , 15 x 3 10 x , 25 x 2 , 15 x 3
+
+[435](chapter-10).
+
+18 a , 6 a 2 , 22 a 3 18 a , 6 a 2 , 22 a 3
+
+436.
+
+24 u , 6 u 2 , 30 u 3 24 u , 6 u 2 , 30 u 3
+
+[437](chapter-10).
+
+40 y , 10 y 2 , 90 y 3 40 y , 10 y 2 , 90 y 3
+
+438.
+
+15 a 4 , 9 a 5 , 21 a 6 15 a 4 , 9 a 5 , 21 a 6
+
+[439](chapter-10).
+
+35 x 3 , 10 x 4 , 5 x 5 35 x 3 , 10 x 4 , 5 x 5
+
+440.
+
+27 y 2 , 45 y 3 , 9 y 4 27 y 2 , 45 y 3 , 9 y 4
+
+[441](chapter-10).
+
+14 b 2 , 35 b 3 , 63 b 4 14 b 2 , 35 b 3 , 63 b 4
+
+**Factor the Greatest Common Factor from a Polynomial**
+
+In the following exercises, factor the greatest common factor from each polynomial.
+
+442.
+
+2 x + 8 2 x + 8
+
+[443](chapter-10).
+
+5 y + 15 5 y + 15
+
+444.
+
+3 a − 24 3 a − 24
+
+[445](chapter-10).
+
+4 b − 20 4 b − 20
+
+446.
+
+9 y − 9 9 y − 9
+
+[447](chapter-10).
+
+7 x − 7 7 x − 7
+
+448.
+
+5 m 2 + 20 m + 35 5 m 2 + 20 m + 35
+
+[449](chapter-10).
+
+3 n 2 + 21 n + 12 3 n 2 + 21 n + 12
+
+450.
+
+8 p 2 + 32 p + 48 8 p 2 + 32 p + 48
+
+[451](chapter-10).
+
+6 q 2 + 30 q + 42 6 q 2 + 30 q + 42
+
+452.
+
+8 q 2 + 15 q 8 q 2 + 15 q
+
+[453](chapter-10).
+
+9 c 2 + 22 c 9 c 2 + 22 c
+
+454.
+
+13 k 2 + 5 k 13 k 2 + 5 k
+
+[455](chapter-10).
+
+17 x 2 + 7 x 17 x 2 + 7 x
+
+456.
+
+5 c 2 + 9 c 5 c 2 + 9 c
+
+[457](chapter-10).
+
+4 q 2 + 7 q 4 q 2 + 7 q
+
+458.
+
+5 p 2 + 25 p 5 p 2 + 25 p
+
+[459](chapter-10).
+
+3 r 2 + 27 r 3 r 2 + 27 r
+
+460.
+
+24 q 2 − 12 q 24 q 2 − 12 q
+
+[461](chapter-10).
+
+30 u 2 − 10 u 30 u 2 − 10 u
+
+462.
+
+y z + 4 z y z + 4 z
+
+[463](chapter-10).
+
+a b + 8 b a b + 8 b
+
+464.
+
+60 x − 6 x 3 60 x − 6 x 3
+
+[465](chapter-10).
+
+55 y − 11 y 4 55 y − 11 y 4
+
+466.
+
+48 r 4 − 12 r 3 48 r 4 − 12 r 3
+
+[467](chapter-10).
+
+45 c 3 − 15 c 2 45 c 3 − 15 c 2
+
+468.
+
+4 a 3 − 4 a b 2 4 a 3 − 4 a b 2
+
+[469](chapter-10).
+
+6 c 3 − 6 c d 2 6 c 3 − 6 c d 2
+
+470.
+
+30 u 3 + 80 u 2 30 u 3 + 80 u 2
+
+[471](chapter-10).
+
+48 x 3 + 72 x 2 48 x 3 + 72 x 2
+
+472.
+
+120 y 6 + 48 y 4 120 y 6 + 48 y 4
+
+[473](chapter-10).
+
+144 a 6 + 90 a 3 144 a 6 + 90 a 3
+
+474.
+
+4 q 2 + 24 q + 28 4 q 2 + 24 q + 28
+
+[475](chapter-10).
+
+10 y 2 + 50 y + 40 10 y 2 + 50 y + 40
+
+476.
+
+15 z 2 − 30 z − 90 15 z 2 − 30 z − 90
+
+[477](chapter-10).
+
+12 u 2 − 36 u − 108 12 u 2 − 36 u − 108
+
+478.
+
+3 a 4 − 24 a 3 + 18 a 2 3 a 4 − 24 a 3 + 18 a 2
+
+[479](chapter-10).
+
+5 p 4 − 20 p 3 − 15 p 2 5 p 4 − 20 p 3 − 15 p 2
+
+480.
+
+11 x 6 + 44 x 5 − 121 x 4 11 x 6 + 44 x 5 − 121 x 4
+
+[481](chapter-10).
+
+8 c 5 + 40 c 4 − 56 c 3 8 c 5 + 40 c 4 − 56 c 3
+
+482.
+
+−3 n − 24 −3 n − 24
+
+[483](chapter-10).
+
+−7 p − 84 −7 p − 84
+
+484.
+
+−15 a 2 − 40 a −15 a 2 − 40 a
+
+[485](chapter-10).
+
+−18 b 2 − 66 b −18 b 2 − 66 b
+
+486.
+
+−10 y 3 + 60 y 2 −10 y 3 + 60 y 2
+
+[487](chapter-10).
+
+−8 a 3 + 32 a 2 −8 a 3 + 32 a 2
+
+488.
+
+−4 u 5 + 56 u 3 −4 u 5 + 56 u 3
+
+[489](chapter-10).
+
+−9 b 5 + 63 b 3 −9 b 5 + 63 b 3
+
+### Everyday Math
+
+490.
+
+**Revenue** A manufacturer of microwave ovens has found that the revenue received from selling microwaves a cost of pp dollars each is given by the polynomial −5p2+150p.−5p2+150p. Factor the greatest common factor from this polynomial.
+
+[491](chapter-10).
+
+**Height of a baseball** The height of a baseball hit with velocity 8080 feet/second at 44 feet above ground level is −16t2+80t+4,−16t2+80t+4, with t\=t\= the number of seconds since it was hit. Factor the greatest common factor from this polynomial.
+
+### Writing Exercises
+
+492.
+
+The greatest common factor of 3636 and 6060 is 12.12. Explain what this means.
+
+[493](chapter-10).
+
+What is the GCF of y4y4, y5y5, and y10y10? Write a general rule that tells how to find the GCF of yaya, ybyb, and ycyc.
+
+### Self Check
+
+ⓐ After completing the exercises, use this checklist to evaluate your mastery of the objectives of this section.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/cd9bc0be7e16841a3b3ec3f74afc73ec35cdd47c)
+
+ⓑ Overall, after looking at the checklist, do you think you are well-prepared for the next Chapter? Why or why not?

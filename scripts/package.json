@@ -1,0 +1,24 @@
+{
+  "name": "@sutradhar/scripts",
+  "version": "1.0.0",
+  "description": "Utility scripts for Sutradhar",
+  "main": "index.js",
+  "scripts": {
+    "parse-cartridges": "ts-node parse-openstax-cartridges.ts",
+    "parse-cartridge": "ts-node parse-openstax-cartridges.ts",
+    "enhance-content": "ts-node enhance-parsed-content.ts",
+    "index-all": "ts-node index-all-content.ts"
+  },
+  "dependencies": {
+    "xml2js": "^0.6.2",
+    "turndown": "^7.1.3",
+    "@types/xml2js": "^0.4.14",
+    "@types/turndown": "^5.0.5"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3",
+    "@types/node": "^20.19.24"
+  }
+}
+

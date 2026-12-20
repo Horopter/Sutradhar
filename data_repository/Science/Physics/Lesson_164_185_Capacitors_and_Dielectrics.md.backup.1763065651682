@@ -1,0 +1,407 @@
+## Section Learning Objectives
+
+By the end of this section, you will be able to do the following:
+
+-   Calculate the energy stored in a charged capacitor and the capacitance of a capacitor
+-   Explain the properties of capacitors and dielectrics
+
+## Teacher Support
+
+### Teacher Support
+
+The learning objectives in this section will help your students master the following standards:
+
+-   (5) The student knows the nature of forces in the physical world. The student is expected to:
+    -   (F) design construct, and calculate in terms of current through, potential difference across, resistance of, and power used by electric circuit elements connected in both series and parallel combinations.
+
+In addition, the High School Physics Laboratory Manual addresses content in this section in the lab titled: Electric Charge as well as the following standards:
+
+-   (5) The student knows the nature of forces in the physical world. The student is expected to:
+    -   (F) design construct, and calculate in terms of current through, potential difference across, resistance of, and power used by electric circuit elements connected in both series and parallel combinations.
+
+## Section Key Terms
+
+capacitor
+
+dielectric
+
+## Teacher Support
+
+### Teacher Support
+
+To present capacitors, this section emphasizes their capacity to store energy. Dielectrics are introduced as a way to increase the amount of energy that can be stored in a capacitor. To introduce the idea of energy storage, discuss with students other mechanisms of storing energy, such as dams or batteries. Ask which have greater capacity.
+
+## Capacitors
+
+## Teacher Support
+
+### Teacher Support
+
+Explain that electrical capacitors are vital parts of all electrical circuits. In fact, all electrical devices have a capacitance even if a capacitor is not explicitly put into the device.
+
+\[BL\]Have students define how the word _capacity_ is used in everyday life. Have them look up the definition in the dictionary. Compare and contrast the everyday meaning with the meaning of the term in physics.
+
+\[OL\]Ask students whether they have heard the word _capacitor_ used in conjunction with electricity, such as in power stations or electric circuits. Have them describe how the word is used.
+
+\[AL\]Discuss how a spring has a capacity to store mechanical energy. Discuss which properties of the spring would increase its capacity to store energy. Point out that these properties are intrinsic to the spring.
+
+Consider again the X-ray tube discussed in the previous sample problem. How can a uniform electric field be produced? A single positive charge produces an electric field that points away from it, as in [Figure 18.17](18-3-electric-field). This field is not uniform, because the space between the lines increases as you move away from the charge. However, if we combine a positive and a negative charge, we obtain the electric field shown in [Figure 18.19](18-3-electric-field)(a). Notice that, between the charges, the electric field lines are more equally spaced.
+
+What happens if we place, say, five positive charges in a line across from five negative charges, as in [Figure 18.27](18-5-capacitors-and-dielectrics#Figure_18_05_embryonic)? Now the region between the lines of charge contains a fairly uniform electric field.
+
+![This diagram shows five red dots forming a vertical column on the left side and five blue dots forming a second vertical column on the right side. Each red dot is marked with a “plus” symbol, and each blue dot is marked with a “minus” symbol. Surrounding these dots are small arrows pointing in various directions. Between the two columns of dots, most of the arrows point rightward, from the red dots toward the blue ones. The arrows around each red dot point away from it, and most arrows around each blue dot point toward it.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a586da1d9fd8f7af540f3e0c6bb4db7a10e395c4)
+
+Figure 18.27 The red dots are positive charges, and the blue dots are negative charges. The electric-field direction is shown by the red arrows. Notice that the electric field between the positive and negative dots is fairly uniform.
+
+We can extend this idea even further and into two dimensions by placing two metallic plates face to face and charging one with positive charge and the other with an equal magnitude of negative charge. This can be done by connecting one plate to the positive terminal of a battery and the other plate to the negative terminal, as shown in [Figure 18.28](18-5-capacitors-and-dielectrics#Figure_18_05_parallelca). The electric field between these charged plates will be extremely uniform.
+
+![This figure shows two parallel strips in vertical orientation connected to the terminals of a battery. The strip on the left has a series of “plus” signs and is labeled “plus Q”. It is connected to the battery terminal marked with a “plus” sign. The strip on the right has a series of “minus” signs and is labeled “minus Q”. It is connected to the battery terminal marked with a “minus” sign. Between the strips is a series of horizontal lines, and below these lines is a label that says, “E is proportional to Q”, using a proportionality sign.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a7571a4906062d4dd03e313627d704d10124fa59)
+
+Figure 18.28 Two parallel metal plates are charged with opposite charge, by connecting the plates to the opposite terminals of a battery. The magnitude of the charge on each plate is the same.
+
+Let’s think about the work required to charge these plates. Before the plates are connected to the battery, they are neutral—that is, they have zero net charge. Placing the first positive charge on the left plate and the first negative charge on the right plate requires very little work, because the plates are neutral, so no opposing charges are present. Now consider placing a second positive charge on the left plate and a second negative charge on the right plate. Because the first two charges repel the new arrivals, a force must be applied to the two new charges over a distance to put them on the plates. This is the definition of work, which means that, compared with the first pair, more work is required to put the second pair of charges on the plates. To place the third positive and negative charges on the plates requires yet more work, and so on. Where does this work come from? The battery! Its chemical potential energy is converted into the work required to separate the positive and negative charges.
+
+Although the battery does work, this work remains within the battery-plate system. Therefore, conservation of energy tells us that, if the potential energy of the battery decreases to separate charges, the energy of another part of the system must increase by the same amount. In fact, the energy from the battery is stored in the electric field between the plates. This idea is analogous to considering that the potential energy of a raised hammer is stored in Earth’s gravitational field. If the gravitational field were to disappear, the hammer would have no potential energy. Likewise, if no electric field existed between the plates, no energy would be stored between them.
+
+If we now disconnect the plates from the battery, they will hold the energy. We could connect the plates to a lightbulb, for example, and the lightbulb would light up until this energy was used up. These plates thus have the capacity to store energy. For this reason, an arrangement such as this is called a capacitor. A capacitor is an arrangement of objects that, by virtue of their geometry, can store energy an electric field.
+
+Various real capacitors are shown in [Figure 18.29](18-5-capacitors-and-dielectrics#Figure_18_05_capacitors). They are usually made from conducting plates or sheets that are separated by an insulating material. They can be flat or rolled up or have other geometries.
+
+![This is a photograph showing seven small capacitors, of varying shapes and colors, usually found in electronic circuits.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d57252f9bc0f3b07035507943b74666d753dcb51)
+
+Figure 18.29 Some typical capacitors. (credit: Windell Oskay)
+
+The capacity of a capacitor is defined by its capacitance _C_, which is given by
+
+C\= Q V , C\= Q V ,
+
+18.35
+
+where _Q_ is the _magnitude_ of the charge on each capacitor plate, and _V_ is the potential difference in going from the negative plate to the positive plate. This means that both _Q_ and _V_ are always positive, so the capacitance is always positive. We can see from the equation for capacitance that the units of capacitance are C/V, which are called farads (F) after the nineteenth-century English physicist Michael Faraday.
+
+The equation C\=Q/V C\=Q/V makes sense: A parallel-plate capacitor (like the one shown in [Figure 18.28](18-5-capacitors-and-dielectrics#Figure_18_05_parallelca)) the size of a football field could hold a lot of charge without requiring too much work per unit charge to push the charge into the capacitor. Thus, _Q_ would be large, and _V_ would be small, so the capacitance _C_ would be very large. Squeezing the same charge into a capacitor the size of a fingernail would require much more work, so _V_ would be very large, and the capacitance would be much smaller.
+
+Although the equation C\=Q/V C\=Q/V makes it seem that capacitance depends on voltage, in fact it does not. For a given capacitor, the ratio of the charge stored in the capacitor to the voltage difference between the plates of the capacitor always remains the same. Capacitance is determined by the geometry of the capacitor and the materials that it is made from. For a parallel-plate capacitor with nothing between its plates, the capacitance is given by
+
+C 0 \= ε 0 A d , C 0 \= ε 0 A d ,
+
+18.36
+
+where _A_ is the area of the plates of the capacitor and _d_ is their separation. We use C 0 C 0 instead of _C_, because the capacitor has nothing between its plates (in the next section, we’ll see what happens when this is not the case). The constant ε 0 , ε 0 , read _epsilon zero_ is called the permittivity of free space, and its value is
+
+ε 0 \=8.85× 10 −12  F/m ε 0 \=8.85× 10 −12  F/m
+
+18.37
+
+Coming back to the energy stored in a capacitor, we can ask exactly how much energy a capacitor stores. If a capacitor is charged by putting a voltage _V_ across it for example, by connecting it to a battery with voltage _V_—the electrical potential energy stored in the capacitor is
+
+U E \= 1 2 C V 2 . U E \= 1 2 C V 2 .
+
+18.38
+
+Notice that the form of this equation is similar to that for kinetic energy, K\= 1 2 m v 2 K\= 1 2 m v 2 .
+
+## Watch Physics
+
+### Where does Capacitance Come From?
+
+This video shows how capacitance is defined and why it depends only on the geometric properties of the capacitor, not on voltage or charge stored. In so doing, it provides a good review of the concepts of work and electric potential.
+
+[Access multimedia content](http://openstax.org/books/physics/pages/18-5-capacitors-and-dielectrics) <!-- no-selfclose -->
+
+## Grasp Check
+
+If you increase the distance between the plates of a capacitor, how does the capacitance change?
+
+1.  Doubling the distance between capacitor plates will reduce the capacitance four fold.
+2.  Doubling the distance between capacitor plates will reduce the capacitance two fold.
+3.  Doubling the distance between capacitor plates will increase the capacitance two times.
+4.  Doubling the distance between capacitor plates will increase the capacitance four times.
+
+## Virtual Physics
+
+### Charge your Capacitor
+
+[Access multimedia content](http://openstax.org/books/physics/pages/18-5-capacitors-and-dielectrics) <!-- no-selfclose -->
+
+In this simulation, you are presented with a parallel-plate capacitor connected to a variable-voltage battery. The battery is initially at zero volts, so no charge is on the capacitor. Slide the battery slider up and down to change the battery voltage, and observe the charges that accumulate on the plates. Display the capacitance, top-plate charge, and stored energy as you vary the battery voltage. You can also display the electric-field lines in the capacitor. Finally, probe the voltage between different points in this circuit with the help of the voltmeter.
+
+## Grasp Check
+
+True or false— In a capacitor, the stored energy is always positive, regardless of whether the top plate is charged with negative or positive charge.
+
+1.  false
+2.  true
+
+## Worked Example
+
+### Capacitance and Charge Stored in a Parallel Plate Capacitor
+
+(a) What is the capacitance of a parallel-plate capacitor with metal plates, each of area 1.00 m2, separated by 0.0010 m? (b) What charge is stored in this capacitor if a voltage of 3.00 × 103 V is applied to it?
+
+## Strategy FOR (A)
+
+Use the equation C 0 \= ε 0 A d C 0 \= ε 0 A d .
+
+Solution for (a)
+
+Entering the given values into this equation for the capacitance of a parallel-plate capacitor yields
+
+C \= ε 0 A d \= ( 8.85× 10 −12  F/m ) 1.00 m 2 0.0010m \= 8.9× 10 −9  F \= 8.9nF . C \= ε 0 A d \= ( 8.85× 10 −12  F/m ) 1.00 m 2 0.0010m \= 8.9× 10 −9  F \= 8.9nF .
+
+18.39
+
+Discussion for (a)
+
+This small value for the capacitance indicates how difficult it is to make a device with a large capacitance. Special techniques help, such as using very-large-area thin foils placed close together or using a dielectric (to be discussed below).
+
+## Strategy FOR (B)
+
+Knowing _C_, find the charge stored by solving the equation C\=Q/V C\=Q/V , for the charge _Q_.
+
+Solution for (b)
+
+The charge _Q_ on the capacitor is
+
+Q \= CV \= ( 8.9× 10 −9 F )( 3.00× 10 3 V ) \= 2.7× 10 −5 C . Q \= CV \= ( 8.9× 10 −9 F )( 3.00× 10 3 V ) \= 2.7× 10 −5 C .
+
+18.40
+
+Discussion for (b)
+
+This charge is only slightly greater than typical static electricity charges. More charge could be stored by using a dielectric between the capacitor plates.
+
+## Worked Example
+
+### What battery is needed to charge a capacitor?
+
+Your friend provides you with a 10μF 10μF capacitor. To store 120μC 120μC on this capacitor, what voltage battery should you buy?
+
+## Strategy
+
+Use the equation C\=Q/V C\=Q/V to find the voltage needed to charge the capacitor.
+
+Solution
+
+Solving C\=Q/V C\=Q/V for the voltage gives V\=Q/C V\=Q/C . Inserting C\=10μF\=10× 10 −6 F C\=10μF\=10× 10 −6 F and Q\=120μC\=120× 10 −6 C Q\=120μC\=120× 10 −6 C gives
+
+V\= Q C \= 120× 10 −6 C 10× 10 −6 F \=12V V\= Q C \= 120× 10 −6 C 10× 10 −6 F \=12V
+
+18.41
+
+Discussion
+
+Such a battery should be easy to procure. There is still a question of whether the battery contains enough energy to provide the desired charge. The equation U E \= 1 2 C V 2 U E \= 1 2 C V 2 allows us to calculate the required energy.
+
+U E \= 1 2 C V 2 \= 1 2 ( 10× 10 −6 F ) ( 12V ) 2 \=72mJ U E \= 1 2 C V 2 \= 1 2 ( 10× 10 −6 F ) ( 12V ) 2 \=72mJ
+
+18.42
+
+A typical commercial battery can easily provide this much energy.
+
+## Practice Problems
+
+23.
+
+What is the voltage on a 35 μF with 25 nC of charge?
+
+1.  8.75 × 10−13 V
+2.  0.71 × 10−3 V
+3.  1.4 × 10−3 V
+4.  1.4 × 103 V
+
+24.
+
+Which voltage is across a 100 μF capacitor that stores 10 J of energy?
+
+1.  −4.5 × 102 V
+2.  4.5 × 102 V
+3.  ±4.5 × 102 V
+4.  ±9 × 102 V
+
+## Dielectrics
+
+## Teacher Support
+
+### Teacher Support
+
+Explain that _dielectric_ is short for _dielectric material_, which has specific electrical properties to be discussed in this section. The word _dielectric_ is used to indicate the energy-storage capacity of a material. Remind students that _insulator_ is used to indicate the ability of a material to prevent the passage of electric charge.
+
+\[BL\]\[OL\]Point out that the prefix _di_ means two or double. Combined with the word _electric_, this implies that a dielectric can have two electric charges.
+
+\[AL\]Ask students whether they know of other words that use the prefix _di_ in science (diatomic, carbon dioxide, dipole, …).
+
+Before working through some sample problems, let’s look at what happens if we put an insulating material between the plates of a capacitor that has been charged and then disconnected from the charging battery, as illustrated in [Figure 18.30](18-5-capacitors-and-dielectrics#Figure_18_05_dielectric). Because the material is insulating, the charge cannot move through it from one plate to the other, so the charge _Q_ on the capacitor does not change. An electric field exists between the plates of a charged capacitor, so the insulating material becomes polarized, as shown in the lower part of the figure. An electrically insulating material that becomes polarized in an electric field is called a dielectric.
+
+[Figure 18.30](18-5-capacitors-and-dielectrics#Figure_18_05_dielectric) shows that the negative charge in the molecules in the material shifts to the left, toward the positive charge of the capacitor. This shift is due to the electric field, which applies a force to the left on the electrons in the molecules of the dielectric. The right sides of the molecules are now missing a bit of negative charge, so their net charge is positive.
+
+![This figure has two panels. The upper panel shows two parallel strips in vertical orientation. The strip on the left has a series of “plus” signs and is labeled “plus Q”. The strip on the right has a series of “minus” signs and is labeled “minus Q”. Between the strips is a series of horizontal arrows pointing from left to right, and below the arrows is a label that says “No dielectric”. The lower panel shows two similar strips, with the strip on the left containing “plus” signs and labeled “plus Q”, and the one on the right containing “minus” signs and labeled “minus Q”. Between the strips is a grid of elliptical shapes of equal size, each containing a “minus” sign on the left and a “plus” sign on the right. The whole group of ellipses is labeled “With dielectric”, and one ellipse is labeled “Polarized molecule”. A label pointing to a minus sign within an ellipse says “Negative charge on surface”, and another label pointing to a plus sign within an ellipse says “Positive charge on surface”. Also, a series of short, rightward pointing arrows lie on each side of the grid of ellipses.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/bc4fdb01e8e44ffcf6a726386719f4df5427d971)
+
+Figure 18.30 The top and bottom capacitors carry the same charge _Q_. The top capacitor has no dielectric between its plates. The bottom capacitor has a dielectric between its plates. The molecules in the dielectric are polarized by the electric field of the capacitor.
+
+## Teacher Support
+
+### Teacher Support
+
+Point out the positive and negative surface charge on each side of the dielectric. Discuss with students that the electric-field lines are drawn so that they touch the surface charges, because electric-field lines always start or terminate on a charge. Thus, fewer electric-field lines will traverse the dielectric, meaning the electric field is weaker inside the dielectric.
+
+All electrically insulating materials are dielectrics, but some are _better_ dielectrics than others. A good dielectric is one whose molecules allow their electrons to shift strongly in an electric field. In other words, an electric field pulls their electrons a fair bit away from their atom, but they do not escape completely from their atom (which is why they are insulators).
+
+[Figure 18.31](18-5-capacitors-and-dielectrics#Figure_18_05_dielectinc) shows a macroscopic view of a dielectric in a charged capacitor. Notice that the electric-field lines in the capacitor with the dielectric are spaced farther apart than the electric-field lines in the capacitor with no dielectric. This means that the electric field in the dielectric is weaker, so it stores less electrical potential energy than the electric field in the capacitor with no dielectric.
+
+Where has this energy gone? In fact, the molecules in the dielectric act like tiny springs, and the energy in the electric field goes into stretching these springs. With the electric field thus weakened, the voltage difference between the two sides of the capacitor is smaller, so it becomes easier to put more charge on the capacitor. Placing a dielectric in a capacitor before charging it therefore allows more charge and potential energy to be stored in the capacitor. A parallel plate with a dielectric has a capacitance of
+
+C\=κ ε 0 A d \=κ C 0 , C\=κ ε 0 A d \=κ C 0 ,
+
+18.43
+
+where κ κ (_kappa_) is a dimensionless constant called the _dielectric constant_. Because κ κ is greater than 1 for dielectrics, the capacitance increases when a dielectric is placed between the capacitor plates. The dielectric constant of several materials is shown in [Table 18.1](18-5-capacitors-and-dielectrics#Table_18_01).
+
+Material
+
+Dielectric Constant ( κ κ )
+
+Vacuum
+
+1.00000
+
+Air
+
+1.00059
+
+Fused quartz
+
+3.78
+
+Neoprene rubber
+
+6.7
+
+Nylon
+
+3.4
+
+Paper
+
+3.7
+
+Polystyrene
+
+2.56
+
+Pyrex glass
+
+5.6
+
+Silicon oil
+
+2.5
+
+Strontium titanate
+
+233
+
+Teflon
+
+2.1
+
+Water
+
+80
+
+Table 18.1 Dielectric Constants for Various Materials at 20 °C
+
+![This figure has two panels. The upper panel shows two parallel strips in vertical orientation. The strip on the left has a series of plus signs and is labeled “plus Q”. The strip on the right has a series of minus signs and is labeled “minus Q”. Between the strips is a series of horizontal arrows pointing from left to right, and below the arrows is a label that says “No dielectric”. The lower panel shows two similar strips, with the strip on the left containing plus signs and labeled “plus Q”, and the one on the right containing minus signs and labeled “minus Q”. Between the strips is a rectangle labeled “With dielectric”, with a few minus signs along its left edge and a few plus signs along its right edge. Also, between the strips are several long arrows pointing rightward and going from the left strip to the right one. In addition, a series of short, rightward pointing arrows lie between the left strip and the rectangle and between the rectangle and the right strip.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0b3f0a54702ab6da9e151ecc685d9d5ab15dc0d0)
+
+Figure 18.31 The top and bottom capacitors carry the same charge Q. The top capacitor has no dielectric between its plates. The bottom capacitor has a dielectric between its plates. Because some electric-field lines terminate and start on polarization charges in the dielectric, the electric field is less strong in the capacitor. Thus, for the same charge, a capacitor stores less energy when it contains a dielectric.
+
+## Teacher Support
+
+### Teacher Support
+
+Emphasize that the electric-field lines in the dielectric are less dense than in the capacitor with no dielectric, which shows that the electric field is weaker in the dielectric.
+
+## Worked Example
+
+### Capacitor for Camera Flash
+
+A typical flash for a point-and-shoot camera uses a capacitor of about 200μF 200μF . (a) If the potential difference between the capacitor plates is 100 V—that is, 100 V is placed “across the capacitor,” how much energy is stored in the capacitor? (b) If the dielectric used in the capacitor were a 0.010-mm-thick sheet of nylon, what would be the surface area of the capacitor plates?
+
+## Strategy FOR (A)
+
+Given that V\=100V V\=100V and C\=200× 10 −6 F C\=200× 10 −6 F , we can use the equation U E \= 1 2 C V 2 U E \= 1 2 C V 2 , to find the electric potential energy stored in the capacitor.
+
+Solution for (a)
+
+Inserting the given quantities into U E \= 1 2 C V 2 U E \= 1 2 C V 2 gives
+
+U E \= 1 2 C V 2 \= 1 2 ( 200× 10 −6 F ) ( 100V ) 2 \= 1.0J . U E \= 1 2 C V 2 \= 1 2 ( 200× 10 −6 F ) ( 100V ) 2 \= 1.0J .
+
+18.44
+
+Discussion for (a)
+
+This is enough energy to lift a 1-kg ball about 1 m up from the ground. The flash lasts for about 0.001 s, so the power delivered by the capacitor during this brief time is P\= U E t \= 1.0J 0.001s \=1kW P\= U E t \= 1.0J 0.001s \=1kW . Considering that a car engine delivers about 100 kW of power, this is not bad for a little capacitor!
+
+## Strategy FOR (B)
+
+Because the capacitor plates are in contact with the dielectric, we know that the spacing between the capacitor plates is d\=0.010mm\=1.0× 10 −5 m d\=0.010mm\=1.0× 10 −5 m . From the previous table, the dielectric constant of nylon is κ\=3.4 κ\=3.4 . We can now use the equation C\=κ ε 0 A d C\=κ ε 0 A d to find the area _A_ of the capacitor.
+
+Solution (b)
+
+Solving the equation for the area _A_ and inserting the known quantities gives
+
+C \= κ ε 0 A d A \= Cd κ ε 0 \= ( 200× 10 −6 F )( 1.0× 10 −5 m ) ( 3.4 )( 8.85× 10 −12  F/m ) \= 66 m 2 . C \= κ ε 0 A d A \= Cd κ ε 0 \= ( 200× 10 −6 F )( 1.0× 10 −5 m ) ( 3.4 )( 8.85× 10 −12  F/m ) \= 66 m 2 .
+
+18.45
+
+Discussion for (b)
+
+This is much too large an area to roll into a capacitor small enough to fit in a handheld camera. This is why these capacitors don’t use simple dielectrics but a more advanced technology to obtain a high capacitance.
+
+## Practice Problems
+
+25.
+
+With 12 V across a capacitor, it accepts 10 mC of charge. What is its capacitance?
+
+1.  0.83 _μ_F
+2.  83 _μ_F
+3.  120 _μ_F
+4.  830 _μ_F
+
+26.
+
+A parallel-plate capacitor has an area of 10 cm2 and the plates are separated by 100 _μ_m . If the capacitor contains paper between the plates, what is its capacitance?
+
+1.  3.3 × 10−10 F
+2.  3.3 × 10−8 F
+3.  3.3 × 10−6 F
+4.  3.3 × 10−4 F
+
+## Check Your Understanding
+
+27 .
+
+If the area of a parallel-plate capacitor doubles, how is the capacitance affected?
+
+1.  The capacitance will remain the same.
+    
+2.  The capacitance will double.
+    
+3.  The capacitance will increase four times.
+    
+4.  The capacitance will increase eight times.
+    
+
+28 .
+
+If you double the area of a parallel-plate capacitor and reduce the distance between the plates by a factor of four, how is the capacitance affected?
+
+1.  It will increase by a factor of two.
+    
+2.  It will increase by a factor of four.
+    
+3.  It will increase by a factor of six.
+    
+4.  It will increase by a factor of eight.

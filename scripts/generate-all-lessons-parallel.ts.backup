@@ -1,0 +1,477 @@
+#!/usr/bin/env ts-node
+
+/**
+ * Generate Proper Lesson Content in Parallel
+ * Uses Sutradhar LLM to create comprehensive content for all lessons
+ */
+
+import * as fs from 'fs';
+import * as path from 'path';
+
+// Load environment variables from .secrets.env
+function loadSecrets(): void {
+  const secretsPath = path.join(__dirname, '..', '.secrets.env');
+  if (fs.existsSync(secretsPath)) {
+    const content = fs.readFileSync(secretsPath, 'utf-8');
+    const lines = content.split('\n');
+    for (const line of lines) {
+      const trimmed = line.trim();
+      if (trimmed && !trimmed.startsWith('#') && trimmed.includes('=')) {
+        const [key, ...valueParts] = trimmed.split('=');
+        const value = valueParts.join('=').trim();
+        if (key && value) {
+          process.env[key.trim()] = value;
+        }
+      }
+    }
+  }
+}
+
+loadSecrets();
+
+interface LessonInfo {
+  filePath: string;
+  lessonId: string;
+  topic: string;
+  subject: 'Mathematics' | 'Science' | 'History';
+  course: string;
+}
+
+class ParallelContentGenerator {
+  private dataRepoPath: string;
+  private sutradharUrl: string;
+  private processed = 0;
+  private failed = 0;
+  private concurrent = 1; // Process 1 lesson at a time (sequential)
+
+  constructor(dataRepoPath: string) {
+    this.dataRepoPath = dataRepoPath;
+    this.sutradharUrl = process.env.SUTRADHAR_URL || 'http://localhost:3999';
+  }
+
+  /**
+   * Wait for service to be ready
+   */
+  async waitForService(maxWait: number = 60000): Promise<boolean> {
+    const startTime = Date.now();
+    while (Date.now() - startTime < maxWait) {
+      try {
+        const response = await fetch(`${this.sutradharUrl}/health`);
+        if (response.ok) {
+          console.log('✅ Sutradhar is ready');
+          return true;
+        }
+      } catch (e) {
+        // Service not ready yet
+      }
+      await new Promise(resolve => setTimeout(resolve, 2000));
+      process.stdout.write('.');
+    }
+    console.log('\n⚠️  Sutradhar not ready, proceeding anyway...');
+    return false;
+  }
+
+  extractTopic(lessonId: string, currentContent: string): string {
+    const titleMatch = currentContent.match(/^#\s+(.+)/m);
+    if (titleMatch) {
+      return titleMatch[1].trim();
+    }
+    let topic = lessonId.replace(/^Lesson_\d+_/, '').replace(/_/g, ' ').trim();
+    topic = topic.replace(/^(Chapter|Section|Lesson)\s+\d+[.:]?\s*/i, '');
+    return topic || 'General Topic';
+  }
+
+  /**
+   * Generate comprehensive content using LLM
+   */
+  async generateContent(topic: string, subject: string, course: string): Promise<string> {
+    let ragContent = '';
+    try {
+      // Try RAG first
+      try {
+        const ragResponse = await fetch(`${this.sutradharUrl}/orchestrator/tasks/execute`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            agentId: 'retrieval-agent',
+            task: {
+              type: 'search',
+              payload: {
+                query: `${topic} ${subject} education`,
+                maxResults: 5,
+                useCase: 'tutoring',
+                context: { courseSlug: course }
+              }
+            }
+          })
+        });
+        if (ragResponse.ok) {
+          const result = await ragResponse.json() as { ok?: boolean; success?: boolean; data?: { snippets?: Array<{ text?: string }> } };
+          if ((result.ok || result.success) && result.data?.snippets) {
+            ragContent = result.data.snippets.map(s => s.text || '').join('\n\n');
+          }
+        }
+      } catch (e) {
+        // RAG failed, continue with LLM
+      }
+
+      // Generate with LLM via orchestrator
+      const llmResponse = await fetch(`${this.sutradharUrl}/orchestrator/tasks/execute`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          agentId: 'llm-agent',
+          task: {
+            type: 'chat',
+            payload: {
+            system: `You are an expert K-12 ${subject} educator. Create comprehensive, detailed lesson content with specific facts, examples, and explanations. NO templates or placeholders.`,
+            user: `Create a complete, comprehensive lesson about "${topic}" for K-12 ${subject} students studying ${course}. Minimum 2000 words.
+
+${ragContent ? `Relevant content:\n${ragContent.substring(0, 3000)}\n\n` : ''}
+
+Sections to include:
+1. # ${topic} (title)
+2. ## Introduction (3-4 paragraphs: what it is, why important, what students will learn)
+3. ## Core Concepts (detailed explanations, definitions, key terminology)
+4. ## Detailed Explanations (in-depth coverage, step-by-step processes)
+5. ## Examples and Applications (worked examples for Math, case studies for Science/History)
+6. ## Real-World Applications (practical uses)
+7. ## Summary (comprehensive recap)
+8. ## Practice/Reflection (problems or questions)
+
+${subject === 'Mathematics' ? 'Include formulas, step-by-step solutions, practice problems with answers.' : ''}
+${subject === 'Science' ? 'Include scientific principles, methods, terminology, real-world examples.' : ''}
+${subject === 'History' ? 'Include specific dates, events, key figures, causes, effects, significance.' : ''}
+
+Be SPECIFIC with facts, dates, names, formulas. NO generic statements. Format in markdown.`,
+            provider: 'perplexity',
+            model: 'sonar-pro'
+          }
+        }
+      })
+      });
+
+      if (llmResponse.ok) {
+        const result = await llmResponse.json() as { ok?: boolean; success?: boolean; data?: { text?: string }; error?: string };
+        if ((result.ok || result.success) && result.data) {
+          const content = result.data.text || '';
+          if (content && content.length > 1500) {
+            return content;
+          } else {
+            console.error(`⚠️  Content too short: ${content.length} chars`);
+            // If it's a mock response, we need to use OpenAI directly
+            if (content.includes('MOCK ANSWER') || content.length < 500) {
+              console.log(`  🔄 Detected mock response, trying OpenAI directly...`);
+              return await this.generateWithOpenAIDirect(topic, subject, course, ragContent);
+            }
+          }
+        } else {
+          console.error(`⚠️  LLM response invalid:`, result);
+        }
+      } else {
+        const errorText = await llmResponse.text();
+        console.error(`⚠️  LLM request failed: ${llmResponse.status} - ${errorText.substring(0, 200)}`);
+        // If Sutradhar fails, try OpenAI directly
+        console.log(`  🔄 Sutradhar failed, trying OpenAI directly...`);
+        return await this.generateWithOpenAIDirect(topic, subject, course, ragContent);
+      }
+    } catch (error: any) {
+      console.error(`⚠️  LLM generation error:`, error.message);
+      // On any error, try OpenAI directly as fallback
+      console.log(`  🔄 Error occurred, trying OpenAI directly...`);
+      return await this.generateWithOpenAIDirect(topic, subject, course, ragContent);
+    }
+    return '';
+  }
+
+  /**
+   * Generate content directly with OpenAI API (fallback when mock is enabled)
+   */
+  async generateWithOpenAIDirect(topic: string, subject: string, course: string, ragContent: string): Promise<string> {
+    const prompt = `Create a complete, comprehensive lesson about "${topic}" for K-12 ${subject} students studying ${course}. Minimum 2000 words.
+
+${ragContent ? `Relevant content:\n${ragContent.substring(0, 3000)}\n\n` : ''}
+
+Sections to include:
+1. # ${topic} (title)
+2. ## Introduction (3-4 paragraphs: what it is, why important, what students will learn)
+3. ## Core Concepts (detailed explanations, definitions, key terminology)
+4. ## Detailed Explanations (in-depth coverage, step-by-step processes)
+5. ## Examples and Applications (worked examples for Math, case studies for Science/History)
+6. ## Real-World Applications (practical uses)
+7. ## Summary (comprehensive recap)
+8. ## Practice/Reflection (problems or questions)
+
+${subject === 'Mathematics' ? 'Include formulas, step-by-step solutions, practice problems with answers.' : ''}
+${subject === 'Science' ? 'Include scientific principles, methods, terminology, real-world examples.' : ''}
+${subject === 'History' ? 'Include specific dates, events, key figures, causes, effects, significance.' : ''}
+
+Be SPECIFIC with facts, dates, names, formulas. NO generic statements. Format in markdown.`;
+
+    const systemPrompt = `You are an expert K-12 ${subject} educator. Create comprehensive, detailed lesson content with specific facts, examples, and explanations. NO templates or placeholders.`;
+
+    // Try Perplexity first
+    const perplexityKey = process.env.PERPLEXITY_API_KEY;
+    if (perplexityKey && perplexityKey.length > 10) {
+      try {
+        console.log(`  🔄 Trying Perplexity API...`);
+        const response = await fetch('https://api.perplexity.ai/chat/completions', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Authorization': `Bearer ${perplexityKey}`
+          },
+          body: JSON.stringify({
+            model: 'sonar-pro',
+            messages: [
+              { role: 'system', content: systemPrompt },
+              { role: 'user', content: prompt }
+            ],
+            temperature: 0.7,
+            max_tokens: 4000
+          })
+        });
+
+        if (response.ok) {
+          const result = await response.json() as { choices?: Array<{ message?: { content?: string }> } };
+          const content = result.choices?.[0]?.message?.content || '';
+          if (content && content.length > 1500) {
+            console.log(`  ✅ Perplexity generated ${content.length} chars`);
+            return content;
+          }
+        } else {
+          const errorText = await response.text();
+          console.error(`⚠️  Perplexity API error: ${response.status} - ${errorText.substring(0, 150)}`);
+        }
+      } catch (error: any) {
+        console.error(`⚠️  Perplexity error:`, error.message);
+      }
+    }
+
+    // Try Claude/Anthropic
+    const anthropicKey = process.env.ANTHROPIC_API_KEY;
+    if (anthropicKey && anthropicKey.length > 10) {
+      try {
+        console.log(`  🔄 Trying Claude API...`);
+        const response = await fetch('https://api.anthropic.com/v1/messages', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'x-api-key': anthropicKey,
+            'anthropic-version': '2023-06-01'
+          },
+          body: JSON.stringify({
+            model: 'claude-3-5-sonnet-20241022',
+            max_tokens: 4000,
+            system: systemPrompt,
+            messages: [
+              { role: 'user', content: prompt }
+            ]
+          })
+        });
+
+        if (response.ok) {
+          const result = await response.json() as { content?: Array<{ text?: string }> };
+          const content = result.content?.[0]?.text || '';
+          if (content && content.length > 1500) {
+            console.log(`  ✅ Claude generated ${content.length} chars`);
+            return content;
+          }
+        } else {
+          const errorText = await response.text();
+          console.error(`⚠️  Claude API error: ${response.status} - ${errorText.substring(0, 150)}`);
+        }
+      } catch (error: any) {
+        console.error(`⚠️  Claude error:`, error.message);
+      }
+    }
+
+    // Fallback to OpenAI
+    const openaiKey = process.env.OPENAI_API_KEY;
+    if (openaiKey && openaiKey.length > 10) {
+      try {
+        console.log(`  🔄 Trying OpenAI API...`);
+        const response = await fetch('https://api.openai.com/v1/chat/completions', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Authorization': `Bearer ${openaiKey}`
+          },
+          body: JSON.stringify({
+            model: 'gpt-4o-mini',
+            messages: [
+              { role: 'system', content: systemPrompt },
+              { role: 'user', content: prompt }
+            ],
+            temperature: 0.7,
+            max_tokens: 4000
+          })
+        });
+
+        if (response.ok) {
+          const result = await response.json() as { choices?: Array<{ message?: { content?: string }> } };
+          const content = result.choices?.[0]?.message?.content || '';
+          if (content && content.length > 1500) {
+            console.log(`  ✅ OpenAI generated ${content.length} chars`);
+            return content;
+          }
+        } else {
+          const errorText = await response.text();
+          console.error(`⚠️  OpenAI API error: ${response.status} - ${errorText.substring(0, 150)}`);
+        }
+      } catch (error: any) {
+        console.error(`⚠️  OpenAI error:`, error.message);
+      }
+    }
+
+    console.error('⚠️  All API providers failed or unavailable');
+    return '';
+  }
+
+  /**
+   * Process a single lesson
+   */
+  async processLesson(lesson: LessonInfo): Promise<boolean> {
+    try {
+      const currentContent = fs.readFileSync(lesson.filePath, 'utf-8');
+      
+      // Generate new content (with retries)
+      let newContent = '';
+      for (let attempt = 0; attempt < 3; attempt++) {
+        console.log(`  🔄 Attempt ${attempt + 1}/3 for ${lesson.lessonId}...`);
+        newContent = await this.generateContent(lesson.topic, lesson.subject, lesson.course);
+        if (newContent && newContent.length > 1500) break;
+        if (attempt < 2) {
+          console.log(`  ⏳ Waiting before retry...`);
+          await new Promise(r => setTimeout(r, 2000));
+        }
+      }
+
+      if (!newContent || newContent.length < 1500) {
+        console.error(`  ❌ Failed to generate content for ${lesson.lessonId} (got ${newContent.length} chars)`);
+        this.failed++;
+        return false;
+      }
+
+      // Backup and save
+      const backupPath = `${lesson.filePath}.backup.${Date.now()}`;
+      fs.writeFileSync(backupPath, currentContent, 'utf-8');
+      fs.writeFileSync(lesson.filePath, newContent, 'utf-8');
+      
+      this.processed++;
+      console.log(`✅ ${lesson.lessonId}: ${newContent.length} chars`);
+      return true;
+    } catch (error: any) {
+      this.failed++;
+      console.error(`❌ ${lesson.lessonId}: ${error.message}`);
+      return false;
+    }
+  }
+
+  /**
+   * Process lessons sequentially
+   */
+  async processBatch(lessons: LessonInfo[]): Promise<void> {
+    for (let i = 0; i < lessons.length; i++) {
+      const lesson = lessons[i];
+      console.log(`\n📝 Processing lesson ${i + 1}/${lessons.length}: ${lesson.lessonId}...`);
+      
+      await this.processLesson(lesson);
+      
+      // Delay between lessons to avoid rate limits
+      if (i < lessons.length - 1) {
+        await new Promise(r => setTimeout(r, 2000)); // 2 second delay between lessons
+      }
+    }
+  }
+
+  findAllLessons(): LessonInfo[] {
+    const lessons: LessonInfo[] = [];
+    const subjects = ['Mathematics', 'Science', 'History'];
+
+    for (const subject of subjects) {
+      const subjectPath = path.join(this.dataRepoPath, subject);
+      if (!fs.existsSync(subjectPath)) continue;
+
+      const scanDir = (dir: string) => {
+        if (!fs.existsSync(dir)) return;
+        const entries = fs.readdirSync(dir, { withFileTypes: true });
+
+        for (const entry of entries) {
+          const fullPath = path.join(dir, entry.name);
+          if (entry.isDirectory()) {
+            scanDir(fullPath);
+          } else if (entry.isFile() && entry.name.endsWith('.md') && entry.name.startsWith('Lesson_')) {
+            try {
+              const content = fs.readFileSync(fullPath, 'utf-8');
+              const lessonId = path.basename(fullPath, '.md');
+              const topic = this.extractTopic(lessonId, content);
+              
+              const pathParts = fullPath.split(path.sep);
+              const courseDirIndex = pathParts.findIndex(p => 
+                ['Pre-algebra', 'Algebra', 'Geometry', 'Calculus', 'Physics', 'Chemistry', 'Biology', 'US-History'].includes(p)
+              );
+              const course = courseDirIndex !== -1 ? pathParts[courseDirIndex] : subject;
+
+              lessons.push({
+                filePath: fullPath,
+                lessonId,
+                topic,
+                subject: subject as 'Mathematics' | 'Science' | 'History',
+                course
+              });
+            } catch (error: any) {
+              // Skip
+            }
+          }
+        }
+      };
+
+      scanDir(subjectPath);
+    }
+
+    return lessons;
+  }
+
+  async generateAll(limit?: number): Promise<void> {
+    console.log('🔍 Finding all lessons...\n');
+    await this.waitForService();
+    
+    const lessons = this.findAllLessons();
+    const lessonsToProcess = limit ? lessons.slice(0, limit) : lessons;
+    
+    console.log(`\nFound ${lessons.length} total lessons`);
+    console.log(`Processing ${lessonsToProcess.length} lessons sequentially (one at a time)\n`);
+    console.log('='.repeat(60));
+
+    await this.processBatch(lessonsToProcess);
+
+    console.log('\n' + '='.repeat(60));
+    console.log(`\n✅ Generated content for ${this.processed} lessons`);
+    if (this.failed > 0) {
+      console.log(`❌ Failed: ${this.failed} lessons`);
+    }
+  }
+}
+
+async function main() {
+  const dataRepoPath = path.join(__dirname, '..', 'data_repository');
+  if (!fs.existsSync(dataRepoPath)) {
+    console.error(`Data repository not found: ${dataRepoPath}`);
+    process.exit(1);
+  }
+
+  const generator = new ParallelContentGenerator(dataRepoPath);
+  const limit = process.argv[2] ? parseInt(process.argv[2], 10) : undefined;
+  await generator.generateAll(limit);
+}
+
+if (require.main === module) {
+  main().catch(error => {
+    console.error('Fatal error:', error);
+    process.exit(1);
+  });
+}
+
+export { ParallelContentGenerator };
+

@@ -1,0 +1,31 @@
+{
+  "chunks": [
+    {
+      "id": "us-history-Lesson_02_US_History-chunk-0",
+      "text": "You must enable JavaScript in order to use this site.",
+      "chunkIndex": 0,
+      "chunkTotal": 1,
+      "startChar": 0,
+      "endChar": 53
+    }
+  ],
+  "metadata": {
+    "id": "us-history-Lesson_02_US_History",
+    "title": "U.S. History",
+    "source": "History/US-History/Lesson_02_US_History.md",
+    "sourceFormat": "html",
+    "courseSlug": "us-history",
+    "courseName": "US History",
+    "lessonId": "Lesson_02_US_History",
+    "contentType": "lesson",
+    "sourceUrl": "https://openstax.org/details/books/us-history",
+    "extractedAt": "2025-11-13T20:02:00.103Z"
+  },
+  "stats": {
+    "totalChars": 53,
+    "totalWords": 10,
+    "chunkCount": 1
+  },
+  "markdown": "You must enable JavaScript in order to use this site.",
+  "html": "<noscript><div class=\"nojs\"><p>You must enable JavaScript in order to use this site.</p></div></noscript><div id=\"app\"></div>"
+}

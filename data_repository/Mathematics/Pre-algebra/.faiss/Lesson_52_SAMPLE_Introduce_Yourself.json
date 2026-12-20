@@ -1,0 +1,30 @@
+{
+  "chunks": [
+    {
+      "id": "pre-algebra-Lesson_52_SAMPLE_Introduce_Yourself-chunk-0",
+      "text": "SAMPLE - Introduce Yourself",
+      "chunkIndex": 0,
+      "chunkTotal": 1,
+      "startChar": 0,
+      "endChar": 27
+    }
+  ],
+  "metadata": {
+    "id": "pre-algebra-Lesson_52_SAMPLE_Introduce_Yourself",
+    "title": "SAMPLE - Introduce Yourself",
+    "source": "Mathematics/Pre-algebra/Lesson_52_SAMPLE_Introduce_Yourself.md",
+    "sourceFormat": "text",
+    "courseSlug": "pre-algebra",
+    "courseName": "Pre-algebra",
+    "lessonId": "Lesson_52_SAMPLE_Introduce_Yourself",
+    "contentType": "lesson",
+    "extractedAt": "2025-11-13T08:43:12.008Z"
+  },
+  "stats": {
+    "totalChars": 27,
+    "totalWords": 4,
+    "chunkCount": 1
+  },
+  "markdown": "SAMPLE - Introduce Yourself",
+  "html": "<h1>SAMPLE - Introduce Yourself</h1>"
+}

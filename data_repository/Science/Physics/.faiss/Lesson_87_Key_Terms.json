@@ -1,0 +1,39 @@
+{
+  "chunks": [
+    {
+      "id": "physics-Lesson_87_Key_Terms-chunk-0",
+      "text": "aphelion the point farthest from the sun in the path of an orbiting planet (called apoapsis for other celestial bodies) Copernican model the model of the solar system where the sun is at the center of the solar system and all the planets orbit around it; this is also called the heliocentric model eccentricity a measure of the separation of the foci of an ellipse Einstein’s theory of general relativity the theory that gravitational force results from the bending of spacetime by an object’s mass gravitational constant the proportionality constant in Newton’s law of universal gravitation Kepler’s laws of planetary motion three laws derived by Johannes Kepler that describe the properties of all orbiting satellites Newton’s universal law of gravitation states that gravitational force between two objects is directly proportional to the product of their masses and inversely proportional to the square of the distance between them.",
+      "chunkIndex": 0,
+      "chunkTotal": 2,
+      "startChar": 0,
+      "endChar": 936
+    },
+    {
+      "id": "physics-Lesson_87_Key_Terms-chunk-1",
+      "text": "al law of gravitation states that gravitational force between two objects is directly proportional to the product of their masses and inversely proportional to the square of the distance between them. perihelion closest distance between a planet and the sun (called periapsis for other celestial bodies) Ptolemaic model the model of the solar system where Earth is at the center of the solar system and the sun and all the planets orbit around it; this is also called the geocentric model",
+      "chunkIndex": 1,
+      "chunkTotal": 2,
+      "startChar": 736,
+      "endChar": 1224
+    }
+  ],
+  "metadata": {
+    "id": "physics-Lesson_87_Key_Terms",
+    "title": "Key Terms",
+    "source": "Science/Physics/Lesson_87_Key_Terms.md",
+    "sourceFormat": "html",
+    "courseSlug": "physics",
+    "courseName": "Physics",
+    "lessonId": "Lesson_87_Key_Terms",
+    "contentType": "lesson",
+    "sourceUrl": "https://cnx.org/contents/zOZP3vRI@10.1:XLcEIHmG@10.1/Key-Terms",
+    "extractedAt": "2025-11-13T08:41:59.062Z"
+  },
+  "stats": {
+    "totalChars": 1224,
+    "totalWords": 197,
+    "chunkCount": 2
+  },
+  "markdown": "aphelion\n\nthe point farthest from the sun in the path of an orbiting planet (called apoapsis for other celestial bodies)\n\nCopernican model\n\nthe model of the solar system where the sun is at the center of the solar system and all the planets orbit around it; this is also called the heliocentric model\n\neccentricity\n\na measure of the separation of the foci of an ellipse\n\nEinstein’s theory of general relativity\n\nthe theory that gravitational force results from the bending of spacetime by an object’s mass\n\ngravitational constant\n\nthe proportionality constant in Newton’s law of universal gravitation\n\nKepler’s laws of planetary motion\n\nthree laws derived by Johannes Kepler that describe the properties of all orbiting satellites\n\nNewton’s universal law of gravitation\n\nstates that gravitational force between two objects is directly proportional to the product of their masses and inversely proportional to the square of the distance between them.\n\nperihelion\n\nclosest distance between a planet and the sun (called periapsis for other celestial bodies)\n\nPtolemaic model\n\nthe model of the solar system where Earth is at the center of the solar system and the sun and all the planets orbit around it; this is also called the geocentric model",
+  "html": "<div data-dynamic-style=\"true\" id=\"main-content\" tabindex=\"-1\" class=\"MainContent__ContentStyles-sc-6yy1if-0 NnXKu\"><div class=\"os-eoc os-glossary-container\" data-type=\"composite-page\" data-uuid-key=\"glossary\" id=\"composite-page-61\" data-book-content=\"true\">\n  \n  <dl id=\"fs-id1167065908503\">\n<dt>aphelion</dt><dd id=\"fs-id1167065908508\">the point farthest from the sun in the path of an orbiting planet (called apoapsis for other celestial bodies)</dd></dl><dl id=\"fs-id1167065942203\">\n<dt>Copernican model</dt><dd id=\"fs-id1167065942207\">the model of the solar system where the sun is at the center of the solar system and all the planets orbit around it; this is also called the heliocentric model</dd></dl><dl id=\"fs-id1167066029095\">\n<dt>eccentricity</dt><dd id=\"fs-id1167066029099\">a measure of the separation of the foci of an ellipse</dd></dl><dl id=\"fs-id1167067026637\">\n  <dt>Einstein’s theory of general relativity</dt>\n  <dd id=\"fs-id1167066945511\">the theory that gravitational force results from the bending of spacetime by an object’s mass</dd>\n</dl><dl id=\"fs-id1167066945516\">\n  <dt>gravitational constant</dt>\n  <dd id=\"fs-id1167067043079\">the proportionality constant in Newton’s law of universal gravitation</dd>\n</dl><dl id=\"fs-id1167066029102\">\n  <dt>Kepler’s laws of planetary motion</dt>\n  <dd id=\"fs-id1167065842210\">three laws derived by Johannes Kepler that describe the properties of all orbiting satellites</dd>\n</dl><dl id=\"fs-id1167067266261\">\n  <dt>Newton’s universal law of gravitation</dt>\n  <dd id=\"fs-id1167067266264\">states that gravitational force between two objects is directly proportional to the product of their masses and inversely proportional to the square of the distance between them.</dd>\n</dl><dl id=\"fs-id1167065842213\">\n  <dt>perihelion</dt>\n  <dd id=\"fs-id1167065821504\">closest distance between a planet and the sun (called periapsis for other celestial bodies)</dd>\n</dl><dl id=\"fs-id1167065821507\">\n  <dt>Ptolemaic model</dt>\n  <dd id=\"fs-id1167065821510\">the model of the solar system where Earth is at the center of the solar system and the sun and all the planets orbit around it; this is also called the geocentric model</dd>\n</dl>\n</div>\n\n</div>"
+}

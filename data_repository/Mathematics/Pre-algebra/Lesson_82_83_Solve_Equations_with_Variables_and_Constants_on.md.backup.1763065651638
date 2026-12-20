@@ -1,0 +1,1274 @@
+## Learning Objectives
+
+By the end of this section, you will be able to:
+
+-   Solve an equation with constants on both sides
+-   Solve an equation with variables on both sides
+-   Solve an equation with variables and constants on both sides
+-   Solve equations using a general strategy
+
+## Be Prepared 8.7
+
+Before you get started, take this readiness quiz.
+
+Simplify: 4y−9+9.4y−9+9.  
+If you missed this problem, review [Example 2.22](2-2-evaluate-simplify-and-translate-expressions).
+
+## Be Prepared 8.8
+
+Solve: y+12\=16.y+12\=16.  
+If you missed this problem, review [Example 2.31](2-3-solving-equations-using-the-subtraction-and-addition-properties-of-equality).
+
+## Be Prepared 8.9
+
+Solve: −3y\=63.−3y\=63.  
+If you missed this problem, review [Example 3.65](3-5-solve-equations-using-integers-the-division-property-of-equality).
+
+## Solve an Equation with Constants on Both Sides
+
+You may have noticed that in all the equations we have solved so far, all the variable terms were on only one side of the equation with the constants on the other side. This does not happen all the time—so now we’ll see how to solve equations where the variable terms and/or constant terms are on both sides of the equation.
+
+Our strategy will involve choosing one side of the equation to be the variable side, and the other side of the equation to be the constant side. Then, we will use the Subtraction and Addition Properties of Equality, step by step, to get all the variable terms together on one side of the equation and the constant terms together on the other side.
+
+By doing this, we will transform the equation that started with variables and constants on both sides into the form ax\=b.ax\=b. We already know how to solve equations of this form by using the Division or Multiplication Properties of Equality.
+
+## Example 8.20
+
+Solve: 4x+6\=−14.4x+6\=−14.
+
+### Solution
+
+In this equation, the variable is only on the left side. It makes sense to call the left side the variable side. Therefore, the right side will be the constant side. We’ll write the labels above the equation to help us remember what goes where.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/4a6b86c347c8743f1f7f63a69793110edd9287c4)
+
+Since the left side is the variable side, the 6 is out of place. We must "undo" adding 6 by subtracting 6, and to keep the equality we must subtract 6 from both sides. Use the Subtraction Property of Equality.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/6265a433c7cd5f0023eaf5468935656dfd3d4299)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/eca6c229bfebe120fe12d5cd14bddd240683053e)
+
+Now all the xxs are on the left and the constant on the right.
+
+Use the Division Property of Equality.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0385e13b0ab51512f48f3e2f832d744324181682)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/373546b9df531edf0d6312ded15c252bd849ec6b)
+
+Check:
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/13c97d6b73745b398c85fdf5d167f9db926df41d)
+
+Let x\=−5x\=−5.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/47a0f8c3db84bb9d7ad4c92db4cf2cc17a52f7b8)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/7c71c7277aa3a9317b886001d59cf2d7d8ce409b)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/f26209f26a843f61faa71b3106b2a455940aa619)
+
+## Try It 8.39
+
+Solve: 3x+4\=−8.3x+4\=−8.
+
+## Try It 8.40
+
+Solve: 5a+3\=−37.5a+3\=−37.
+
+## Example 8.21
+
+Solve: 2y−7\=15.2y−7\=15.
+
+### Solution
+
+Notice that the variable is only on the left side of the equation, so this will be the variable side and the right side will be the constant side. Since the left side is the variable side, the 77 is out of place. It is subtracted from the 2y,2y, so to ‘undo’ subtraction, add 77 to both sides.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/715d4794f5f14029e20284e5d3dee29bca002b5f)
+
+Add 7 to both sides.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/bd950cd5e566f5b6e7d51b6dcf8b053997fd34d3)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/04fe8499055b54e51cea7c8bcce539a036281ca2)
+
+The variables are now on one side and the constants on the other.
+
+Divide both sides by 2.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/f7d6418effca3b930e4efc58409b80b693db6f36)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/db39d68a9477453359780fb27b890acd2f255657)
+
+Check:
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/6384d24def5144f07f3a5af44c8525355bf13e94)
+
+Substitute: y\=11y\=11.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/aed071845cb99ec627cdaa546a32853c865cd5dc)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/8ba70600af7892279c79a924da4ff40f1f50d0f0)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/c79a755acc91c0675d7284fba0f8b4bce61fa0c3)
+
+## Try It 8.41
+
+Solve: 5y−9\=16.5y−9\=16.
+
+## Try It 8.42
+
+Solve: 3m−8\=19.3m−8\=19.
+
+## Solve an Equation with Variables on Both Sides
+
+What if there are variables on both sides of the equation? We will start like we did above—choosing a variable side and a constant side, and then use the Subtraction and Addition Properties of Equality to collect all variables on one side and all constants on the other side. Remember, what you do to the left side of the equation, you must do to the right side too.
+
+## Example 8.22
+
+Solve: 5x\=4x+7.5x\=4x+7.
+
+### Solution
+
+Here the variable, x,x, is on both sides, but the constants appear only on the right side, so let’s make the right side the “constant” side. Then the left side will be the “variable” side.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/076bda0d87277cf0225e19fafad3fb171031b849)
+
+We don't want any variables on the right, so subtract the 4x4x.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/7aa0dbe25aff05a2337a94b115cf0738ed7dcb02)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ca802297a5042725907488aff79b7d43724f3926)
+
+We have all the variables on one side and the constants on the other. We have solved the equation.
+
+Check:
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/f1fa3ec71752c6ac02c4c9bfb4c92ec68ebcd764)
+
+Substitute 7 for xx.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/94fb330311af59d9f9c6c4c43d10bf29d60c06ed)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/7b8805ed1f8d059005c7e9f570b39e7080e7691f)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/b021e088f17adfe43556f3acd64411e9a29e78e3)
+
+## Try It 8.43
+
+Solve: 6n\=5n+10.6n\=5n+10.
+
+## Try It 8.44
+
+Solve: −6c\=−7c+1.−6c\=−7c+1.
+
+## Example 8.23
+
+Solve: 5y−8\=7y.5y−8\=7y.
+
+### Solution
+
+The only constant, −8,−8, is on the left side of the equation and variable, y,y, is on both sides. Let’s leave the constant on the left and collect the variables to the right.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/114f0eda54316b80cc0547e0cbe523773a08a436)
+
+Subtract 5y5y from both sides.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/c7b8a37dccb7d07569f3a91f6c59a421fc0a7fab)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/896b4760ab2e4c217647550d502e52741036b4b0)
+
+We have the variables on the right and the constants on the left. Divide both sides by 2.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/acb89b71ba14920c3a0326a34fd7d0e4fc5a9856)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/f62011a953d19362e79f350ed2f8196429ed0349)
+
+Rewrite with the variable on the left.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a84217f76d7b8f07737dfb7f52df30ae56551e5f)
+
+Check: Let y\=−4y\=−4.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/2fffe93386d07685c5c4eea75f844a4f1aa9cd3e)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/7ffea3517943eb451957b437b93c2de2bec5a7e9)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/2bbb8d777164870e92cdf15e560ba0f0725037b5)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/394260e4baa76901266ed72d301aa924c1bfe078)
+
+## Try It 8.45
+
+Solve: 3p−14\=5p.3p−14\=5p.
+
+## Try It 8.46
+
+Solve: 8m+9\=5m.8m+9\=5m.
+
+## Example 8.24
+
+Solve: 7x\=−x+24.7x\=−x+24.
+
+### Solution
+
+The only constant, 24,24, is on the right, so let the left side be the variable side.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/335e295a91e6fb48294c7c89ab894b21e7d64e65)
+
+Remove the −x−x from the right side by adding xx to both sides.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/116fc89e838c3b9486290d0bdcb45926ecac5fbe)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0d2f7d542f471b050bb9989fa70d666f425e4b88)
+
+All the variables are on the left and the constants are on the right. Divide both sides by 8.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a3885e9178e0c556718273df1610f39c1f13541f)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/33f7580e08ef90f637803216df203979429a10ea)
+
+Check: Substitute x\=3x\=3.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/1c237d2caf338a7f59a8a3ce4b174582959962be)
+
+## Try It 8.47
+
+Solve: 12j\=−4j+32.12j\=−4j+32.
+
+## Try It 8.48
+
+Solve: 8h\=−4h+12.8h\=−4h+12.
+
+## Solve Equations with Variables and Constants on Both Sides
+
+The next example will be the first to have variables _and_ constants on both sides of the equation. As we did before, we’ll collect the variable terms to one side and the constants to the other side.
+
+## Example 8.25
+
+Solve: 7x+5\=6x+2.7x+5\=6x+2.
+
+### Solution
+
+Start by choosing which side will be the variable side and which side will be the constant side. The variable terms are 7x7x and 6x.6x. Since 77 is greater than 6,6, make the left side the variable side and so the right side will be the constant side.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/eb8e6b8f840407c5d4813b18ed0ecb1653ae6ec3)
+
+Collect the variable terms to the left side by subtracting 6x6x from both sides.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/acbcc98c0246f5bacc3838e0ae4ab62dfd1c2e37)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/e2bedf4b8ae4fd7a53628921a642e6f202a6a70a)
+
+Now, collect the constants to the right side by subtracting 5 from both sides.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3a69d6050e52a7a9ec3d5c5e26fe1c80dc6d3cd2)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/8cd3d2524c421124015658d401821564d1893a5f)
+
+The solution is x\=−3x\=−3.
+
+Check: Let x\=−3x\=−3.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/095ca1b961e019bc43fbb20799724d5bdf999e4d)
+
+## Try It 8.49
+
+Solve: 12x+8\=6x+2.12x+8\=6x+2.
+
+## Try It 8.50
+
+Solve: 9y+4\=7y+12.9y+4\=7y+12.
+
+We’ll summarize the steps we took so you can easily refer to them.
+
+## How To
+
+### Solve an equation with variables and constants on both sides.
+
+1.  Step 1. Choose one side to be the variable side and then the other will be the constant side.
+2.  Step 2. Collect the variable terms to the variable side, using the Addition or Subtraction Property of Equality.
+3.  Step 3. Collect the constants to the other side, using the Addition or Subtraction Property of Equality.
+4.  Step 4. Make the coefficient of the variable 1,1, using the Multiplication or Division Property of Equality.
+5.  Step 5. Check the solution by substituting it into the original equation.
+
+It is a good idea to make the variable side the one in which the variable has the larger coefficient. This usually makes the arithmetic easier.
+
+## Example 8.26
+
+Solve: 6n−2\=−3n+7.6n−2\=−3n+7.
+
+### Solution
+
+We have 6n6n on the left and −3n−3n on the right. Since 6\>−3,6\>−3, make the left side the “variable” side.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/927b4d1eb516bf8618329eb803159c3e2f6a5ba1)
+
+We don't want variables on the right side—add 3n3n to both sides to leave only constants on the right.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/b88bb60f3400f20793b66a2cec31f6f83b6d8ba2)
+
+Combine like terms.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/da919f9cad9688ecc1fe5a3d4292f5d5d30015a4)
+
+We don't want any constants on the left side, so add 2 to both sides.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/f846b3d658c760db3f8914e5e28016adbbabde65)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/31804fa43752b171ee5826b884a6729aa908dadb)
+
+The variable term is on the left and the constant term is on the right.  
+To get the coefficient of nn to be one, divide both sides by 9.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/b2e2f476b03a180cbe97cbcbfa155d518a93742c)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ef6b4e5d0d62bfa20ed50c279760f367fe6a475c)
+
+Check: Substitute 1 for nn.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/4b3d7a6524c594c696ab5ab99665fb8289d38a07)
+
+## Try It 8.51
+
+Solve: 8q−5\=−4q+7.8q−5\=−4q+7.
+
+## Try It 8.52
+
+Solve: 7n−3\=n+3.7n−3\=n+3.
+
+## Example 8.27
+
+Solve: 2a−7\=5a+8.2a−7\=5a+8.
+
+### Solution
+
+This equation has 2a2a on the left and 5a5a on the right. Since 5\>2,5\>2, make the right side the variable side and the left side the constant side.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/14d593f57d28599cfc002ee18c33db7830b07fc0)
+
+Subtract 2a2a from both sides to remove the variable term from the left.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a8e7dee439cc15ef8bd9675af06f79d83cf66566)
+
+Combine like terms.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3d0b30a0b8a5d1ba26b8bcc52ef3dc05254f3290)
+
+Subtract 8 from both sides to remove the constant from the right.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/af5cd08b0796ffd48500dbf02688975d86b65600)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/e00306aee5021afc97022a87a927b649befbfe9d)
+
+Divide both sides by 3 to make 1 the coefficient of aa.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a47219ffc4ee2e762df16d3536aade7c0bbc8136)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/6e7f321a3ec45396acfed4441424dd64768185a9)
+
+Check: Let a\=−5a\=−5.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/2cdd8e7fe60d49f223aa3491820fd4eb2a313b72)
+
+Note that we could have made the left side the variable side instead of the right side, but it would have led to a negative coefficient on the variable term. While we could work with the negative, there is less chance of error when working with positives. The strategy outlined above helps avoid the negatives!
+
+## Try It 8.53
+
+Solve: 2a−2\=6a+18.2a−2\=6a+18.
+
+## Try It 8.54
+
+Solve: 4k−1\=7k+17.4k−1\=7k+17.
+
+To solve an equation with fractions, we still follow the same steps to get the solution.
+
+## Example 8.28
+
+Solve: 32x+5\=12x−3.32x+5\=12x−3.
+
+### Solution
+
+Since 32\>12,32\>12, make the left side the variable side and the right side the constant side.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/97dc3c9bd0c9dc674472a61b6b509c22098c8589)
+
+Subtract 12x12x from both sides.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/7b49b45b6205bf9bd2e01498ebaab94d804ba77f)
+
+Combine like terms.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/b8b7bea161e4e0f29e23010555f2ca57ef5a2543)
+
+Subtract 5 from both sides.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/16cfd95190528c06bfa4fd997bccfad23556cb59)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0536aebf0b3ad0e2d0d16d97d9fc848521c8c6c0)
+
+Check: Let x\=−8x\=−8.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/c19887f3618159495d973cd5dd1178c57e6b44c3)
+
+## Try It 8.55
+
+Solve: 78x−12\=−18x−2.78x−12\=−18x−2.
+
+## Try It 8.56
+
+Solve: 76y+11\=16y+8.76y+11\=16y+8.
+
+We follow the same steps when the equation has decimals, too.
+
+## Example 8.29
+
+Solve: 3.4x+4\=1.6x−5.3.4x+4\=1.6x−5.
+
+### Solution
+
+Since 3.4\>1.6,3.4\>1.6, make the left side the variable side and the right side the constant side.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/905af4c56bf530dc31c8a083f85bef6f04f2c00c)
+
+Subtract 1.6x1.6x from both sides.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3147034d1b59141abce1c92aedb7dd0c948222b9)
+
+Combine like terms.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d08c6ada6e48dfc45c248acdffa183d144bffc59)
+
+Subtract 4 from both sides.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d6907a306cafdeaa92a977d232c8096a792956d7)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0fdd9e8aa8874c69c9c7ecf9e6beee966ce954b8)
+
+Use the Division Property of Equality.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/661f0d351b60916ad443f62ec56ee0858458f8ab)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a1c212d75d120cc397e26a6e3b76d00b3ce698e8)
+
+Check: Let x\=−5x\=−5.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d225fff49ce9bf5f09aab0328b1d049d24945a81)
+
+## Try It 8.57
+
+Solve: 2.8x+12\=−1.4x−9.2.8x+12\=−1.4x−9.
+
+## Try It 8.58
+
+Solve: 3.6y+8\=1.2y−4.3.6y+8\=1.2y−4.
+
+## Solve Equations Using a General Strategy
+
+Each of the first few sections of this chapter has dealt with solving one specific form of a linear equation. It’s time now to lay out an overall strategy that can be used to solve _any_ linear equation. We call this the _general strategy_. Some equations won’t require all the steps to solve, but many will. Simplifying each side of the equation as much as possible first makes the rest of the steps easier.
+
+## How To
+
+### Use a general strategy for solving linear equations.
+
+1.  Step 1. Simplify each side of the equation as much as possible. Use the Distributive Property to remove any parentheses. Combine like terms.
+2.  Step 2. Collect all the variable terms to one side of the equation. Use the Addition or Subtraction Property of Equality.
+3.  Step 3. Collect all the constant terms to the other side of the equation. Use the Addition or Subtraction Property of Equality.
+4.  Step 4. Make the coefficient of the variable term to equal to 1.1. Use the Multiplication or Division Property of Equality. State the solution to the equation.
+5.  Step 5. Check the solution. Substitute the solution into the original equation to make sure the result is a true statement.
+
+## Example 8.30
+
+Solve: 3(x+2)\=18.3(x+2)\=18.
+
+### Solution
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3ecb6abedf50178993d3bd59cb476d6f249261bd)
+
+Simplify each side of the equation as much as possible.  
+Use the Distributive Property.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/943e4c77181d9984dd0edd42bb2e34dfda35ae02)
+
+Collect all variable terms on one side of the equation—all xxs are already on the left side.
+
+Collect constant terms on the other side of the equation.  
+Subtract 6 from each side
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/2e9a9467afd97f27e5ac45cc7de20d763392976a)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/6bd9ca19f593e7f6a7a640d42c72cf9a7bdaa175)
+
+Make the coefficient of the variable term equal to 1. Divide each side by 3.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/8f54f1bc30bda187c4591fa48ac3260e4a431bed)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0c3402e29a707847fcfd06be0317064a66f0fd17)
+
+Check: Let x\=4x\=4.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a0a10d3b0ca733caebeeaa42e29edfbb54215a6b)
+
+## Try It 8.59
+
+Solve: 5(x+3)\=35.5(x+3)\=35.
+
+## Try It 8.60
+
+Solve: 6(y−4)\=−18.6(y−4)\=−18.
+
+## Example 8.31
+
+Solve: −(x+5)\=7.−(x+5)\=7.
+
+### Solution
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/391585a727d9be9728681ef0a280035881f16d6a)
+
+Simplify each side of the equation as much as possible by distributing.  
+The only xx term is on the left side, so all variable terms are on the left side of the equation.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/fca2b66ec2ac5553818d94f937f50502e41d77e0)
+
+Add 5 to both sides to get all constant terms on the right side of the equation.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/04751004ad4c6f97241015492eb8353377142ac2)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/bd263338e1035afe81fe703863337212e4a1262c)
+
+Make the coefficient of the variable term equal to 1 by multiplying both sides by -1.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/f54e65decf6f3f89bd0d38296d6f5709fb520611)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/4a14b45a54266cc9e7efe9d2335637d894bc3879)
+
+Check: Let x\=−12x\=−12.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a3e2f0c7f144365df3aee9a2436fc14a4ecfee08)  
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3c85bdcf5b7beb5ffbe78b37c86021fc2fdd797e)  
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/b9e7a886a0d40b89359b410a67e79f8ea135f2bf)  
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/24d52b6a84c5301604fcb5c34dd4b9950a062125)  
+
+## Try It 8.61
+
+Solve: −(y+8)\=−2.−(y+8)\=−2.
+
+## Try It 8.62
+
+Solve: −(z+4)\=−12.−(z+4)\=−12.
+
+## Example 8.32
+
+Solve: 4(x−2)+5\=−3.4(x−2)+5\=−3.
+
+### Solution
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a95fbd8e6f748a44721d5c00a53d5527f535b0b0)
+
+Simplify each side of the equation as much as possible.  
+Distribute.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/bafceb2bc21bed395a0c7f82af7c25f8e2ae1254)
+
+Combine like terms
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/dace570e72afe6e4d50eb05b9d3def6533fa4a49)
+
+The only xx is on the left side, so all variable terms are on one side of the equation.
+
+Add 3 to both sides to get all constant terms on the other side of the equation.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/1afcbbcf33d368afe7a0bef68b14c03e995c9cd4)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/44c8f869cd4d01e4194492c2c33f8751a9eaf993)
+
+Make the coefficient of the variable term equal to 1 by dividing both sides by 4.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/4f3d639772849b606d0d6e2d72d4b2439252f5b8)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a248a235bd44e5a55316e88f87e2ff44a8db4ede)
+
+Check: Let x\=0x\=0.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/b59c71068aaf6f32ebcb94b28746b7c22f84a539)
+
+## Try It 8.63
+
+Solve: 2(a−4)+3\=−1.2(a−4)+3\=−1.
+
+## Try It 8.64
+
+Solve: 7(n−3)−8\=−15.7(n−3)−8\=−15.
+
+## Example 8.33
+
+Solve: 8−2(3y+5)\=0.8−2(3y+5)\=0.
+
+### Solution
+
+Be careful when distributing the negative.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/c2041a58445096976c7b3639fcbb40956d873331)
+
+Simplify—use the Distributive Property.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3b4ea773ca56be6823e649c4674ff723a24253d9)
+
+Combine like terms.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/836319eb38dd0fec53c4a5ec46c6b562e0f061b5)
+
+Add 2 to both sides to collect constants on the right.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a2a2226c56ed3a91f5d8a11936fa746dc523e990)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ecda3275fcfbbaa36527423fe1df5f6c5b2e0e3a)
+
+Divide both sides by −6.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3327aaeb9707c9fe0321bd7489cf191d3ee2468c)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/b290a7ba750bfb9e75da33495f0965805366c8d2)
+
+Check: Let y\=−13y\=−13.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ff3d9f3cf1c7ee56a76c122e4f416b3e8dbe9ddb)
+
+## Try It 8.65
+
+Solve: 12−3(4j+3)\=−17.12−3(4j+3)\=−17.
+
+## Try It 8.66
+
+Solve: −6−8(k−2)\=−10.−6−8(k−2)\=−10.
+
+## Example 8.34
+
+Solve: 3(x−2)−5\=4(2x+1)+5.3(x−2)−5\=4(2x+1)+5.
+
+### Solution
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/56dbcfbaa4a9c1bc8dae6252ffd9689f33c281eb)
+
+Distribute.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a8ec106b0b79ee567863bd55f0c7c90018c7f066)
+
+Combine like terms.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/444d163936417d3e39f927fc51b61b5d4da2b679)
+
+Subtract 3x3x to get all the variables on the right since 8\>38\>3.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/bd32dc830a8ebb48c45071800d48c1268ca69a69)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/e88f8803da14a5a0b170458674473757a161f2e2)
+
+Subtract 9 to get the constants on the left.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/860ac0affa564c447e6f7f7f94b9b25cbf242fb1)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/dafe622770bcb74a4cea206818d9e56ba43b8b75)
+
+Divide by 5.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/48dfd85cc31642d4f446d92d733d2ac859467b7a)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/4a91b1c4d6d3c697e62a7ee3c553d8751a16fdc7)
+
+Check: Substitute: −4\=x−4\=x.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/fd6a8bbbf985b0d320fb91962987248fcc6a81d1)
+
+## Try It 8.67
+
+Solve: 6(p−3)−7\=5(4p+3)−12.6(p−3)−7\=5(4p+3)−12.
+
+## Try It 8.68
+
+Solve: 8(q+1)−5\=3(2q−4)−1.8(q+1)−5\=3(2q−4)−1.
+
+## Example 8.35
+
+Solve: 12(6x−2)\=5−x.12(6x−2)\=5−x.
+
+### Solution
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/fe3b16c5ac3cfefc627ccc864a4388ce97342016)
+
+Distribute.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/eb41440fea7006d80f286e667ea5e3e6d1049df1)
+
+Add xx to get all the variables on the left.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/164b2e57120cc9fd79308c1250f0846592c57af8)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/77bd534d9ca617d350605cad3319232c2493c7f8)
+
+Add 1 to get constants on the right.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ba5f08d47b0951b64234c42b2cba29b8a04c7766)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ae5963b6c497b47eac85642da1efb7fbdecb1a73)
+
+Divide by 4.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/6b7d90c4dabbed648fde58151c6493d5ffd2cf70)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/738f0253fc892ca966d6bd426eb524cf77fa2513)
+
+Check: Let x\=32x\=32.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/31d0bd7b723596ec706c8c1ea7e8f51d80055a53)
+
+## Try It 8.69
+
+Solve: 13(6u+3)\=7−u.13(6u+3)\=7−u.
+
+## Try It 8.70
+
+Solve: 23(9x−12)\=8+2x.23(9x−12)\=8+2x.
+
+In many applications, we will have to solve equations with decimals. The same general strategy will work for these equations.
+
+## Example 8.36
+
+Solve: 0.24(100x+5)\=0.4(30x+15).0.24(100x+5)\=0.4(30x+15).
+
+### Solution
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/de6bf9c7f71ff282e04a691d02daf97d0f4294a8)
+
+Distribute.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ef5a5ab6cffa30315dba04df6a0cbcd77050a9c2)
+
+Subtract 12x12x to get all the xxs to the left.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/dcdcb6dfd10b819500db2060899292313d776ee8)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/435c28b2c5b95710ff138f2401082e1f9f4a14c2)
+
+Subtract 1.2 to get the constants to the right.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/9bfaf1a413ca72a4932917239f018fa3c3292eba)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/b0ee60e25ea480db2c06281877bf27f571a22117)
+
+Divide.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/b8ef72ed14fa2103ad42482f10f219f93325653d)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/197da90b5b8c8ce932281e3a87e5887b621fa64b)
+
+Check: Let x\=0.4x\=0.4.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/704a25f904dfd585b7b173ccf518aea46421d325)
+
+## Try It 8.71
+
+Solve: 0.55(100n+8)\=0.6(85n+14).0.55(100n+8)\=0.6(85n+14).
+
+## Try It 8.72
+
+Solve: 0.15(40m−120)\=0.5(60m+12).0.15(40m−120)\=0.5(60m+12).
+
+## Media
+
+### ACCESS ADDITIONAL ONLINE RESOURCES
+
+-   [Solving Multi-Step Equations](http://www.openstax.org/l/24SolveMultStep)
+-   [Solve an Equation with Variable Terms on Both Sides](http://www.openstax.org/l/24SolveEquatVar)
+-   [Solving Multi-Step Equations (L5.4)](http://www.openstax.org/l/24MultiStepEqu)
+-   [Solve an Equation with Variables and Parentheses on Both Sides](http://www.openstax.org/l/24EquVarParen)
+
+## Section 8.3 Exercises
+
+### Practice Makes Perfect
+
+**Solve an Equation with Constants on Both Sides**
+
+In the following exercises, solve the equation for the variable.
+
+112.
+
+6 x − 2 \= 40 6 x − 2 \= 40
+
+[113](chapter-8).
+
+7 x − 8 \= 34 7 x − 8 \= 34
+
+114.
+
+11 w + 6 \= 93 11 w + 6 \= 93
+
+[115](chapter-8).
+
+14 y + 7 \= 91 14 y + 7 \= 91
+
+116.
+
+3 a + 8 \= −46 3 a + 8 \= −46
+
+[117](chapter-8).
+
+4 m + 9 \= −23 4 m + 9 \= −23
+
+118.
+
+−50 \= 7 n − 1 −50 \= 7 n − 1
+
+[119](chapter-8).
+
+−47 \= 6 b + 1 −47 \= 6 b + 1
+
+120.
+
+25 \= −9 y + 7 25 \= −9 y + 7
+
+[121](chapter-8).
+
+29 \= −8 x − 3 29 \= −8 x − 3
+
+122.
+
+−12 p − 3 \= 15 −12 p − 3 \= 15
+
+[123](chapter-8).
+
+−14 q − 15 \= 13 −14 q − 15 \= 13
+
+**Solve an Equation with Variables on Both Sides**
+
+In the following exercises, solve the equation for the variable.
+
+124.
+
+8 z \= 7 z − 7 8 z \= 7 z − 7
+
+[125](chapter-8).
+
+9 k \= 8 k − 11 9 k \= 8 k − 11
+
+126.
+
+4 x + 36 \= 10 x 4 x + 36 \= 10 x
+
+[127](chapter-8).
+
+6 x + 27 \= 9 x 6 x + 27 \= 9 x
+
+128.
+
+c \= −3 c − 20 c \= −3 c − 20
+
+[129](chapter-8).
+
+b \= −4 b − 15 b \= −4 b − 15
+
+130.
+
+5 q \= 44 − 6 q 5 q \= 44 − 6 q
+
+[131](chapter-8).
+
+7 z \= 39 − 6 z 7 z \= 39 − 6 z
+
+132.
+
+3 y + 1 2 \= 2 y 3 y + 1 2 \= 2 y
+
+[133](chapter-8).
+
+8 x + 3 4 \= 7 x 8 x + 3 4 \= 7 x
+
+134.
+
+−12 a − 8 \= −16 a −12 a − 8 \= −16 a
+
+[135](chapter-8).
+
+−15 r − 8 \= −11 r −15 r − 8 \= −11 r
+
+**Solve an Equation with Variables and Constants on Both Sides**
+
+In the following exercises, solve the equations for the variable.
+
+136.
+
+6 x − 15 \= 5 x + 3 6 x − 15 \= 5 x + 3
+
+[137](chapter-8).
+
+4 x − 17 \= 3 x + 2 4 x − 17 \= 3 x + 2
+
+138.
+
+26 + 8 d \= 9 d + 11 26 + 8 d \= 9 d + 11
+
+[139](chapter-8).
+
+21 + 6 f \= 7 f + 14 21 + 6 f \= 7 f + 14
+
+140.
+
+3 p − 1 \= 5 p − 33 3 p − 1 \= 5 p − 33
+
+[141](chapter-8).
+
+8 q − 5 \= 5 q − 20 8 q − 5 \= 5 q − 20
+
+142.
+
+4 a + 5 \= − a − 40 4 a + 5 \= − a − 40
+
+[143](chapter-8).
+
+9 c + 7 \= −2 c − 37 9 c + 7 \= −2 c − 37
+
+144.
+
+8 y − 30 \= −2 y + 30 8 y − 30 \= −2 y + 30
+
+[145](chapter-8).
+
+12 x − 17 \= −3 x + 13 12 x − 17 \= −3 x + 13
+
+146.
+
+2 z − 4 \= 23 − z 2 z − 4 \= 23 − z
+
+[147](chapter-8).
+
+3 y − 4 \= 12 − y 3 y − 4 \= 12 − y
+
+148.
+
+5 4 c − 3 \= 1 4 c − 16 5 4 c − 3 \= 1 4 c − 16
+
+[149](chapter-8).
+
+4 3 m − 7 \= 1 3 m − 13 4 3 m − 7 \= 1 3 m − 13
+
+150.
+
+8 − 2 5 q \= 3 5 q + 6 8 − 2 5 q \= 3 5 q + 6
+
+[151](chapter-8).
+
+11 − 1 4 a \= 3 4 a + 4 11 − 1 4 a \= 3 4 a + 4
+
+152.
+
+4 3 n + 9 \= 1 3 n − 9 4 3 n + 9 \= 1 3 n − 9
+
+[153](chapter-8).
+
+5 4 a + 15 \= 3 4 a − 5 5 4 a + 15 \= 3 4 a − 5
+
+154.
+
+1 4 y + 7 \= 3 4 y − 3 1 4 y + 7 \= 3 4 y − 3
+
+[155](chapter-8).
+
+3 5 p + 2 \= 4 5 p − 1 3 5 p + 2 \= 4 5 p − 1
+
+156.
+
+14 n + 8.25 \= 9 n + 19.60 14 n + 8.25 \= 9 n + 19.60
+
+[157](chapter-8).
+
+13 z + 6.45 \= 8 z + 23.75 13 z + 6.45 \= 8 z + 23.75
+
+158.
+
+2.4 w − 100 \= 0.8 w + 28 2.4 w − 100 \= 0.8 w + 28
+
+[159](chapter-8).
+
+2.7 w − 80 \= 1.2 w + 10 2.7 w − 80 \= 1.2 w + 10
+
+160.
+
+5.6 r + 13.1 \= 3.5 r + 57.2 5.6 r + 13.1 \= 3.5 r + 57.2
+
+[161](chapter-8).
+
+6.6 x − 18.9 \= 3.4 x + 54.7 6.6 x − 18.9 \= 3.4 x + 54.7
+
+**Solve an Equation Using the General Strategy**
+
+In the following exercises, solve the linear equation using the general strategy.
+
+162.
+
+5 ( x + 3 ) \= 75 5 ( x + 3 ) \= 75
+
+[163](chapter-8).
+
+4 ( y + 7 ) \= 64 4 ( y + 7 ) \= 64
+
+164.
+
+8 \= 4 ( x − 3 ) 8 \= 4 ( x − 3 )
+
+[165](chapter-8).
+
+9 \= 3 ( x − 3 ) 9 \= 3 ( x − 3 )
+
+166.
+
+20 ( y − 8 ) \= −60 20 ( y − 8 ) \= −60
+
+[167](chapter-8).
+
+14 ( y − 6 ) \= −42 14 ( y − 6 ) \= −42
+
+168.
+
+−4 ( 2 n + 1 ) \= 16 −4 ( 2 n + 1 ) \= 16
+
+[169](chapter-8).
+
+−7 ( 3 n + 4 ) \= 14 −7 ( 3 n + 4 ) \= 14
+
+170.
+
+3 ( 10 + 5 r ) \= 0 3 ( 10 + 5 r ) \= 0
+
+[171](chapter-8).
+
+8 ( 3 + 3 p ) \= 0 8 ( 3 + 3 p ) \= 0
+
+172.
+
+2 3 ( 9 c − 3 ) \= 22 2 3 ( 9 c − 3 ) \= 22
+
+[173](chapter-8).
+
+3 5 ( 10 x − 5 ) \= 27 3 5 ( 10 x − 5 ) \= 27
+
+174.
+
+5 ( 1.2 u − 4.8 ) \= −12 5 ( 1.2 u − 4.8 ) \= −12
+
+[175](chapter-8).
+
+4 ( 2.5 v − 0.6 ) \= 7.6 4 ( 2.5 v − 0.6 ) \= 7.6
+
+176.
+
+0.2 ( 30 n + 50 ) \= 28 0.2 ( 30 n + 50 ) \= 28
+
+[177](chapter-8).
+
+0.5 ( 16 m + 34 ) \= −15 0.5 ( 16 m + 34 ) \= −15
+
+178.
+
+− ( w − 6 ) \= 24 − ( w − 6 ) \= 24
+
+[179](chapter-8).
+
+− ( t − 8 ) \= 17 − ( t − 8 ) \= 17
+
+180.
+
+9 ( 3 a + 5 ) + 9 \= 54 9 ( 3 a + 5 ) + 9 \= 54
+
+[181](chapter-8).
+
+8 ( 6 b − 7 ) + 23 \= 63 8 ( 6 b − 7 ) + 23 \= 63
+
+182.
+
+10 + 3 ( z + 4 ) \= 19 10 + 3 ( z + 4 ) \= 19
+
+[183](chapter-8).
+
+13 + 2 ( m − 4 ) \= 17 13 + 2 ( m − 4 ) \= 17
+
+184.
+
+7 + 5 ( 4 − q ) \= 12 7 + 5 ( 4 − q ) \= 12
+
+[185](chapter-8).
+
+−9 + 6 ( 5 − k ) \= 12 −9 + 6 ( 5 − k ) \= 12
+
+186.
+
+15 − ( 3 r + 8 ) \= 28 15 − ( 3 r + 8 ) \= 28
+
+[187](chapter-8).
+
+18 − ( 9 r + 7 ) \= −16 18 − ( 9 r + 7 ) \= −16
+
+188.
+
+11 − 4 ( y − 8 ) \= 43 11 − 4 ( y − 8 ) \= 43
+
+[189](chapter-8).
+
+18 − 2 ( y − 3 ) \= 32 18 − 2 ( y − 3 ) \= 32
+
+190.
+
+9 ( p − 1 ) \= 6 ( 2 p − 1 ) 9 ( p − 1 ) \= 6 ( 2 p − 1 )
+
+[191](chapter-8).
+
+3 ( 4 n − 1 ) − 2 \= 8 n + 3 3 ( 4 n − 1 ) − 2 \= 8 n + 3
+
+192.
+
+9 ( 2 m − 3 ) − 8 \= 4 m + 7 9 ( 2 m − 3 ) − 8 \= 4 m + 7
+
+[193](chapter-8).
+
+5 ( x − 4 ) − 4 x \= 14 5 ( x − 4 ) − 4 x \= 14
+
+194.
+
+8 ( x − 4 ) − 7 x \= 14 8 ( x − 4 ) − 7 x \= 14
+
+[195](chapter-8).
+
+5 + 6 ( 3 s − 5 ) \= −3 + 2 ( 8 s − 1 ) 5 + 6 ( 3 s − 5 ) \= −3 + 2 ( 8 s − 1 )
+
+196.
+
+−12 + 8 ( x − 5 ) \= −4 + 3 ( 5 x − 2 ) −12 + 8 ( x − 5 ) \= −4 + 3 ( 5 x − 2 )
+
+[197](chapter-8).
+
+4 ( x − 1 ) − 8 \= 6 ( 3 x − 2 ) − 7 4 ( x − 1 ) − 8 \= 6 ( 3 x − 2 ) − 7
+
+198.
+
+7 ( 2 x − 5 ) \= 8 ( 4 x − 1 ) − 9 7 ( 2 x − 5 ) \= 8 ( 4 x − 1 ) − 9
+
+### Everyday Math
+
+[199](chapter-8).
+
+**Making a fence** Jovani has a fence around the rectangular garden in his backyard. The perimeter of the fence is 150150 feet. The length is 1515 feet more than the width. Find the width, w,w, by solving the equation 150\=2(w+15)+2w.150\=2(w+15)+2w.
+
+200.
+
+**Concert tickets** At a school concert, the total value of tickets sold was $1,506.$1,506. Student tickets sold for $6$6 and adult tickets sold for $9.$9. The number of adult tickets sold was 55 less than 33 times the number of student tickets. Find the number of student tickets sold, s,s, by solving the equation 6s+9(3s−5)\=1506.6s+9(3s−5)\=1506.
+
+[201](chapter-8).
+
+**Coins** Rhonda has $1.90$1.90 in nickels and dimes. The number of dimes is one less than twice the number of nickels. Find the number of nickels, n,n, by solving the equation 0.05n+0.10(2n−1)\=1.90.0.05n+0.10(2n−1)\=1.90.
+
+202.
+
+**Fencing** Micah has 7474 feet of fencing to make a rectangular dog pen in his yard. He wants the length to be 2525 feet more than the width. Find the length, L,L, by solving the equation 2L+2(L−25)\=74.2L+2(L−25)\=74.
+
+### Writing Exercises
+
+[203](chapter-8).
+
+When solving an equation with variables on both sides, why is it usually better to choose the side with the larger coefficient as the variable side?
+
+204.
+
+Solve the equation 10x+14\=−2x+38,10x+14\=−2x+38, explaining all the steps of your solution.
+
+[205](chapter-8).
+
+What is the first step you take when solving the equation 3−7(y−4)\=38?3−7(y−4)\=38? Explain why this is your first step.
+
+206.
+
+Solve the equation 14(8x+20)\=3x−414(8x+20)\=3x−4 explaining all the steps of your solution as in the examples in this section.
+
+[207](chapter-8).
+
+Using your own words, list the steps in the General Strategy for Solving Linear Equations.
+
+208.
+
+Explain why you should simplify both sides of an equation as much as possible before collecting the variable terms to one side and the constant terms to the other side.
+
+### Self Check
+
+ⓐ After completing the exercises, use this checklist to evaluate your mastery of the objectives of this section.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/344140dc9f8db7b24d51222ec1a0f4296ea37796)
+
+ⓑ What does this checklist tell you about your mastery of this section? What steps will you take to improve?

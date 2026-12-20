@@ -1,0 +1,1438 @@
+## Learning Objectives
+
+By the end of this section, you will be able to:
+
+-   Plot points on a rectangular coordinate system
+-   Identify points on a graph
+-   Verify solutions to an equation in two variables
+-   Complete a table of solutions to a linear equation
+-   Find solutions to linear equations in two variables
+
+## Be Prepared 11.1
+
+Before you get started, take this readiness quiz.
+
+Evaluate: x+3x+3 when x\=−1.x\=−1.  
+If you missed this problem, review [Example 3.23](3-2-add-integers).
+
+## Be Prepared 11.2
+
+Evaluate: 2x−5y2x−5y when x\=3,y\=−2.x\=3,y\=−2.  
+If you missed this problem, review [Example 3.56](3-4-multiply-and-divide-integers).
+
+## Be Prepared 11.3
+
+Solve for y:40−4y\=20.y:40−4y\=20.  
+If you missed this problem, review [Example 8.20](8-3-solve-equations-with-variables-and-constants-on-both-sides).
+
+## Plot Points on a Rectangular Coordinate System
+
+Many maps, such as the Campus Map shown in [Figure 11.2](11-1-use-the-rectangular-coordinate-system#CNX_BMath_Figure_11_01_001), use a grid system to identify locations. Do you see the numbers 1,2,3,1,2,3, and 44 across the top and bottom of the map and the letters A, B, C, and D along the sides? Every location on the map can be identified by a number and a letter.
+
+For example, the Student Center is in section 2B. It is located in the grid section above the number 22 and next to the letter B. In which grid section is the Stadium? The Stadium is in section 4D.
+
+![The figure shows a labeled grid representing the Campus Map. The columns are labeled 1 through 4 and the rows are labeled A through D. At position A-1 is the title Parking Garage. At position A-4 is a rectangle labeled Residence Halls. At position B-2 is a rectangle labeled Student Center. At position B-3 is a rectangle labeled Engineering Building. At position C-1 is a rectangle labeled Taylor Hall. At position C-2 is a rectangle labeled Library.  At position C-4 is a rectangle labeled Tiger Field. At position D-4 is a rectangle labeled Stadium.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/1e4e4b9c66b13109aaedfbe02c849cec8e146c28)
+
+Figure 11.2
+
+## Example 11.1
+
+Use the map in [Figure 11.2](11-1-use-the-rectangular-coordinate-system#CNX_BMath_Figure_11_01_001).
+
+1.  ⓐ Find the grid section of the Residence Halls.
+2.  ⓑ What is located in grid section 4C?
+
+### Solution
+
+1.  ⓐ Read the number below the Residence Halls, 4,4, and the letter to the side, A. So the Residence Halls are in grid section 4A.
+2.  ⓑ Find 44 across the bottom of the map and C along the side. Look below the 44 and next to the C. Tiger Field is in grid section 4C.
+
+## Try It 11.1
+
+Use the map in [Figure 11.2](11-1-use-the-rectangular-coordinate-system#CNX_BMath_Figure_11_01_001).
+
+1.  ⓐ Find the grid section of Taylor Hall.
+2.  ⓑ What is located in section 3B?
+
+## Try It 11.2
+
+Use the map in [Figure 11.2](11-1-use-the-rectangular-coordinate-system#CNX_BMath_Figure_11_01_001).
+
+1.  ⓐ Find the grid section of the Parking Garage.
+2.  ⓑ What is located in section 2C?
+
+Just as maps use a grid system to identify locations, a grid system is used in algebra to show a relationship between two variables in a rectangular coordinate system. To create a rectangular coordinate system, start with a horizontal number line. Show both positive and negative numbers as you did before, using a convenient scale unit. This horizontal number line is called the _x_\-axis.
+
+![The figure shows a number line with integer values labeled from -5 to 5.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/4564af80dcdeb33828cb0bde58e5fe33ad3cc6dc)
+
+Now, make a vertical number line passing through the x\-axisx\-axis at 0.0. Put the positive numbers above 00 and the negative numbers below 0.0. See [Figure 11.3](11-1-use-the-rectangular-coordinate-system#CNX_BMath_Figure_11_01_002). This vertical line is called the _y_\-axis.
+
+Vertical grid lines pass through the integers marked on the x\-axis.x\-axis. Horizontal grid lines pass through the integers marked on the y\-axis.y\-axis. The resulting grid is the rectangular coordinate system.
+
+The rectangular coordinate system is also called the x\-yx\-y plane, the coordinate plane, or the Cartesian coordinate system (since it was developed by a mathematician named René Descartes.)
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -7 to 7.  An arrow points to the horizontal axis with the label “x-axis”. An arrow points to the vertical axis with label “y-axis”. An arrow points to the intersection of the axes with label “origin”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/345ada503ad14f25a4a5169ff51e990db5665873)
+
+Figure 11.3 The rectangular coordinate system.
+
+The x\-axisx\-axis and the y\-axisy\-axis form the rectangular coordinate system. These axes divide a plane into four areas, called quadrants. The quadrants are identified by Roman numerals, beginning on the upper right and proceeding counterclockwise. See [Figure 11.4](11-1-use-the-rectangular-coordinate-system#CNX_BMath_Figure_11_01_003).
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -7 to 7. The top-right portion of the plane is labeled “I”, the top-left portion of the plane is labeled “II”, the bottom-left portion of the plane is labelled “III” and the bottom-right portion of the plane is labeled “IV”](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/69f6205c813e1d19507fc8cbfe01816409edc673)
+
+Figure 11.4 The four quadrants of the rectangular coordinate system
+
+In the rectangular coordinate system, every point is represented by an ordered pair. The first number in the ordered pair is the _x_\-coordinate of the point, and the second number is the _y_\-coordinate of the point.
+
+## Ordered Pair
+
+An ordered pair, (x,y)(x,y) gives the coordinates of a point in a rectangular coordinate system.
+
+The first number is thex\-coordinate.The second number is they\-coordinate.The first number is thex\-coordinate.The second number is they\-coordinate.
+
+![The ordered pair x y is labeled with the first coordinate x labeled as “x-coordinate” and the second coordinate y labeled as “y-coordinate”](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/25c58f20a9ff5ac99300023bdb3426d1724385fd)
+
+So how do the coordinates of a point help you locate a point on the x\-yx\-y plane?
+
+Let’s try locating the point (2,5)(2,5). In this ordered pair, the xx\-coordinate is 22 and the yy\-coordinate is 55.
+
+We start by locating the xx value, 2,2, on the x\-axis.x\-axis. Then we lightly sketch a vertical line through x\=2,x\=2, as shown in [Figure 11.5](11-1-use-the-rectangular-coordinate-system#CNX_BMath_Figure_11_01_004).
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -6 to 6. There is a vertical dotted line passing through 2 on the x-axis.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/19c40d30f3ae52ddd7d4e876c354ffe394643171)
+
+Figure 11.5
+
+Now we locate the yy value, 5,5, on the yy\-axis and sketch a horizontal line through y\=5y\=5. The point where these two lines meet is the point with coordinates (2,5).(2,5). We plot the point there, as shown in [Figure 11.6](11-1-use-the-rectangular-coordinate-system#CNX_BMath_Figure_11_01_005).
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -6 to 6. An arrow starts at the origin and extends right to the number 2 on the x-axis. An arrow starts at the end of the first arrow at 2 on the x-axis and goes vertically 5 units to a point labeled “2, 5” in parentheses.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/4c9dd4c7c06b70b499d364ff9873ceacbea41c38)
+
+Figure 11.6
+
+## Example 11.2
+
+Plot (1,3)(1,3) and (3,1)(3,1) in the same rectangular coordinate system.
+
+### Solution
+
+The coordinate values are the same for both points, but the xx and yy values are reversed. Let’s begin with point (1,3).(1,3). The x\-coordinatex\-coordinate is 11 so find 11 on the x\-axisx\-axis and sketch a vertical line through x\=1.x\=1. The y\-coordinatey\-coordinate is 33 so we find 33 on the y\-axisy\-axis and sketch a horizontal line through y\=3.y\=3. Where the two lines meet, we plot the point (1,3).(1,3).  
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -6 to 6. A horizontal dotted line passes through 3 on the y axis. A vertical dotted line passes through 1 on the x axis. The dotted lines intersect at a point labeled “ordered pair 1, 3”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a6593b02244a67b82cd4e5ab77d229503ed29e79)
+
+To plot the point (3,1),(3,1), we start by locating 33 on the x\-axisx\-axis and sketch a vertical line through x\=3.x\=3. Then we find 11 on the y\-axisy\-axis and sketch a horizontal line through y\=1.y\=1. Where the two lines meet, we plot the point (3,1).(3,1).  
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -6 to 6. A horizontal dotted line passes  through 1 on the y-axis. A vertical dotted line passes through 3 on the x axis. The dotted line intersects at a point labeled “ordered pair 3, 1”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/1818d41647c8bcf8e241f687fd9e6af6cabe563b)
+
+Notice that the order of the coordinates does matter, so, (1,3)(1,3) is not the same point as (3,1).(3,1).
+
+## Try It 11.3
+
+Plot each point on the same rectangular coordinate system: (5,2),(2,5).(5,2),(2,5).
+
+## Try It 11.4
+
+Plot each point on the same rectangular coordinate system: (4,2),(2,4).(4,2),(2,4).
+
+## Example 11.3
+
+Plot each point in the rectangular coordinate system and identify the quadrant in which the point is located:
+
+1.  ⓐ (−1,3)(−1,3)
+2.  ⓑ (−3,−4)(−3,−4)
+3.  ⓒ (2,−3)(2,−3)
+4.  ⓓ (3,52)(3,52)
+
+### Solution
+
+The first number of the coordinate pair is the x\-coordinate,x\-coordinate, and the second number is the y\-coordinate.y\-coordinate.
+
+ⓐ Since x\=−1,y\=3,x\=−1,y\=3, the point (−1,3)(−1,3) is in Quadrant II.
+
+ⓑ Since x\=−3,y\=−4,x\=−3,y\=−4, the point (−3,−4)(−3,−4) is in Quadrant III.
+
+ⓒ Since x\=2,y\=−1,x\=2,y\=−1, the point (2,−1)(2,−1) is in Quadrant lV.
+
+ⓓ Since x\=3,y\=52,x\=3,y\=52, the point (3,52)(3,52) is in Quadrant I. It may be helpful to write 5252 as the mixed number, 212,212, or decimal, 2.5.2.5. Then we know that the point is halfway between 22 and 33 on the y\-axis.y\-axis.  
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -7 to 7. The point “ordered pair 3, 5 over 2” is labeled “ordered pair “3,5 over 2”. The point “ordered pair -1, 3” is labeled “ordered pair -1, 3”. The point “ordered pair -3, -4” is labeled “ordered pair -3, -4”. The point “ordered pair 2, -1” is labeled “ordered pair 2, -1”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d9356cc69d93891a3f2260805875874ae0adafec)
+
+## Try It 11.5
+
+Plot each point on a rectangular coordinate system and identify the quadrant in which the point is located.
+
+1.  ⓐ (−2,1)(−2,1)
+2.  ⓑ (−3,−1)(−3,−1)
+3.  ⓒ (4,−4)(4,−4)
+4.  ⓓ (−4,32)(−4,32)
+
+## Try It 11.6
+
+Plot each point on a rectangular coordinate system and identify the quadrant in which the point is located.
+
+1.  ⓐ (−4,1)(−4,1)
+2.  ⓑ (−2,3)(−2,3)
+3.  ⓒ (2,−5)(2,−5)
+4.  ⓓ (−3,52)(−3,52)
+
+How do the signs affect the location of the points?
+
+## Example 11.4
+
+Plot each point:
+
+1.  ⓐ (−5,2)(−5,2)
+2.  ⓑ (−5,−2)(−5,−2)
+3.  ⓒ (5,2)(5,2)
+4.  ⓓ (5,−2)(5,−2)
+
+### Solution
+
+As we locate the x\-coordinatex\-coordinate and the y\-coordinate,y\-coordinate, we must be careful with the signs.  
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -7 to 7. The point “ordered pair 5, 2” is labeled “ordered pair 5, 2”. The point “ordered pair -5, 2” is labeled “ordered pair -5, 2”. The point “ordered pair -5, -2” is labeled “ordered pair -5, -2”. The point “ordered pair 5, -2” is labeled “ordered pair 5, -2”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/9ecaa7068a1492be86c5dfcb3e7c4135d01ef52e)
+
+## Try It 11.7
+
+Plot each point:
+
+1.  ⓐ (4,−3)(4,−3)
+2.  ⓑ (4,3)(4,3)
+3.  ⓒ (−4,−3)(−4,−3)
+4.  ⓓ (−4,3)(−4,3)
+
+## Try It 11.8
+
+Plot each point:
+
+1.  ⓐ (−1,4)(−1,4)
+2.  ⓑ (1,4)(1,4)
+3.  ⓒ (1,−4)(1,−4)
+4.  ⓓ (−1,−4)(−1,−4)
+
+You may have noticed some patterns as you graphed the points in the two previous examples.
+
+For each point in Quadrant IV, what do you notice about the signs of the coordinates?
+
+What about the signs of the coordinates of the points in the third quadrant? The second quadrant? The first quadrant?
+
+Can you tell just by looking at the coordinates in which quadrant the point (−2, 5) is located? In which quadrant is (2, −5) located?
+
+![...](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/109092c42f63116f32f795b204572db4edfc6499)
+
+We can summarize sign patterns of the quadrants as follows. Also see [Figure 11.7](11-1-use-the-rectangular-coordinate-system#CNX_BMath_Figure_11_01_013).
+
+Quadrant I
+
+Quadrant II
+
+Quadrant III
+
+Quadrant IV
+
+(_x_,_y_)
+
+(_x_,_y_)
+
+(_x_,_y_)
+
+(_x_,_y_)
+
+(+,+)
+
+(−,+)
+
+(−,−)
+
+(+,−)
+
+Table 11.1
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -7 to 7. The top-right portion of the plane is labeled “I” and “ordered pair +, +”, the top-left portion of the plane is labeled “II” and “ordered pair -, +”, the bottom-left portion of the plane is labelled “III”  “ordered pair -, -” and the bottom-right portion of the plane is labeled “IV” and “ordered pair +, -”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0a81d9c0dae5720375d3d31cfcefaab096b4c1d0)
+
+Figure 11.7
+
+What if one coordinate is zero? Where is the point (0,4)(0,4) located? Where is the point (−2,0)(−2,0) located? The point (0,4)(0,4) is on the _y_\-axis and the point (−2,0)(−2,0) is on the _x_\-axis.
+
+## Points on the Axes
+
+Points with a y\-coordinatey\-coordinate equal to 00 are on the x\-axis,x\-axis, and have coordinates (a,0).(a,0).
+
+Points with an x\-coordinatex\-coordinate equal to 00 are on the y\-axis,y\-axis, and have coordinates (0,b).(0,b).
+
+What is the ordered pair of the point where the axes cross? At that point both coordinates are zero, so its ordered pair is (0,0)(0,0). The point has a special name. It is called the _origin_.
+
+## The Origin
+
+The point (0,0)(0,0) is called the **origin**. It is the point where the _x_\-axis and _y_\-axis intersect.
+
+## Example 11.5
+
+Plot each point on a coordinate grid:
+
+1.  ⓐ (0,5)(0,5)
+2.  ⓑ (4,0)(4,0)
+3.  ⓒ (−3,0)(−3,0)
+4.  ⓓ (0,0)(0,0)
+5.  ⓔ (0,−1)(0,−1)
+
+### Solution
+
+1.  ⓐ Since x\=0,x\=0, the point whose coordinates are (0,5)(0,5) is on the y\-axis.y\-axis.
+2.  ⓑ Since y\=0,y\=0, the point whose coordinates are (4,0)(4,0) is on the x\-axis.x\-axis.
+3.  ⓒ Since y\=0,y\=0, the point whose coordinates are (−3,0)(−3,0) is on the x\-axis.x\-axis.
+4.  ⓓ Since x\=0x\=0 and y\=0,y\=0, the point whose coordinates are (0,0)(0,0) is the origin.
+5.  ⓔ Since x\=0,x\=0, the point whose coordinates are (0,−1)(0,−1) is on the y\-axis.y\-axis. ![The graph shows the x y-coordinate plane. The x and y-axis each run from -7 to 7. The point “ordered pair 0, 0” is labeled “0, 0” in parentheses. The point “ordered pair 4, 0” is labeled “4, 0” in parentheses. The point “ordered pair 0, 5” is labeled “0, 5” in parentheses. The point “ordered pair 0, -1” is labeled “ 0, -1” in parentheses.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/f949e9d98647b5986ffd040a7363d6e949269366) 
+
+## Try It 11.9
+
+Plot each point on a coordinate grid:
+
+1.  ⓐ (4,0)(4,0)
+2.  ⓑ (−2,0)(−2,0)
+3.  ⓒ (0,0)(0,0)
+4.  ⓓ (0,2)(0,2)
+5.  ⓔ (0,−3)(0,−3)
+
+## Try It 11.10
+
+Plot each point on a coordinate grid:
+
+1.  ⓐ (−5,0)(−5,0)
+2.  ⓑ (3,0)(3,0)
+3.  ⓒ (0,0)(0,0)
+4.  ⓓ (0,−1)(0,−1)
+5.  ⓔ (0,4)(0,4)
+
+## Identify Points on a Graph
+
+In algebra, being able to identify the coordinates of a point shown on a graph is just as important as being able to plot points. To identify the _x_\-coordinate of a point on a graph, read the number on the _x_\-axis directly above or below the point. To identify the _y_\-coordinate of a point, read the number on the _y_\-axis directly to the left or right of the point. Remember, to write the ordered pair using the correct order (x,y).(x,y).
+
+## Example 11.6
+
+Name the ordered pair of each point shown:
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -7 to 7. The point “ordered pair 2, 4” is labeled C. The point “ordered pair -3, 3” is labeled A.  The point “ordered pair -1, -3” is labeled B. The point “ordered pair 4, -4” is labeled D.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ef905f9e6c4d6a6ae1b3c89c2d96187ea7ad5643)
+
+### Solution
+
+Point A is above −3−3 on the x\-axis,x\-axis, so the x\-coordinatex\-coordinate of the point is −3.−3. The point is to the left of 33 on the y\-axis,y\-axis, so the y\-coordinatey\-coordinate of the point is 3.3. The coordinates of the point are (−3,3).(−3,3).
+
+Point B is below −1−1 on the x\-axis,x\-axis, so the x\-coordinatex\-coordinate of the point is −1.−1. The point is to the left of −3−3 on the y\-axis,y\-axis, so the y\-coordinatey\-coordinate of the point is −3.−3. The coordinates of the point are (−1,−3).(−1,−3).
+
+Point C is above 22 on the x\-axis,x\-axis, so the x\-coordinatex\-coordinate of the point is 2.2. The point is to the right of 44 on the y\-axis,y\-axis, so the y\-coordinatey\-coordinate of the point is 4.4. The coordinates of the point are (2,4).(2,4).
+
+Point D is below 44 on the x\-axis,x\-axis, so the x\-coordinatex\-coordinate of the point is 4.4. The point is to the right of −4−4 on the y\-axis,y\-axis, so the y\-coordinatey\-coordinate of the point is −4.−4. The coordinates of the point are (4,−4).(4,−4).
+
+## Try It 11.11
+
+Name the ordered pair of each point shown:
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -7 to 7. The point “ordered pair 5, 1” is labeled A. The point “ordered pair -2, 4” is labeled B.  The point “ordered pair -5, -1” is labeled C. The point “ordered pair 3, -2” is labeled D.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/eba82bf9bb7e3f298ca4ec5a301fb63c9474cd96)
+
+## Try It 11.12
+
+Name the ordered pair of each point shown:
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -7 to 7. The point “ordered pair 4, 2” is labeled A. The point “ordered pair -2, 3” is labeled B.  The point “ordered pair -4, -4” is labeled C. The point “ordered pair 3, -5” is labeled D.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/207eb3e6fab4930ff474e514e0e0447223b9a385)
+
+## Example 11.7
+
+Name the ordered pair of each point shown:
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -7 to 7. The point “ordered pair 3, 0” is labeled C. The point “ordered pair 0, 1” is labeled D.  The point “ordered pair -4, 0” is labeled A. The point “ordered pair 0, -2” is labeled B.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/cb028841a08c98488658e1ef1759756e9d378ace)
+
+### Solution
+
+Point A is on the _x_\-axis at x\=−4x\=−4.
+
+The coordinates of point A are (−4,0)(−4,0).
+
+Point B is on the _y_\-axis at y\=−2y\=−2
+
+The coordinates of point B are (0,−2)(0,−2).
+
+Point C is on the _x_\-axis at x\=3x\=3.
+
+The coordinates of point C are (3,0)(3,0).
+
+Point D is on the _y-_axis at y\=1y\=1.
+
+The coordinates of point D are (0,1)(0,1).
+
+## Try It 11.13
+
+Name the ordered pair of each point shown:
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -7 to 7. The point “ordered pair 4, 0” is labeled A. The point “ordered pair 0, 3” is labeled B.  The point “ordered pair -3, 0” is labeled C. The point “ordered pair 0, -5” is labeled D.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/1f6b34a6c0ab4bfd8df81be1dd0c57066b35e13c)
+
+## Try It 11.14
+
+Name the ordered pair of each point shown:
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -7 to 7. The point “ordered pair 5, 0” is labeled C. The point “ordered pair 0, 2” is labeled D.  The point “ordered pair -3, 0” is labeled A. The point “ordered pair 0,-3” is labeled B.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/44d8321c0ab9080e26b5a69eb948037649eac424)
+
+## Verify Solutions to an Equation in Two Variables
+
+All the equations we solved so far have been equations with one variable. In almost every case, when we solved the equation we got exactly one solution. The process of solving an equation ended with a statement such as x\=4.x\=4. Then we checked the solution by substituting back into the equation.
+
+Here’s an example of a linear equation in one variable, and its one solution.
+
+3x+5\=173x\=12x\=43x+5\=173x\=12x\=4
+
+But equations can have more than one variable. Equations with two variables can be written in the general form Ax+By\=C.Ax+By\=C. An equation of this form is called a linear equation in two variables.
+
+## Linear Equation
+
+An equation of the form Ax+By\=C,Ax+By\=C, where AandBAandB are not both zero, is called a linear equation in two variables.
+
+Notice that the word “line” is in linear.
+
+Here is an example of a linear equation in two variables, xx and y:y:
+
+![A series of equations is shown. The first line shows A x + B x = C. The “A” is red, the “B” is blue, and the “C” is turquoise. The second line shows x + 4 y = 8. The “4” is blue and the “8” is turquoise. The last line shows A =1 in red, B = 4 in blue, and C =8 in turquoise.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/661b5f6de98e6c2e363d42263321b9827ea25c95)
+
+Is y\=−5x+1y\=−5x+1 a linear equation? It does not appear to be in the form Ax+By\=C.Ax+By\=C. But we could rewrite it in this form.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/f837213455f4a835c1f5981583af587093920f35)
+
+Add 5x5x to both sides.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/1ac4413897fc0aa000d97ca61271394a49d553fc)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/b2082b8058c955e6ba8f1f912da4b0d659ce8a14)
+
+Use the Commutative Property to put it in Ax+By\=C.Ax+By\=C.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/f43ae2f2294061f3788b703cdda96816a7f62ba3)
+
+By rewriting y\=−5x+1y\=−5x+1 as 5x+y\=1,5x+y\=1, we can see that it is a linear equation in two variables because it can be written in the form Ax+By\=C.Ax+By\=C.
+
+Linear equations in two variables have infinitely many solutions. For every number that is substituted for x,x, there is a corresponding yy value. This pair of values is a solution to the linear equation and is represented by the ordered pair (x,y).(x,y). When we substitute these values of xx and yy into the equation, the result is a true statement because the value on the left side is equal to the value on the right side.
+
+## Solution to a Linear Equation in Two Variables
+
+An ordered pair (x,y)(x,y) is a solution to the linear equation Ax+By\=C,Ax+By\=C, if the equation is a true statement when the x\-x\- and y\-valuesy\-values of the ordered pair are substituted into the equation.
+
+## Example 11.8
+
+Determine which ordered pairs are solutions of the equation x+4y\=8:x+4y\=8:
+
+1.  ⓐ (0,2)(0,2)
+2.  ⓑ (2,−4)(2,−4)
+3.  ⓒ (−4,3)(−4,3)
+
+### Solution
+
+Substitute the x\- andy\-valuesx\- andy\-values from each ordered pair into the equation and determine if the result is a true statement.
+
+ⓐ (0,2)(0,2)
+
+ⓑ (2,−4)(2,−4)
+
+ⓒ (−4,3)(−4,3)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/90187c5f79b6a3ebd19a1ec5d4c91a2889459f9a)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/7bd647dee7d4967cf023cf929d48d587b6c6c444)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/6bfe16947f26145111a6a9e1938f66150b4aa196)
+
+(0,2)(0,2) is a solution.
+
+(2,−4)(2,−4) is not a solution.
+
+(−4,3)(−4,3) is a solution.
+
+## Try It 11.15
+
+Determine which ordered pairs are solutions to the given equation: 2x+3y\=62x+3y\=6
+
+1.  ⓐ (3,0)(3,0)
+2.  ⓑ (2,0)(2,0)
+3.  ⓒ (6,−2)(6,−2)
+
+## Try It 11.16
+
+Determine which ordered pairs are solutions to the given equation: 4x−y\=84x−y\=8
+
+1.  ⓐ (0,8)(0,8)
+2.  ⓑ (2,0)(2,0)
+3.  ⓒ (1,−4)(1,−4)
+
+## Example 11.9
+
+Determine which ordered pairs are solutions of the equation. y\=5x−1:y\=5x−1:
+
+1.  ⓐ (0,−1)(0,−1)
+2.  ⓑ (1,4)(1,4)
+3.  ⓒ (−2,−7)(−2,−7)
+
+### Solution
+
+Substitute the x\-x\- and y\-valuesy\-values from each ordered pair into the equation and determine if it results in a true statement.
+
+ⓐ (0,−1)(0,−1)
+
+ⓑ (1,4)(1,4)
+
+ⓒ (−2,−7)(−2,−7)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/31314b829f5548ea544bb2a965af21328cc4b358)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/f59979903fc687ebbe97d0e0d76ef65cda8fc4d5)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/75b3d4a5d983e8628ea663443b7c3369555e9221)
+
+(0,−1)(0,−1) is a solution.
+
+(1,4)(1,4) is a solution.
+
+(−2,−7)(−2,−7) is not a solution.
+
+## Try It 11.17
+
+Determine which ordered pairs are solutions of the given equation: y\=4x−3y\=4x−3
+
+1.  ⓐ (0,3)(0,3)
+2.  ⓑ (1,1)(1,1)
+3.  ⓒ (1,0)(1,0)
+
+## Try It 11.18
+
+Determine which ordered pairs are solutions of the given equation: y\=−2x+6y\=−2x+6
+
+1.  ⓐ (0,6)(0,6)
+2.  ⓑ (1,4)(1,4)
+3.  ⓒ (−2,−2)(−2,−2)
+
+## Complete a Table of Solutions to a Linear Equation
+
+In the previous examples, we substituted the x\- andy\-valuesx\- andy\-values of a given ordered pair to determine whether or not it was a solution to a linear equation. But how do we find the ordered pairs if they are not given? One way is to choose a value for xx and then solve the equation for y.y. Or, choose a value for yy and then solve for x.x.
+
+We’ll start by looking at the solutions to the equation y\=5x−1y\=5x−1 we found in [Example 11.9](11-1-use-the-rectangular-coordinate-system#fs-id1340490). We can summarize this information in a table of solutions.
+
+y\=5x−1y\=5x−1
+
+xx
+
+yy
+
+(x,y)(x,y)
+
+00
+
+−1−1
+
+(0,−1)(0,−1)
+
+11
+
+44
+
+(1,4)(1,4)
+
+To find a third solution, we’ll let x\=2x\=2 and solve for y.y.
+
+y\=5x−1y\=5x−1
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a4c5e60f65d81761210083a3fc076d07c3e644cd)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/e134bf7df796d2cbdfe2e4ee218ebd0eef802711)
+
+Multiply.
+
+y\=10−1y\=10−1
+
+Simplify.
+
+y\=9y\=9
+
+The ordered pair is a solution to y\=5x\-1y\=5x\-1. We will add it to the table.
+
+y\=5x−1y\=5x−1
+
+xx
+
+yy
+
+(x,y)(x,y)
+
+00
+
+−1−1
+
+(0,−1)(0,−1)
+
+11
+
+44
+
+(1,4)(1,4)
+
+22
+
+99
+
+(2,9)(2,9)
+
+We can find more solutions to the equation by substituting any value of xx or any value of yy and solving the resulting equation to get another ordered pair that is a solution. There are an infinite number of solutions for this equation.
+
+## Example 11.10
+
+Complete the table to find three solutions to the equation y\=4x−2:y\=4x−2:
+
+y\=4x−2y\=4x−2
+
+xx
+
+yy
+
+(x,y)(x,y)
+
+00
+
+−1−1
+
+22
+
+### Solution
+
+Substitute x\=0,x\=−1,x\=0,x\=−1, and x\=2x\=2 into y\=4x−2.y\=4x−2.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/896313fb0708bf4022f374bb2d8711612b22ab44)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/01b70bb3b921e55fdee93e675634f2a9d50b4da5)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a0ca2b5be5d207b29ab7cc3b4e458d7e0e65d68b)
+
+y\=4x−2y\=4x−2
+
+y\=4x−2y\=4x−2
+
+y\=4x−2y\=4x−2
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3b38217bcf30f1d13e8a35965a8aeedc3a815587)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/81212e1a3dcf901637219ebc2a2d1cad65f328b0)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/8c18fa2d1fb8a2cf47faac7b67aa6366b0dc2a25)
+
+y\=0−2y\=0−2
+
+y\=−4−2y\=−4−2
+
+y\=8−2y\=8−2
+
+y\=−2y\=−2
+
+y\=−6y\=−6
+
+y\=6y\=6
+
+(0,−2)(0,−2)
+
+(−1,−6)(−1,−6)
+
+(2,6)(2,6)
+
+The results are summarized in the table.
+
+y\=4x−2y\=4x−2
+
+xx
+
+yy
+
+(x,y)(x,y)
+
+00
+
+−2−2
+
+(0,−2)(0,−2)
+
+−1−1
+
+−6−6
+
+(−1,−6)(−1,−6)
+
+22
+
+66
+
+(2,6)(2,6)
+
+## Try It 11.19
+
+Complete the table to find three solutions to the equation: y\=3x−1.y\=3x−1.
+
+y\=3x−1y\=3x−1
+
+xx
+
+yy
+
+(x,y)(x,y)
+
+00
+
+−1−1
+
+22
+
+## Try It 11.20
+
+Complete the table to find three solutions to the equation: y\=6x+1y\=6x+1
+
+y\=6x+1y\=6x+1
+
+xx
+
+yy
+
+(x,y)(x,y)
+
+00
+
+11
+
+−2−2
+
+## Example 11.11
+
+Complete the table to find three solutions to the equation 5x−4y\=20:5x−4y\=20:
+
+5x−4y\=205x−4y\=20
+
+xx
+
+yy
+
+(x,y)(x,y)
+
+00
+
+00
+
+55
+
+### Solution
+
+![The figure shows three algebraic substitutions into an equation. The first substitution is x = 0, with 0 shown in blue. The next line is 5 x- 4 y = 20.  The next line is 5 times 0, shown in blue - 4 y = 20.  The next line is 0 - 4 y = 20.  The next line is - 4 y = 20. The next line is y = -5.   The last line is “ordered pair 0, -5”. The second substitution is y = 0, with 0 shown in red. The next line is 5 x- 4 y = 20.  The next line is 5 x - 4 times 0, with 0 shown in red. The next line is 5 x  - 0 = 20.  The next line is 5 x = 20. The next line is x = 4.   The last line is “ordered pair 4, 0”. The third substitution is  y = 5, with 5 shown in red.  The next line is 5 x- 4 y = 20.  The next line is 5 x - 4 times 5, with 5 shown in blue. The next line is 5 x  - 20 = 20.  The next line is 5 x = 40. The next line is x = 8.   The last line is “ordered pair 8, 5”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3db78e55d25c386d40452c43984dec65c6a8e344)
+
+The results are summarized in the table.
+
+5x−4y\=205x−4y\=20
+
+xx
+
+yy
+
+(x,y)(x,y)
+
+00
+
+−5−5
+
+(0,−5)(0,−5)
+
+44
+
+00
+
+(4,0)(4,0)
+
+88
+
+55
+
+(8,5)(8,5)
+
+## Try It 11.21
+
+Complete the table to find three solutions to the equation: 2x−5y\=20.2x−5y\=20.
+
+2x−5y\=202x−5y\=20
+
+xx
+
+yy
+
+(x,y)(x,y)
+
+00
+
+00
+
+−5−5
+
+## Try It 11.22
+
+Complete the table to find three solutions to the equation: 3x−4y\=12.3x−4y\=12.
+
+3x−4y\=123x−4y\=12
+
+xx
+
+yy
+
+(x,y)(x,y)
+
+00
+
+00
+
+−4−4
+
+## Find Solutions to Linear Equations in Two Variables
+
+To find a solution to a linear equation, we can choose any number we want to substitute into the equation for either xx or y.y. We could choose 1,100,1,000,1,100,1,000, or any other value we want. But it’s a good idea to choose a number that’s easy to work with. We’ll usually choose 00 as one of our values.
+
+## Example 11.12
+
+Find a solution to the equation 3x+2y\=6.3x+2y\=6.
+
+### Solution
+
+**Step 1:** Choose any value for one of the variables in the equation.
+
+We can substitute any value we want for xx or any value for y.y.  
+Let's pick x\=0.x\=0.  
+What is the value of yy if x\=0x\=0?
+
+**Step 2:** Substitute that value into the equation.  
+Solve for the other variable.
+
+  
+Substitute 00 for x.x.  
+Simplify.  
+  
+Divide both sides by 2.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0650ed3c4ceb83281878c66879fa5b39e5235a7e)
+
+**Step 3:** Write the solution as an ordered pair.
+
+So, when x\=0,y\=3.x\=0,y\=3.
+
+This solution is represented by the ordered pair (0,3).(0,3).
+
+**Step 4:** Check.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0b0dcd5419f7736357d025f68995d5408ac2f4b9)  
+Is the result a true equation?  
+Yes!
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/006bc53d6a9f1216b251772cfd25540dba485062)
+
+## Try It 11.23
+
+Find a solution to the equation: 4x+3y\=12.4x+3y\=12.
+
+## Try It 11.24
+
+Find a solution to the equation: 2x+4y\=8.2x+4y\=8.
+
+We said that linear equations in two variables have infinitely many solutions, and we’ve just found one of them. Let’s find some other solutions to the equation 3x+2y\=6.3x+2y\=6.
+
+## Example 11.13
+
+Find three more solutions to the equation 3x+2y\=6.3x+2y\=6.
+
+### Solution
+
+To find solutions to 3x+2y\=6,3x+2y\=6, choose a value for xx or y.y. Remember, we can choose any value we want for xx or y.y. Here we chose 11 for x,x, and 00 and −3−3 for y.y.  
+
+Substitute it into the equation.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/37ad31e5712c60ac1d8cd6c39998d5593d6a7ce8)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/25093071753bc04cab64e0769b0a982d77fe34ea)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/6dc59e9ee8afdbc1f881a69024abf159917fcf79)
+
+Simplify.  
+Solve.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/8121851714e0a31eb56d296772705ec51cd6b3bb)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/86980fe9501aa49de985e7cef6836a8583946823)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/059c73102aeba3bd2369a7cec1e665155642d777)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/945b38d8168cf78d0fa29a327b806a3c15c91753)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/245de466dcd3bae9e66e02da20ea170b17748824)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/8a4ce8cf1bab6433eafdb31018f166e441b0e3fc)
+
+Write the ordered pair.
+
+(2,0)(2,0)
+
+(1,32)(1,32)
+
+(4,−3)(4,−3)
+
+Check your answers.  
+
+(2,0)(2,0)
+
+(1,32)(1,32)
+
+(4,−3)(4,−3)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/677285a704bf58adb0d38722b963647cbf77ad94)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/c25886f17564999eee48a663bbcf418775082695)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/52bd9d430362a00bb8103a8c0fe13a1b3e95b012)
+
+So (2,0),(1,32)(2,0),(1,32) and (4,−3)(4,−3) are all solutions to the equation 3x+2y\=6.3x+2y\=6. In the previous example, we found that (0,3)(0,3) is a solution, too. We can list these solutions in a table.
+
+3x+2y\=63x+2y\=6
+
+xx
+
+yy
+
+(x,y)(x,y)
+
+00
+
+33
+
+(0,3)(0,3)
+
+22
+
+00
+
+(2,0)(2,0)
+
+11
+
+3232
+
+(1,32)(1,32)
+
+44
+
+−3−3
+
+(4,−3)(4,−3)
+
+## Try It 11.25
+
+Find three solutions to the equation: 2x+3y\=6.2x+3y\=6.
+
+## Try It 11.26
+
+Find three solutions to the equation: 4x+2y\=8.4x+2y\=8.
+
+Let’s find some solutions to another equation now.
+
+## Example 11.14
+
+Find three solutions to the equation x−4y\=8.x−4y\=8.
+
+### Solution
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0d3daf354329790bdba8cdcf3fa431ca6f910750)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/f64834f1e57f320d8698fc62309e1f2e137bb71c)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/20e51c2d5345707b967bcddada193e8cf1f931fd)
+
+Choose a value for xx or y.y.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/e317f11c8aa72d06b5f7eed6f9b3bb6580c1b2b6)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a78b674baa91ca9725eb625c78f60b51a8ac0db3)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/1c626f7f7f7bf3edc2222f99b299d7fca8b549f5)
+
+Substitute it into the equation.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/5e6edc03ca2491234cafcbb04aea57b209e6a519)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/9061c27fd094961f944c9a6ea38384b09d5ad340)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0b35d24e0a99985a2c123af3acd555e80a18ccd3)
+
+Solve.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/5785fabfc79541ae8bf4fe90a84e179d56ce5222)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/94425042410fc072097b1b0d83a74dbd23f71fd0)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/b3b2c46597d07f83980050a913b1c2cd4f97e768)
+
+Write the ordered pair.
+
+(0,−2)(0,−2)
+
+(8,0)(8,0)
+
+(20,3)(20,3)
+
+So (0,−2),(8,0),(0,−2),(8,0), and (20,3)(20,3) are three solutions to the equation x−4y\=8.x−4y\=8.
+
+x−4y\=8x−4y\=8
+
+xx
+
+yy
+
+(x,y)(x,y)
+
+00
+
+−2−2
+
+(0,−2)(0,−2)
+
+88
+
+00
+
+(8,0)(8,0)
+
+2020
+
+33
+
+(20,3)(20,3)
+
+Remember, there are an infinite number of solutions to each linear equation. Any point you find is a solution if it makes the equation true.
+
+## Try It 11.27
+
+Find three solutions to the equation: 4x+y\=8.4x+y\=8.
+
+## Try It 11.28
+
+Find three solutions to the equation: x+5y\=10.x+5y\=10.
+
+## Media
+
+### ACCESS ADDITIONAL ONLINE RESOURCES
+
+-   [Plotting Points](http://openstaxcollege.org/l/24plotpoints)
+-   [Identifying Quadrants](http://openstaxcollege.org/l/24quadrants)
+-   [Verifying Solution to Linear Equation](http://openstaxcollege.org/l/24verlineq)
+
+## Section 11.1 Exercises
+
+### Practice Makes Perfect
+
+**Plot Points on a Rectangular Coordinate System**
+
+In the following exercises, plot each point on a coordinate grid.
+
+[1](chapter-11).
+
+( 3 , 2 ) ( 3 , 2 )
+
+2.
+
+( 4 , 1 ) ( 4 , 1 )
+
+[3](chapter-11).
+
+( 1 , 5 ) ( 1 , 5 )
+
+4.
+
+( 3 , 4 ) ( 3 , 4 )
+
+[5](chapter-11).
+
+( 4 , 1 ) , ( 1 , 4 ) ( 4 , 1 ) , ( 1 , 4 )
+
+6.
+
+( 3 , 2 ) , ( 2 , 3 ) ( 3 , 2 ) , ( 2 , 3 )
+
+[7](chapter-11).
+
+( 3 , 4 ) , ( 4 , 3 ) ( 3 , 4 ) , ( 4 , 3 )
+
+In the following exercises, plot each point on a coordinate grid and identify the quadrant in which the point is located.
+
+8.
+
+1.  ⓐ (−4,2)(−4,2)
+2.  ⓑ (−1,−2)(−1,−2)
+3.  ⓒ (3,−5)(3,−5)
+4.  ⓓ (2,52)(2,52)
+
+[9](chapter-11).
+
+1.  ⓐ (−2,−3)(−2,−3)
+2.  ⓑ (3,−3)(3,−3)
+3.  ⓒ (−4,1)(−4,1)
+4.  ⓓ (1,32)(1,32)
+
+10.
+
+1.  ⓐ (−1,1)(−1,1)
+2.  ⓑ (−2,−1)(−2,−1)
+3.  ⓒ (1,−4)(1,−4)
+4.  ⓓ (3,72)(3,72)
+
+In the following exercises, plot each point on a coordinate grid.
+
+[11](chapter-11).
+
+1.  ⓐ (3,−2)(3,−2)
+2.  ⓑ (−3,2)(−3,2)
+3.  ⓒ (−3,−2)(−3,−2)
+4.  ⓓ (3,2)(3,2)
+
+12.
+
+1.  ⓐ (4,−1)(4,−1)
+2.  ⓑ (−4,1)(−4,1)
+3.  ⓒ (−4,−1)(−4,−1)
+4.  ⓓ (4,1)(4,1)
+
+[13](chapter-11).
+
+1.  ⓐ (−2,0)(−2,0)
+2.  ⓑ (−3,0)(−3,0)
+3.  ⓒ (0,4)(0,4)
+4.  ⓓ (0,2)(0,2)
+
+**Identify Points on a Graph**
+
+In the following exercises, name the ordered pair of each point shown.
+
+14.
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -6 to 6. The point “ordered pair -4, 1” is labeled “A”. The point “ordered pair -3, -4” is labeled “B”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/93d8fff8483894beba733fcf24d42284a0a4adf7)
+
+[15](chapter-11).
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -6 to 6. The point “ordered pair 4, 3” is labeled “D”. The point “ordered pair 1, -3” is labeled “C”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/1cb2fd73559523cb3fca6a4807d8721feb0a141e)
+
+16.
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -6 to 6. The point “ordered pair -3, -2” is labeled “X”. The point “ordered pair 5, -1” is labeled “Y”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/04fd1d530d94eeafbd922af66e7e4b08dc25fd89)
+
+[17](chapter-11).
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -6 to 6. The point “ordered pair -2, 4” is labeled “S”. The point “ordered pair -4, -2” is labeled “T”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/2687107f3ca554c9614708658b999be3434704e3)
+
+18.
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -6 to 6. The point “ordered pair -2, 0” is labeled “B”. The point “ordered pair 0, -2” is labeled “A”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/439b1e7d57df0c5c3099d78870200e9d6920077c)
+
+[19](chapter-11).
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -6 to 6. The point “ordered pair -1, 0” is labeled “D”. The point “ordered pair 0,  -1” is labeled “C”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/bc064273bb62fd551e3c282541f97ec48cb77323)
+
+20.
+
+![The graph shows the x y-coordinate plane. The x and y-axis each run from -6 to 6. The point “ordered pair 3, 0” is labeled “T”. The point “ordered pair -4,  0” is labeled “S”.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/4ace4af21d86f60d26832437855f93f433d63b51)
+
+**Verify Solutions to an Equation in Two Variables**
+
+In the following exercises, determine which ordered pairs are solutions to the given equation.
+
+[21](chapter-11).
+
+2 x + y \= 6 2 x + y \= 6
+
+1.  ⓐ (1,4)(1,4)
+2.  ⓑ (3,0)(3,0)
+3.  ⓒ (2,3)(2,3)
+
+22.
+
+x + 3 y \= 9 x + 3 y \= 9
+
+1.  ⓐ (0,3)(0,3)
+2.  ⓑ (6,1)(6,1)
+3.  ⓒ (−3,−3)(−3,−3)
+
+[23](chapter-11).
+
+4 x − 2 y \= 8 4 x − 2 y \= 8
+
+1.  ⓐ (3,2)(3,2)
+2.  ⓑ (1,4)(1,4)
+3.  ⓒ (0,−4)(0,−4)
+
+24.
+
+3 x − 2 y \= 12 3 x − 2 y \= 12
+
+1.  ⓐ (4,0)(4,0)
+2.  ⓑ (2,−3)(2,−3)
+3.  ⓒ (1,6)(1,6)
+
+[25](chapter-11).
+
+y \= 4 x + 3 y \= 4 x + 3
+
+1.  ⓐ (4,3)(4,3)
+2.  ⓑ (−1,−1)(−1,−1)
+3.  ⓒ (12,5)(12,5)
+
+26.
+
+y \= 2 x − 5 y \= 2 x − 5
+
+1.  ⓐ (0,−5)(0,−5)
+2.  ⓑ (2,1)(2,1)
+3.  ⓒ (12,−4)(12,−4)
+
+[27](chapter-11).
+
+y \= 1 2 x − 1 y \= 1 2 x − 1
+
+1.  ⓐ (2,0)(2,0)
+2.  ⓑ (−6,−4)(−6,−4)
+3.  ⓒ (−4,−1)(−4,−1)
+
+28.
+
+y \= 1 3 x + 1 y \= 1 3 x + 1
+
+1.  ⓐ (−3,0)(−3,0)
+2.  ⓑ (9,4)(9,4)
+3.  ⓒ (−6,−1)(−6,−1)
+
+**Find Solutions to Linear Equations in Two Variables**
+
+In the following exercises, complete the table to find solutions to each linear equation.
+
+[29](chapter-11).
+
+y \= 2 x − 4 y \= 2 x − 4
+
+xx
+
+yy
+
+(x,y)(x,y)
+
+−1−1
+
+00
+
+22
+
+30.
+
+y \= 3 x − 1 y \= 3 x − 1
+
+xx
+
+yy
+
+(x,y)(x,y)
+
+−1−1
+
+00
+
+22
+
+[31](chapter-11).
+
+y \= − x + 5 y \= − x + 5
+
+xx
+
+yy
+
+(x,y)(x,y)
+
+−2−2
+
+00
+
+33
+
+32.
+
+y \= 1 3 x + 1 y \= 1 3 x + 1
+
+xx
+
+yy
+
+(x,y)(x,y)
+
+00
+
+33
+
+66
+
+[33](chapter-11).
+
+y \= − 3 2 x − 2 y \= − 3 2 x − 2
+
+xx
+
+yy
+
+(x,y)(x,y)
+
+−2−2
+
+00
+
+22
+
+34.
+
+x + 2 y \= 8 x + 2 y \= 8
+
+xx
+
+yy
+
+(x,y)(x,y)
+
+00
+
+44
+
+00
+
+### Everyday Math
+
+[35](chapter-11).
+
+**Weight of a baby** Mackenzie recorded her baby’s weight every two months. The baby’s age, in months, and weight, in pounds, are listed in the table, and shown as an ordered pair in the third column.
+
+ⓐ Plot the points on a coordinate grid.
+
+AgeAge
+
+WeightWeight
+
+(x,y)(x,y)
+
+00
+
+77
+
+(0,7)(0,7)
+
+22
+
+1111
+
+(2,11)(2,11)
+
+44
+
+1515
+
+(4,15)(4,15)
+
+66
+
+1616
+
+(6,16)(6,16)
+
+88
+
+1919
+
+(8,19)(8,19)
+
+1010
+
+2020
+
+(10,20)(10,20)
+
+1212
+
+2121
+
+(12,21)(12,21)
+
+ⓑ Why is only Quadrant I needed?
+
+36.
+
+**Weight of a child** Latresha recorded her son’s height and weight every year. His height, in inches, and weight, in pounds, are listed in the table, and shown as an ordered pair in the third column.
+
+ⓐ Plot the points on a coordinate grid.
+
+HeightxHeightx
+
+WeightyWeighty
+
+(x,y)(x,y)
+
+2828
+
+2222
+
+(28,22)(28,22)
+
+3131
+
+2727
+
+(31,27)(31,27)
+
+3333
+
+3333
+
+(33,33)(33,33)
+
+3737
+
+3535
+
+(37,35)(37,35)
+
+4040
+
+4141
+
+(40,41)(40,41)
+
+4242
+
+4545
+
+(42,45)(42,45)
+
+ⓑ Why is only Quadrant I needed?
+
+### Writing Exercises
+
+[37](chapter-11).
+
+Have you ever used a map with a rectangular coordinate system? Describe the map and how you used it.
+
+38.
+
+How do you determine if an ordered pair is a solution to a given equation?
+
+### Self Check
+
+ⓐ After completing the exercises, use this checklist to evaluate your mastery of the objectives of this section.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/1e2b073e06d6b69fd127788b29508fa7faa07250)
+
+ⓑ If most of your checks were:
+
+…confidently. Congratulations! You have achieved the objectives in this section. Reflect on the study skills you used so that you can continue to use them. What did you do to become confident of your ability to do these things? Be specific.
+
+…with some help. This must be addressed quickly because topics you do not master become potholes in your road to success. In math, every topic builds upon previous work. It is important to make sure you have a strong foundation before you move on. Whom can you ask for help? Your fellow classmates and instructor are good resources. Is there a place on campus where math tutors are available? Can your study skills be improved?
+
+…no—I don’t get it! This is a warning sign and you must not ignore it. You should get help right away or you will quickly be overwhelmed. See your instructor as soon as you can to discuss your situation. Together you can come up with a plan to get you the help you need.

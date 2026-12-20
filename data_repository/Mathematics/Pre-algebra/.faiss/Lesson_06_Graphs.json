@@ -1,0 +1,31 @@
+{
+  "chunks": [
+    {
+      "id": "pre-algebra-Lesson_06_Graphs-chunk-0",
+      "text": "Figure 11.1 Cyclists speed toward the finish line. (credit: ewan traveler, Flickr) Chapter Outline 11.1 Use the Rectangular Coordinate System 11.2 Graphing Linear Equations 11.3 Graphing with Intercepts 11.4 Understand Slope of a Line Which cyclist will win the race? What will the winning time be? How many seconds will separate the winner from the runner-up? One way to summarize the information from the race is by creating a graph. In this chapter, we will discuss the basic concepts of graphing. The applications of graphing go far beyond races. They are used to present information in almost every field, including healthcare, business, and entertainment.",
+      "chunkIndex": 0,
+      "chunkTotal": 1,
+      "startChar": 0,
+      "endChar": 661
+    }
+  ],
+  "metadata": {
+    "id": "pre-algebra-Lesson_06_Graphs",
+    "title": "Graphs",
+    "source": "Mathematics/Pre-algebra/Lesson_06_Graphs.md",
+    "sourceFormat": "html",
+    "courseSlug": "pre-algebra",
+    "courseName": "Pre-algebra",
+    "lessonId": "Lesson_06_Graphs",
+    "contentType": "lesson",
+    "sourceUrl": "https://openstax.org/books/prealgebra-2e/pages/11-graphs",
+    "extractedAt": "2025-11-13T08:43:11.580Z"
+  },
+  "stats": {
+    "totalChars": 661,
+    "totalWords": 104,
+    "chunkCount": 1
+  },
+  "markdown": "![This photo shows a pack of cyclists in a road race.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a3e12f19c0acb1862a5f74c5b3cc129da2a5b8b2)\n\nFigure 11.1 Cyclists speed toward the finish line. (credit: ewan traveler, Flickr)\n\n## Chapter Outline\n\n[11.1 Use the Rectangular Coordinate System](11-1-use-the-rectangular-coordinate-system)\n\n[11.2 Graphing Linear Equations](11-2-graphing-linear-equations)\n\n[11.3 Graphing with Intercepts](11-3-graphing-with-intercepts)\n\n[11.4 Understand Slope of a Line](11-4-understand-slope-of-a-line)\n\nWhich cyclist will win the race? What will the winning time be? How many seconds will separate the winner from the runner-up? One way to summarize the information from the race is by creating a graph. In this chapter, we will discuss the basic concepts of graphing. The applications of graphing go far beyond races. They are used to present information in almost every field, including healthcare, business, and entertainment.",
+  "html": "<div data-dynamic-style=\"true\" id=\"main-content\" tabindex=\"-1\" class=\"MainContent__ContentStyles-sc-6yy1if-0 NnXKu\"><div data-type=\"page\" id=\"page_b264a858-7da4-45c8-899c-8621a5d86185\" class=\"introduction\" data-book-content=\"true\"><div class=\"os-figure has-splash\" id=\"CNX_BMath_Figure_11_00_001\"><figure data-id=\"CNX_BMath_Figure_11_00_001\" class=\"splash\">\n<span data-type=\"media\" id=\"fs-id1171105188362\" data-alt=\"This photo shows a pack of cyclists in a road race.\">\n<img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/a3e12f19c0acb1862a5f74c5b3cc129da2a5b8b2\" data-media-type=\"image/jpeg\" alt=\"This photo shows a pack of cyclists in a road race.\" width=\"975\" height=\"450\" loading=\"lazy\">\n</span>\n\n</figure><div class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">11.1</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Cyclists speed toward the finish line. (credit: ewan traveler, Flickr)</span>\n</div></div>\n\n\n  <div class=\"intro-body\">\n  <div class=\"os-chapter-outline\">\n  <h2 class=\"os-title\">Chapter Outline</h2>\n  <div class=\"os-chapter-objective\">\n  <a class=\"os-chapter-objective\" href=\"11-1-use-the-rectangular-coordinate-system\" data-page-slug=\"11-1-use-the-rectangular-coordinate-system\" data-page-uuid=\"85af0e19-a6a3-4e81-829c-b318c58f5d05\" data-page-fragment=\"\">\n    <span class=\"os-number\">11.1</span>\n    <span class=\"os-divider\"> </span>\n    <span data-type=\"\" itemprop=\"\" class=\"os-text\">Use the Rectangular Coordinate System</span>\n  </a>\n</div>\n<div class=\"os-chapter-objective\">\n  <a class=\"os-chapter-objective\" href=\"11-2-graphing-linear-equations\" data-page-slug=\"11-2-graphing-linear-equations\" data-page-uuid=\"20c6b413-f48a-4d3a-8adc-aef6f6e762d7\" data-page-fragment=\"\">\n    <span class=\"os-number\">11.2</span>\n    <span class=\"os-divider\"> </span>\n    <span data-type=\"\" itemprop=\"\" class=\"os-text\">Graphing Linear Equations</span>\n  </a>\n</div>\n<div class=\"os-chapter-objective\">\n  <a class=\"os-chapter-objective\" href=\"11-3-graphing-with-intercepts\" data-page-slug=\"11-3-graphing-with-intercepts\" data-page-uuid=\"1a6e2f8c-0399-4192-91b9-bcb8064aeee2\" data-page-fragment=\"\">\n    <span class=\"os-number\">11.3</span>\n    <span class=\"os-divider\"> </span>\n    <span data-type=\"\" itemprop=\"\" class=\"os-text\">Graphing with Intercepts</span>\n  </a>\n</div>\n<div class=\"os-chapter-objective\">\n  <a class=\"os-chapter-objective\" href=\"11-4-understand-slope-of-a-line\" data-page-slug=\"11-4-understand-slope-of-a-line\" data-page-uuid=\"ea72caf9-e266-4a3a-870d-1a97e08b2881\" data-page-fragment=\"\">\n    <span class=\"os-number\">11.4</span>\n    <span class=\"os-divider\"> </span>\n    <span data-type=\"\" itemprop=\"\" class=\"os-text\">Understand Slope of a Line</span>\n  </a>\n</div>\n\n</div>\n\n  <div class=\"intro-text\">\n    \n    <p id=\"fs-id1171103492225\">Which cyclist will win the race? What will the winning time be? How many seconds will separate the winner from the runner-up? One way to summarize the information from the race is by creating a graph. In this chapter, we will discuss the basic concepts of graphing. The applications of graphing go far beyond races. They are used to present information in almost every field, including healthcare, business, and entertainment.</p>\n  </div>\n</div>\n</div>\n  \n</div>"
+}

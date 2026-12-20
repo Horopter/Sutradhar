@@ -1,0 +1,31 @@
+{
+  "chunks": [
+    {
+      "id": "physics-Lesson_140_Key_Equations-chunk-0",
+      "text": "13.2 Wave Properties: Speed, Amplitude, Frequency, and Period wave velocity v w = λ T v w = λ T or v w = f λ v w = f λ period T = 1 f T = 1 f frequency f = 1 T f = 1 T",
+      "chunkIndex": 0,
+      "chunkTotal": 1,
+      "startChar": 0,
+      "endChar": 167
+    }
+  ],
+  "metadata": {
+    "id": "physics-Lesson_140_Key_Equations",
+    "title": "Key Equations",
+    "source": "Science/Physics/Lesson_140_Key_Equations.md",
+    "sourceFormat": "html",
+    "courseSlug": "physics",
+    "courseName": "Physics",
+    "lessonId": "Lesson_140_Key_Equations",
+    "contentType": "lesson",
+    "sourceUrl": "https://cnx.org/contents/zOZP3vRI@10.1:pU8qp_DJ@10.1/Key-Equations",
+    "extractedAt": "2025-11-13T08:41:59.128Z"
+  },
+  "stats": {
+    "totalChars": 167,
+    "totalWords": 49,
+    "chunkCount": 1
+  },
+  "markdown": "[\n\n## 13.2 Wave Properties: Speed, Amplitude, Frequency, and Period\n\n](13-2-wave-properties-speed-amplitude-frequency-and-period)\n\nwave velocity\n\nv w \\= λ T v w \\= λ T or v w \\=fλ v w \\=fλ\n\nperiod\n\nT\\= 1 f T\\= 1 f\n\nfrequency\n\nf\\= 1 T f\\= 1 T",
+  "html": "<div data-dynamic-style=\"true\" id=\"main-content\" tabindex=\"-1\" class=\"MainContent__ContentStyles-sc-6yy1if-0 NnXKu\"><div class=\"os-eoc os-key-equations-container\" data-type=\"composite-page\" data-uuid-key=\".key-equations\" id=\"composite-page-123\" data-book-content=\"true\">\n  \n  <section data-depth=\"1\" id=\"fs-id1167065848036\" class=\"key-equations\"><a href=\"13-2-wave-properties-speed-amplitude-frequency-and-period\" data-page-slug=\"13-2-wave-properties-speed-amplitude-frequency-and-period\" data-page-uuid=\"d6ed48b4-1ea2-40f7-9e92-39ed9a416ac6\" data-page-fragment=\"\">\n  <h2 data-type=\"document-title\" data-rex-keep=\"true\">\n  <span class=\"os-number\">13.2</span>\n<span class=\"os-divider\"> </span>\n\n  <span class=\"os-text\" data-type=\"\" itemprop=\"\">Wave Properties: Speed, Amplitude, Frequency, and Period</span>\n</h2>\n\n</a>\n\n<div class=\"os-table os-unstyled-container\" id=\"fs-id1167066108410\"><table data-id=\"fs-id1167066108410\" class=\"unnumbered unstyled\" data-label=\"\"><colgroup><col data-align=\"left\"><col data-align=\"left\"></colgroup><tbody>\n<tr>\n<td>wave velocity</td>\n<td> <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>v</mi>\n   <mtext>w</mtext>\n  </msub>\n  <mo>=</mo><mfrac>\n   <mi>λ</mi>\n   <mi>T</mi>\n  </mfrac>\n\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>v</mi>\n   <mtext>w</mtext>\n  </msub>\n  <mo>=</mo><mfrac>\n   <mi>λ</mi>\n   <mi>T</mi>\n  </mfrac>\n\n </mrow></annotation-xml></semantics></math>  or  <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>v</mi>\n   <mtext>w</mtext>\n  </msub>\n  <mo>=</mo><mi>f</mi><mi>λ</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>v</mi>\n   <mtext>w</mtext>\n  </msub>\n  <mo>=</mo><mi>f</mi><mi>λ</mi>\n </mrow></annotation-xml></semantics></math> </td>\n</tr>\n<tr>\n<td>period</td>\n<td> <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>T</mi><mo>=</mo><mfrac>\n   <mn>1</mn>\n   <mi>f</mi>\n  </mfrac>\n\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>T</mi><mo>=</mo><mfrac>\n   <mn>1</mn>\n   <mi>f</mi>\n  </mfrac>\n\n </mrow></annotation-xml></semantics></math> </td>\n</tr>\n<tr>\n<td>frequency</td>\n<td> <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>f</mi><mo>=</mo><mfrac>\n   <mn>1</mn>\n   <mi>T</mi>\n  </mfrac>\n\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>f</mi><mo>=</mo><mfrac>\n   <mn>1</mn>\n   <mi>T</mi>\n  </mfrac>\n\n </mrow></annotation-xml></semantics></math> </td>\n</tr>\n</tbody></table></div></section>\n</div>\n\n</div>"
+}

@@ -1,0 +1,31 @@
+{
+  "chunks": [
+    {
+      "id": "physics-Lesson_18_Section_Summary-chunk-0",
+      "text": "17.1 Understanding Diffraction and Interference The wavelength of light varies with the refractive index of the medium. Slits produce a diffraction pattern if their width and separation are similar to the wavelength of light passing through them. Interference bands of a single-slit diffraction pattern can be predicted. Interference bands of a double-slit diffraction pattern can be predicted. 17.2 Applications of Diffraction, Interference, and Coherence The focused, coherent radiation emitted by lasers has many uses in medicine and industry. Characteristics of diffraction patterns produced with diffraction gratings can be determined. Diffraction gratings have been incorporated in many instruments, including microscopes and spectrometers. Resolution has a limit that can be predicted.",
+      "chunkIndex": 0,
+      "chunkTotal": 1,
+      "startChar": 0,
+      "endChar": 792
+    }
+  ],
+  "metadata": {
+    "id": "physics-Lesson_18_Section_Summary",
+    "title": "Section Summary",
+    "source": "Science/Physics/Lesson_18_Section_Summary.md",
+    "sourceFormat": "html",
+    "courseSlug": "physics",
+    "courseName": "Physics",
+    "lessonId": "Lesson_18_Section_Summary",
+    "contentType": "lesson",
+    "sourceUrl": "https://cnx.org/contents/zOZP3vRI@10.1:ebFnvdyQ@10.1/Section-Summary",
+    "extractedAt": "2025-11-13T08:41:58.962Z"
+  },
+  "stats": {
+    "totalChars": 792,
+    "totalWords": 109,
+    "chunkCount": 1
+  },
+  "markdown": "[\n\n## 17.1 Understanding Diffraction and Interference\n\n](17-1-understanding-diffraction-and-interference)\n\n-   The wavelength of light varies with the refractive index of the medium.\n-   Slits produce a diffraction pattern if their width and separation are similar to the wavelength of light passing through them.\n-   Interference bands of a single-slit diffraction pattern can be predicted.\n-   Interference bands of a double-slit diffraction pattern can be predicted.\n\n[\n\n## 17.2 Applications of Diffraction, Interference, and Coherence\n\n](17-2-applications-of-diffraction-interference-and-coherence)\n\n-   The focused, coherent radiation emitted by lasers has many uses in medicine and industry.\n-   Characteristics of diffraction patterns produced with diffraction gratings can be determined.\n-   Diffraction gratings have been incorporated in many instruments, including microscopes and spectrometers.\n-   Resolution has a limit that can be predicted.",
+  "html": "<div data-dynamic-style=\"true\" id=\"main-content\" tabindex=\"-1\" class=\"MainContent__ContentStyles-sc-6yy1if-0 NnXKu\"><div class=\"os-eoc os-summary-container\" data-type=\"composite-page\" data-uuid-key=\".summary\" id=\"composite-page-162\" data-book-content=\"true\">\n  \n  <section data-depth=\"1\" id=\"fs-id1167067064804\" class=\"summary\"><a href=\"17-1-understanding-diffraction-and-interference\" data-page-slug=\"17-1-understanding-diffraction-and-interference\" data-page-uuid=\"da4bb0d4-b00f-49f1-b46f-2bc4f7495e15\" data-page-fragment=\"\">\n  <h2 data-type=\"document-title\" data-rex-keep=\"true\">\n  <span class=\"os-number\">17.1</span>\n<span class=\"os-divider\"> </span>\n\n  <span class=\"os-text\" data-type=\"\" itemprop=\"\">Understanding Diffraction and Interference</span>\n</h2>\n\n</a>\n\n<ul id=\"fs-id1167066845341\">\n<li>The wavelength of light varies with the refractive index of the medium.</li>\n<li>Slits produce a diffraction pattern if their width and separation are similar to the wavelength of light passing through them.</li>\n<li>Interference bands of a single-slit diffraction pattern can be predicted.</li>\n<li>Interference bands of a double-slit diffraction pattern can be predicted.</li>\n</ul>\n</section><section data-depth=\"1\" id=\"fs-id1167065702775\" class=\"summary\"><a href=\"17-2-applications-of-diffraction-interference-and-coherence\" data-page-slug=\"17-2-applications-of-diffraction-interference-and-coherence\" data-page-uuid=\"5e2d1a16-6ca1-4ba9-9d9d-b08784b462ce\" data-page-fragment=\"\">\n  <h2 data-type=\"document-title\" data-rex-keep=\"true\">\n  <span class=\"os-number\">17.2</span>\n<span class=\"os-divider\"> </span>\n\n  <span class=\"os-text\" data-type=\"\" itemprop=\"\">Applications of Diffraction, Interference, and Coherence</span>\n</h2>\n\n</a>\n\n<ul id=\"fs-id1167062352579\">\n<li>The focused, coherent radiation emitted by lasers has many uses in medicine and industry.</li>\n<li>Characteristics of diffraction patterns produced with diffraction gratings can be determined.</li>\n<li>Diffraction gratings have been incorporated in many instruments, including microscopes and spectrometers.</li>\n<li>Resolution has a limit that can be predicted.</li>\n</ul>\n</section>\n</div>\n\n</div>"
+}

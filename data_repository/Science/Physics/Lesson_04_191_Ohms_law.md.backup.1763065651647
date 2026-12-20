@@ -1,0 +1,413 @@
+## Section Learning Objectives
+
+By the end of this section, you will be able to do the following:
+
+-   Describe how current is related to charge and time, and distinguish between direct current and alternating current
+-   Define resistance and verbally describe Ohm’s law
+-   Calculate current and solve problems involving Ohm’s law
+
+## Teacher Support
+
+### Teacher Support
+
+The learning objectives in this section will help your students master the following standards:
+
+-   (5) Science concepts. The student knows the nature of forces in the physical world. The student is expected to:
+    -   (F) design, construct, and calculate in terms of current through, potential difference across, resistance of, and power used by electric circuit elements connected in both series and parallel combinations.
+
+In addition, the High School Physics Laboratory Manual addresses content in this section in the lab titled Ohm’s law, as well as the following standards:
+
+-   (5) The student knows the nature of forces in the physical world. The student is expected to:
+    -   (F) design, construct, and calculate in terms of current through, potential difference across, resistance of, and power used by electric circuit elements connected in both series and parallel combinations.
+
+## Section Key Terms
+
+alternating current
+
+ampere
+
+conventional current
+
+direct current
+
+electric current
+
+nonohmic
+
+ohmic
+
+Ohm’s law
+
+resistance
+
+## Direct and Alternating Current
+
+Just as water flows from high to low elevation, electrons that are free to move will travel from a place with low potential to a place with high potential. A battery has two terminals that are at different potentials. If the terminals are connected by a conducting wire, an electric current (charges) will flow, as shown in [Figure 19.2](19-1-ohms-law#Figure_19_01_Battery). Electrons will then move from the low-potential terminal of the battery (the _negative_ end) through the wire and enter the high-potential terminal of the battery (the _positive_ end).
+
+![Electrons move from the negative terminal to the positive terminal of a battery.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/494753ca8d3b44499a2fbbfd92028cf9e7c97f5f)
+
+Figure 19.2 A battery has a wire connecting the positive and negative terminals, which allows electrons to move from the negative terminal to the positive terminal.
+
+## Teacher Support
+
+### Teacher Support
+
+Stress that electrons move from the negative terminal to the positive terminal because they carry negative charge, so they are repelled by the Coulomb force from the negative terminal.
+
+Electric current is the rate at which electric charge moves. A large current, such as that used to start a truck engine, moves a large amount very quickly, whereas a small current, such as that used to operate a hand-held calculator, moves a small amount of charge more slowly. In equation form, electric current _I_ is defined as
+
+I\= ΔQ Δt I\= ΔQ Δt
+
+where ΔQ ΔQ is the amount of charge that flows past a given area and Δt Δt is the time it takes for the charge to move past the area. The SI unit for electric current is the ampere (A), which is named in honor of the French physicist André-Marie Ampère (1775–1836). One ampere is one coulomb per second, or
+
+1A\=1C/s. 1A\=1C/s.
+
+Electric current moving through a wire is in many ways similar to water current moving through a pipe. To define the flow of water through a pipe, we can count the water molecules that flow past a given section of the pipe. As shown in [Figure 19.3](19-1-ohms-law#Figure_19_01_Microcur), electric current is very similar. We count the number of electrical charges that flow past a section of a conductor; in this case, a wire.
+
+![Positive charges move through a section of wire of cross-section A.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ff041a9dc5ffeea81b5bf34b509e21e4760a2327)
+
+Figure 19.3 The electric current moving through this wire is the charge that moves past the cross-section A divided by the time it takes for this charge to move past the section _A_.
+
+## Teacher Support
+
+### Teacher Support
+
+Point out that the charge carriers in this sketch are positive, so they move in the same direction as the electric current.
+
+Assume each particle _q_ in [Figure 19.3](19-1-ohms-law#Figure_19_01_Microcur) carries a charge q\=1nC q\=1nC, in which case the total charge shown would be ΔQ\=5q\=5nC ΔQ\=5q\=5nC . If these charges move past the area _A_ in a time Δt\=1ns Δt\=1ns, then the current would be
+
+I\= ΔQ Δt \= 5nC 1ns \=5A. I\= ΔQ Δt \= 5nC 1ns \=5A.
+
+19.1
+
+Note that we assigned a positive charge to the charges in [Figure 19.3](19-1-ohms-law#Figure_19_01_Microcur). Normally, negative charges—electrons—are the mobile charge in wires, as indicated in [Figure 19.2](19-1-ohms-law#Figure_19_01_Battery). Positive charges are normally stuck in place in solids and cannot move freely. However, because a positive current moving to the right is the same as a negative current of equal magnitude moving to the left, as shown in [Figure 19.4](19-1-ohms-law#Figure_19_01_Equivcur), we define conventional current to flow in the direction that a positive charge would flow if it could move. Thus, unless otherwise specified, an electric current is assumed to be composed of positive charges.
+
+Also note that one Coulomb is a significant amount of electric charge, so 5 A is a very large current. Most often you will see current on the order of milliamperes (mA).
+
+![In part (a), positive charges move in the same direction as the current and electric field. In part (b), negative charges move against the direction of the current and electric field.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/f8e2fa87e3716389f8a56512b1686544c1be9f04)
+
+Figure 19.4 (a) The electric field points to the right, the current moves to the right, and positive charges move to the right. (b) The equivalent situation but with negative charges moving to the left. The electric field and the current are still to the right.
+
+## Teacher Support
+
+### Teacher Support
+
+Point out that the electric field is the same in both cases, and that the current is in the direction of the electric field.
+
+## Misconception Alert
+
+Make sure that students understand that current is _defined_ as the direction in which positive charge would flow, even if electrons are most often the mobile charge carriers. Mathematically, the result is the same whether we assume positive charge flowing one way or negative charge flowing the opposite way. Physically, however, the situation is quite different (although the difference is reduced once holes are defined).
+
+## Snap Lab
+
+### Vegetable Current
+
+This lab helps students understand how current works. Given that particles confined in a pipe cannot occupy the same space, pushing more particles into one end of the pipe will force the same number of particles out of the opposite end. This creates a current of particles.
+
+Find a straw and dried peas that can move freely in the straw. Place the straw flat on a table and fill the straw with peas. When you push one pea in at one end, a different pea should come out of the other end. This demonstration is a model for an electric current. Identify the part of the model that represents electrons and the part of the model that represents the supply of electrical energy. For a period of 30 s, count the number of peas you can push through the straw. When finished, calculate the _pea current_ by dividing the number of peas by the time in seconds.
+
+Note that the flow of peas is based on the peas physically bumping into each other; electrons push each other along due to mutually repulsive electrostatic forces.
+
+Suppose you have a reservoir of peas, each charged to 1 nC. If you pass the peas through a straw at a rate of four peas per second, how would you calculate the electrical current carried by your charged peas?
+
+1.  Measure the length of the straw, then divide by the rate of pea flow and multiply by charge per pea.
+    
+2.  Multiply the rate of pea flow by the charge per pea.
+    
+3.  Measure the length of the straw, then multiply by the rate of pea flow and divide by charge per pea.
+    
+4.  Divide the rate of pea flow by the charge per pea.
+    
+
+The direction of conventional current _is the direction that positive charge would flow_. Depending on the situation, positive charges, negative charges, or both may move. In metal wires, as we have seen, current is carried by electrons, so the negative charges move. In ionic solutions, such as salt water, both positively charged and negatively charged ions move. This is also true in nerve cells. Pure positive currents are relatively rare but do occur. History credits American politician and scientist Benjamin Franklin with describing current as the direction that positive charges flow through a wire. He named the type of charge associated with electrons negative long before they were known to carry current in so many situations.
+
+As electrons move through a metal wire, they encounter obstacles such as other electrons, atoms, impurities, etc. The electrons scatter from these obstacles, as depicted in [Figure 19.5](19-1-ohms-law#Figure_19_01_Escatter). Normally, the electrons lose energy with each interaction. [1](19-1-ohms-law#fs-id1167063699162) To keep the electrons moving thus requires a force, which is supplied by an electric field. The electric field in a wire points from the end of the wire at the higher potential to the end of the wire at the lower potential. Electrons, carrying a negative charge, move on average (or _drift_) in the direction opposite the electric field, as shown in [Figure 19.5](19-1-ohms-law#Figure_19_01_Escatter).
+
+![The random path and collisions of an electron moving in an electrical conductor opposite the current and electric field.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/fb15769a7f8d9ac4af0fb00988ccecb1cd0fab5b)
+
+Figure 19.5 Free electrons moving in a conductor make many collisions with other electrons and atoms. The path of one electron is shown. The average velocity of free electrons is in the direction opposite to the electric field. The collisions normally transfer energy to the conductor, so a constant supply of energy is required to maintain a steady current.
+
+So far, we have discussed current that moves constantly in a single direction. This is called direct current, because the electric charge flows in only one direction. Direct current is often called _DC_ current.
+
+Many sources of electrical power, such as the hydroelectric dam shown at the beginning of this chapter, produce alternating current, in which the current direction alternates back and forth. Alternating current is often called _AC current_. Alternating current moves back and forth at regular time intervals, as shown in [Figure 19.6](19-1-ohms-law#Figure_19_01_AC_current). The alternating current that comes from a normal wall socket does not suddenly switch directions. Rather, it increases smoothly up to a maximum current and then smoothly decreases back to zero. It then grows again, but in the opposite direction until it has reached the same maximum value. After that, it decreases smoothly back to zero, and the cycle starts over again.
+
+![A graph showing alternating current in which the current increases and decreases at regular intervals, and the direction of the current changing from one direction to another (arrows pointing left or right)](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/12ee6e38ec9fa403c617f61e753b45c49b49a459)
+
+Figure 19.6 With alternating current, the direction of the current reverses at regular time intervals. The graph on the top shows the current versus time. The negative maxima correspond to the current moving to the left. The positive maxima correspond to current moving to the right. The current alternates regularly and smoothly between these two maxima.
+
+## Teacher Support
+
+### Teacher Support
+
+Help students interpret the graph, emphasizing that the current does not change direction instantaneously but instead smoothly transitions from one maximum to the opposite maximum and back. Explain that the four images at the bottom show the current at the respective maxima. Note that, to simplify the interpretation, the mobile carriers in the image are taken to be positive.
+
+Devices that use AC include vacuum cleaners, fans, power tools, hair dryers, and countless others. These devices obtain the power they require when you plug them into a wall socket. The wall socket is connected to the power grid that provides an alternating potential (AC potential). When your device is plugged in, the AC potential pushes charges back and forth in the circuit of the device, creating an alternating current.
+
+Many devices, however, use DC, such as computers, cell phones, flashlights, and cars. One source of DC is a battery, which provides a constant potential (DC potential) between its terminals. With your device connected to a battery, the DC potential pushes charge in one direction through the circuit of your device, creating a DC current. Another way to produce DC current is by using a transformer, which converts AC potential to DC potential. Small transformers that you can plug into a wall socket are used to charge up your laptop, cell phone, or other electronic device. People generally call this a _charger_ or a _battery_, but it is a transformer that transforms AC voltage into DC voltage. The next time someone asks to borrow your laptop charger, tell them that you don’t have a laptop charger, but that they may borrow your converter.
+
+## Worked Example
+
+### Current in a Lightning Strike
+
+A lightning strike can transfer as many as 10 20 10 20 electrons from the cloud to the ground. If the strike lasts 2 ms, what is the average electric current in the lightning?
+
+## Strategy
+
+Use the definition of current, I\= ΔQ Δt I\= ΔQ Δt . The charge ΔQ ΔQ from 10 20 10 20 electrons is ΔQ\=ne ΔQ\=ne, where n\= 10 20 n\= 10 20 is the number of electrons and e\=−1.60× 10 −19 C e\=−1.60× 10 −19 C is the charge on the electron. This gives
+
+ΔQ\= 10 20 ×( −1.60× 10 −19 C )\=−16.0C. ΔQ\= 10 20 ×( −1.60× 10 −19 C )\=−16.0C.
+
+19.2
+
+The time Δt\=2× 10 −3 s Δt\=2× 10 −3 s is the duration of the lightning strike.
+
+Solution
+
+The current in the lightning strike is
+
+I \= ΔQ Δt \= −16.0C 2× 10 −3 s \= −8kA. I \= ΔQ Δt \= −16.0C 2× 10 −3 s \= −8kA.
+
+19.3
+
+**Discussion**
+
+The negative sign reflects the fact that electrons carry the negative charge. Thus, although the electrons flow from the cloud to the ground, the positive current is defined to flow from the ground to the cloud.
+
+## Worked Example
+
+### Average Current to Charge a Capacitor
+
+In a circuit containing a capacitor and a resistor, it takes 1 min to charge a 16 μF capacitor by using a 9-V battery. What is the average current during this time?
+
+## Strategy
+
+We can determine the charge on the capacitor by using the definition of capacitance: C\= Q V C\= Q V . When the capacitor is charged by a 9-V battery, the voltage across the capacitor will be V\=9V V\=9V . This gives a charge of
+
+C \= Q V Q \= CV. C \= Q V Q \= CV.
+
+19.4
+
+By inserting this expression for charge into the equation for current, I\= ΔQ Δt I\= ΔQ Δt , we can find the average current.
+
+Solution
+
+The average current is
+
+I \= ΔQ Δt \= CV Δt \= ( 16× 10 −6 F )( 9V ) 60s \= 2.4× 10 −6 A \= 2.4μA. I \= ΔQ Δt \= CV Δt \= ( 16× 10 −6 F )( 9V ) 60s \= 2.4× 10 −6 A \= 2.4μA.
+
+19.5
+
+**Discussion**
+
+This small current is typical of the current encountered in circuits such as this.
+
+## Practice Problems
+
+1.
+
+10 nC of charge flows through a circuit in 3.0 × 10−6 s . What is the current during this time?
+
+1.  The current passes through the circuit is 3.3 × 10−3 A.
+2.  The current passes through the circuit is 30 A.
+3.  The current passes through the circuit is 33 A.
+4.  The current passes through the circuit is 0.3 A.
+
+2 .
+
+How long would it take a 10 \-mA current to charge a capacitor with 5.0 mC ?
+
+1.  0.50 s
+    
+2.  5 ns
+    
+3.  0.50 ns
+    
+4.  50 μ s
+    
+
+## Resistance and Ohm’s Law
+
+As mentioned previously, electrical current in a wire is in many ways similar to water flowing through a pipe. The water current that can flow through a pipe is affected by obstacles in the pipe, such as clogs and narrow sections in the pipe. These obstacles slow down the flow of current through the pipe. Similarly, electrical current in a wire can be slowed down by many factors, including impurities in the metal of the wire or collisions between the charges in the material. These factors create a resistance to the electrical current. Resistance is a description of how much a wire or other electrical component opposes the flow of charge through it. In the 19th century, the German physicist Georg Simon Ohm (1787–1854) found experimentally that current through a conductor is proportional to the voltage drop across a current-carrying conductor.
+
+I∝V I∝V
+
+The constant of proportionality is the resistance _R_ of the material, which leads to
+
+V\=IR(1.3). V\=IR(1.3).
+
+This relationship is called Ohm’s law. It can be viewed as a cause-and-effect relationship, with voltage being the cause and the current being the effect. Ohm’s law is an empirical law like that for friction, which means that it is an experimentally observed phenomenon. The units of resistance are volts per ampere, or V/A. We call a V/A an _ohm_, which is represented by the uppercase Greek letter omega ( Ω Ω ). Thus,
+
+1Ω\=1V/A(1.4). 1Ω\=1V/A(1.4).
+
+Ohm’s law holds for most materials and at common temperatures. At very low temperatures, resistance may drop to zero (superconductivity). At very high temperatures, the thermal motion of atoms in the material inhibits the flow of electrons, increasing the resistance. The many substances for which Ohm’s law holds are called ohmic. Ohmic materials include good conductors like copper, aluminum, and silver, and some poor conductors under certain circumstances. The resistance of ohmic materials remains essentially the same for a wide range of voltage and current.
+
+## Watch Physics
+
+### Introduction to Electricity, Circuits, Current, and Resistance
+
+This video presents Ohm’s law and shows a simple electrical circuit. The speaker uses the analogy of pressure to describe how electric potential makes charge move. He refers to electric potential as _electric pressure_. Another way of thinking about electric potential is to imagine that lots of particles of the same sign are crowded in a small, confined space. Because these charges have the same sign (they are all positive or all negative), each charge repels the others around it. This means that lots of charges are constantly being pushed towards the outside of the space. A complete electric circuit is like opening a door in the small space: Whichever particles are pushed towards the door now have a way to escape. The higher the electric potential, the harder each particle pushes against the others.
+
+If, instead of a single resistor R , two resistors each with resistance R are drawn in the circuit diagram shown in the video, what can you say about the current through the circuit?
+
+1.  The amount of current through the circuit must decrease by half.
+    
+2.  The amount of current through the circuit must increase by half.
+    
+3.  The current must remain the same through the circuit.
+    
+4.  The amount of current through the circuit would be doubled.
+    
+
+## Virtual Physics
+
+### Ohm’s Law
+
+[Access multimedia content](http://openstax.org/books/physics/pages/19-1-ohms-law) <!-- no-selfclose -->
+
+This simulation mimics a simple circuit with batteries providing the voltage source and a resistor connected across the batteries. See how the current is affected by modifying the resistance and/or the voltage. Note that the resistance is modeled as an element containing small _scattering centers_. These represent impurities or other obstacles that impede the passage of the current.
+
+PhET Explorations: Ohm's Law. See how the equation form of Ohm's law relates to a simple circuit. Adjust the voltage and resistance, and see the current change according to Ohm's law. The sizes of the symbols in the equation change to match the circuit diagram.
+
+[Access multimedia content](http://openstax.org/books/physics/pages/19-1-ohms-law)
+
+In a circuit, if the resistance is left constant and the voltage is doubled (for example, from 3 V to 6 V ), how does the current change? Does this conform to Ohm’s law?
+
+1.  The current will get doubled. This conforms to Ohm’s law as the current is proportional to the voltage.
+    
+2.  The current will double. This does not conform to Ohm’s law as the current is proportional to the voltage.
+    
+3.  The current will increase by half. This conforms to Ohm’s law as the current is proportional to the voltage.
+    
+4.  The current will decrease by half. This does not conform to Ohm’s law as the current is proportional to the voltage.
+    
+
+## Worked Example
+
+### Resistance of a Headlight
+
+What is the resistance of an automobile headlight through which 2.50 A flows when 12.0 V is applied to it?
+
+![A headlight is connected to a battery with current flowing from the positive terminal of the battery into the headlight and returning to the battery via the negative terminal.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/54e4f9d01e7521136f9adce012eac2503694ae40)
+
+## Strategy
+
+Ohm’s law tells us V headlight \=I R headlight V headlight \=I R headlight . The voltage drop in going through the headlight is just the voltage rise supplied by the battery, V headlight \= V battery V headlight \= V battery . We can use this equation and rearrange Ohm’s law to find the resistance R headlight R headlight of the headlight.
+
+Solution
+
+Solving Ohm’s law for the resistance of the headlight gives
+
+V headlight \= I R headlight V battery \= I R headlight R headlight \= V battery I \= 12V 2.5A \=4.8Ω. V headlight \= I R headlight V battery \= I R headlight R headlight \= V battery I \= 12V 2.5A \=4.8Ω.
+
+19.6
+
+**Discussion**
+
+This is a relatively small resistance. As we will see below, resistances in circuits are commonly measured in kΩ or MΩ.
+
+## Worked Example
+
+### Determine Resistance from Current-Voltage Graph
+
+Suppose you apply several different voltages across a circuit and measure the current that runs through the circuit. A plot of your results is shown in [Figure 19.7](#Figure_19_01_IVgraph). What is the resistance of the circuit?
+
+![The graph shows current in milliamperes on the y-axis and voltage in volts on the x-axis with a straight line such that at 3V, the current is 3 mA.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/56af617261588bc61f93b25fa5edc17b08c221e2)
+
+Figure 19.7 The line shows the current as a function of voltage. Notice that the current is given in milliamperes. For example, at 3 V, the current is 0.003 A, or 3 mA.
+
+## Strategy
+
+The plot shows that current is proportional to voltage, which is Ohm’s law. In Ohm’s law ( V\=IR V\=IR ), the constant of proportionality is the resistance _R_. Because the graph shows current as a function of voltage, we have to rearrange Ohm’s law in that form: I\= V R \= 1 R ×V I\= V R \= 1 R ×V . This shows that the slope of the line of _I_ versus _V_ is 1 R 1 R . Thus, if we find the slope of the line in [Figure 19.7](#Figure_19_01_IVgraph), we can calculate the resistance _R_.
+
+Solution
+
+The slope of the line is the _rise_ divided by the _run_. Looking at the lower-left square of the grid, we see that the line rises by 1 mA (0.001 A) and runs over a voltage of 1 V. Thus, the slope of the line is
+
+slope\= 0.001A 1V. slope\= 0.001A 1V.
+
+19.7
+
+Equating the slope with 1 R 1 R and solving for _R_ gives
+
+1 R \= 0.001A 1 R \= 1V 0.001A \=1,000Ω 1 R \= 0.001A 1 R \= 1V 0.001A \=1,000Ω
+
+19.8
+
+or 1 k-ohm.
+
+**Discussion**
+
+This resistance is greater than what we found in the previous example. Resistances such as this are common in electric circuits, as we will discover in the next section. Note that if the line in [Figure 19.7](#Figure_19_01_IVgraph) were not straight, then the material would not be ohmic and we would not be able to use Ohm’s law. Materials that do not follow Ohm’s law are called nonohmic.
+
+## Practice Problems
+
+3 .
+
+If you double the voltage across an ohmic resistor, how does the current through the resistor change?
+
+1.  The current will double.
+    
+2.  The current will increase by half.
+    
+3.  The current will decrease by half.
+    
+4.  The current will decrease by a factor of two.
+    
+
+4 .
+
+The current through a 10 Ω resistor is 0.025 A . What is the voltage drop across the resistor?
+
+1.  2.5 mV
+    
+2.  0.25 V
+    
+3.  2.5 V
+    
+4.  0.25 mV
+    
+
+## Check Your Understanding
+
+5 .
+
+What is electric current?
+
+1.  Electric current is the electric charge that is at rest.
+    
+2.  Electric current is the electric charge that is moving.
+    
+3.  Electric current is the electric charge that moves only from the positive terminal of a battery to the negative terminal.
+    
+4.  Electric current is the electric charge that moves only from a region of lower potential to higher potential.
+    
+
+6 .
+
+What is an ohmic material?
+
+1.  An ohmic material is a material that obeys Ohm’s law.
+    
+2.  An ohmic material is a material that does not obey Ohm’s law.
+    
+3.  An ohmic material is a material that has high resistance.
+    
+4.  An ohmic material is a material that has low resistance.
+    
+
+7 .
+
+What is the difference between direct current and alternating current?
+
+1.  Direct current flows continuously in every direction whereas alternating current flows in one direction.
+    
+2.  Direct current flows continuously in one direction whereas alternating current reverses its direction at regular time intervals.
+    
+3.  Both direct and alternating current flow in one direction; the magnitude of direct current is fixed whereas the magnitude of alternating current changes at regular intervals of time.
+    
+4.  Both direct and alternating current change their direction of flow; the magnitude of direct current is fixed whereas the magnitude of alternating current changes at regular intervals of time.
+    
+
+### Footnotes
+
+-   [1](#footnote-ref1)This energy is transferred to the wire and becomes thermal energy, which is what makes wires hot when they carry a lot of current.

@@ -1,0 +1,162 @@
+# Derivatives
+
+## Introduction
+
+In mathematics, derivatives are foundational concepts integral to understanding change. They represent the rate of change of a function concerning its variable, providing insights into how a function behaves at any given point. This concept is rooted in calculus, a branch of mathematics pioneered by Sir Isaac Newton and Gottfried Wilhelm Leibniz in the late 17th century. Derivatives are essential for analyzing motion, optimizing functions, and modeling various phenomena across different disciplines, including physics, biology, economics, and engineering.
+
+Derivatives are crucial for real-world applications. For example, they help calculate speed (the derivative of position with respect to time) and optimize production in economics. By the end of this lesson, students will grasp the concept of derivatives, understand how to compute them, and apply them to solve real-world problems. They will also learn key terminologies and the significance of derivatives in various scientific fields.
+
+Throughout this lesson, students will explore core concepts, detailed explanations of derivative calculations, worked examples, and applications in different fields. By engaging with this material, students will build a strong foundation in derivatives, preparing them for more advanced calculus topics and practical applications in their future studies and careers.
+
+## Core Concepts
+
+### Definition of Derivative
+A derivative measures how a function changes as its input changes. Formally, it is defined as:
+
+\[
+f'(x) = \lim_{h \to 0} \frac{f(x+h) - f(x)}{h}
+\]
+
+This definition expresses the derivative \(f'(x)\) as the limit of the average rate of change of the function \(f\) over an interval as the interval approaches zero.
+
+### Notation
+Derivatives can be represented using various notations:
+- \(f'(x)\) or \(f^{\prime}(x)\): Lagrange's notation
+- \(\frac{dy}{dx}\): Leibniz's notation, where \(y = f(x)\)
+- \(D[f(x)]\): Operator notation
+
+### Key Terminology
+- **Function**: A relation between a set of inputs and a set of permissible outputs.
+- **Limit**: A fundamental concept in calculus that describes the behavior of a function as its argument approaches a particular value.
+- **Continuous Function**: A function is continuous if there are no breaks, jumps, or holes in its graph.
+
+### Higher-Order Derivatives
+Derivatives can be taken multiple times:
+- The second derivative, denoted \(f''(x)\) or \(\frac{d^2y}{dx^2}\), measures the acceleration or concavity of the function.
+- Higher-order derivatives can be calculated similarly, providing more information about the behavior of functions.
+
+## Detailed Explanations
+
+### Step-by-Step Process to Find Derivatives
+
+1. **Identify the function**: Determine the function you need to differentiate.
+2. **Choose the appropriate derivative rules**: Depending on the form of the function, select the suitable rules (Power Rule, Product Rule, Quotient Rule, Chain Rule).
+3. **Apply the rules**: Carefully apply the chosen derivative rules step-by-step.
+4. **Simplify**: After differentiating, simplify the expression if necessary.
+
+### Common Derivative Rules
+1. **Power Rule**:
+   If \(f(x) = x^n\), then \(f'(x) = n \cdot x^{n-1}\).
+
+2. **Constant Rule**:
+   If \(f(x) = c\) where \(c\) is a constant, then \(f'(x) = 0\).
+
+3. **Sum Rule**:
+   If \(f(x) = g(x) + h(x)\), then \(f'(x) = g'(x) + h'(x)\).
+
+4. **Difference Rule**:
+   If \(f(x) = g(x) - h(x)\), then \(f'(x) = g'(x) - h'(x)\).
+
+5. **Product Rule**:
+   If \(f(x) = g(x) \cdot h(x)\), then \(f'(x) = g'(x) \cdot h(x) + g(x) \cdot h'(x)\).
+
+6. **Quotient Rule**:
+   If \(f(x) = \frac{g(x)}{h(x)}\), then 
+   \[
+   f'(x) = \frac{g'(x) \cdot h(x) - g(x) \cdot h'(x)}{(h(x))^2}.
+   \]
+
+7. **Chain Rule**:
+   If \(f(x) = g(h(x))\), then \(f'(x) = g'(h(x)) \cdot h'(x)\).
+
+### Example of Finding a Derivative
+Let's find the derivative of the function \(f(x) = 3x^4 - 5x^3 + 2x - 7\).
+
+1. Identify the function: \(f(x) = 3x^4 - 5x^3 + 2x - 7\)
+2. Apply the Power Rule to each term:
+   - For \(3x^4\): \(f'(x) = 4 \cdot 3x^{4-1} = 12x^3\)
+   - For \(-5x^3\): \(f'(x) = 3 \cdot -5x^{3-1} = -15x^2\)
+   - For \(2x\): \(f'(x) = 2\)
+   - For \(-7\): \(f'(x) = 0\)
+3. Combine the derivatives: 
+   \[
+   f'(x) = 12x^3 - 15x^2 + 2
+   \]
+
+## Examples and Applications
+
+### Worked Examples
+
+1. **Example 1: Basic Derivative Calculation**
+   Find the derivative of \(f(x) = x^3 + 2x^2 + 3x + 4\).
+
+   **Solution**:
+   - Using the Power Rule, differentiate each term:
+   \[
+   f'(x) = 3x^2 + 4x + 3.
+   \]
+
+2. **Example 2: Using the Product Rule**
+   Find the derivative of \(f(x) = (2x^2)(3x^3)\).
+
+   **Solution**:
+   - Let \(g(x) = 2x^2\) and \(h(x) = 3x^3\).
+   - \(g'(x) = 4x\) and \(h'(x) = 9x^2\).
+   - Apply the Product Rule: 
+   \[
+   f'(x) = g'(x)h(x) + g(x)h'(x) = (4x)(3x^3) + (2x^2)(9x^2) = 12x^4 + 18x^4 = 30x^4.
+   \]
+
+3. **Example 3: Using the Quotient Rule**
+   Find the derivative of \(f(x) = \frac{x^2 + 1}{x + 1}\).
+
+   **Solution**:
+   - Let \(g(x) = x^2 + 1\) and \(h(x) = x + 1\).
+   - Then, \(g'(x) = 2x\) and \(h'(x) = 1\).
+   - Apply the Quotient Rule:
+   \[
+   f'(x) = \frac{g'(x)h(x) - g(x)h'(x)}{(h(x))^2} = \frac{(2x)(x+1) - (x^2+1)(1)}{(x+1)^2}.
+   \]
+   - Simplifying gives:
+   \[
+   f'(x) = \frac{2x^2 + 2x - x^2 - 1}{(x+1)^2} = \frac{x^2 + 2x - 1}{(x+1)^2}.
+   \]
+
+### Case Studies for Science/History
+- **Physics**: In classical mechanics, the derivative of the position function with respect to time gives the velocity of an object. For example, if an object moves according to the function \(s(t) = 5t^2\), its velocity \(v(t)\) is given by \(v(t) = s'(t) = 10t\), indicating that the speed increases linearly over time.
+  
+- **Economics**: In economics, derivatives are used to find marginal costs and revenues. If a cost function is given by \(C(x) = 500 + 20x + 3x^2\), where \(x\) represents the number of units produced, the marginal cost (the derivative) is \(C'(x) = 20 + 6x\). This tells producers how much additional cost they incur for producing one more unit.
+
+## Real-World Applications
+
+1. **Physics**: Derivatives are used to analyze motion. The derivative of a position function gives velocity, while the second derivative gives acceleration. For example, if a car's position is modeled by \(s(t) = 4t^3 - 12t^2 + 9t\), the velocity is \(s'(t) = 12t^2 - 24t + 9\) and the acceleration is \(s''(t) = 24t - 24\).
+
+2. **Economics**: Businesses use derivatives to determine marginal profit or cost. If a company's profit is given by \(P(x) = 100x - 5x^2\), the marginal profit can be found by calculating \(P'(x) = 100 - 10x\), allowing managers to decide how many units to produce for maximum profit.
+
+3. **Biology**: In population dynamics, derivatives can help model changes in population size over time. If \(P(t) = 100e^{0.03t}\) represents the population of a species, then \(P'(t) = 3e^{0.03t}\) gives the growth rate at any time \(t\).
+
+## Summary
+
+In this lesson, we explored the concept of derivatives, their importance in calculus, and their application in various fields. We defined derivatives mathematically, discussed key terminologies, and provided a step-by-step process for finding derivatives using different rules. We also worked through several examples, applying the derivative rules to real-world scenarios in physics, economics, and biology.
+
+Understanding derivatives is essential for higher-level mathematics and various scientific fields. Students should feel confident in their ability to compute derivatives and understand their applications.
+
+## Practice/Reflection
+
+Now it’s your turn to practice what you’ve learned about derivatives. Solve the following problems:
+
+1. Find the derivative of the function \(f(x) = 4x^5 - 3x^4 + 2x^2 - 1\).
+2. Use the Product Rule to find the derivative of \(f(x) = (x^2 + 1)(x + 2)\).
+3. Find the derivative of \(f(x) = \frac{5x^3 + 4}{2x + 1}\) using the Quotient Rule.
+4. A function models the growth of a bacteria population: \(P(t) = 50(1.1)^t\). What is the growth rate at \(t = 10\)?
+5. If the cost function for producing \(x\) items is \(C(x) = 200 + 15x + 0.5x^2\), find the marginal cost when \(x = 10\).
+
+### Answers to Practice Problems
+
+1. \(f'(x) = 20x^4 - 12x^3 + 4x\)
+2. \(f'(x) = 2x(x + 2) + (x^2 + 1)(1) = 2x^2 + 4x + x^2 + 1 = 3x^2 + 4x + 1\)
+3. \(f'(x) = \frac{(15x^2)(2x + 1) - (5x^3 + 4)(2)}{(2x + 1)^2}\)
+4. \(P'(10) = 50(1.1)^{10} \ln(1.1)\)
+5. Marginal Cost: \(C'(10) = 15 + (0.5)(10) = 20\)
+
+By completing these problems, you will reinforce your understanding of derivatives and their applications. Remember, practice is key to mastering calculus concepts!

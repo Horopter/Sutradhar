@@ -1,0 +1,269 @@
+# Triangles and Angles
+
+## Introduction
+
+Triangles are among the most fundamental shapes in geometry, appearing in mathematics, science, engineering, art, and even everyday life. A triangle is a polygon with three straight sides and three angles. The very name "triangle" refers to its three angles, which together always form a unique relationship. Understanding triangles helps form the foundation for more advanced studies in geometry and trigonometry, and their properties are essential for many real-world applications such as architecture, navigation, and physics[1][4].
+
+Why are triangles and their angles so important? In geometry, triangles are the simplest polygon that can occupy space on a flat surface. Every other polygon can be broken down into triangles, which makes their study crucial for understanding more complex shapes. Triangles are also unique because, unlike other polygons, knowing the measures of their sides or angles is often enough to determine their exact shape and size.
+
+In this lesson, you will learn about the different types of triangles, how they are classified by their sides and angles, the relationships between their angles, and key geometric theorems. You will also explore how triangles and their angles are used in real-world scenarios, and you will practice solving problems involving triangles.
+
+By the end of this lesson, you will be able to:
+- Define and classify triangles by their sides and angles.
+- Measure and calculate angles in triangles.
+- Apply the Triangle Sum Theorem and other geometric properties.
+- Solve real-world and mathematical problems involving triangles.
+- Reflect on the importance and application of triangular geometry.
+
+---
+
+## Core Concepts
+
+### 1. Definition of a Triangle
+
+A **triangle** is a closed figure with three straight sides and three angles. The points where the sides meet are called **vertices** (singular: vertex), and each side is a line segment joining two vertices[1][4].
+
+- **Vertices**: The three corner points of the triangle, usually labeled \(A\), \(B\), and \(C\).
+- **Sides**: The three straight line segments, usually labeled \(AB\), \(BC\), and \(CA\).
+- **Angles**: The three interior angles, usually labeled \(\angle A\), \(\angle B\), and \(\angle C\).
+
+### 2. Classification by Sides
+
+Triangles can be classified according to the lengths of their sides:
+
+- **Equilateral Triangle**: All three sides are equal in length. All three angles are also equal (each \(60^\circ\))[1].
+- **Isosceles Triangle**: Two sides are equal in length. The angles opposite the equal sides are also equal.
+- **Scalene Triangle**: All three sides are of different lengths. All three angles are also different.
+
+### 3. Classification by Angles
+
+Triangles can also be classified according to their angles:
+
+- **Acute Triangle**: All three interior angles are less than \(90^\circ\)[1].
+- **Right Triangle**: One of the interior angles is exactly \(90^\circ\)[1].
+- **Obtuse Triangle**: One of the interior angles is greater than \(90^\circ\)[1].
+
+### 4. Key Terminology
+
+- **Interior Angles**: Angles inside the triangle.
+- **Exterior Angles**: Formed by extending one side of the triangle.
+- **Congruent Triangles**: Triangles that have exactly the same size and shape; all corresponding sides and angles are equal[2].
+- **Similar Triangles**: Triangles that have the same shape but not necessarily the same size; corresponding angles are equal and sides are proportional.
+- **Triangle Sum Theorem**: The sum of the interior angles of any triangle is always \(180^\circ\)[3][4].
+- **Pythagorean Theorem**: In a right triangle, the square of the hypotenuse equals the sum of the squares of the other two sides (\(a^2 + b^2 = c^2\))[3].
+
+---
+
+## Detailed Explanations
+
+### 1. The Triangle Sum Theorem
+
+The **Triangle Sum Theorem** is a fundamental property of triangles:
+
+\[
+\text{Sum of interior angles in a triangle} = 180^\circ
+\]
+
+**Proof:**
+Draw a triangle \(ABC\). Extend one of its sides, say \(BC\), and draw a line parallel to \(BC\) through the opposite vertex \(A\). The alternate interior angles formed are congruent to the angles at \(B\) and \(C\), so the sum of the three angles at \(A\), \(B\), and \(C\) must be \(180^\circ\)[3][4].
+
+### 2. Measuring Angles in a Triangle
+
+To measure the angles of a triangle:
+
+- Place the midpoint of the protractor at the triangle’s vertex.
+- Align one side of the angle with the zero line on the protractor.
+- Read the number on the protractor where the other side of the angle crosses the scale.
+
+All three angles should add up to \(180^\circ\)[1].
+
+### 3. Properties of Triangles
+
+- **No triangle can have more than one right or obtuse angle.** This is because the sum of two angles in a triangle must always be less than \(180^\circ\).
+- **Exterior Angle Theorem:** The measure of an exterior angle of a triangle equals the sum of the two non-adjacent interior angles.
+
+\[
+\text{Exterior Angle} = \text{Remote Interior Angle 1} + \text{Remote Interior Angle 2}
+\]
+
+### 4. Congruence and Similarity
+
+- **Congruent triangles** have all corresponding sides and angles equal[2]. Notation: \(\triangle ABC \cong \triangle DEF\).
+- **Similar triangles** have all corresponding angles equal and sides in the same ratio.
+
+**Criteria for Congruence:**
+- **SSS (Side-Side-Side):** All three sides are equal.
+- **SAS (Side-Angle-Side):** Two sides and the included angle are equal.
+- **ASA (Angle-Side-Angle):** Two angles and the included side are equal.
+- **AAS (Angle-Angle-Side):** Two angles and a non-included side are equal.
+- **RHS (Right-angle-Hypotenuse-Side):** In right triangles, the hypotenuse and one side are equal.
+
+### 5. Pythagorean Theorem (Right Triangles Only)
+
+For a right triangle with legs \(a\) and \(b\), and hypotenuse \(c\):
+
+\[
+a^2 + b^2 = c^2
+\]
+
+This only applies to right triangles[3].
+
+---
+
+## Examples and Applications
+
+### Example 1: Classifying Triangles by Sides
+
+Given triangle with sides 5 cm, 5 cm, and 8 cm:
+
+- Two sides are equal (\(5\) cm), so it is an **isosceles triangle**.
+
+### Example 2: Classifying Triangles by Angles
+
+Given triangle with angles \(75^\circ\), \(75^\circ\), and \(30^\circ\):
+
+- All angles are less than \(90^\circ\), so it is an **acute triangle**.
+
+### Example 3: Triangle Sum Theorem
+
+Given two angles of a triangle, \(50^\circ\) and \(60^\circ\), find the third angle.
+
+\[
+\text{Sum of angles} = 180^\circ
+\]
+\[
+\text{Third angle} = 180^\circ - (50^\circ + 60^\circ) = 70^\circ
+\]
+
+### Example 4: Exterior Angle
+
+In triangle \(ABC\), angle \(A = 40^\circ\), angle \(B = 70^\circ\). Find the measure of the exterior angle at \(C\).
+
+- Third angle: \(C = 180^\circ - (40^\circ + 70^\circ) = 70^\circ\)
+- Exterior angle at \(C\): \(40^\circ + 70^\circ = 110^\circ\)
+
+### Example 5: Pythagorean Theorem
+
+A right triangle has legs of lengths 6 cm and 8 cm. Find the length of the hypotenuse.
+
+\[
+a^2 + b^2 = c^2
+\]
+\[
+6^2 + 8^2 = c^2
+\]
+\[
+36 + 64 = c^2
+\]
+\[
+100 = c^2
+\]
+\[
+c = 10 \text{ cm}
+\]
+
+### Example 6: Congruent Triangles
+
+Given \(\triangle ABC \cong \triangle XYZ\), and \(m\angle A = 40^\circ\), \(m\angle B = 70^\circ\). What is \(m\angle Z\)?
+
+- Since all corresponding angles in congruent triangles are equal, and sum of angles is \(180^\circ\):
+
+\[
+m\angle C = 180^\circ - (40^\circ + 70^\circ) = 70^\circ
+\]
+\[
+m\angle Z = 70^\circ
+\][2]
+
+### Example 7: Similar Triangles in Science
+
+In physics, similar triangles are often used to determine the height of an inaccessible object. If a 1-meter stick casts a 2-meter shadow at the same time a tree casts a 10-meter shadow, the tree’s height is:
+
+\[
+\frac{\text{Tree Height}}{10} = \frac{1}{2}
+\]
+\[
+\text{Tree Height} = \frac{10}{2} = 5 \text{ meters}
+\]
+
+---
+
+## Real-World Applications
+
+- **Architecture and Engineering**: Triangles are used in trusses for bridges and buildings because they are stable and distribute weight efficiently.
+- **Navigation and Cartography**: Triangulation techniques are used to determine distances and positions.
+- **Art and Design**: Artists use triangles for composition and balance in design.
+- **Nature**: Honeybees use equilateral triangles to build strong, space-efficient honeycombs.
+- **Technology**: Computer graphics often use triangles in mesh modeling to approximate curved surfaces.
+
+---
+
+## Summary
+
+A triangle is a three-sided polygon with three angles. Triangles can be classified by their sides as equilateral, isosceles, or scalene, and by their angles as acute, right, or obtuse. The sum of the interior angles of any triangle is always \(180^\circ\)[3][4]. Triangles have several important properties and theorems, including the Triangle Sum Theorem, the Exterior Angle Theorem, and the Pythagorean Theorem (for right triangles)[3]. Understanding congruence and similarity of triangles allows us to solve complex geometric problems and apply triangles in science, engineering, and everyday life.
+
+---
+
+## Practice/Reflection
+
+**Instructions**: For each problem, show your work and write a brief explanation. Answers are provided for self-checking.
+
+### 1. Classification
+
+a) A triangle has side lengths 7 cm, 7 cm, and 12 cm. Classify by sides and by angles if the largest angle is \(110^\circ\).
+
+b) A triangle has angles \(60^\circ\), \(60^\circ\), \(60^\circ\). Classify by sides and by angles.
+
+### 2. Triangle Sum Theorem
+
+Find the missing angle in the following:
+
+a) \(40^\circ\), \(85^\circ\), ____?
+
+b) \(92^\circ\), \(43^\circ\), ____?
+
+### 3. Exterior Angle
+
+In triangle \(PQR\), if angle \(P = 50^\circ\), angle \(Q = 60^\circ\), what is the measure of the exterior angle at \(R\)?
+
+### 4. Pythagorean Theorem
+
+A right triangle has legs of 9 cm and 12 cm. What is the length of the hypotenuse?
+
+### 5. Congruence
+
+Given \(\triangle DEF \cong \triangle GHI\), \(DE = 6\) cm, \(EF = 8\) cm, \(FG = 10\) cm. What is the length of side \(HI\)?
+
+### 6. Similar Triangles in the Real World
+
+A 2-meter stick casts a 3-meter shadow. At the same time, a building casts a 15-meter shadow. How tall is the building?
+
+---
+
+### **Answers**
+
+1. **a)** Isosceles triangle (two equal sides); obtuse triangle (one angle > \(90^\circ\))  
+   **b)** Equilateral triangle (all sides equal); equiangular/acute triangle (all angles \(60^\circ\))
+
+2. **a)** \(180^\circ - (40^\circ + 85^\circ) = 55^\circ\)  
+   **b)** \(180^\circ - (92^\circ + 43^\circ) = 45^\circ\)
+
+3. Exterior angle at \(R\): \(50^\circ + 60^\circ = 110^\circ\)
+
+4. \(9^2 + 12^2 = c^2 \implies 81 + 144 = 225 \implies c = 15\) cm
+
+5. Side \(HI = FG = 10\) cm
+
+6. \(\frac{\text{Building Height}}{15} = \frac{2}{3} \implies \text{Building Height} = 15 \times \frac{2}{3} = 10\) meters
+
+---
+
+**Reflection Questions**:
+
+- Why do you think triangles are used so often in engineering and construction?
+- How does knowing the properties of triangles help you solve problems in other subjects, like science or art?
+- Can you find examples of triangles in your daily environment? Describe where you see them and why they might be used there.
+
+---
+
+This comprehensive lesson covers the essential concepts, detailed explanations, real-world applications, and practice needed to master "Triangles and Angles" in geometry.

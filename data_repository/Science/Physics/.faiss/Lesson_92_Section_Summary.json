@@ -1,0 +1,31 @@
+{
+  "chunks": [
+    {
+      "id": "physics-Lesson_92_Section_Summary-chunk-0",
+      "text": "3.1 Acceleration Acceleration is the rate of change of velocity. Its magnitude is expressed in units of m/s 2 . The components of acceleration may be positive or negative. 3.2 Representing Acceleration with Equations and Graphs The kinematic equations show how time, displacement, velocity, and acceleration are related for objects in motion. In general, kinematic problems can be solved by identifying the kinematic equation that expresses the unknown in terms of the knowns. Displacement, velocity, and acceleration may be displayed graphically versus time. The kinematic equations in this section are valid only for constant acceleration.",
+      "chunkIndex": 0,
+      "chunkTotal": 1,
+      "startChar": 0,
+      "endChar": 641
+    }
+  ],
+  "metadata": {
+    "id": "physics-Lesson_92_Section_Summary",
+    "title": "Section Summary",
+    "source": "Science/Physics/Lesson_92_Section_Summary.md",
+    "sourceFormat": "html",
+    "courseSlug": "physics",
+    "courseName": "Physics",
+    "lessonId": "Lesson_92_Section_Summary",
+    "contentType": "lesson",
+    "sourceUrl": "https://cnx.org/contents/zOZP3vRI@10.1:0Q96hTrl@10.1/Section-Summary",
+    "extractedAt": "2025-11-13T08:41:59.068Z"
+  },
+  "stats": {
+    "totalChars": 641,
+    "totalWords": 95,
+    "chunkCount": 1
+  },
+  "markdown": "[\n\n## 3.1 Acceleration\n\n](3-1-acceleration)\n\n-   Acceleration is the rate of change of velocity. Its magnitude is expressed in units of m/s2.\n-   The components of acceleration may be positive or negative.\n\n[\n\n## 3.2 Representing Acceleration with Equations and Graphs\n\n](3-2-representing-acceleration-with-equations-and-graphs)\n\n-   The kinematic equations show how time, displacement, velocity, and acceleration are related for objects in motion.\n-   In general, kinematic problems can be solved by identifying the kinematic equation that expresses the unknown in terms of the knowns.\n-   Displacement, velocity, and acceleration may be displayed graphically versus time.\n-   The kinematic equations in this section are valid only for constant acceleration.",
+  "html": "<div data-dynamic-style=\"true\" id=\"main-content\" tabindex=\"-1\" class=\"MainContent__ContentStyles-sc-6yy1if-0 NnXKu\"><div class=\"os-eoc os-summary-container\" data-type=\"composite-page\" data-uuid-key=\".summary\" id=\"composite-page-22\" data-book-content=\"true\">\n  \n  <section data-depth=\"1\" id=\"fs-idm9378240\" class=\"summary\"><a href=\"3-1-acceleration\" data-page-slug=\"3-1-acceleration\" data-page-uuid=\"7d40de6f-2450-4b39-8b53-f7ca116c1345\" data-page-fragment=\"\">\n  <h2 data-type=\"document-title\" data-rex-keep=\"true\">\n  <span class=\"os-number\">3.1</span>\n<span class=\"os-divider\"> </span>\n\n  <span class=\"os-text\" data-type=\"\" itemprop=\"\">Acceleration</span>\n</h2>\n\n</a>\n\n<ul id=\"fs-idm9527648\"><li>Acceleration is the rate of change of velocity. Its magnitude is expressed in units of m/s<sup>2</sup>.</li>\n<li>The components of acceleration may be positive or negative.</li>\n</ul></section><section data-depth=\"1\" id=\"fs-idp44340096\" class=\"summary\"><a href=\"3-2-representing-acceleration-with-equations-and-graphs\" data-page-slug=\"3-2-representing-acceleration-with-equations-and-graphs\" data-page-uuid=\"e83ad5af-9be3-4288-93db-960ddd87f11e\" data-page-fragment=\"\">\n  <h2 data-type=\"document-title\" data-rex-keep=\"true\">\n  <span class=\"os-number\">3.2</span>\n<span class=\"os-divider\"> </span>\n\n  <span class=\"os-text\" data-type=\"\" itemprop=\"\">Representing Acceleration with Equations and Graphs</span>\n</h2>\n\n</a>\n\n<ul id=\"fs-idp35440112\">\n<li>The kinematic equations show how time, displacement, velocity, and acceleration are related for objects in motion.</li>\n<li>In general, kinematic problems can be solved by identifying the kinematic equation that expresses the unknown in terms of the knowns.</li>\n<li>Displacement, velocity, and acceleration may be displayed graphically versus time.</li>\n<li>The kinematic equations in this section are valid only for constant acceleration.</li>\n</ul>\n</section>\n</div>\n\n</div>"
+}

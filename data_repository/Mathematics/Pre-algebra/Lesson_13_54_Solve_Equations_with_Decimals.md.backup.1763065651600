@@ -1,0 +1,791 @@
+## Learning Objectives
+
+By the end of this section, you will be able to:
+
+-   Determine whether a decimal is a solution of an equation
+-   Solve equations with decimals
+-   Translate to an equation and solve
+
+## Be Prepared 5.10
+
+Before you get started, take this readiness quiz.
+
+Evaluate x+23whenx\=−14.x+23whenx\=−14.  
+If you missed this problem, review [Example 4.77](4-5-add-and-subtract-fractions-with-different-denominators).
+
+## Be Prepared 5.11
+
+Evaluate 15−y15−y when y\=−5.y\=−5.  
+If you missed this problem, review [Example 3.41](3-3-subtract-integers).
+
+## Be Prepared 5.12
+
+Solve n−7\=42.n−7\=42.  
+If you missed this problem, review [Example 4.99](4-7-solve-equations-with-fractions).
+
+## Determine Whether a Decimal is a Solution of an Equation
+
+Solving equations with decimals is important in our everyday lives because money is usually written with decimals. When applications involve money, such as shopping for yourself, making your family’s budget, or planning for the future of your business, you’ll be solving equations with decimals.
+
+Now that we’ve worked with decimals, we are ready to find solutions to equations involving decimals. The steps we take to determine whether a number is a solution to an equation are the same whether the solution is a whole number, an integer, a fraction, or a decimal. We’ll list these steps here again for easy reference.
+
+## How To
+
+### Determine whether a number is a solution to an equation.
+
+1.  Step 1. Substitute the number for the variable in the equation.
+2.  Step 2. Simplify the expressions on both sides of the equation.
+3.  Step 3.
+    
+    Determine whether the resulting equation is true.
+    
+    -   If so, the number is a solution.
+    -   If not, the number is not a solution.
+    
+
+## Example 5.40
+
+Determine whether each of the following is a solution of x−0.7\=1.5:x−0.7\=1.5:
+
+ⓐ x\=1x\=1ⓑ x\=−0.8x\=−0.8ⓒ x\=2.2x\=2.2
+
+### Solution
+
+ⓐ
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/907904b3fa91049c0e7e197a44a6ed78aea50e8e)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/5c0128190851d46773db9816b2ed0063e07bbd14)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/202fa6d5ee2e5b57455f436741f2b3e90841924f)
+
+Subtract.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/07c2ba915bb9f7553c48a7694e8d179e0d42e158)
+
+Since x\=1x\=1 does not result in a true equation, 11 is not a solution to the equation.
+
+ⓑ
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/7daa33873f21c34a409ad37524370c143cc1aa2d)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3c7fb1ae2e24f05002c7b2483a169837d15e6be4)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/589cc93b526eda08c869198be4fe0d186b2b334b)
+
+Subtract.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/f00be45412c86f86d735915854cc66333544b074)
+
+Since x\=−0.8x\=−0.8 does not result in a true equation, −0.8−0.8 is not a solution to the equation.
+
+ⓒ
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3eded71ee3684b11ccced105d07ca2ba301cf85c)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/98344643e33679fc5ee0226fa10188ab6a82f7e9)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/e9b2cfb226bb780e853c781d78a54c9f38d6a243)
+
+Subtract.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/5db708e4943cbdf2c1483d9a57abaa42e1ecdd5b)
+
+Since x\=2.2x\=2.2 results in a true equation, 2.22.2 is a solution to the equation.
+
+## Try It 5.79
+
+Determine whether each value is a solution of the given equation.
+
+x−0.6\=1.3:x−0.6\=1.3:ⓐ x\=0.7x\=0.7ⓑ x\=1.9x\=1.9ⓒ x\=−0.7x\=−0.7
+
+## Try It 5.80
+
+Determine whether each value is a solution of the given equation.
+
+y−0.4\=1.7:y−0.4\=1.7:ⓐ y\=2.1y\=2.1ⓑ y\=1.3y\=1.3ⓒ −1.3−1.3
+
+## Solve Equations with Decimals
+
+In previous chapters, we solved equations using the Properties of Equality. We will use these same properties to solve equations with decimals.
+
+## Properties of Equality
+
+**Subtraction Property of Equality**  
+For any numbers a,b,andc,a,b,andc,  
+If a\=b,a\=b, then a−c\=b−c.a−c\=b−c.
+
+**Addition Property of Equality**  
+For any numbers a,b,andc,a,b,andc,  
+If a\=b,a\=b, then a+c\=b+c.a+c\=b+c.
+
+**The Division Property of Equality**  
+For any numbers a,b,andc,andc≠0a,b,andc,andc≠0  
+If a\=b,a\=b, then ac\=bcac\=bc
+
+**The Multiplication Property of Equality**  
+For any numbers a,b,andc,a,b,andc,  
+If a\=b,a\=b, then ac\=bcac\=bc
+
+When you add, subtract, multiply or divide the same quantity from both sides of an equation, you still have equality.
+
+## Example 5.41
+
+Solve: y+2.3\=−4.7.y+2.3\=−4.7.
+
+### Solution
+
+We will use the Subtraction Property of Equality to isolate the variable.  
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0d66ff08f9bc1c034ada1b28057c9033d8a34d1a)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0faad3677b9c16c63654e171f5adab40bb68c2fd)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/27da5133e5bf3db959e93882bd73534519cfb23b)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3b167aa7bb7ffde21b441f549961410efac4e844)
+
+**Check:**
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ce08751ca56339b8dafe27b4742631759b2150c7)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/25ca46547afe0c3e8c2d7e42b9d046c0eb770e2f)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/4cfd26f02cd3220f6d30e2c44d01b30339b170d4)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/2bfe5e4df78cd2da251661078a3f54981a75661b)
+
+Since y\=−7y\=−7 makes y+2.3\=−4.7y+2.3\=−4.7 a true statement, we know we have found a solution to this equation.
+
+## Try It 5.81
+
+Solve: y+2.7\=−5.3.y+2.7\=−5.3.
+
+## Try It 5.82
+
+Solve: y+3.6\=−4.8.y+3.6\=−4.8.
+
+## Example 5.42
+
+Solve: a−4.75\=−1.39.a−4.75\=−1.39.
+
+### Solution
+
+We will use the Addition Property of Equality.  
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/be3bab2ef294647fe4ea2c1b465728abd5b7b797)
+
+Add 4.75 to each side, to undo the subtraction.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/8235b6ecbc0c0887ff0d43b7809a17d45ae42d48)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/e7d7a46cc8837da918ab1d3e3900deafe91a59da)
+
+**Check:**
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d6aa89736908198f615107072425b1e915db1440)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/63da91a7bdd1b7d0c67526648cb84c7ad0df0c32)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/91c3ac02f667061cf66eebd6a26c2bba65c807da)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/42f0d6b31d6b75c34f26f425a001425cb96ee8fb)
+
+Since the result is a true statement, a\=3.36a\=3.36 is a solution to the equation.
+
+## Try It 5.83
+
+Solve: a−3.93\=−2.86.a−3.93\=−2.86.
+
+## Try It 5.84
+
+Solve: n−3.47\=−2.64.n−3.47\=−2.64.
+
+## Example 5.43
+
+Solve: −4.8\=0.8n.−4.8\=0.8n.
+
+### Solution
+
+We will use the Division Property of Equality.
+
+Use the Properties of Equality to find a value for n.n.  
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/50192c1afe3e1677797542448b954c4199d4d510)
+
+We must divide both sides by 0.8 to isolate _n_.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/283e82d2030d0e98b167aa932977aed0f6dcf1ab)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/70df0b448bd5ca177953603c188223efea2339d1)
+
+**Check:**
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d037384015450e26b2a972f99001c21b2f2cb081)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/00e4bf38b1eff6980fa02afca5584792a72978fa)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/6c12e854a3ca26af3a9537567e51db1f3f433ad6)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/1d33a47eabf33f35109e3385d954835b809c63b8)
+
+Since n\=−6n\=−6 makes −4.8\=0.8n−4.8\=0.8n a true statement, we know we have a solution.
+
+## Try It 5.85
+
+Solve: −8.4\=0.7b.−8.4\=0.7b.
+
+## Try It 5.86
+
+Solve: −5.6\=0.7c.−5.6\=0.7c.
+
+## Example 5.44
+
+Solve: p−1.8\=−6.5.p−1.8\=−6.5.
+
+### Solution
+
+We will use the Multiplication Property of Equality.  
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/19807e5ec21b28299f29cc1ce7c6be46426e8946)
+
+Here, _p_ is divided by −1.8. We must multiply by −1.8 to isolate _p_
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/db1dd8e99c3b8e795e1e0da07c1b2d4ad06e4e0d)
+
+Multiply.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/cfd5ba7cf53499c0d7e53f78da6ea8066fd5ea8d)
+
+**Check:**
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ad6f52877157448d122347647cc1906e95479111)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/c698e133a3727a5e19834c6aff11dea1e31f8a4f)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/4b75dbc644852c1b05f283098746dc6c22a5fa94)
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/0834390fe4319496f9bb7705a7185f7e67abfc39)
+
+A solution to p−1.8\=−6.5p−1.8\=−6.5 is p\=11.7.p\=11.7.
+
+## Try It 5.87
+
+Solve: c−2.6\=−4.5.c−2.6\=−4.5.
+
+## Try It 5.88
+
+Solve: b−1.2\=−5.4.b−1.2\=−5.4.
+
+## Translate to an Equation and Solve
+
+Now that we have solved equations with decimals, we are ready to translate word sentences to equations and solve. Remember to look for words and phrases that indicate the operations to use.
+
+## Example 5.45
+
+Translate and solve: The difference of nn and 4.34.3 is 2.1.2.1.
+
+### Solution
+
+Translate.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d1f92f2980bcc684733a7fb5b0744bab0a6f4402)
+
+Add 4.34.3 to both sides of the equation.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/63956ca339c2ebf4c68920c56f8636c4fb62e2d1)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ebcf8f515b3efe2a48409e0282f1d77cd840f8bc)
+
+**Check:**
+
+Is the difference of nn and 4.3 equal to 2.1?
+
+Let n\=6.4n\=6.4:
+
+Is the difference of 6.4 and 4.3 equal to 2.1?
+
+Translate.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/f1f4f732d728411c11d48db5a7e879d3913d5338)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/d0b3568ff007f95c477cc85e3ae649e03fc818cd)
+
+## Try It 5.89
+
+Translate and solve: The difference of yy and 4.94.9 is 2.8.2.8.
+
+## Try It 5.90
+
+Translate and solve: The difference of zz and 5.75.7 is 3.4.3.4.
+
+## Example 5.46
+
+Translate and solve: The product of −3.1−3.1 and xx is 5.27.5.27.
+
+### Solution
+
+Translate.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/4f6914c961c5078f13d087c6e8017953cf156dea)
+
+Divide both sides by −3.1−3.1.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/e4d1d6f00a02bdae86a8659a8a1ece66de64d1aa)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/7cb12ac6e01c9e7e67b9edd3f0d7ed4336ab79cc)
+
+**Check:**
+
+Is the product of −3.1 and xx equal to 5.275.27?
+
+Let x\=−1.7x\=−1.7:
+
+Is the product of −3.1−3.1 and −1.7−1.7 equal to 5.275.27?
+
+Translate.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/24ee38271f4a4b2e22918b65c58995ec9f200621)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/dd7ca595b24817475ccce96fc6bef1fdc9e0bcd4)
+
+## Try It 5.91
+
+Translate and solve: The product of −4.3−4.3 and xx is 12.04.12.04.
+
+## Try It 5.92
+
+Translate and solve: The product of −3.1−3.1 and mm is 26.66.26.66.
+
+## Example 5.47
+
+Translate and solve: The quotient of pp and −2.4−2.4 is 6.5.6.5.
+
+### Solution
+
+Translate.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/5203c219a8242322f45cecaf551b7acb5fdc8b3e)
+
+Multiply both sides by −2.4−2.4.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/34af6bcecbfa7fba2bb4844da27b39ad2ff4b119)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/216425ac2d2376fda1ea077d5b1b3a375f48c594)
+
+**Check:**
+
+Is the quotient of pp and −2.4−2.4 equal to 6.56.5?
+
+Let p\=−15.6:p\=−15.6:
+
+Is the quotient of −15.6−15.6 and −2.4−2.4 equal to 6.56.5?
+
+Translate.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/e25948c2e7d74bb6cd1eb9b209901c3d693cbf3c)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/84287e8b4cc6ca0a0b5ac8a4c2e29658fb675d34)
+
+## Try It 5.93
+
+Translate and solve: The quotient of qq and −3.4−3.4 is 4.5.4.5.
+
+## Try It 5.94
+
+Translate and solve: The quotient of rr and −2.6−2.6 is 2.5.2.5.
+
+## Example 5.48
+
+Translate and solve: The sum of nn and 2.92.9 is 1.7.1.7.
+
+### Solution
+
+Translate.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/92e19030c167149ec5631508aad9ae93dee5fabc)
+
+Subtract 2.92.9 from each side.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/2b47251efcc790e49e00ca1fcadc23e167103a17)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/664c2e30dcba2f872c3ea2904a0eadbdd10530a9)
+
+**Check:**
+
+Is the sum nn and 2.92.9 equal to 1.71.7?
+
+Let n\=−1.2:n\=−1.2:
+
+Is the sum −1.2−1.2 and 2.92.9 equal to 1.71.7?
+
+Translate.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/39f90e02c6dc0df9f7e3ab6b1ed2e33f2901dbbc)
+
+Simplify.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/5c4fb0b13dd91533d19f4b539cc603a04b01e078)
+
+## Try It 5.95
+
+Translate and solve: The sum of jj and 3.83.8 is 2.6.2.6.
+
+## Try It 5.96
+
+Translate and solve: The sum of kk and 4.74.7 is 0.3.0.3.
+
+## Media
+
+### ACCESS ADDITIONAL ONLINE RESOURCES
+
+-   [Solving One Step Equations Involving Decimals](http://openstaxcollege.org/l/24eqwithdec)
+-   [Solve a One Step Equation With Decimals by Adding and Subtracting](http://openstaxcollege.org/l/24eqnwdecplsmin)
+-   [Solve a One Step Equation With Decimals by Multiplying](http://openstaxcollege.org/l/24eqnwdecmult)
+-   [Solve a One Step Equation With Decimals by Dividing](http://openstaxcollege.org/l/24eqnwdecdiv)
+
+## Section 5.4 Exercises
+
+### Practice Makes Perfect
+
+**Determine Whether a Decimal is a Solution of an Equation**
+
+In the following exercises, determine whether each number is a solution of the given equation.
+
+[285](chapter-5).
+
+x−0.8\=2.3x−0.8\=2.3  
+ⓐ x\=2x\=2ⓑ x\=−1.5x\=−1.5ⓒ x\=3.1x\=3.1
+
+286.
+
+y+0.6\=−3.4y+0.6\=−3.4  
+ⓐ y\=−4y\=−4ⓑ y\=−2.8y\=−2.8ⓒ y\=2.6y\=2.6
+
+[287](chapter-5).
+
+h1.5\=−4.3h1.5\=−4.3  
+ⓐ h\=6.45h\=6.45ⓑ h\=−6.45h\=−6.45ⓒ h\=−2.1h\=−2.1
+
+288.
+
+0.75k\=−3.60.75k\=−3.6  
+ⓐ k\=−0.48k\=−0.48ⓑ k\=−4.8k\=−4.8ⓒ k\=−2.7k\=−2.7
+
+**Solve Equations with Decimals**
+
+In the following exercises, solve the equation.
+
+[289](chapter-5).
+
+y + 2.9 \= 5.7 y + 2.9 \= 5.7
+
+290.
+
+m + 4.6 \= 6.5 m + 4.6 \= 6.5
+
+[291](chapter-5).
+
+f + 3.45 \= 2.6 f + 3.45 \= 2.6
+
+292.
+
+h + 4.37 \= 3.5 h + 4.37 \= 3.5
+
+[293](chapter-5).
+
+a + 6.2 \= −1.7 a + 6.2 \= −1.7
+
+294.
+
+b + 5.8 \= −2.3 b + 5.8 \= −2.3
+
+[295](chapter-5).
+
+c + 1.15 \= −3.5 c + 1.15 \= −3.5
+
+296.
+
+d + 2.35 \= −4.8 d + 2.35 \= −4.8
+
+[297](chapter-5).
+
+n − 2.6 \= 1.8 n − 2.6 \= 1.8
+
+298.
+
+p − 3.6 \= 1.7 p − 3.6 \= 1.7
+
+[299](chapter-5).
+
+x − 0.4 \= −3.9 x − 0.4 \= −3.9
+
+300.
+
+y − 0.6 \= −4.5 y − 0.6 \= −4.5
+
+[301](chapter-5).
+
+j − 1.82 \= −6.5 j − 1.82 \= −6.5
+
+302.
+
+k − 3.19 \= −4.6 k − 3.19 \= −4.6
+
+[303](chapter-5).
+
+m − 0.25 \= −1.67 m − 0.25 \= −1.67
+
+304.
+
+q − 0.47 \= −1.53 q − 0.47 \= −1.53
+
+[305](chapter-5).
+
+0.5 x \= 3.5 0.5 x \= 3.5
+
+306.
+
+0.4 p \= 9.2 0.4 p \= 9.2
+
+[307](chapter-5).
+
+−1.7 c \= 8.5 −1.7 c \= 8.5
+
+308.
+
+−2.9 x \= 5.8 −2.9 x \= 5.8
+
+[309](chapter-5).
+
+−1.4 p \= −4.2 −1.4 p \= −4.2
+
+310.
+
+−2.8 m \= −8.4 −2.8 m \= −8.4
+
+[311](chapter-5).
+
+−120 \= 1.5 q −120 \= 1.5 q
+
+312.
+
+−75 \= 1.5 y −75 \= 1.5 y
+
+[313](chapter-5).
+
+0.24 x \= 4.8 0.24 x \= 4.8
+
+314.
+
+0.18 n \= 5.4 0.18 n \= 5.4
+
+[315](chapter-5).
+
+−3.4 z \= −9.18 −3.4 z \= −9.18
+
+316.
+
+−2.7 u \= −9.72 −2.7 u \= −9.72
+
+[317](chapter-5).
+
+a 0.4 \= −20 a 0.4 \= −20
+
+318.
+
+b 0.3 \= −9 b 0.3 \= −9
+
+[319](chapter-5).
+
+x 0.7 \= −0.4 x 0.7 \= −0.4
+
+320.
+
+y 0.8 \= −0.7 y 0.8 \= −0.7
+
+[321](chapter-5).
+
+p − 5 \= −1.65 p − 5 \= −1.65
+
+322.
+
+q − 4 \= −5.92 q − 4 \= −5.92
+
+[323](chapter-5).
+
+r − 1.2 \= −6 r − 1.2 \= −6
+
+324.
+
+s − 1.5 \= −3 s − 1.5 \= −3
+
+**Mixed Practice**
+
+In the following exercises, solve the equation. Then check your solution.
+
+[325](chapter-5).
+
+x − 5 \= −11 x − 5 \= −11
+
+326.
+
+− 2 5 \= x + 3 4 − 2 5 \= x + 3 4
+
+[327](chapter-5).
+
+p + 8 \= −2 p + 8 \= −2
+
+328.
+
+p + 2 3 \= 1 12 p + 2 3 \= 1 12
+
+[329](chapter-5).
+
+−4.2 m \= −33.6 −4.2 m \= −33.6
+
+330.
+
+q + 9.5 \= −14 q + 9.5 \= −14
+
+[331](chapter-5).
+
+q + 5 6 \= 1 12 q + 5 6 \= 1 12
+
+332.
+
+8.6 15 \= − d 8.6 15 \= − d
+
+[333](chapter-5).
+
+7 8 m \= 1 10 7 8 m \= 1 10
+
+334.
+
+j − 6.2 \= −3 j − 6.2 \= −3
+
+[335](chapter-5).
+
+− 2 3 \= y + 3 8 − 2 3 \= y + 3 8
+
+336.
+
+s − 1.75 \= −3.2 s − 1.75 \= −3.2
+
+[337](chapter-5).
+
+11 20 \= − f 11 20 \= − f
+
+338.
+
+−3.6 b \= 2.52 −3.6 b \= 2.52
+
+[339](chapter-5).
+
+−4.2 a \= 3.36 −4.2 a \= 3.36
+
+340.
+
+−9.1 n \= −63.7 −9.1 n \= −63.7
+
+[341](chapter-5).
+
+r − 1.25 \= −2.7 r − 1.25 \= −2.7
+
+342.
+
+1 4 n \= 7 10 1 4 n \= 7 10
+
+[343](chapter-5).
+
+h − 3 \= −8 h − 3 \= −8
+
+344.
+
+y − 7.82 \= −16 y − 7.82 \= −16
+
+**Translate to an Equation and Solve**
+
+In the following exercises, translate and solve.
+
+[345](chapter-5).
+
+The difference of nn and 1.91.9 is 3.4.3.4.
+
+346.
+
+The difference nn and 1.51.5 is 0.8.0.8.
+
+[347](chapter-5).
+
+The product of −6.2−6.2 and xx is −4.96.−4.96.
+
+348.
+
+The product of −4.6−4.6 and xx is −3.22.−3.22.
+
+[349](chapter-5).
+
+The quotient of yy and −1.7−1.7 is −5.−5.
+
+350.
+
+The quotient of zz and −3.6−3.6 is 3.3.
+
+[351](chapter-5).
+
+The sum of nn and −7.3−7.3 is 2.4.2.4.
+
+352.
+
+The sum of nn and −5.1−5.1 is 3.8.3.8.
+
+### Everyday Math
+
+[353](chapter-5).
+
+Shawn bought a pair of shoes on sale for $78$78. Solve the equation 0.75p\=780.75p\=78 to find the original price of the shoes, p.p.
+
+354.
+
+Mary bought a new refrigerator. The total price including sales tax was $1,350.$1,350. Find the retail price, r,r, of the refrigerator before tax by solving the equation 1.08r\=1,350.1.08r\=1,350.
+
+### Writing Exercises
+
+[355](chapter-5).
+
+Think about solving the equation 1.2y\=60,1.2y\=60, but do not actually solve it. Do you think the solution should be greater than 6060 or less than 60?60? Explain your reasoning. Then solve the equation to see if your thinking was correct.
+
+356.
+
+Think about solving the equation 0.8x\=200,0.8x\=200, but do not actually solve it. Do you think the solution should be greater than 200200 or less than 200?200? Explain your reasoning. Then solve the equation to see if your thinking was correct.
+
+### Self Check
+
+ⓐ After completing the exercises, use this checklist to evaluate your mastery of the objectives of this section.
+
+![.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/74df5dabbd06b84a418c5c46d090305367229296)
+
+ⓑ On a scale of 1–10, how would you rate your mastery of this section in light of your responses on the checklist? How can you improve this?

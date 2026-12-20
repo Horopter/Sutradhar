@@ -1,0 +1,30 @@
+{
+  "chunks": [
+    {
+      "id": "pre-algebra-Lesson_26_SelfAssessment_1-chunk-0",
+      "text": "Self-Assessment #1",
+      "chunkIndex": 0,
+      "chunkTotal": 1,
+      "startChar": 0,
+      "endChar": 18
+    }
+  ],
+  "metadata": {
+    "id": "pre-algebra-Lesson_26_SelfAssessment_1",
+    "title": "Self-Assessment #1",
+    "source": "Mathematics/Pre-algebra/Lesson_26_SelfAssessment_1.md",
+    "sourceFormat": "text",
+    "courseSlug": "pre-algebra",
+    "courseName": "Pre-algebra",
+    "lessonId": "Lesson_26_SelfAssessment_1",
+    "contentType": "lesson",
+    "extractedAt": "2025-11-13T08:43:11.665Z"
+  },
+  "stats": {
+    "totalChars": 18,
+    "totalWords": 2,
+    "chunkCount": 1
+  },
+  "markdown": "Self-Assessment #1",
+  "html": "<h1>Self-Assessment #1</h1>"
+}

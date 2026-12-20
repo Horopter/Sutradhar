@@ -1,0 +1,391 @@
+## Section Learning Objectives
+
+By the end of the section, you will be able to do the following:
+
+-   Define, describe, and differentiate the four fundamental forces
+-   Describe the carrier particles and explain how their exchange transmits force
+-   Explain how particle accelerators work to gather evidence about particle physics
+
+## Teacher Support
+
+### Teacher Support
+
+The learning objectives in this section will help your students master the following standards:
+
+-   (5) Science concepts. The student knows the nature of forces in the physical world. The student is expected to:
+    -   (H) describe evidence for and effects of the strong and weak nuclear forces in nature.
+
+## Section Key Terms
+
+carrier particle
+
+colliding beam
+
+cyclotron
+
+Feynman diagram
+
+graviton
+
+particle physics
+
+pion
+
+quantum electrodynamics
+
+synchrotron
+
+W − W − boson
+
+W + W + boson
+
+weak nuclear force
+
+Z 0 Z 0 boson
+
+## Teacher Support
+
+### Teacher Support
+
+Prior to the section, have students create a list of different forces. Additionally, it may be valuable to review gravitational and electric fields, Rutherford’s gold foil experiment, the Van de Graaff generator, particle decay, and the impulse—momentum theorem.
+
+Despite the apparent complexity within the universe, there remain just four basic forces. These forces are responsible for all interactions known to science: from the very small to the very large to those that we experience in our day-to-day lives. These forces describe the movement of galaxies, the chemical reactions in our laboratories, the structure within atomic nuclei, and the cause of radioactive decay. They describe the true cause behind familiar terms like friction and the normal force. These four basic forces are known as fundamental because they alone are responsible for all observations of forces in nature. The four fundamental forces are gravity, electromagnetism, weak nuclear force, and strong nuclear force.
+
+## Teacher Support
+
+### Teacher Support
+
+-   Some students may be disheartened by the idea that two of the four fundamental forces have barely been discussed in the course. Remind them that nearly all of their daily observations and interactions are due to the gravitational and electromagnetic forces and that this chapter will not be _un-teaching_ their prior lessons. Discussions of the strong and weak nuclear forces are designed to help them understand particle organization and particle decay.
+-   Prior to beginning the lesson, have students predict the relative strengths of the four forces, from weakest to strongest. Refer to their rankings as you present the section. Later, this will be a useful tool to discuss why the _weak_ force isn’t the weakest force and should provide students a greater appreciation for the discovery of science.
+
+## Understanding the Four Forces
+
+The gravitational force is most familiar to us because it describes so many of our common observations. It explains why a dropped ball falls to the ground and why our planet orbits the Sun. It gives us the property of weight and determines much about the motion of objects in our daily lives. Because gravitational force acts between all objects of mass and has the ability to act over large distances, the gravitational force can be used to explain much of what we observe and can even describe the motion of objects on astronomical scales! That said, gravity is incredibly weak compared to the other fundamental forces and is the weakest of all of the fundamental forces. Consider this: The entire mass of Earth is needed to hold an iron nail to the ground. Yet with a simple magnet, the force of gravity can be overcome, allowing the nail to accelerate upward through space.
+
+## Teacher Support
+
+### Teacher Support
+
+A brief nail-magnet demonstration as described above is a powerful way to help students recognize the weakness of gravity. Discussion can follow regarding why people tend to feel that gravity is a strong force, what would happen if a charged object the size of Earth existed, and so forth.
+
+The electromagnetic force is responsible for both electrostatic interactions and the magnetic force seen between bar magnets. When focusing on the electrostatic relationship between two charged particles, the electromagnetic force is known as the coulomb force. The electromagnetic force is an important force in the chemical and biological sciences, as it is responsible for molecular connections like ionic bonding and hydrogen bonding. Additionally, the electromagnetic force is behind the common physics forces of friction and the normal force. Like the gravitational force, the electromagnetic force is an inverse square law. However, the electromagnetic force does not exist between any two objects of mass, only those that are charged.
+
+## Teacher Support
+
+### Teacher Support
+
+Take a moment to review forces and chemistry concepts. Look at each from the perspective of the electromagnetic force. Consider terms like the normal force, friction, chemical bonding, surface tension, and capillary action. Allow students to consider the pervasive nature of the electromagnetic force in their daily observations.
+
+When considering the structure of an atom, the electromagnetic force is somewhat apparent. After all, the electrons are held in place by an attractive force from the nucleus. But what causes the nucleus to remain intact? After all, if all protons are positive, it makes sense that the coulomb force between the protons would repel the nucleus apart immediately. Scientists theorized that another force must exist within the nucleus to keep it together. They further theorized that this nuclear force must be significantly stronger than gravity, which has been observed and measured for centuries, and also stronger than the electromagnetic force, which would cause the protons to want to accelerate away from each other.
+
+The strong nuclear force is an attractive force that exists between all nucleons. This force, which acts equally between proton-proton connections, proton-neutron connections, and neutron-neutron connections, is the strongest of all forces at short ranges. However, at a distance of 10–13 cm, or the diameter of a single proton, the force dissipates to zero. If the nucleus is large (it has many nucleons), then the distance between each nucleon could be much larger than the diameter of a single proton.
+
+## Teacher Support
+
+### Teacher Support
+
+At this time, it may be useful to have students construct a table categorizing each for based on important characteristics: attractive or attractive/repulsive force, force strength, force range, and so on. While [Table 23.1](23-1-the-four-fundamental-forces#Table_23_01) will help in organization, students will make more sense of the material if they create a table on their own.
+
+\[OL\]\[AL\]To make the strength-distance relationship of the strong force more visible, show students the graph below.
+
+![Figure 1 shows a graph with the left side labeled “Nuclear Strong Force” and the right side labeled “Distance of Separation” A red line drawn on the T graph shows a decrease from the top left straight downward prior to climbing back up to the middle line and adjusting right underneath the graph line to the edge of the graph.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/03cf10e88338fef82e83d4a5b928a7a00f06e75d)
+
+Note that repulsion is considered a positive strong force, while attraction is considered a negative strong force.
+
+\[AL\]Ask students what distance aligns with the valley representing the maximum attractive force. Note—This is equivalent to the average distance between two nucleons.
+
+The weak nuclear force is responsible for beta decay, as seen in the equation Z A X N  →     Z+1 A Y N–1  + e + v. Z A X N  →     Z+1 A Y N–1  + e + v. Recall that beta decay is when a beta particle is ejected from an atom. In order to accelerate away from the nucleus, the particle must be acted on by a force. Enrico Fermi was the first to envision this type of force. While this force is appropriately labeled, it remains stronger than the gravitational force. However, its range is even smaller than that of the strong force, as can be seen in [Table 23.1](23-1-the-four-fundamental-forces#Table_23_01). The weak nuclear force is more important than it may appear at this time, as will be addressed when we discuss quarks.
+
+Force
+
+Approximate Relative Strength\[1\]
+
+Range
+
+Gravity
+
+10 −38 10 −38
+
+∞ ∞
+
+Weak
+
+10 −13 10 −13
+
+< 10 −18 m < 10 −18 m
+
+Electromagnetic
+
+10 −2 10 −2
+
+∞ ∞
+
+Strong
+
+1
+
+< 10 −15 m < 10 −15 m
+
+\[1\]Relative strength is based on the strong force felt by a proton–proton pair.
+
+Table 23.1 Relative strength and range of the four fundamental forces
+
+## Transmitting the Four Fundamental Forces
+
+## Teacher Support
+
+### Teacher Support
+
+This subsection may be troubling to students who have a great appreciation for the gravitational field concept. You can reassure these students that the field concept is still used to explain and predict phenomena.
+
+Just as it troubled Einstein prior to formulating the gravitational field theory, the concept of forces acting over a distance had greatly troubled particle physicists. That is, how does one proton _know_ that another exists? Furthermore, what causes one proton to make a second proton repel? Or, for that matter, what is it about a proton that causes a neutron to attract? These mysterious interactions were first considered by Hideki Yukawa in 1935 and laid the foundation for much of what we now understand about particle physics.
+
+Hideki Yukawa’s focus was on the strong nuclear force and, in particular, its incredibly short range. His idea was a blend of particles, relativity, and quantum mechanics that was applicable to all four forces. Yukawa proposed that the nuclear force is actually transmitted by the exchange of particles, called carrier particles, and that what we commonly refer to as the force’s field consists of these carrier particles. Specifically for the strong nuclear force, Yukawa proposed that a previously unknown particle, called a pion, is exchanged between nucleons, transmitting the force between them. [Figure 23.3](23-1-the-four-fundamental-forces#Figure_23_01_Pion) illustrates how a pion would carry a force between a proton and a neutron.
+
+![This figure shows a sequence of four images in four rows. In the first row, a proton and a neutron are pictured. The proton is on the left and the neutron is on the right. In the second row, a pion leaves the proton and travels toward the neutron, as represented by an arrow. As a result, the proton is now a neutron. In the third row, the pion is still traveling toward the neutron on the right. This image consists of the pion and two neutrons. In the fourth row, a proton is on the right with a neutron on the left. This shows that the pion has been absorbed by the right-side neutron, which has turned into a proton as a result.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/69bdc6539d36e9f9cd6ecf56b3633f80ac393bff)
+
+Figure 23.3 The strong nuclear force is transmitted between a proton and neutron by the creation and exchange of a pion. The pion, created through a temporary violation of conservation of mass-energy, travels from the proton to the neutron and is recaptured. It is not directly observable and is called a virtual particle. Note that the proton and neutron change identity in the process. The range of the force is limited by the fact that the pion can exist for only the short time allowed by the Heisenberg uncertainty principle. Yukawa used the finite range of the strong nuclear force to estimate the mass of the pion; the shorter the range, the larger the mass of the carrier particle.
+
+In Yukawa’s strong force, the carrier particle is assumed to be transmitted at the speed of light and is continually transferred between the two nucleons shown. The particle that Yukawa predicted was finally discovered within cosmic rays in 1947. Its name, the pion, stands for pi meson, where meson means _medium mass_; it’s a medium mass because it is smaller than a nucleon but larger than an electron. Yukawa launched the field that is now called quantum chromodynamics, and the carrier particles are now called gluons due to their strong binding power. The reason for the change in the particle name will be explained when quarks are discussed later in this section.
+
+As you may assume, the strong force is not the only force with a carrier particle. Nuclear decay from the weak force also requires a particle transfer. In the weak force are the following three: the weak negative carrier, W–; the weak positive carrier, W+; and the zero charge carrier, Z0. As we will see, Fermi inferred that these particles must carry mass, as the total mass of the products of nuclear decay is slightly larger than the total mass of all reactants after nuclear decay.
+
+The carrier particle for the electromagnetic force is, not surprisingly, the photon. After all, just as a lightbulb can emit photons from a charged tungsten filament, the photon can be used to transfer information from one electrically charged particle to another. Finally, the graviton is the proposed carrier particle for gravity. While it has not yet been found, scientists are currently looking for evidence of its existence (see [Boundless Physics: Searching for the Graviton](23-1-the-four-fundamental-forces#Boundless_Physics)).
+
+## Teacher Support
+
+### Teacher Support
+
+\[BL\]\[OL\]The concept of a carrier particle transmitting a force is similar to the concept of using energy to transmit information. How do you let your friend know that you are at school? Do you send a text message? Wave to them at their locker? Shout down the hallway? In each case, waves transfer energy from you to your friend. In the same manner, carrier particles are necessary to carry the weak nuclear force.
+
+So how does a carrier particle transmit a fundamental force? [Figure 23.4](23-1-the-four-fundamental-forces#Figure_23_01_Photon) shows a virtual photon transmitted from one positively charged particle to another. The transmitted photon is referred to as a virtual particle because it cannot be directly observed while transmitting the force. [Figure 23.5](23-1-the-four-fundamental-forces#Figure_23_01_Feynman) shows a way of graphing the exchange of a virtual photon between the two positively charged particles. This graph of time versus position is called a Feynman diagram, after the brilliant American physicist Richard Feynman (1918–1988), who developed it.
+
+![There are two sequences of images in two columns labeled (a) and (b). In part (a), the sequence begins with a photon leaving a proton on the left and moving toward another proton on the right. When it leaves, it propels the left-side proton leftward. Later in the sequence, the photon is received by the proton on the right. Upon receiving the photon, the right-side proton is propelled to the right. Thus the sequence begins with two stationary protons and finishes with two protons traveling in opposite directions. In part (b), the sequence of images shows that the photon cannot be observed. An eye is drawn between two protons. When the photon leaves the left-side proton, it is intercepted by the eye and does not reach the right-side proton. Because this cannot occur, this sequence is evidence of the photon’s virtual nature.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ccc488b35b3a173eada30527e2e9c7ce3d2e8e25)
+
+Figure 23.4 The image in part (a) shows the exchange of a virtual photon transmitting the electromagnetic force between charges, just as virtual pion exchange carries the strong nuclear force between nucleons. The image in part (b) shows that the photon cannot be directly observed in its passage because this would disrupt it and alter the force. In this case, the photon does not reach the other charge.
+
+## Teacher Support
+
+### Teacher Support
+
+The term _virtual particle_ actually refers to a disturbance in space created by the presence of the two nucleons. Use of the term _virtual_ hints at the idea that the carrier particle should not be confused with a regular particle of mass. A full understanding of the true nature of virtual particles, however, relies on mathematics and theory beyond the scope of this text.
+
+The Feynman diagram should be read from the bottom up to show the movement of particles over time. In it, you can see that the left proton is propelled leftward from the photon emission, while the right proton feels an impulse to the right when the photon is received. In addition to the Feynman diagram, Richard Feynman was one of the theorists who developed the field of quantum electrodynamics (QED), which further describes electromagnetic interactions on the submicroscopic scale. For this work, he shared the 1965 Nobel Prize with Julian Schwinger and S.I. Tomonaga. A Feynman diagram explaining the strong force interaction hypothesized by Yukawa can be seen in [Figure 23.6](23-1-the-four-fundamental-forces#Figure_23_01_FeynYuk). Here, you can see the change in particle type due to the exchange of the pi meson.
+
+## Teacher Support
+
+### Teacher Support
+
+\[BL\]\[OL\]\[AL\]To help students explain the Feynman diagram, ask a number of specific questions. In what direction is the left proton traveling? What happens to it when it releases a virtual photon? In what direction does the virtual photon travel? Is the photon received by the right proton at the same time as it is emitted? What effect does the photon have on the right proton’s trajectory?
+
+![The diagram shows two positively charged particles traveling upward toward each other. As one positively charged particle (on the left) expels a virtual photon to the right, the charge is projected upward and to the left. The virtual photon is received by the positively charged particle on the right. As a result, this positively charged particle is projected upward and to the right.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/f28f9b6af3cdb774ffc1b608d3adc5186f37e8ef)
+
+Figure 23.5 The Feynman diagram for the exchange of a virtual photon between two positively charged particles illustrates how electromagnetic force is transmitted on a quantum mechanical scale. Time is graphed vertically, while the distance is graphed horizontally. The two positively charged particles are seen to repel each other by the photon exchange.
+
+![The diagram shows a proton and a neutron traveling upward toward each other. As the proton expels a virtual pion to the right, it is projected upward and to the left. As a result of expelling this pion, the particle traveling upward and to the left is now a neutron. The virtual pion is received by the neutron on the right. As a result, this particle is projected upward and to the right and is now a proton.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/10d5bb63fa45fbf8533ba71472f0f9dc8868ed3a)
+
+Figure 23.6 The image shows a Feynman diagram for the exchange of a π+ (pion) between a proton and a neutron, carrying the strong nuclear force between them. This diagram represents the situation shown more pictorially in [Figure 23.3](23-1-the-four-fundamental-forces#Figure_23_01_Pion).
+
+The relative masses of the listed carrier particles describe something valuable about the four fundamental forces, as can be seen in [Table 23.2](23-1-the-four-fundamental-forces#Table_23_02). W bosons (consisting of W − W − and W + W + bosons) and Z bosons ( Z 0 Z 0 bosons), carriers of the weak nuclear force, are nearly 1,000 times more massive than pions, carriers of the strong nuclear force. Simultaneously, the distance that the weak nuclear force can be transmitted is approximately 1 1,000 1 1,000 times the strong force transmission distance. Unlike carrier particles, which have a limited range, the photon is a massless particle that has no limit to the transmission distance of the electromagnetic force. This relationship leads scientists to understand that the yet-unfound graviton is likely massless as well.
+
+Force
+
+Carrier Particle
+
+Range
+
+Relative Strength\[1\]
+
+Gravity
+
+Graviton (theorized)
+
+∞ ∞
+
+10 −38 10 −38
+
+Weak
+
+W and Z bosons
+
+< 10 −18 m < 10 −18 m
+
+10 −2 10 −2
+
+Electromagnetic
+
+Photon
+
+∞ ∞
+
+10 −13 10 −13
+
+Strong
+
+Pi mesons or pions (now known as gluons)
+
+< 10 −15 m < 10 −15 m
+
+1
+
+\[1\]Relative strength is based on the strong force felt by a proton-proton pair.
+
+Table 23.2 Carrier particles and their relative masses compared to pions for the four fundamental forces
+
+## Boundless Physics
+
+### Searching for the Graviton
+
+From Newton’s Universal Law of Gravitation to Einstein’s field equations, gravitation has held the focus of scientists for centuries. Given the discovery of carrier particles during the twentieth century, the importance of understanding gravitation has yet again gained the interest of prominent physicists everywhere.
+
+With carrier particles discovered for three of the four fundamental forces, it is sensible to scientists that a similar particle, titled the graviton, must exist for the gravitational force. While evidence of this particle is yet to be uncovered, scientists are working diligently to discover its existence.
+
+So what do scientists think about the unfound particle? For starters, the graviton (like the photon) should be a massless particle traveling at the speed of light. This is assumed because, like the electromagnetic force, gravity is an inverse square law, F≈ 1 r 2 F≈ 1 r 2 . Scientists also theorize that the graviton is an electrically neutral particle, as an empty space within the influence of gravity is chargeless.
+
+## Teacher Support
+
+### Teacher Support
+
+Understanding why gravitons have a quantum mechanical spin of 2 is not necessary at this time. This information is provided so that students recognize that the graviton has different characteristics from the photon, another massless, chargeless carrier particle.
+
+However, because gravity is such a weak force, searching for the graviton has resulted in some unique methods. LIGO, the Laser Interferometer Gravitational-Wave Observatory, is one tool currently being utilized (see [Figure 23.7](23-1-the-four-fundamental-forces#Figure_23_01_LIGO)). While searching for a gravitational wave to find a carrier particle may seem counterintuitive, it is similar to the approach taken by Planck and Einstein to learn more about the photon. According to wave-particle duality, if a gravitational wave can be found, the graviton should be present along with it. Predicted by Einstein’s theory of general relativity, scientists have been monitoring binary star systems for evidence of these gravitational waves.
+
+![The image shows the LIGO Hanford control room. There are desktop computers and large screens showing a variety of graphs, likely showing spectra collected from stars.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/9e3112735600e2b570d274f93bcf39ebc5fc15f8)
+
+Figure 23.7 In searching for gravitational waves, scientists are using the Laser Interferometer Gravitational-Wave Observatory (LIGO). Here we see the control room of LIGO in Hanford, Washington.
+
+Particle accelerators like the Large Hadron Collider (LHC) are being used to search for the graviton through high-energy collisions. While scientists at the LHC speculate that the particle may not exist long enough to be seen, evidence of its prior existence, like footprints in the sand, can be found through gaps in projected energy and momentum.
+
+Some scientists are even searching the remnants of the Big Bang in an attempt to find the graviton. By observing the cosmic background radiation, they are looking for anomalies in gravitational waves that would provide information about the gravity particles that existed at the start of our universe.
+
+Regardless of the method used, scientists should know the graviton once they find it. A massless, chargeless particle with a spin of 2 and traveling at the speed of light—there is no other particle like it. Should it be found, its discovery would surely be considered by future generations to be on par with those of Newton and Einstein.
+
+Why are binary star systems used by LIGO to find gravitational waves?
+
+1.  Binary star systems have high temperature.
+    
+2.  Binary star systems have low density.
+    
+3.  Binary star systems contain a large amount of mass, but because they are orbiting each other, the gravitational field between the two is much less.
+    
+4.  Binary star systems contain a large amount of mass. As a result, the gravitational field between the two is great.
+    
+
+## Accelerators Create Matter From Energy
+
+Before looking at all the particles that make up our universe, let us first examine some of the machines that create them. The fundamental process in creating unknown particles is to accelerate known particles, such as protons or electrons, and direct a beam of them toward a target. Collisions with target nuclei provide a wealth of information, such as information obtained by Rutherford in the gold foil experiment. If the energy of the incoming particles is large enough, new matter can even be created in the collision. The more energy input or Δ_E_, the more matter _m_ can be created, according to mass energy equivalence m\=ΔE/ c 2 m\=ΔE/ c 2 . Limitations are placed on what can occur by known conservation laws, such as conservation of mass-energy, momentum, and charge. Even more interesting are the unknown limitations provided by nature. While some expected reactions do occur, others do not, and still other unexpected reactions may appear. New laws are revealed, and the vast majority of what we know about particle physics has come from accelerator laboratories. It is the particle physicist’s favorite indoor sport.
+
+Our earliest model of a particle accelerator comes from the Van de Graaff generator. The relatively simple device, which you have likely seen in physics demonstrations, can be manipulated to produce potentials as great as 50 million volts. While these machines do not have energies large enough to produce new particles, analysis of their accelerated ions was instrumental in exploring several aspects of the nucleus.
+
+Another equally famous early accelerator is the cyclotron, invented in 1930 by the American physicist, E.O. Lawrence (1901–1958). [Figure 23.8](23-1-the-four-fundamental-forces#Figure_23_01_Cyclotron) is a visual representation with more detail. Cyclotrons use fixed-frequency alternating electric fields to accelerate particles. The particles spiral outward in a magnetic field, making increasingly larger radius orbits during acceleration. This clever arrangement allows the successive addition of electric potential energy with each loop. As a result, greater particle energies are possible than in a Van de Graaff generator.
+
+## Teacher Support
+
+### Teacher Support
+
+\[BL\]\[OL\]\[AL\]There are two forces acting with the cyclotron in [Figure 23.8](23-1-the-four-fundamental-forces#Figure_23_01_Cyclotron). A centripetal force is created by the magnetic field, which can be verified to the students through use of the right-hand rule. Additionally, the voltage differential creates a linear force at the gap between the two _Dees_. Note to the students that the voltage gap reverses direction at a constant rate so that the linear force is always in the direction of the particle’s travel.
+
+![There are two images. On the left is an image of a Van de Graaff generator. On the right is a drawing of a cyclotron. This is created by two semi-circles separated by a gap. In this gap are arrows representing the direction of an alternating electric field. Within the two semi-circles are x symbols showing that the magnetic field is projected upward through the semi-circles. A particle is shown spiraling in an expanding circular pattern from the center of the semi-circles and outward.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/e07ecd3d5c7686d777a087ad7680bfef7eb7b47f)
+
+Figure 23.8 On the left is an artist’s rendition of the popular physics demonstration tool, the Van de Graaff generator. A battery (A) supplies excess positive charge to a pointed conductor, the points of which spray the charge onto a moving insulating belt near the bottom. The pointed conductor (B) on top in the large sphere picks up the charge. (The induced electric field at the points is so large that it removes the charge from the belt.) This can be done because the charge does not remain inside the conducting sphere but moves to its outer surface. An ion source inside the sphere produces positive ions, which are accelerated away from the positive sphere to high velocities. On the right is a cyclotron. Cyclotrons use a magnetic field to cause particles to move in circular orbits. As the particles pass between the plates of the Dees, the voltage across the gap is oscillated to accelerate them twice in each orbit.
+
+A synchrotron is a modification of the cyclotron in which particles continually travel in a fixed-radius orbit, increasing speed each time. Accelerating voltages are synchronized with the particles to accelerate them, hence the name. Additionally, magnetic field strength is increased to keep the orbital radius constant as energy increases. A ring of magnets and accelerating tubes, as shown in [Figure 23.9](23-1-the-four-fundamental-forces#Figure_23_01_Synchro), are the major components of synchrotrons. High-energy particles require strong magnetic fields to steer them, so superconducting magnets are commonly employed. Still limited by achievable magnetic field strengths, synchrotrons need to be very large at very high energies since the radius of a high-energy particle’s orbit is very large.
+
+## Teacher Support
+
+### Teacher Support
+
+\[BL\]\[OL\]Assist the students in constructing a chart or Venn diagram showing similarities and differences between the cyclotron and synchrotron. Consideration should include particle travel, rate of voltage oscillation, and device construction.
+
+To further probe the nucleus, physicists need accelerators of greater energy and detectors of shorter wavelength. To do so requires not only greater funding but greater ingenuity as well. Colliding beams used at both the Fermi National Accelerator Laboratory (Fermilab; see [Figure 23.11](23-1-the-four-fundamental-forces#Figure_23_01_FermiLab2)) near Chicago and the LHC in Switzerland are designed to reduce energy loss in particle collisions. Typical stationary particle detectors lose a large amount of energy to the recoiling target struck by the accelerating particle. By providing head-on collisions between particles moving in opposite directions, colliding beams make it possible to create particles with momenta and kinetic energies near zero. This allows for particles of greater energy and mass to be created. [Figure 23.10](23-1-the-four-fundamental-forces#Figure_23_01_FermiLab) is a schematic representation of this effect. In addition to circular accelerators, linear accelerators can be used to reduce energy radiation losses. The Stanford Linear Accelerator Center (now called the SLAC National Accelerator Laboratory) in California is home to the largest such accelerator in the world.
+
+![There are three images. The image on the left is a series of magnets connected in a circle by a line. This line shows the direction of an accelerating circulating particle. The next two images are close-ups of a particle traveling from one magnet to the next. In the center image the particle (a proton) is traveling from one tube to the next because an electric field is pushing it in that direction. The electric field is shown by an arrow pointing from a positive charge over the tube the proton is leaving and negative charge over the tube the proton is entering. In the right picture, the proton is leaving the tube it had just entered and is about to enter the next tube in its path. It can be seen that the electric field has switched directions, as the charge over the tube it had previously entered is now positive and the tube it is about to enter is now negative.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/24162c4b95d7a7f189473997e20d27690172c266)
+
+Figure 23.9 (a) A synchrotron has a ring of magnets and accelerating tubes. The frequency of the accelerating voltages is increased to cause the beam particles to travel the same distance in a shorter time. The magnetic field should also be increased to keep each beam burst traveling in a fixed-radius path. Limits on magnetic field strength require these machines to be very large in order to accelerate particles to very high energies. (b) A positively charged particle is shown in the gap between accelerating tubes. (c) While the particle passes through the tube, the potentials are reversed so that there is another acceleration at the next gap. The frequency of the reversals needs to be varied as the particle is accelerated to achieve successive accelerations in each gap.
+
+![The image shows a long circulating tube, shaped like a pair of parallel rings, one pair of rings being much smaller than the other. One end of the tube, extending out from one of the small rings, is labeled proton source; the other end of the tube, near the other small ring, is labeled antiproton source. There are arrows representing the direction of particle travel, with blue arrows pointing toward the center of the tube from the proton source, and red arrows pointing toward the center of the tube from the antiproton source. The arrows meet at a box in the center of the tube structure. The box is labeled ‘Collision detector’ and has an explosion symbol on it.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/b3545837755350a429499fa9dd1e31b769a50446)
+
+Figure 23.10 This schematic shows the two rings of Fermilab’s accelerator and the scheme for colliding protons and antiprotons (not to scale).
+
+![An aerial view of the Fermi National Accelerator Laboratory is shown.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/6c19542315a6a177074a5390b755205ea2b40f9b)
+
+Figure 23.11 The Fermi National Accelerator Laboratory, near Batavia, Illinois, was a subatomic particle collider that accelerated protons and antiprotons to attain energies up to 1 Tev (a trillion electronvolts). The circular ponds near the rings were built to dissipate waste heat. This accelerator was shut down in September 2011. (credit: Fermilab, Reidar Hahn)
+
+## Check Your Understanding
+
+## Teacher Support
+
+### Teacher Support
+
+Use these questions to assess student achievement of the section’s learning objectives. If students are struggling with a specific objective, these questions will help identify which and direct students to the relevant content.
+
+1.
+
+Which of the four forces is responsible for radioactive decay?
+
+1.  the electromagnetic force
+2.  the gravitational force
+3.  the strong nuclear force
+4.  the weak nuclear force
+
+2.
+
+What force or forces exist between an electron and a proton?
+
+1.  the strong nuclear force, the electromagnetic force, and gravity
+2.  the weak nuclear force, the strong nuclear force, and gravity
+3.  the weak nuclear force, the strong nuclear force, and the electromagnetic force
+4.  the weak nuclear force, the electromagnetic force, and gravity
+
+3.
+
+What is the proposed carrier particle for the gravitational force?
+
+1.  boson
+2.  graviton
+3.  gluon
+4.  photon
+
+4 .
+
+What is the relationship between the mass and range of a carrier particle?
+
+1.  Range of a carrier particle is inversely proportional to its mass.
+    
+2.  Range of a carrier particle is inversely proportional to square of its mass.
+    
+3.  Range of a carrier particle is directly proportional to its mass.
+    
+4.  Range of a carrier particle is directly proportional to square of its mass.
+    
+
+5.
+
+What type of particle accelerator uses fixed-frequency oscillating electric fields to accelerate particles?
+
+1.  cyclotron
+2.  synchrotron
+3.  betatron
+4.  Van de Graaff accelerator
+
+6 .
+
+How does the expanding radius of the cyclotron provide evidence of particle acceleration?
+
+1.  A constant magnetic force is exerted on particles at all radii. As the radius increases, the velocity of the particle must increase to maintain this constant force.
+    
+2.  A constant centripetal force is exerted on particles at all radii. As the radius increases, the velocity of the particle must decrease to maintain this constant force.
+    
+3.  A constant magnetic force is exerted on particles at all radii. As the radius increases, the velocity of the particle must decrease to maintain this constant force.
+    
+4.  A constant centripetal force is exerted on particles at all radii. As the radius increases, the velocity of the particle must increase to maintain this constant force.
+    
+
+7.
+
+Which of the four forces is responsible for the structure of galaxies?
+
+1.  electromagnetic force
+2.  gravity
+3.  strong nuclear force
+4.  weak nuclear force

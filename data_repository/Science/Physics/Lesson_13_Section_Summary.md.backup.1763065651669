@@ -1,0 +1,33 @@
+[
+
+## 8.1 Linear Momentum, Force, and Impulse
+
+](8-1-linear-momentum-force-and-impulse)
+
+-   Linear momentum, often referenced as _momentum_ for short, is defined as the product of a system’s mass multiplied by its velocity, **p** = _m_**v**.
+-   The SI unit for momentum is kg m/s.
+-   Newton’s second law of motion in terms of momentum states that the net external force equals the change in momentum of a system divided by the time over which it changes, F net \= Δp Δt F net \= Δp Δt .
+-   Impulse is the average net external force multiplied by the time this force acts, and impulse equals the change in momentum, Δp\= F net Δt Δp\= F net Δt .
+-   Forces are usually not constant over a period of time, so we use the average of the force over the time it acts.
+
+[
+
+## 8.2 Conservation of Momentum
+
+](8-2-conservation-of-momentum)
+
+-   The law of conservation of momentum is written **p**tot = constant or **p**tot = **p**′tot (isolated system), where **p**tot is the initial total momentum and **p**′tot is the total momentum some time later.
+-   In an isolated system, the net external force is zero.
+-   Conservation of momentum applies only when the net external force is zero, within the defined system.
+
+[
+
+## 8.3 Elastic and Inelastic Collisions
+
+](8-3-elastic-and-inelastic-collisions)
+
+-   If kinetic energy is conserved, the collision is elastic. If they stick together, the collision is perfectly inelastic.
+-   Kinetic energy is conserved in an elastic collision, but not in an inelastic collision.
+-   The approach to two-dimensional collisions is to choose a convenient coordinate system and break the motion into components along perpendicular axes. Choose a coordinate system with the _x_\-axis parallel to the velocity of the incoming particle.
+-   Two-dimensional collisions of point masses, where mass 2 is initially at rest, conserve momentum along the initial direction of mass 1, or the _x_\-axis, and along the direction perpendicular to the initial direction, or the _y_\-axis.
+-   Point masses are structureless particles that cannot spin.

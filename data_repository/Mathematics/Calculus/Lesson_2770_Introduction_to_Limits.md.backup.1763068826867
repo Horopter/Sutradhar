@@ -1,0 +1,144 @@
+# Introduction to Limits
+
+## Introduction
+
+In calculus, the concept of limits is foundational. It is essential for understanding how functions behave as they approach a particular input or value. Limits help us investigate the behavior of functions at points where they may not be explicitly defined. For instance, when we look at the function \( f(x) = \frac{x^2 - 1}{x - 1} \), we see that it is undefined at \( x = 1 \). However, by examining the limit as \( x \) approaches 1, we can still glean useful information about how the function behaves near that point. 
+
+Limits are crucial not just for calculus but also for many applications in science, engineering, economics, and more. They allow us to make sense of instantaneous rates of change (derivatives) and areas under curves (integrals), both of which are cornerstones of calculus. In this lesson, students will learn the definition of limits, how to compute them, and their significance in both theoretical and practical contexts.
+
+By the end of this lesson, students will have a solid understanding of limits and be able to compute limits using various techniques. They will also learn about the significance of limits in defining derivatives and integrals, making this an essential topic for their ongoing studies in mathematics.
+
+## Core Concepts
+
+### Definitions
+
+1. **Limit**: A limit is a value that a function approaches as the input approaches some value. Formally, we say that the limit of \( f(x) \) as \( x \) approaches \( a \) is \( L \) if, as \( x \) gets arbitrarily close to \( a \), \( f(x) \) gets arbitrarily close to \( L \). This is written mathematically as:
+
+   \[
+   \lim_{x \to a} f(x) = L
+   \]
+
+2. **One-Sided Limits**: A limit can be approached from one side (left or right). The left-hand limit is denoted as \( \lim_{x \to a^-} f(x) \) and the right-hand limit as \( \lim_{x \to a^+} f(x) \). If both one-sided limits exist and are equal, the overall limit exists.
+
+3. **Infinite Limits**: Sometimes, a function may grow without bound as it approaches a certain value. In such cases, we say the limit is infinite, written as \( \lim_{x \to a} f(x) = \infty \).
+
+4. **Limit at Infinity**: This describes the behavior of a function as \( x \) approaches infinity. For example, \( \lim_{x \to \infty} \frac{1}{x} = 0 \).
+
+### Key Terminology
+
+- **Convergent Limit**: A limit that approaches a specific finite value.
+- **Divergent Limit**: A limit that does not approach a specific finite value, which may be infinite or undefined.
+- **Continuous Function**: A function is continuous at a point \( a \) if \( \lim_{x \to a} f(x) = f(a) \).
+
+## Detailed Explanations
+
+### Understanding Limits
+
+To grasp the concept of limits, let’s consider a simple example with the function \( f(x) = x^2 \). 
+
+1. Evaluate \( \lim_{x \to 2} f(x) \):
+   - As \( x \) approaches 2, the value of \( f(x) = x^2 \) approaches \( 2^2 = 4 \).
+   - Therefore, \( \lim_{x \to 2} f(x) = 4 \).
+
+2. Evaluate \( \lim_{x \to 1} f(x) \) for the function \( g(x) = \frac{x^2 - 1}{x - 1} \):
+   - Direct substitution gives \( g(1) = \frac{0}{0} \), which is undefined.
+   - To find the limit, we can simplify \( g(x) \):
+     \[
+     g(x) = \frac{(x-1)(x+1)}{x-1} = x + 1 \quad (x \neq 1)
+     \]
+   - Now, \( \lim_{x \to 1} g(x) = 1 + 1 = 2 \).
+
+### Limit Notation
+
+Limits can be denoted in various ways. The most common notation is \( \lim_{x \to a} f(x) = L \). However, we can also express limits using the epsilon-delta definition for rigorous mathematics.
+
+### Epsilon-Delta Definition of a Limit
+
+For a function \( f(x) \), we say:
+
+\[
+\lim_{x \to a} f(x) = L
+\]
+
+if for every \( \epsilon > 0 \) (no matter how small), there exists a \( \delta > 0 \) such that whenever \( 0 < |x - a| < \delta \), it follows that \( |f(x) - L| < \epsilon \).
+
+This definition formalizes the intuitive idea that \( f(x) \) gets arbitrarily close to \( L \) as \( x \) approaches \( a \).
+
+## Examples and Applications
+
+### Worked Example 1: Evaluating a Limit
+
+Let’s evaluate \( \lim_{x \to 3} (2x + 1) \).
+
+1. Substitute \( x = 3 \):
+   \[
+   \lim_{x \to 3} (2x + 1) = 2(3) + 1 = 7
+   \]
+
+### Worked Example 2: Limit involving a Polynomial
+
+Evaluate \( \lim_{x \to -2} (x^3 + 4x^2 + 2) \).
+
+1. Substitute \( x = -2 \):
+   \[
+   (-2)^3 + 4(-2)^2 + 2 = -8 + 16 + 2 = 10
+   \]
+
+### Case Study: Application in Physics
+
+In physics, limits help us understand instantaneous rates of change, such as velocity. For example, the average velocity \( v \) over a time interval \( [t, t + h] \) is given by:
+
+\[
+v = \frac{s(t + h) - s(t)}{h}
+\]
+
+The instantaneous velocity is found by taking the limit as \( h \) approaches 0:
+
+\[
+v(t) = \lim_{h \to 0} \frac{s(t + h) - s(t)}{h}
+\]
+
+This limit gives the derivative of the position function \( s(t) \).
+
+## Real-World Applications
+
+1. **Engineering**: In engineering, limits are used to analyze the behavior of materials under stress. For instance, the stress-strain curve is evaluated using limits to determine the point of failure.
+
+2. **Economics**: Economists use limits to examine trends in data. For instance, they might analyze how a market approaches equilibrium as supply and demand interact.
+
+3. **Biology**: In population dynamics, limits are used to model how populations grow and stabilize under resource constraints, leading to the concept of carrying capacity.
+
+## Summary
+
+In this lesson, we explored the fundamental concept of limits in calculus. We defined limits, discussed one-sided limits and infinite limits, and analyzed how to evaluate limits through direct substitution and algebraic manipulation. We also introduced the epsilon-delta definition for rigor in understanding limits. 
+
+Additionally, we examined real-world applications of limits in various fields such as physics, engineering, and economics, highlighting their importance in modeling and understanding dynamic systems.
+
+## Practice/Reflection
+
+1. Evaluate the following limits:
+   - \( \lim_{x \to 0} \frac{\sin x}{x} \)
+   - \( \lim_{x \to 4} (x^2 - 16) \)
+   - \( \lim_{x \to 1} \frac{x^2 - 1}{x - 1} \)
+
+2. For the function \( f(x) = \frac{2x^2 - 8}{x - 2} \), find \( \lim_{x \to 2} f(x) \).
+
+3. Reflect on the significance of limits: Why do you think limits are important in calculus, and how do they apply to real-world scenarios? 
+
+### Answers to Practice Problems
+
+1. 
+   - \( \lim_{x \to 0} \frac{\sin x}{x} = 1 \)
+   - \( \lim_{x \to 4} (x^2 - 16) = 0 \)
+   - \( \lim_{x \to 1} \frac{x^2 - 1}{x - 1} = 2 \)
+
+2. Simplifying \( f(x) \):
+   \[
+   f(x) = \frac{2(x^2 - 4)}{x - 2} = \frac{2(x - 2)(x + 2)}{x - 2} = 2(x + 2) \quad (x \neq 2)
+   \]
+   Then,
+   \[
+   \lim_{x \to 2} f(x) = 2(2 + 2) = 8
+   \]
+
+By systematically working through the concepts, examples, and applications of limits, students will gain a comprehensive understanding of this crucial topic in calculus.

@@ -1,0 +1,449 @@
+## Section Learning Objectives
+
+By the end of this section, you will be able to do the following:
+
+-   Distinguish between elastic and inelastic collisions
+-   Solve collision problems by applying the law of conservation of momentum
+
+## Teacher Support
+
+### Teacher Support
+
+The learning objectives in this section will help your students master the following standards:
+
+-   (6) Science concepts. The student knows that changes occur within a physical system and applies the laws of conservation of energy and momentum. The student is expected to:
+    -   (C) calculate the mechanical energy of, power generated within, impulse applied to, and momentum of a physical system;
+    -   (D) demonstrate and apply the laws of conservation of energy and conservation of momentum in one dimension.
+
+## Section Key Terms
+
+elastic collision
+
+inelastic collision
+
+point masses
+
+recoil
+
+## Elastic and Inelastic Collisions
+
+When objects collide, they can either stick together or bounce off one another, remaining separate. In this section, we’ll cover these two different types of collisions, first in one dimension and then in two dimensions.
+
+In an elastic collision, the objects separate after impact and don’t lose any of their kinetic energy. Kinetic energy is the energy of motion and is covered in detail elsewhere. The law of conservation of momentum is very useful here, and it can be used whenever the net external force on a system is zero. [Figure 8.6](8-3-elastic-and-inelastic-collisions#Figure_08_03_Elastic) shows an elastic collision where momentum is conserved.
+
+![An illustration shows before and after diagrams of two boxes moving toward each other on a frictionless surface. The box on the left is labeled m one and the box on the right is labeled m two. Both diagrams are labeled System of Interest. In the before diagram, a velocity vector, v one, points from m one toward m two. A second, shorter velocity vector, v two, points from the left side of m two toward m one. Two equations are shown: p one plus p one equals p total and net F equals zero. In the after diagram, both velocity vectors point away from each mass, m one and m two. The vector on the left is shorter than the one on the right. The equation p one prime plus p one prime equals p total is shown.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/25109dfcd81129de56119f2a84403e0276be93ec)
+
+Figure 8.6 The diagram shows a one-dimensional elastic collision between two objects.
+
+An animation of an elastic collision between balls can be seen by watching this [video](https://openstax.org/l/28elasticball). It replicates the elastic collisions between balls of varying masses.
+
+Perfectly elastic collisions can happen only with subatomic particles. Everyday observable examples of perfectly elastic collisions don’t exist—some kinetic energy is always lost, as it is converted into heat transfer due to friction. However, collisions between everyday objects are almost perfectly elastic when they occur with objects and surfaces that are nearly frictionless, such as with two steel blocks on ice.
+
+Now, to solve problems involving one-dimensional elastic collisions between two objects, we can use the equation for conservation of momentum. First, the equation for conservation of momentum for two objects in a one-dimensional collision is
+
+p 1 + p 2 \= p ′ 1 + p ′ 2 ( F net \=0) . p 1 + p 2 \= p ′ 1 + p ′ 2 ( F net \=0) .
+
+Substituting the definition of momentum **p** _= m_**v** for each initial and final momentum, we get
+
+m 1 v 1 + m 2 v 2 \= m 1 v ′ 1 + m 2 v ′ 2 , m 1 v 1 + m 2 v 2 \= m 1 v ′ 1 + m 2 v ′ 2 ,
+
+where the primes (') indicate values after the collision; In some texts, you may see _i_ for initial (before collision) and _f_ for final (after collision). The equation assumes that the mass of each object does not change during the collision.
+
+## Watch Physics
+
+### Momentum: Ice Skater Throws a Ball
+
+This video covers an elastic collision problem in which we find the _recoil velocity_ of an ice skater who throws a ball straight forward. To clarify, Sal is using the equation
+
+m ball V ball + m skater V skater \= m ball v ′ ball + m skater v ′ skater m ball V ball + m skater V skater \= m ball v ′ ball + m skater v ′ skater .
+
+[Access multimedia content](http://openstax.org/books/physics/pages/8-3-elastic-and-inelastic-collisions) <!-- no-selfclose -->
+
+The resultant vector of the addition of vectors a → and b → is r → . The magnitudes of a → , b → , and r → are A , B , and R , respectively. Which of the following is true?
+
+1.  R x + R y \= 0
+    
+2.  A x + A y \= A →
+    
+3.  A x + B y \= B x + A y
+    
+4.  A x + B x \= R x
+    
+
+Now, let us turn to the second type of collision. An inelastic collision is one in which kinetic energy is not conserved. A perfectly inelastic collision (also sometimes called completely or maximally inelastic) is one in which objects stick together after impact, and the maximum amount of kinetic energy is lost. This lack of conservation means that the forces between colliding objects may convert kinetic energy to other forms of energy, such as potential energy or thermal energy. The concepts of energy are discussed more thoroughly elsewhere. For inelastic collisions, kinetic energy may be lost in the form of heat. [Figure 8.7](8-3-elastic-and-inelastic-collisions#Figure_08_03_Inelastic) shows an example of an inelastic collision. Two objects that have equal masses head toward each other at equal speeds and then stick together. The two objects come to rest after sticking together, conserving momentum but not kinetic energy after they collide. Some of the energy of motion gets converted to thermal energy, or heat.
+
+![An illustration shows before and after diagrams of two boxes moving toward each other on a frictionless surface. Both boxes are labeled m. Both diagrams are labeled System of Interest. In the before diagram, a velocity vector, v, points from the left box to the right box. A second vector of equal magnitude, negative v, points from right box toward the left box. Two equations are shown: p one plus p two equals zero and net F equals zero. In the after diagram, the boxes are touching. The equations p one prime plus p two prime equals zero and v equals zero are shown.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/ce073f8078141d3ad6f134dc0d05438ab402c812)
+
+Figure 8.7 A one-dimensional inelastic collision between two objects. Momentum is conserved, but kinetic energy is not conserved. (a) Two objects of equal mass initially head directly toward each other at the same speed. (b) The objects stick together, creating a perfectly inelastic collision. In the case shown in this figure, the combined objects stop; This is not true for all inelastic collisions.
+
+Since the two objects stick together after colliding, they move together at the same speed. This lets us simplify the conservation of momentum equation from
+
+m 1 v 1 + m 2 v 2 \= m 1 v ′ 1 + m 2 v ′ 2 m 1 v 1 + m 2 v 2 \= m 1 v ′ 1 + m 2 v ′ 2
+
+to
+
+m 1 v 1 + m 2 v 2 \= ( m 1 + m 2 ) v ′ m 1 v 1 + m 2 v 2 \= ( m 1 + m 2 ) v ′
+
+for inelastic collisions, where **v**′ is the final velocity for both objects as they are stuck together, either in motion or at rest.
+
+## Teacher Support
+
+### Teacher Support
+
+\[BL\]\[OL\] Review the concept of internal energy. Ask students what they understand by the words elastic and inelastic.
+
+\[AL\] Start a discussion about collisions. Ask students to give examples of elastic and inelastic collisions.
+
+## Watch Physics
+
+### Introduction to Momentum
+
+This video reviews the definitions of momentum and impulse. It also covers an example of using conservation of momentum to solve a problem involving an inelastic collision between a car with constant velocity and a stationary truck. Note that Sal accidentally gives the unit for impulse as Joules; it is actually N ⋅ ⋅ s or k ⋅ ⋅ gm/s.
+
+[Access multimedia content](http://openstax.org/books/physics/pages/8-3-elastic-and-inelastic-collisions) <!-- no-selfclose -->
+
+## Grasp Check
+
+How would the final velocity of the car-plus-truck system change if the truck had some initial velocity moving in the same direction as the car? What if the truck were moving in the opposite direction of the car initially? Why?
+
+1.  If the truck was initially moving in the same direction as the car, the final velocity would be greater. If the truck was initially moving in the opposite direction of the car, the final velocity would be smaller.
+2.  If the truck was initially moving in the same direction as the car, the final velocity would be smaller. If the truck was initially moving in the opposite direction of the car, the final velocity would be greater.
+3.  The direction in which the truck was initially moving would not matter. If the truck was initially moving in either direction, the final velocity would be smaller.
+4.  The direction in which the truck was initially moving would not matter. If the truck was initially moving in either direction, the final velocity would be greater.
+
+## Snap Lab
+
+### Ice Cubes and Elastic Collisions
+
+In this activity, you will observe an elastic collision by sliding an ice cube into another ice cube on a smooth surface, so that a negligible amount of energy is converted to heat.
+
+-   Several ice cubes (The ice must be in the form of cubes.)
+-   A smooth surface
+
+Procedure
+
+1.  Find a few ice cubes that are about the same size and a smooth kitchen tabletop or a table with a glass top.
+2.  Place the ice cubes on the surface several centimeters away from each other.
+3.  Flick one ice cube toward a stationary ice cube and observe the path and velocities of the ice cubes after the collision. Try to avoid edge-on collisions and collisions with rotating ice cubes.
+4.  Explain the speeds and directions of the ice cubes using momentum.
+
+Was the collision elastic or inelastic?
+
+1.  perfectly elastic
+    
+2.  perfectly inelastic
+    
+3.  Nearly perfect elastic
+    
+4.  Nearly perfect inelastic
+    
+
+## Tips For Success
+
+Here’s a trick for remembering which collisions are elastic and which are inelastic: Elastic is a bouncy material, so when objects _bounce_ off one another in the collision and separate, it is an elastic collision. When they don’t, the collision is inelastic.
+
+## Solving Collision Problems
+
+The Khan Academy videos referenced in this section show examples of elastic and inelastic collisions in one dimension. In one-dimensional collisions, the incoming and outgoing velocities are all along the same line. But what about collisions, such as those between billiard balls, in which objects scatter to the side? These are two-dimensional collisions, and just as we did with two-dimensional forces, we will solve these problems by first choosing a coordinate system and separating the motion into its _x_ and _y_ components.
+
+One complication with two-dimensional collisions is that the objects might rotate before or after their collision. For example, if two ice skaters hook arms as they pass each other, they will spin in circles. We will not consider such rotation until later, and so for now, we arrange things so that no rotation is possible. To avoid rotation, we consider only the scattering of point masses—that is, structureless particles that cannot rotate or spin.
+
+We start by assuming that **F**net = 0, so that momentum **p** is conserved. The simplest collision is one in which one of the particles is initially at rest. The best choice for a coordinate system is one with an axis parallel to the velocity of the incoming particle, as shown in [Figure 8.8](8-3-elastic-and-inelastic-collisions#Figure_08_03_dimension). Because momentum is conserved, the components of momentum along the _x_\- and _y_\-axes, displayed as **p**_x_ and **p**_y_, will also be conserved. With the chosen coordinate system, **p**_y_ is initially zero and **p**_x_ is the momentum of the incoming particle.
+
+![An illustration shows before and after diagrams of two balls, one moving toward the other. The first ball is labeled m one and the second ball is labeled m two. Both diagrams are labeled System of Interest, but the diagram on the left specifies before collision and the diagram on the right specifies after collision. In the before diagram, a velocity vector, v one, points from m one to m two. The following are also shown: v two equals zero, net F equals zero, and p one equals p total. In the after diagram, m one is moving in an upward direction and m two is moving in a downward direction. Vectors labeled v one prime and v two prime show their directional movements. M one and m two are shown forming angles with the x-axis. The equation p one prime plus p one prime equals p total is shown.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/eb06958b1876dcb8b9793ff69ee74de6a35455b9)
+
+Figure 8.8 A two-dimensional collision with the coordinate system chosen so that _m_2 is initially at rest and **v**1 is parallel to the _x_\-axis.
+
+Now, we will take the conservation of momentum equation, **p**1 + **p**2 = **p**′1 + **p**′2 and break it into its _x_ and _y_ components.
+
+Along the _x_\-axis, the equation for conservation of momentum is
+
+p 1x + p 2x \= p ′ 1x + p ′ 2x . p 1x + p 2x \= p ′ 1x + p ′ 2x .
+
+In terms of masses and velocities, this equation is
+
+m 1 v 1x + m 2 v 2x \= m 1 v ′ 1x + m 2 v ′ 2x . m 1 v 1x + m 2 v 2x \= m 1 v ′ 1x + m 2 v ′ 2x .
+
+8.3
+
+But because particle 2 is initially at rest, this equation becomes
+
+m 1 v 1x \= m 1 v ′ 1x + m 2 v ′ 2x . m 1 v 1x \= m 1 v ′ 1x + m 2 v ′ 2x .
+
+8.4
+
+The components of the velocities along the _x_\-axis have the form **v** cos _θ_ . Because particle 1 initially moves along the _x_\-axis, we find **v**1_x_ \= **v**1. Conservation of momentum along the _x_\-axis gives the equation
+
+m 1 v 1 \= m 1 v ′ 1 cos θ 1 + m 2 v ′ 2 cos θ 2 , m 1 v 1 \= m 1 v ′ 1 cos θ 1 + m 2 v ′ 2 cos θ 2 ,
+
+where θ 1 θ 1 and θ 2 θ 2 are as shown in [Figure 8.8](8-3-elastic-and-inelastic-collisions#Figure_08_03_dimension).
+
+Along the _y_\-axis, the equation for conservation of momentum is
+
+p 1y + p 2y \= p ′ 1y + p ′ 2y , p 1y + p 2y \= p ′ 1y + p ′ 2y ,
+
+8.5
+
+or
+
+m 1 v 1y + m 2 v 2y \= m 1 v ′ 1y + m 2 v ′ 2y . m 1 v 1y + m 2 v 2y \= m 1 v ′ 1y + m 2 v ′ 2y .
+
+8.6
+
+But **v**1_y_ is zero, because particle 1 initially moves along the _x_\-axis. Because particle 2 is initially at rest, **v**2_y_ is also zero. The equation for conservation of momentum along the _y_\-axis becomes
+
+0 \= m 1 v ′ 1 y+ m 2 v ′ 2 y . 0 \= m 1 v ′ 1 y+ m 2 v ′ 2 y .
+
+8.7
+
+The components of the velocities along the _y_\-axis have the form **v** sin θ θ . Therefore, conservation of momentum along the _y_\-axis gives the following equation:
+
+0\= m 1 v ′ 1 sin θ 1 + m 2 v ′ 2 sin θ 2 0\= m 1 v ′ 1 sin θ 1 + m 2 v ′ 2 sin θ 2
+
+## Teacher Support
+
+### Teacher Support
+
+Review conservation of momentum and the equations derived in the previous sections of this chapter. Say that in the problems of this section, all objects are assumed to be point masses. Explain point masses.
+
+## Virtual Physics
+
+### Collision Lab
+
+In this simulation, you will investigate collisions on an air hockey table. Place checkmarks next to the momentum vectors and momenta diagram options. Experiment with changing the masses of the balls and the initial speed of ball 1. How does this affect the momentum of each ball? What about the total momentum? Next, experiment with changing the elasticity of the collision. You will notice that collisions have varying degrees of elasticity, ranging from perfectly elastic to perfectly inelastic.
+
+[Access multimedia content](http://openstax.org/books/physics/pages/8-3-elastic-and-inelastic-collisions) <!-- no-selfclose -->
+
+## Grasp Check
+
+If you wanted to maximize the velocity of ball 2 after impact, how would you change the settings for the masses of the balls, the initial speed of ball 1, and the elasticity setting? Why? Hint—Placing a checkmark next to the velocity vectors and removing the momentum vectors will help you visualize the velocity of ball 2, and pressing the More Data button will let you take readings.
+
+1.  Maximize the mass of ball 1 and initial speed of ball 1; minimize the mass of ball 2; and set elasticity to 50 percent.
+2.  Maximize the mass of ball 2 and initial speed of ball 1; minimize the mass of ball 1; and set elasticity to 100 percent.
+3.  Maximize the mass of ball 1 and initial speed of ball 1; minimize the mass of ball 2; and set elasticity to 100 percent.
+4.  Maximize the mass of ball 2 and initial speed of ball 1; minimize the mass of ball 1; and set elasticity to 50 percent.
+
+## Worked Example
+
+### Calculating Velocity: Inelastic Collision of a Puck and a Goalie
+
+Find the recoil velocity of a 70 kg ice hockey goalie who catches a 0.150-kg hockey puck slapped at him at a velocity of 35 m/s. Assume that the goalie is at rest before catching the puck, and friction between the ice and the puck-goalie system is negligible (see [Figure 8.9](8-3-elastic-and-inelastic-collisions#Figure_08_03_Goalie)).
+
+![An illustration shows before and after diagrams of a hockey puck and an ice hockey player on a frictionless ice surface. The hockey puck is labeled m one and the hockey player is labeled m two. Both diagrams are labeled System of Interest. In the before diagram, a velocity vector, v one, points from the puck to the player. The following are shown: p one equals p total, v two equals zero, and net F equals zero. In the after diagram, the hockey puck has made contact with the player. A velocity vector, v prime, points from the hockey player to the right. The equation p one prime plus p two prime equals p total is shown. The equation v one prime plus v two prime equals v prime is also shown.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/5626cb222613be69242f29c872f7c0404bbb9d0a)
+
+Figure 8.9 An ice hockey goalie catches a hockey puck and recoils backward in an inelastic collision.
+
+## Strategy
+
+Momentum is conserved because the net external force on the puck-goalie system is zero. Therefore, we can use conservation of momentum to find the final velocity of the puck and goalie system. Note that the initial velocity of the goalie is zero and that the final velocity of the puck and goalie are the same.
+
+Solution
+
+For an inelastic collision, conservation of momentum is
+
+m 1 v 1 + m 2 v 2 \= ( m 1 + m 2 ) v ′ , m 1 v 1 + m 2 v 2 \= ( m 1 + m 2 ) v ′ ,
+
+8.8
+
+where **v**′ is the velocity of both the goalie and the puck after impact. Because the goalie is initially at rest, we know **v**2 = 0. This simplifies the equation to
+
+m 1 v 1 \= ( m 1 + m 2 ) v ′ . m 1 v 1 \= ( m 1 + m 2 ) v ′ .
+
+8.9
+
+Solving for **v**′ yields
+
+v ′ \=( m 1 m 1 + m 2 ) v 1 . v ′ \=( m 1 m 1 + m 2 ) v 1 .
+
+8.10
+
+Entering known values in this equation, we get
+
+v ′ \= ( 0.150kg 70.0kg+0.150kg )(35m/s) \= 7.48× 10 −2 m/s. v ′ \= ( 0.150kg 70.0kg+0.150kg )(35m/s) \= 7.48× 10 −2 m/s.
+
+8.11
+
+Discussion
+
+This recoil velocity is small and in the same direction as the puck’s original velocity.
+
+## Worked Example
+
+### Calculating Final Velocity: Elastic Collision of Two Carts
+
+Two hard, steel carts collide head-on and then ricochet off each other in opposite directions on a frictionless surface (see [Figure 8.10](8-3-elastic-and-inelastic-collisions#Figure_08_03_Carts)). Cart 1 has a mass of 0.350 kg and an initial velocity of 2 m/s. Cart 2 has a mass of 0.500 kg and an initial velocity of −0.500 m/s. After the collision, cart 1 recoils with a velocity of −4 m/s. What is the final velocity of cart 2?
+
+![An illustration shows before and after diagrams of two carts moving toward each other on a frictionless surface. The cart on the left is labeled m one and the car on the right is labeled m two. Both diagrams are labeled System of Interest. In the before diagram, a velocity vector, v one, points from the cart on the left to the cart on the right. A second, shorter velocity vector, v two, points from the cart on the right to the cart on the left. Two equations are shown: p one plus p one equals p total and net F equals zero. In the after diagram, the velocity vectors are equal in magnitude and point away from the carts. They are labeled v one prime and v two prime. The equation p one prime plus p one prime equals p total is shown.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/5bc174a4c4cf0721c62bb5ed399d34c8009245a1)
+
+Figure 8.10 Two carts collide with each other in an elastic collision.
+
+## Strategy
+
+Since the track is frictionless, **F**net = 0 and we can use conservation of momentum to find the final velocity of cart 2.
+
+Solution
+
+As before, the equation for conservation of momentum for a one-dimensional elastic collision in a two-object system is
+
+m 1 v 1 + m 2 v 2 \= m 1 v ′ 1 + m 2 v ′ 2 . m 1 v 1 + m 2 v 2 \= m 1 v ′ 1 + m 2 v ′ 2 .
+
+8.12
+
+The only unknown in this equation is **v**′2. Solving for **v**′2 and substituting known values into the previous equation yields
+
+v ′ 2 \= m 1 v 1 + m 2 v 2 − m 1 v ′ 1 m 2 \= ( 0.350kg )( 2.00m/s )+( 0.500 kg )( −0.500 m/s )−( 0.350kg )( −4.00m/s ) 0.500kg \= 3.70m/s. v ′ 2 \= m 1 v 1 + m 2 v 2 − m 1 v ′ 1 m 2 \= ( 0.350kg )( 2.00m/s )+( 0.500 kg )( −0.500 m/s )−( 0.350kg )( −4.00m/s ) 0.500kg \= 3.70m/s.
+
+8.13
+
+Discussion
+
+The final velocity of cart 2 is large and positive, meaning that it is moving to the right after the collision.
+
+## Worked Example
+
+### Calculating Final Velocity in a Two-Dimensional Collision
+
+Suppose the following experiment is performed ([Figure 8.11](8-3-elastic-and-inelastic-collisions#Figure_08_03_Scattered)). An object of mass 0.250 kg (_m_1) is slid on a frictionless surface into a dark room, where it strikes an initially stationary object of mass 0.400 kg (_m_2). The 0.250 kg object emerges from the room at an angle of 45º with its incoming direction. The speed of the 0.250 kg object is originally 2 m/s and is 1.50 m/s after the collision. Calculate the magnitude and direction of the velocity (_v_′2 and θ 2 θ 2 ) of the 0.400 kg object after the collision.
+
+![An illustration shows before and after diagrams of two balls, one moving toward the other. The first ball is labeled m one and the second ball is labeled m two and point four kilograms. In the before diagram, a velocity vector, v one, points from m one to m two. In the after diagram, m one is moving in an upward direction with a velocity vector, v one prime, indicating its direction. It forms an angle of forty-five degrees with the x-axis. The following are also shown: before, p one equal p total; after, prime plus p two prime equals p total; net F equals zero; v two equals zero; v two prime is unknown; angle two is unknown.](/apps/image-cdn/v1/f=webp/apps/archive/20250916.165151/resources/3b98416c800d8412147be5adc240155738f2adae)
+
+Figure 8.11 The incoming object of mass _m_1 is scattered by an initially stationary object. Only the stationary object’s mass _m_2 is known. By measuring the angle and speed at which the object of mass _m_1 emerges from the room, it is possible to calculate the magnitude and direction of the initially stationary object’s velocity after the collision.
+
+## Strategy
+
+Momentum is conserved because the surface is frictionless. We chose the coordinate system so that the initial velocity is parallel to the _x_\-axis, and conservation of momentum along the _x_\- and _y_\-axes applies.
+
+Everything is known in these equations except **v**′2 and _θ_2, which we need to find. We can find two unknowns because we have two independent equations—the equations describing the conservation of momentum in the _x_ and _y_ directions.
+
+Solution
+
+First, we’ll solve both conservation of momentum equations ( m 1 v 1 \= m 1 v ′ 1 cos θ 1 + m 2 v ′ 2 cos θ 2 m 1 v 1 \= m 1 v ′ 1 cos θ 1 + m 2 v ′ 2 cos θ 2 and 0\= m 1 v ′ 1 sin θ 1 + m 2 v ′ 2 sin θ 2 0\= m 1 v ′ 1 sin θ 1 + m 2 v ′ 2 sin θ 2 ) for **v**′2 sin θ 2 θ 2 .
+
+For conservation of momentum along x-axis, let’s substitute sin θ 2 θ 2 /tan θ 2 θ 2 for cos θ 2 θ 2 so that terms may cancel out later on. This comes from rearranging the definition of the trigonometric identity tan θ θ = sin θ θ /cos θ θ . This gives us
+
+m 1 v 1 \= m 1 v ′ 1 cos θ 1 + m 2 v ′ 2 sin θ 2 tan θ 2 . m 1 v 1 \= m 1 v ′ 1 cos θ 1 + m 2 v ′ 2 sin θ 2 tan θ 2 .
+
+8.14
+
+Solving for **v**′2 sin θ 2 θ 2 yields
+
+v ′ 2 sin θ 2 \= ( m 1 v 1 − m 1 v ′ 1 cos θ 1 )(tan θ 2 ) m 2 . v ′ 2 sin θ 2 \= ( m 1 v 1 − m 1 v ′ 1 cos θ 1 )(tan θ 2 ) m 2 .
+
+8.15
+
+For conservation of momentum along _y_\-axis, solving for **v**′2 sin θ 2 θ 2 yields
+
+v ′ 2 sin θ 2 \= −( m 1 v ′ 1 sin θ 1 ) m 2 . v ′ 2 sin θ 2 \= −( m 1 v ′ 1 sin θ 1 ) m 2 .
+
+8.16
+
+Since both equations equal **v**′2 sin θ 2 θ 2 , we can set them equal to one another, yielding
+
+( m 1 v 1 − m 1 v ′ 1 cos θ 1 )(tan θ 2 ) m 2 \= −( m 1 v ′ 1 sin θ 1 ) m 2 . ( m 1 v 1 − m 1 v ′ 1 cos θ 1 )(tan θ 2 ) m 2 \= −( m 1 v ′ 1 sin θ 1 ) m 2 .
+
+8.17
+
+Solving this equation for tan θ 2 θ 2 , we get
+
+tan θ 2 \= v ′ 1 sin θ 1 v ′ 1 cos θ 1 − v 1 . tan θ 2 \= v ′ 1 sin θ 1 v ′ 1 cos θ 1 − v 1 .
+
+8.18
+
+Entering known values into the previous equation gives
+
+tan θ 2 \= (1.50)(0.707) (1.50)(0.707)−2.00 \=−1.129. tan θ 2 \= (1.50)(0.707) (1.50)(0.707)−2.00 \=−1.129.
+
+8.19
+
+Therefore,
+
+θ 2 \= tan −1 (−1.129)\= 312 0 . θ 2 \= tan −1 (−1.129)\= 312 0 .
+
+8.20
+
+Since angles are defined as positive in the counterclockwise direction, _m_2 is scattered to the right.
+
+We’ll use the conservation of momentum along the y-axis equation to solve for **v**′2.
+
+v ′ 2 \=− m 1 m 2 v ′ 1 sin θ 1 sin θ 2 v ′ 2 \=− m 1 m 2 v ′ 1 sin θ 1 sin θ 2
+
+8.21
+
+Entering known values into this equation gives
+
+v ′ 2 \=− ( 0.250 ) ( 0.400 ) ( 1.50 )( 0.7071 −0.7485 ) . v ′ 2 \=− ( 0.250 ) ( 0.400 ) ( 1.50 )( 0.7071 −0.7485 ) .
+
+8.22
+
+Therefore,
+
+v ′ 2 \= 0.886 m/s. v ′ 2 \= 0.886 m/s.
+
+8.23
+
+Discussion
+
+Either equation for the _x_\- or _y_\-axis could have been used to solve for **v**′2, but the equation for the _y_\-axis is easier because it has fewer terms.
+
+## Practice Problems
+
+10 .
+
+In an elastic collision, an object with momentum 25 kg ⋅ m/s collides with another object moving to the right that has a momentum 35 kg ⋅ m/s . After the collision, both objects are still moving to the right, but the first object’s momentum changes to 10 kg ⋅ m/s . What is the final momentum of the second object?
+
+1.  10 kg ⋅ m/s
+    
+2.  20 kg ⋅ m/s
+    
+3.  35 kg ⋅ m/s
+    
+4.  50 kg ⋅ m/s
+    
+
+11.
+
+In an elastic collision, an object with momentum 25 kg ⋅ m/s collides with another that has a momentum 35 kg ⋅ m/s. The first object’s momentum changes to 10 kg ⋅ m/s. What is the final momentum of the second object?
+
+1.  10 kg ⋅ m/s
+2.  20 kg ⋅ m/s
+3.  35 kg ⋅ m/s
+4.  50 kg ⋅ m/s
+
+## Check Your Understanding
+
+12.
+
+What is an elastic collision?
+
+1.  An elastic collision is one in which the objects after impact are deformed permanently.
+2.  An elastic collision is one in which the objects after impact lose some of their internal kinetic energy.
+3.  An elastic collision is one in which the objects after impact do not lose any of their internal kinetic energy.
+4.  An elastic collision is one in which the objects after impact become stuck together and move with a common velocity.
+
+13 .
+
+Are perfectly elastic collisions possible?
+
+1.  Perfectly elastic collisions are not possible.
+    
+2.  Perfectly elastic collisions are possible only with subatomic particles.
+    
+3.  Perfectly elastic collisions are possible only when the objects stick together after impact.
+    
+4.  Perfectly elastic collisions are possible if the objects and surfaces are nearly frictionless.
+    
+
+14.
+
+What is the equation for conservation of momentum for two objects in a one-dimensional collision?
+
+1.  **p**1 + **p**1′ = **p**2 + **p**2′
+2.  **p**1 + **p**2 = **p**1′ + **p**2′
+3.  **p**1 − **p**2 = **p**1′ − **p**2′
+4.  **p**1 + **p**2 + **p**1′ + **p**2′ = 0
+
+## Teacher Support
+
+### Teacher Support
+
+Use the Check Your Understanding questions to assess whether students master the learning objectives of this section. If students are struggling with a specific objective, the assessment will help identify which objective is causing the problem and direct students to the relevant content.

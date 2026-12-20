@@ -1,0 +1,31 @@
+{
+  "chunks": [
+    {
+      "id": "physics-Lesson_104_Key_Equations-chunk-0",
+      "text": "1.3 The Language of Physics: Physical Quantities and Units slope intercept form y = m x + b y = m x + b quadratic formula y = a x 2 + b x + c y = a x 2 + b x + c positive exponential formula y = a x y = a x negative exponential formula y = a − x y = a − x",
+      "chunkIndex": 0,
+      "chunkTotal": 1,
+      "startChar": 0,
+      "endChar": 255
+    }
+  ],
+  "metadata": {
+    "id": "physics-Lesson_104_Key_Equations",
+    "title": "Key Equations",
+    "source": "Science/Physics/Lesson_104_Key_Equations.md",
+    "sourceFormat": "html",
+    "courseSlug": "physics",
+    "courseName": "Physics",
+    "lessonId": "Lesson_104_Key_Equations",
+    "contentType": "lesson",
+    "sourceUrl": "https://cnx.org/contents/zOZP3vRI@10.1:ZFdQ9fYl@10.1/Key-Equations",
+    "extractedAt": "2025-11-13T08:41:59.076Z"
+  },
+  "stats": {
+    "totalChars": 255,
+    "totalWords": 70,
+    "chunkCount": 1
+  },
+  "markdown": "[\n\n## 1.3 The Language of Physics: Physical Quantities and Units\n\n](1-3-the-language-of-physics-physical-quantities-and-units)\n\nslope intercept form\n\ny\\=mx+b y\\=mx+b\n\nquadratic formula\n\ny\\=a x 2 +bx+c y\\=a x 2 +bx+c\n\npositive exponential formula\n\ny\\= a x y\\= a x\n\nnegative exponential formula\n\ny\\= a −x y\\= a −x",
+  "html": "<div data-dynamic-style=\"true\" id=\"main-content\" tabindex=\"-1\" class=\"MainContent__ContentStyles-sc-6yy1if-0 NnXKu\"><div class=\"os-eoc os-key-equations-container\" data-type=\"composite-page\" data-uuid-key=\".key-equations\" id=\"composite-page-3\" data-book-content=\"true\">\n  \n  <section data-depth=\"1\" id=\"fs-id1167065865205\" class=\"key-equations\"><a href=\"1-3-the-language-of-physics-physical-quantities-and-units\" data-page-slug=\"1-3-the-language-of-physics-physical-quantities-and-units\" data-page-uuid=\"9ef016d1-21ef-46e2-9eac-dea694a1de40\" data-page-fragment=\"\">\n  <h2 data-type=\"document-title\" data-rex-keep=\"true\">\n  <span class=\"os-number\">1.3</span>\n<span class=\"os-divider\"> </span>\n\n  <span class=\"os-text\" data-type=\"\" itemprop=\"\">The Language of Physics: Physical Quantities and Units</span>\n</h2>\n\n</a>\n<div class=\"os-table os-unstyled-container\" id=\"fs-id1167065865213\"><table data-id=\"fs-id1167065865213\" class=\"unnumbered unstyled\" data-label=\"\"><colgroup><col data-align=\"left\"><col data-align=\"left\"></colgroup><tbody>\n<tr>\n<td>slope intercept form</td>\n<td> <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>y</mi><mo>=</mo><mi>m</mi><mi>x</mi><mo>+</mo><mi>b</mi></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>y</mi><mo>=</mo><mi>m</mi><mi>x</mi><mo>+</mo><mi>b</mi></mrow></annotation-xml></semantics></math>\n</td>\n</tr>\n<tr>\n<td>quadratic formula</td>\n<td> <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>y</mi><mo>=</mo><mi>a</mi><msup>\n   <mi>x</mi>\n   <mn>2</mn>\n  </msup>\n  <mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>y</mi><mo>=</mo><mi>a</mi><msup>\n   <mi>x</mi>\n   <mn>2</mn>\n  </msup>\n  <mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi></mrow></annotation-xml></semantics></math>\n</td>\n</tr>\n<tr>\n<td>positive exponential formula</td>\n<td> <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>y</mi><mo>=</mo><msup>\n   <mi>a</mi>\n   <mi>x</mi>\n  </msup>\n  </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>y</mi><mo>=</mo><msup>\n   <mi>a</mi>\n   <mi>x</mi>\n  </msup>\n  </mrow></annotation-xml></semantics></math>\n</td>\n</tr>\n<tr>\n<td>negative exponential formula</td>\n<td> <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>y</mi><mo>=</mo><msup>\n   <mi>a</mi>\n   <mrow>\n    <mo>−</mo><mi>x</mi></mrow>\n  </msup>\n  </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>y</mi><mo>=</mo><msup>\n   <mi>a</mi>\n   <mrow>\n    <mo>−</mo><mi>x</mi></mrow>\n  </msup>\n  </mrow></annotation-xml></semantics></math>\n</td>\n</tr>\n</tbody></table></div></section>\n</div>\n\n</div>"
+}

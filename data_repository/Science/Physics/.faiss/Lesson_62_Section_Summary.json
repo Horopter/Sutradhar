@@ -1,0 +1,31 @@
+{
+  "chunks": [
+    {
+      "id": "physics-Lesson_62_Section_Summary-chunk-0",
+      "text": "15.1 The Electromagnetic Spectrum The electromagnetic spectrum is made up of a broad range of frequencies of electromagnetic radiation. All frequencies of EM radiation travel at the same speed in a vacuum and consist of an electric field and a magnetic field. The types of EM radiation have different frequencies and wavelengths, and different energies and penetrating ability. 15.2 The Behavior of Electromagnetic Radiation EM radiation travels at different speeds in different media, produces colors on thin films, and can be polarized to oscillate in only one direction. Calculations can be based on the relationship among the speed, frequency, and wavelength of light, and on the relationship among luminous flux, illuminance, and distance.",
+      "chunkIndex": 0,
+      "chunkTotal": 1,
+      "startChar": 0,
+      "endChar": 744
+    }
+  ],
+  "metadata": {
+    "id": "physics-Lesson_62_Section_Summary",
+    "title": "Section Summary",
+    "source": "Science/Physics/Lesson_62_Section_Summary.md",
+    "sourceFormat": "html",
+    "courseSlug": "physics",
+    "courseName": "Physics",
+    "lessonId": "Lesson_62_Section_Summary",
+    "contentType": "lesson",
+    "sourceUrl": "https://cnx.org/contents/zOZP3vRI@10.1:3e1SRXMV@10.1/Section-Summary",
+    "extractedAt": "2025-11-13T08:41:59.024Z"
+  },
+  "stats": {
+    "totalChars": 744,
+    "totalWords": 113,
+    "chunkCount": 1
+  },
+  "markdown": "[\n\n## 15.1 The Electromagnetic Spectrum\n\n](15-1-the-electromagnetic-spectrum)\n\n-   The electromagnetic spectrum is made up of a broad range of frequencies of electromagnetic radiation.\n-   All frequencies of EM radiation travel at the same speed in a vacuum and consist of an electric field and a magnetic field. The types of EM radiation have different frequencies and wavelengths, and different energies and penetrating ability.\n\n[\n\n## 15.2 The Behavior of Electromagnetic Radiation\n\n](15-2-the-behavior-of-electromagnetic-radiation)\n\n-   EM radiation travels at different speeds in different media, produces colors on thin films, and can be polarized to oscillate in only one direction.\n-   Calculations can be based on the relationship among the speed, frequency, and wavelength of light, and on the relationship among luminous flux, illuminance, and distance.",
+  "html": "<div data-dynamic-style=\"true\" id=\"main-content\" tabindex=\"-1\" class=\"MainContent__ContentStyles-sc-6yy1if-0 NnXKu\"><div class=\"os-eoc os-summary-container\" data-type=\"composite-page\" data-uuid-key=\".summary\" id=\"composite-page-142\" data-book-content=\"true\">\n  \n  <section data-depth=\"1\" id=\"fs-id1167064905236\" class=\"summary\"><a href=\"15-1-the-electromagnetic-spectrum\" data-page-slug=\"15-1-the-electromagnetic-spectrum\" data-page-uuid=\"7d996634-c209-41d3-a183-18f0081f9388\" data-page-fragment=\"\">\n  <h2 data-type=\"document-title\" data-rex-keep=\"true\">\n  <span class=\"os-number\">15.1</span>\n<span class=\"os-divider\"> </span>\n\n  <span class=\"os-text\" data-type=\"\" itemprop=\"\">The Electromagnetic Spectrum</span>\n</h2>\n\n</a>\n\n<ul id=\"fs-id1167065985869\">\n<li>The electromagnetic spectrum is made up of a broad range of frequencies of electromagnetic radiation.</li>\n<li>All frequencies of EM radiation travel at the same speed in a vacuum and consist of an electric field and a magnetic field. The types of EM radiation have different frequencies and wavelengths, and different energies and penetrating ability.</li>\n</ul>\n</section><section data-depth=\"1\" id=\"fs-id1167067269093\" class=\"summary\"><a href=\"15-2-the-behavior-of-electromagnetic-radiation\" data-page-slug=\"15-2-the-behavior-of-electromagnetic-radiation\" data-page-uuid=\"f8da9cb0-b2e4-45ea-ad83-18b6e345e09a\" data-page-fragment=\"\">\n  <h2 data-type=\"document-title\" data-rex-keep=\"true\">\n  <span class=\"os-number\">15.2</span>\n<span class=\"os-divider\"> </span>\n\n  <span class=\"os-text\" data-type=\"\" itemprop=\"\">The Behavior of Electromagnetic Radiation</span>\n</h2>\n\n</a>\n\n<ul id=\"fs-id1167067086111\">\n<li>EM radiation travels at different speeds in different media, produces colors on thin films, and can be polarized to oscillate in only one direction.</li>\n<li>Calculations can be based on the relationship among the speed, frequency, and wavelength of light, and on the relationship among luminous flux, illuminance, and distance.</li>\n</ul>\n</section>\n</div>\n\n</div>"
+}
